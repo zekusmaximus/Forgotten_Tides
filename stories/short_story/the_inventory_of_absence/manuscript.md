@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Inventory of Absence
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 summary_50: A Heavonly freight auditor stops the morning's freight until custody will say aloud how many containers its manifest calls no cargo.
 summary_200: "On Heavonly's lower decks, freight auditor Toma Vey receives seventeen sealed containers on a manifest that insists there is no cargo. The lot makes the bay lose its number, the system lose the count, and the people keeping the count lose numbers of their own. Filing it under his own name only hands compliance the receipt it wanted. Toma leaves the wheels chocked, at the price of a level's breakfast, until a custody captain counts the containers aloud. Her count stalls after eleven, and supplying the next number costs him the answer he once gave his aunt."
 cross_refs:
@@ -50,7 +50,7 @@ events:
   - id: event-story-0020-001
     timestamp: T0
     summary: Toma Vey receives a sealed lot in Heavonly's Bay Twelve. Its manifest says no cargo, and the bay begins to lose its count and its own number.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
@@ -62,7 +62,7 @@ events:
   - id: event-story-0020-002
     timestamp: T0+same evening
     summary: Toma files the lot under his own name to hold the count. Compliance accepts it as acknowledgment of receipt, and the count returns to zero.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
@@ -73,7 +73,7 @@ events:
   - id: event-story-0020-003
     timestamp: T0+overnight
     summary: The blocked bay becomes the only record of the lot. The youngest handler loses his errand and the lead handler loses her level. Ansa Ruddock gives up her delivery and joins the count.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
@@ -85,7 +85,7 @@ events:
   - id: event-story-0020-004
     timestamp: T0+first bell
     summary: A custody captain counts seventeen containers aloud into her own log. When the count stalls after eleven, Toma says twelve and loses the answer the number came from.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
@@ -97,7 +97,7 @@ events:
   - id: event-story-0020-005
     timestamp: T0+following morning
     summary: Level Seven's breakfast is spoiled. Toma's residence door asks for his age at registration, and he cannot give it.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
@@ -114,15 +114,15 @@ themes:
 continuity_notes:
   - The lot's sender, contents, and purpose are unknown at the end, and the story does not depend on the novel or commit it to an answer.
   - Absence that thins nearby meaning, and attention that holds it off at the attender's cost, are modeled on the null stone (term-0027 and lore/theology/OBLIVION_HERESIES.md section 2). This is an analogy. The story does not identify the containers as null stones.
-  - The drifting flake is seal tape that has lost coherence and so its weight (mechanics/MEMORY_PHYSICS.md section 2.2). It is not a creature or a new kind of matter.
+  - The drifting flake is seal tape that is losing coherence, and its weight with it (mechanics/MEMORY_PHYSICS.md sections 2.1 and 2.2). It is not a creature or a new kind of matter.
   - Toma is not a pilot, and no anchor is burned. He loses the answer to one question, not the memory around it, and nothing returns it.
   - The handlers, the recycler, the compliance voice, and the custody captain are unnamed by design.
 metadata:
-  status: draft
-  word_count: 4072
+  status: canonical
+  word_count: 4100
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-22T00:00:00.000Z'
+  modified: '2026-12-22T21:46:16.576Z'
 tags:
   - heavonly
   - lower-decks
@@ -169,9 +169,9 @@ called Heavonly a political hub. The lower decks called it a throat. Things ente
 were squeezed into countable shapes, and left useful.
 
 Toma worked in the part of the throat where objects became someone else's problem. Bay
-Twelve lay between the freight hall and the east lifts, and everything bound upward had
-to cross it. In nineteen years of watching it cross, he had never once been the last
-name on a bad count.
+Twelve lay between the freight hall and the east lifts, and everything going up that
+side had to cross it. In nineteen years of watching it cross, he had never once been the
+last name on a bad count.
 
 At last bell, while the day crews were pulling off their gloves, the containers arrived.
 

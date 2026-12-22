@@ -20,7 +20,11 @@ numbers, and quotations below refer to the earlier text. Story-0010 has not been
 
 **Rescore of story-0020, December 22, 2026.** A new reader scored the revision at **59/70
 with D = 4**, which is **Promote after fixes**. Section 11 has the scores and the fixes.
-None of them has been applied, and the story is still `draft`.
+The author then approved the fixes, and S1 to S13 are applied.
+
+**Promotion of story-0020, December 22, 2026.** Another new reader scored the edited text
+at **61/70 with D = 4**, which met the author's condition. **Story-0020 is now primary
+canon.** Section 12 is the record. Story-0010 remains a draft on Hold.
 
 Citations such as `0010:747` give a line in that story's `manuscript.md`.
 
@@ -552,3 +556,112 @@ Against story-0019, there are no full matches and three partial.
 history. It knew that earlier scores existed but had not seen them. It read
 `CANONICAL_INDEX.md` only in part and took each story's tier from its own frontmatter. Every
 passage quoted in this section was checked against the file.
+
+## 12. Second rescore and promotion of story-0020
+
+**Authorization.** The author approved applying the fixes in section 11, a rescore by a new
+reader, and promotion if the story reached Promote: a total of at least 60, D of at least 4,
+and no hard-gate failure.
+
+**Text scored:** commit `ccd1d93`. In this section `0020:n` means a line in that version.
+
+| Criterion | First review | After revision | After S1 to S13 | Points | Evidence for the final score |
+|-----------|--------------|----------------|-----------------|--------|------------------------------|
+| A Metaphysical fidelity | 3 | 4 | 4 | 12 | Holding the count costs the people who hold it, and nothing is refunded (0020:481-483, 516-524, 693-695). Deductions: why an empty ownership record whitens the rest of his file (0020:717-719), and why twelve goes from everyone at once (0020:633-637). |
+| B Bible compliance | 5 | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 4 | 4 | 8 | Scenes V and VI are fully restrained. Deduction: scenes I to III joke too often (0020:152, 315, 438-439). |
+| D Craft and structure | 3 | 4 | 4 | 8 | See below. |
+| E Cross-canon coherence | 2 | 4 | 5 | 10 | No contradiction, no story prerequisite, and both character profiles match the prose. |
+| F Repository hygiene | 3 | 4 | 4 | 4 | Events match the chronology. Deductions: `word_count` did not follow the repository's convention, and "Consortium memory tape" (0020:206-207) appears nowhere else. |
+| G Canon value | 2 | 4 | 4 | 4 | A working setting for later stories and an open lot. Deduction: the kind of cost is common in the anthology. |
+| **Total** | **47** | **59** | **61 / 70** | | |
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**, with one point to spare
+
+**Why D is 4.** No slack scene, and more than one real reversal. The ending changes his
+standing and his sense of himself, and it leaves the irony of Bay Twelve unsaid. The reader
+put the cases of over-explaining at three, all in scene II (0020:270, 286-288, 345), and did
+not call them a habit.
+
+**How firm this is.** Two readers in a row gave D a 4, on two versions, without seeing each
+other's scores. The two extra points came from E, after the gateway claim was removed. The
+reader named C as the least certain score, because 0020:313-315 is banter while the bay is
+failing. C at 3 would make 59. This reader could also see that promotion was hoped for, and
+said it set that aside.
+
+### One correction between scoring and promotion
+
+The reader found one ledger row that fails, and the contract makes every such row a required
+fix. The text said that everything going up had to cross Bay Twelve, and then Ruddock named
+the west lifts as another way up.
+
+| Line | Scored text | Promoted text |
+|------|-------------|---------------|
+| 172-173 | "everything bound upward had to cross it" | "everything going up that side had to cross it" |
+
+This is the reader's own wording, and it is the only change to the prose after scoring. The
+promoted story was not scored again.
+
+SHA-256 of the text after the frontmatter:
+
+```text
+scored    343ca06992a4fd0ace4805465ca4c115a8e220f75deabfd5ed6046c57065b129
+promoted  adc91ca6e6bcddad30fdfc24ec0c7441ee4f6620e9af87e9cd42cadcc3f4d92a
+```
+
+### What the promotion changed
+
+- **Manuscript:** the tier and status fields, `retrieval_role`, the tier of its five events,
+  and `metadata.modified`. The original frontmatter formatting was kept after confirming that
+  its parsed values match the promotion tool's output.
+- **Two metadata corrections before the text locked.** `word_count` is now 4,100, counted the
+  way the other primary stories count it, with headings. The note on the drifting flake said
+  the tape "has lost coherence." A fully incoherent thing cannot touch anything
+  (`mechanics/MEMORY_PHYSICS.md`, section 2.2), and the flake does, so it now says "is losing."
+- **Events:** the five stay local. No other story refers to them, so none was added to
+  `data/timeline/events.yaml`.
+- **Lists:** `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`, and
+  `docs/EDITORIAL_REVISION_PLAN.md` now count the story as primary canon.
+- **Review contract:** its note on story-0020 was out of date and has been replaced.
+
+### What it did not change
+
+- `char-0025` Toma Vey, `char-0032` Ansa Ruddock, and `loc-0014` Heavonly stay
+  `speculative`. Each needs separate approval, and all three are now listed in
+  `docs/governance/provisional_profiles.md`.
+- Heavonly's profile still calls it a "gateway to three galaxies." The story does not support
+  that, so the claim is still open.
+- No mechanics, lore, faction, or map file changed.
+
+### What this locks for the drafts
+
+- **Story-0010** has to change more than its climax. Its form also refuses the same fact three
+  times (0010:211-225), and "The Core remembered everything that had a category" (0010:281) is
+  close to a line that is now locked (0020:309).
+- **Story-0014** has to give up its praise of chalk (0014:836-839).
+- **Primary story-0011** is still the nearest locked story, with two firm matches of five and
+  one partial. The author promoted story-0020 with that overlap on record in section 11.
+
+### Optional wording, not applied
+
+None is required. Any of these would now be an edit to primary canon and needs the author's
+approval.
+
+| Line | Current | Proposed |
+|------|---------|----------|
+| 184 | "the manifest corrected itself to sixteen." | "the manifest put up a count. It said sixteen." |
+| 199-200 | "Lower-deck workers survived by respecting sentences that sounded foolish until they killed someone." | Cut. |
+| 206-207 | "sealed at the corners with Consortium memory tape" | "closed at the corners with Consortium seal tape" |
+| 243 | "Heavonly's systems could forget numbers. Chalk had the advantage of being stupid." | Cut. |
+| 309 | "System takes what it has a category for." | "It takes it and gives it back." |
+| 315 | "Upstairs thinks cargo levitates into their speeches." | "How long a delay?" |
+| 457-458 | "is that they are in the way." | Add: "Against the wall, you and I would both be walking past them by first bell." |
+| 490 | "who had come down because" | "who had come up because" |
+| 743-744 | "Then he picked up his bag and went back" | "Then he went back" |
+
+Three are worth the most. The addition at 457 supports the weakest link in the plot, which is
+that moving the containers would lose them. The changes at 184 and 490 fix small slips: the
+manifest shows no number before it "corrects" one, and the recycler comes "down" to a bay that
+sends its waste down to him.
