@@ -1,0 +1,382 @@
+# Canon Promotion Review: Stories 0010 and 0020
+
+This review scores drafts 0010 and 0020 and settles one question: which of them, if
+either, can keep the climax they share with story-0019, now primary canon.
+
+**Answer: neither.** Both stay at draft.
+
+- **Story-0019 keeps the climax.** It is locked, and it is the only one of the three
+  where giving a name weight is the injury.
+- **The larger problem is between the two drafts.** Stories 0010 and 0020 match on all
+  five points of comparison. They would be the same story if 0019 did not exist.
+- **Story-0020 should be revised first.** It is the better story, and most of a better
+  climax is already in it, unused.
+- **Story-0010 should keep its central idea and change its ending.** A system that can
+  remember the truth only as an employee's fault belongs to this story alone.
+
+Nothing has been edited. Every change below is a proposal.
+
+Citations such as `0010:747` give a line in that story's `manuscript.md`.
+
+## 1. Scope and baseline
+
+- **Stories:** story-0010, *The Error That Remembered Itself*, and story-0020, *The
+  Inventory of Absence*. Both are `draft` / `draft` / metadata.status `draft`.
+- **Commit:** `5440ff7`.
+- **Checks:** `npm run validate:ci` passed. Continuity reported 0 hard failures and 0
+  soft warnings.
+- **Compared against:** story-0019, *The Miniaturist's Name* (primary canon).
+
+## 2. Summary table
+
+| ID | Title | Total | Hard gates | Craft (D) | Final recommendation | Fixes | Depends on |
+|----|-------|-------|------------|-----------|----------------------|-------|------------|
+| story-0010 | The Error That Remembered Itself | 51 / 70 | PASS | 2 | **Hold** (capped from Promote after fixes) | 2 revisions, 9 fixes | primary canon only |
+| story-0020 | The Inventory of Absence | 47 / 70 | **FAIL** (novel draft) | 3 | **Hold** | 2 revisions, 9 fixes | the novel draft's bleaching plot |
+
+Story-0010 scores higher because the rubric is mostly about compliance, and it breaks
+fewer rules. Story-0020 is the better piece of fiction. Its setting is new to the
+anthology, its narrator has a voice, and its opponent does something.
+
+## 3. Hard-gate failures
+
+**Story-0020: dependency on a wider outcome of the novel draft.** The story declares no
+novel prerequisite, but it asserts the novel's plot as fact in two places.
+
+- **Metadata.** One event note calls the lot "a logistics-level trace of memory
+  extraction" (0020:61). Another refers to "the broader bleaching conspiracy" (0020:95).
+  The `bleaching-conspiracy` tag repeats it (0020:118). Promotion would make all three
+  primary canon. The only sources are the novel's outline and notes, where memory cargo
+  "extracted at scale" moves off ships from a sector under "administrative quarantine"
+  (`stories/novel/NOVEL_FORGOTTEN_TIDES/outline.md`, chapters 5 and 7).
+- **Prose.** The drifting speck is called a "floater" (0020:656-657). That word appears in
+  no bible, mechanics, lore, atlas, or lexicon file, only in the novel's files. There it is
+  the early symptom of a bleached world.
+
+Heavonly itself is not the problem. It has its own profile, `atlas/Heavonly.md`, and a
+story may use a speculative location.
+
+The failure can be removed without settling the open policy on novel dependencies. The
+prose already leaves the lot's sender and purpose unknown. Fixes F1 and F2 take out the
+rest.
+
+## 4. Recommended order of work
+
+Nothing is ready to promote. If you authorize revision:
+
+1. **Story-0020.** Its new climax uses props and people already on the page.
+2. **Story-0010**, after 0020, so that its new ending can be checked against both.
+
+If you want to keep only one, keep 0020.
+
+## 5. Cross-story comparison
+
+### The three climaxes side by side
+
+| | 0010 (draft) | 0019 (primary canon) | 0020 (draft) |
+|---|---|---|---|
+| **Premise** | A system with no category for a fact keeps erasing it | A patent has absorbed a family's work without credit | A system with no category for a fact keeps erasing it |
+| **Opponent** | An unnamed senior auditor, and a system that rewrites entries | A clerk who explains the price honestly, and the patent's weight | An unnamed compliance voice, and a system that rewrites entries |
+| **Climactic act** | Signs the evidence into her own personnel record (0010:684-702) | Consents to make her family's name permanent (0019:679-680) | Types his own name into the owner field (0020:530-534) |
+| **Cost** | Job, benefits, housing, oath status | A name that was free to change is now fixed and searchable | Meals, housing access, shift history |
+| **Final image** | Her name entered in the ledger, and the Core remembers (0010:1139-1149) | She stops correcting the name and leaves | His name holds on the slate, and he sleeps (0020:1030-1035) |
+| **Where the act falls** | 60% of the way through | 77% | 47% |
+
+**0010 against 0020: five matches of five.** The contract treats four as a finding.
+
+**Either draft against 0019: the act matches, and little else does.** The meaning is also
+reversed. In 0019 the name becomes heavy, and that is the harm. In both drafts the name is
+only a peg to hang evidence on, so a reader who meets 0019 first will find the drafts
+thinner.
+
+### Who should keep what
+
+| Element | Keep in | Reason |
+|---|---|---|
+| A name that becomes heavy when it is recorded | 0019 | Locked, and the only version with a real reversal |
+| Truth that survives only as the employee's fault | 0010, as the midpoint | It is the title and the premise. "The institution had found a way to blame her for remembering" (0010:393) is the story's best idea |
+| A count that holds only while people say it | 0020, as the climax | No other story's climax uses it, and the scenes are already built on it |
+| Filing the lot as personal effects | 0020, as an attempt that fails | It is funny and well planted (0020:314), but it is 0010's trick in a different office |
+
+### Contradiction and sameness register
+
+| Item | Evidence | Finding and proposed treatment |
+|------|----------|--------------------------------|
+| Same story twice | Table above | 0010 and 0020 cannot both be promoted as written. Change both climaxes (R1 in each card). |
+| Shared climax with 0019 | 0010:702-749; 0020:530-572; primary 0019:679-720 | Primary canon wins. Both drafts yield. |
+| A secret that is not secret | 0010:329-331 against `atlas/Mnemosyne_Lattice_Core.md:48` and `factions/Mnemosyne_Lattice_Consortium.md:53` | The Consortium conceals its node drift and "dare not disclose" it. Here a junior auditor quotes it to her superior, and he is not alarmed. The draft yields (0010 F2). |
+| Near-identical surnames | Sera Venn; primary Yaret Ivo-Senn | Both stories are set in the Core. The draft yields (0010 F8). |
+| Shared sentence | 0010:944 and primary 0012:742 | "that was not metaphor" appears in both. The draft yields (0010 F6). |
+| What a floater is | 0020:656-668 against the novel's `notes.md` | The novel calls floaters weightless creatures. Toma guesses they are uncounted cargo. Removed by 0020 F2. |
+| "Three galaxies" | 0020:155, 955 against the novel's `notes.md:264` | The notes list this number as undecided and ask for a choice before Heavonly is approved. Promoting 0020 would decide it by accident (0020 F7). |
+| Chalk against the system | 0020:242; draft 0014:836-839 | Both praise chalk for being too simple to corrupt. Two drafts, so no canon conflict. Keep it in 0020, where it drives the plot, and trim it when 0014 is revised. |
+| Witness stone | 0020:709-711, 855; draft 0018:469-647 | Neither draft's stone has a lexicon entry, and both brighten as someone answers under oath. See 0020 F5 and decision 5. |
+| Ending on sleep | 0020:1034-1035; primary 0008's last line, "She slept." | Removed by 0020 R2. |
+
+## 6. Per-story cards
+
+### story-0010 — The Error That Remembered Itself
+
+Current tier: draft / draft / metadata.status draft
+Hard gates: PASS
+Craft minimum: CAPPED at Hold (D = 2)
+Depends on: primary canon only
+Depended on by: none
+
+**What it establishes:** In the Mnemosyne Lattice Core, junior auditor Sera Venn (char-0014)
+receives an unsigned report of drift in a node's service seam. The audit system erases it
+but keeps the evidence as proof of her mistake. She records the seam as maintenance work and
+ties the file to her own personnel record. She loses her post, and maintenance keeps
+watching the seam. It adds no lexicon terms.
+
+| Criterion | Score | Weight | Points | Evidence |
+|-----------|-------|--------|--------|----------|
+| A Metaphysical fidelity | 4 | 3 | 12 | Record weight follows `mechanics/MEMORY_PHYSICS.md:84`, and drift fails in the canonical order (0010:506-507). Deduction: the seam may change "when observed" and so needs "the same observer" (0010:1039-1040), which no mechanics document explains. |
+| B Bible compliance | 5 | 3 | 15 | Nothing locked is touched. The story says plainly that no anchor is burned (0010:937). |
+| C Tonal fidelity | 3 | 2 | 6 | Restrained, with a physical sign in each scene. Deduction: every meeting with the senior auditor is an exchange of maxims (0010:345-352, 537-551, 795-833). |
+| D Craft and structure | 2 | 2 | 4 | See below. |
+| E Cross-canon coherence | 4 | 2 | 8 | Agrees with Sera's invariants and the Core's profile. Deduction: the concealed crisis is quoted as common knowledge (0010:329). |
+| F Repository hygiene | 4 | 1 | 4 | Schema, summaries, and events are in order, and `word_count` is right within one word. Deduction: the public copy of the record does not match the record (F5). |
+| G Canon value | 2 | 1 | 2 | The premise is strong. Deduction: five of five matches with story-0020, and a climax story-0019 already holds. |
+| **Total** | | | **51 / 70** | |
+
+**Why D is 2.** The first two scenes work. The structure fails after that.
+
+- **The story ends at 65% and keeps going.** The ledger accepts the entry at 0010:747. The
+  story then shows it surviving at 0010:807, 873-881, 974-1001, 1048-1050, 1102-1106, and
+  1141-1149. Nothing later puts it at risk.
+- **The opponent never opposes her.** The senior auditor finds her at the seam and walks
+  away (0010:553). He appears twice more, to talk.
+- **The opening question is dropped.** "The report arrived with no author" is the first line
+  and "the first error" (0010:122-124). Nobody asks who wrote it.
+- **She has nobody to lose.** Her costs arrive as badge notices (0010:920-930, 1015-1017).
+- **The ending explains itself.** "Not disclosure." "Not justice." "Continuity."
+  (0010:1113-1117).
+
+**House tics (`docs/STYLE.md`, section 15).** 36 negation fragments, including ten
+paragraphs with two or three in a row. Of 406 paragraphs, 157 (39%) are eight words or
+fewer. By the same count, primary stories 0019 and 0011 have 4 and 2 fragments.
+
+Recommendation: **Hold**
+
+**Revisions required (these are restructuring):**
+
+- **R1. A new climax: she names the author.** Make the senior auditor the person who wrote
+  the unsigned report. The draft already behaves as if he did. His mouth tightens when he
+  sees the seam (0010:533), he answers her with "Recognition" (0010:545), and he says
+  "burden should move upward" (0010:839).
+  - Give him a name and a want. He believes that panic, badly spread, breaks things. The
+    narration already grants the point (0010:820-821).
+  - In scene V, he arrives with an order to seal the seam. Her entry cannot stop it, because
+    her suspended name no longer carries weight. That is the reverse of 0019.
+  - She can save the evidence only by telling the crew, in front of him, who filed the first
+    report. She does it. He pays.
+  - Give the crew's line "we need the same observer" (0010:1039-1040) to him. End on the two
+    of them at the seam, with him not speaking to her.
+  - This answers the first line, gives the opponent a stake, and lets the protagonist do
+    harm. No other story's climax is a betrayal of this kind.
+- **R2. Cut the repeated proofs.** Drop the concourse scene (0010:860-952, about 430 words)
+  and the closing summary (0010:1089-1117). Reduce the filings to two: the one that turns
+  into her fault, and the maintenance entry. Aim for about 4,000 words.
+
+**Fixes that apply whatever you decide about the climax:**
+
+- **F1. Repository language** (0010:183-187).
+  - Current: `There was no field for drift.` through `with the confidence of prayer.`
+  - Proposed: `There was no field for drift. The public stability assurance said a core node could not have any.`
+- **F2. Repository language, and the secret** (0010:329-333). This also plants R1.
+  - Current: `"The faction file says several nodes are under private review."` / `"The faction file says many things for many audiences."` / `"This is not an audience. This is a sensor record."`
+  - Proposed: `"Then someone filed a false one in a Core queue. I would like to know who."` / `"Nobody filed it. There is no author."` / `"It had six captures. That was a sensor record."`
+- **F3. Her hand** (0010:283, 287-288). She withdraws it from the column, and then the column
+  dims "between her fingers."
+  - Proposed: `The registry column dimmed, and every desk in the office continued its work with slightly more attention than before.`
+- **F4. Which way is inward** (0010:135, 469, 819). She goes down from the "forty-third
+  inward tier" to tier nineteen, and the Core gets heavier because she is going inward.
+  - 0010:135, `forty-third inward tier` becomes `forty-third tier`.
+  - 0010:469, `The inward tiers carried` becomes `The lower tiers carried`.
+  - 0010:819, `under tier nineteen` becomes `on tier nineteen`.
+- **F5. Two counts and a copy.**
+  - 0010:958, three workers hold readers, but only two readers exist (0010:889-890, 970).
+    Proposed: `Three service workers stood around the seam, two of them with readers in their hands.`
+  - 0010:880-881, the public duplicate says `Preserve contradictory orientation until second inspection.`
+    She wrote `Maintain panel in observed state until second inspection.` (0010:638-639). In a story
+    about exact wording surviving, use her words.
+- **F6. The shared sentence** (0010:944). Delete `In the Core, that was not metaphor.`
+- **F7. Tics.** Bring fragments to one per scene. Start by deleting 0010:418
+  (`It was not a threat. It was worse. It was doctrine.`), 0010:698, 0010:720, 0010:765, and 0010:932.
+- **F8. Rename Venn.** `docs/STYLE.md` section 16 also asks for no new surnames in V.
+  Proposed: **Sera Dask**. "Dask" does not appear in the repository. The change touches the
+  manuscript and `characters/Sera_Venn.md`, which should be renamed to match.
+- **F9. Metadata.** After R1, rewrite both summaries, the last two chronology entries, and
+  events 003 and 004.
+
+**Ledger rows that fail:** her hand (F3), tier direction (F4), readers (F5), the record's
+wording (F5), and the report's author (R1). The bells, the six captures, and the cast of four
+workers reconcile.
+
+**Nearest existing story:** draft story-0020, which matches on premise, opponent, climactic
+act, cost, and final image. Among primary stories it is 0019, on the climactic act.
+
+**Contradictions found:** the concealed crisis, the surname, and the shared sentence. See
+section 5.
+
+**Author decisions needed:** 1, 3, and 4 in section 8.
+
+---
+
+### story-0020 — The Inventory of Absence
+
+Current tier: draft / draft / metadata.status draft
+Hard gates: **FAIL** (dependency on a wider outcome of the novel draft, 0020:61, 95, 118, 656-657)
+Craft minimum: CAPPED at Promote after fixes (D = 3)
+Depends on: the novel draft's bleaching plot, undeclared
+Depended on by: none
+
+**What it establishes:** On Heavonly (loc-0014), freight auditor Toma Vey (char-0025)
+receives seventeen sealed containers that the manifest calls no cargo. They make the bay
+forget its number and the system forget the count. He files them as his own property so that
+the count will hold, and the system starts to lose him instead. An Archivist novice witnesses
+the lot, and it goes to restricted custody. It uses two terms that have no lexicon entry:
+the witness stone and the floater.
+
+| Criterion | Score | Weight | Points | Evidence |
+|-----------|-------|--------|--------|----------|
+| A Metaphysical fidelity | 3 | 3 | 9 | The containers behave like the approved Null Stone (`term-0027`): absence thins nearby meaning, and attention contains it (0020:253-266, 300-303). Deduction: the residue has no source, and the only account of it is Toma's guess (0020:656-670). |
+| B Bible compliance | 5 | 3 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 2 | 8 | Dry humor that belongs to the work: "Chalk had the advantage of being stupid" (0020:242). Deduction: two runs of banter under pressure (0020:729-737, 754-760). |
+| D Craft and structure | 3 | 2 | 6 | See below. |
+| E Cross-canon coherence | 2 | 2 | 4 | No conflict with primary canon. Deductions: the novel dependency, a floater the novel defines differently, and an open number stated as fact (0020:155, 955). |
+| F Repository hygiene | 3 | 1 | 3 | Schema and events are in order. Deductions: "Authority" names no Heavonly body (0020:150), `word_count` is 4,300 against 4,247, and the witness stone has no lexicon entry. |
+| G Canon value | 2 | 1 | 2 | The lower decks are useful to later stories. Deductions: five of five matches with story-0010, and it would lock part of the novel's mystery early. |
+| **Total** | | | **47 / 70** | |
+
+**Why D is 3.** Scenes I to III are close to publishable. The opponent makes demands, the
+bay gets worse, and the choice has a real moral snag: the filing "would be false" but "less
+false than zero" (0020:517-519). Unlike 0010, the cost keeps growing after the act, from
+lunch to his front door. Three things hold it back.
+
+- **The climax is at the halfway mark.** He types his name at 47%. Scene V asks him to
+  decide it again (0020:815) and then has him swear to it three times (0020:834-853).
+- **The stakes it plants are never used.** The chocks are set (0020:238) and never mentioned
+  again. A blocked bay means "hunger six levels away" (0020:417-418), and nobody goes hungry.
+  "No one leaves the bay alone" (0020:363), and nobody does. The three delayed trains vanish
+  after 0020:415.
+- **The ending is soft.** The last 260 words follow the best closing image, the chalked door
+  (0020:968-985), and explain it: "That was not victory. It was inventory" (0020:1018).
+
+**House tics (`docs/STYLE.md`, section 15).** 26 negation fragments, including five
+paragraphs with two or three in a row, although some are the system's own "No cargo." Of 372
+paragraphs, 116 (31%) are eight words or fewer.
+
+Recommendation: **Hold**
+
+**Revisions required (these are restructuring):**
+
+- **R1. A new climax: they make the officer count.** The best beat in the draft is one
+  sentence of summary: the novice "made them count aloud" before each unit moved
+  (0020:876-877). Make it the climax.
+  - Move the filing down to an attempt that fails. The system takes his name, drops the lot,
+    and starts deleting him. The lunch joke stays, and "It believes I can be punished"
+    (0020:788) explains why it failed.
+  - He then leaves the chocks on and stops the line. Give the food supervisor a name and make
+    her the opponent in the room. Her stock is for Level Seven, and she is right that people
+    will go without.
+  - Let the youngest handler leave alone and come back without the number.
+  - At dawn, officers arrive with a manifest that says zero. The crew will pull one chock for
+    each number an officer says aloud. The officer has to say "one."
+  - The price falls on other people: Level Seven's food spoils, and the supervisor who
+    counted with him answers for it.
+- **R2. Cut the second oath and end at the door.** Remove 0020:815-853. End at
+  `The door opened.` (0020:985). Because the system has lost his name by then, have him chalk
+  only `SEVENTEEN`. That also removes the last trace of 0019's device.
+
+**Fixes that apply whatever you decide about the climax:**
+
+- **F1. Remove the novel from the metadata.**
+  - 0020:61 becomes `The lot's own paperwork denies it. Its sender and contents stay unknown.`
+  - 0020:95 becomes `Preserving the count costs the witness. The lot's purpose stays unknown.`
+  - 0020:103 becomes `The lot's sender, contents, and purpose are unknown at the end.`
+  - 0020:106 becomes `Heavonly (loc-0014) is a speculative profile. Its approval is a separate decision.`
+  - 0020:12, delete `or exposing the larger conspiracy`.
+  - 0020:118, delete the tag `bleaching-conspiracy`.
+- **F2. Remove the floaters.**
+  - 0020:286-287, `Not light enough for floaters in the drains. Not old enough to be politically heavy.`
+    becomes `Too settled to drift and too young to be politically heavy.`
+  - 0020:287, `landcraft` is also the novel's word. Use `tools`.
+  - 0020:656-658 becomes `There was no word for it in the maintenance briefings. He had read all of them, because nobody else did.`
+  - 0020:743-744, the speck erases an oxygen label, escapes into the air supply, and is
+    forgotten. Proposed: `The old recycler pinned it to the ceiling with a rag on a broom handle, and for the rest of the night he did not look away from it.`
+- **F3. The Authority** (0020:150). The only Authority with a faction file runs the
+  Heliodrome. `behind the Authority routing stamp` becomes `behind Heavonly's own routing stamp`.
+- **F4. The slate** (0020:709). It is on his wrist (0020:148, 219, 249). Then the novice carries
+  it, he rests both hands on it (0020:798), and he sets it on a shelf (0020:1034). Proposed: `with a
+  witness stone in one hand and Toma's slate, unstrapped from his wrist, in the other.`
+- **F5. The stone** (0020:855). Delete `The witness stone brightened.` It answers three sworn
+  statements and reads as proof that they are true, which `docs/STYLE.md` section 12 bars. A
+  stone that only records can stay.
+- **F6. The first number lost** (0020:441). `Twelve went first.` becomes `Twelve went.` Fifteen
+  had already faded (0020:341).
+- **F7. Three galaxies** (0020:155, 955). Use `a gateway between galaxies` in both places.
+- **F8. Physics lecture and tics.**
+  - 0020:305-306 becomes `Labels always went first.`
+  - 0020:148-150, `Not illegal. Not uncommon. Not comforting.` becomes `It was legal, it was common, and he did not like it.`
+  - 0020:410 becomes `So it was not a mistake. Somebody wanted it.`
+  - Delete 0020:796, which repeats 0020:510, and also 0020:859, 951, and 1018.
+- **F9. Metadata.** Set `word_count` from the final text. The chronology gives hours (T0+2h,
+  T0+4h, T0+6h) that the prose never states. Rewrite the summaries and events 003 and 004 after R1.
+
+**Ledger rows that fail:** the slate (F4), the first number lost (F6), the speck (F2), and the
+chocks, trains, and Level Seven (R1). The container counts, the chalk numbers, and the seven
+witnesses reconcile.
+
+**Nearest existing story:** draft story-0010, which matches on premise, opponent, climactic
+act, cost, and final image. Among primary stories it is 0019, on the climactic act.
+
+**Contradictions found:** floaters and the three galaxies. See section 5.
+
+**Author decisions needed:** 1, 2, and 5 in section 8.
+
+## 7. Fix list by story
+
+| Story | Restructuring | Wording and metadata |
+|---|---|---|
+| story-0010 | R1 she names the author; R2 cut the repeated proofs | F1 to F9 |
+| story-0020 | R1 they make the officer count; R2 cut the second oath and end at the door | F1 to F9 |
+
+F1 and F2 clear story-0020's hard gate. They do not lift its recommendation above Hold,
+because the climax also has to change. Each story needs a new score from its revised text.
+
+## 8. Author decisions
+
+1. **Does story-0019 alone own the name-in-a-record climax?**
+   - *Yes (recommended).* Both drafts change as described above.
+   - *One draft keeps a variant.* It should be 0010, whose premise depends on it. Story-0020
+     must change even then, because the two drafts match on all five points.
+2. **Should 0020 be cut loose from the novel?**
+   - *Yes (recommended).* F1 and F2 do it, and no policy decision is needed. The novel can
+     still claim the seventeen containers later, because the story leaves their sender unknown.
+   - *No.* The story waits until the novel's bleaching plot is approved.
+3. **May the senior auditor be the author of the unsigned report?** This is a new fact, so it
+   is yours to add.
+   - *Yes (recommended).* It answers the story's first line.
+   - *No.* Story-0010 still needs a different climax. The fallback is a refusal in person: she
+     keeps her hand in the seam, and he has to touch it to move her. That is simpler, but it
+     leaves the first line unanswered.
+4. **What should Venn become?** *Recommendation: Dask.* Any surname works if it is not in V
+   and not one letter from another name.
+5. **What is a witness stone?** Drafts 0018 and 0020 both use one.
+   - *Define it once as a recorder (recommended)*, before either story is promoted.
+   - *Cut it from both.* In 0020, the novice can witness the count without it.
+
+## 9. Method note
+
+- **Reading.** I read both manuscripts in full, with their profiles, the Heavonly and Core
+  entries, the Consortium's profile, and the novel's outline and notes. For the claim that a
+  climax is unused, I checked the other stories' summaries and did not reread all of them.
+- **Order.** The contract asks for each card to be finished before the next story is opened.
+  I had read the first third of both before a break in the session. I then finished 0010 and
+  counted its tics before returning to 0020, but wrote the two cards together.
+- **Independence.** I also wrote the earlier notes on both drafts, so this is not a fresh
+  reader's score. The scores come from the text at `5440ff7`.
+- **Counts.** Fragments and short paragraphs were counted by script. Short paragraphs leave
+  out dialogue and all-capitals screen text but include lines such as "Then:".
