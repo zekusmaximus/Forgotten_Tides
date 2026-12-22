@@ -17,11 +17,11 @@ alongside this report.
 - **The promotion rubric can approve a badly built story.** A zero for craft and full marks elsewhere scores 60 of
   70, which is the Promote band.
 
-**Update, December 22, 2026:** the author approved the three story-0008 corrections in section 6 and they are applied.
-The rest of this report describes the repository as reviewed.
+**Update, December 22, 2026:** the author approved the three story-0008 corrections in section 6 and the craft floor in
+section 8. Both are applied. The rest of this report describes the repository as reviewed.
 
 The highest-value next steps, in order: approve the three corrections to story-0008 (done), add a craft floor
-to the rubric (section 8), review 0011 and 0019 for promotion, and write the next story from the shapes list in
+to the rubric (done), review 0011 and 0019 for promotion, and write the next story from the shapes list in
 [Story Opportunities](STORY_OPPORTUNITIES.md#story-shapes-the-anthology-lacks) rather than from the settings list.
 
 ## 2. Basis and Limits
@@ -248,8 +248,9 @@ been stretched "two seasons." Changing "decades" to "years" settles it. See sect
 ## 8. Author Decisions
 
 1. **Story-0008 corrections.** Three small edits to a locked manuscript. *Approved and applied December 22, 2026.*
-2. **Craft floor for promotion.** *Recommendation: require criterion D of at least 4 for Promote and at least 3 for
-   Promote after fixes, whatever the total.*
+2. **Craft floor for promotion.** *Approved and applied December 22, 2026:* criterion D of at least 4 for Promote and at
+   least 3 for Promote after fixes, whatever the total. See section 6 of
+   [the review agent](../agents/canon_promotion_review_agent.md#6-recommendation-bands).
 3. **Length of a cycle.** *Recommendation: about one month, with "decades" changed to "years" at 0017:711.* Then
    0021's five-cycle deadline is five months and H-37's certification is six years old.
 4. **Who can hold anchors.** *Recommendation: add a short section to `ANCHOR_THEORY.md` saying trained archivists and

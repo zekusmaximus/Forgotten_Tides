@@ -22,10 +22,12 @@ Use this as the opening message of a fresh session:
 > tool does not handle novellas). Write the report to
 > `docs/reviews/CANON_PROMOTION_REVIEW_<YYYY-MM-DD>.md`. Do not modify any
 > manuscript or entity file. Do not promote anything. Report back with the
-> summary table, the hard-gate failures, and the recommended promotion order.
+> summary table, the hard-gate failures, any story capped by the craft minimum,
+> and the recommended promotion order.
 
-Add "You are authorized to promote stories scoring in the Promote band" only if
-you want the agent to run the promotion checklist in section 9.
+Add "You are authorized to promote stories whose final recommendation is
+Promote" only if you want the agent to run the promotion checklist in section 9.
+A total of 60 or more is not enough by itself; see section 6.
 
 ---
 
@@ -89,7 +91,8 @@ The agent must not:
 - Soften a hard-gate failure into a deduction. A red-line violation blocks
   promotion whatever the rest of the score.
 - Score a story up because it is well written. Craft is one criterion of
-  seven. Primary canon is a continuity commitment, not a prize.
+  seven. Primary canon is a continuity commitment, not a prize. The craft
+  minimum in section 6 can only lower a recommendation.
 
 ---
 
@@ -179,7 +182,7 @@ Score each criterion 0 to 5. Multiply by the weight. Maximum total is 70.
 | B | Bible and red-line compliance | 3 | No locked character, the Heliodrome, or the Lattice Gap is touched, or each is touched exactly within sections 2, 4, and 7 of the bible with `bible_refs` cited. | Locked elements handled correctly but uncited, or a locked character acts slightly off-profile without crossing a red line. | Any red line crossed: anchors restored, Heliodrome resolved, Sutira casual, Tari naive, Rell's imprint heavier, Estavan endorsing reckless expenditure. |
 | C | Tonal fidelity | 2 | Restraint throughout; cost earns emotion; one physical sign of coherence or decay per scene; dialogue minimal and subtextual; no spectacle, no quips, no comic register. | Mostly inside the register with lapses: an exposition dump, a melodramatic beat, a line of banter under pressure. | Comic or upbeat tone; spectacle without cost; "as you know" exposition; mystical vagueness in place of mechanism. |
 | D | Craft and structure | 2 | Enters late, exits early; each scene runs Situation, Costed Action, Irreversible Change; the ending changes stakes, identity, or structure; prose at professional publication standard. | Sound structure with a slack scene, a soft ending, or prose that explains what it already showed. | No irreversible change; an ending that restores the opening state; structural confusion a reader cannot resolve. |
-| E | Cross-canon coherence | 2 | Contradicts nothing in primary canon, mechanics, lore, or other drafts; depends only on primary canon or on drafts that this review also recommends for promotion; entity invariants agree with the prose. | One reconcilable tension with another draft, or a dependency on a draft that scores in the Promote band. | Contradicts primary canon or a mechanics doc; depends on the novel or novella drafts; anchor counts or entity states conflict with entity files. |
+| E | Cross-canon coherence | 2 | Contradicts nothing in primary canon, mechanics, lore, or other drafts; depends only on primary canon or on drafts that this review also recommends for promotion; entity invariants agree with the prose. | One reconcilable tension with another draft, or a dependency on a draft whose final recommendation is Promote. | Contradicts primary canon or a mechanics doc; depends on the novel or novella drafts; anchor counts or entity states conflict with entity files. |
 | F | Repository hygiene | 1 | Frontmatter complete and accurate; `events` present where required; entity files and lexicon terms exist for every reusable element; `bible_refs` present where needed; generated artifacts consistent. | One or two fixable omissions (a missing `events` block, a term left only in prose, a stale `word_count`). | Missing `contract_version`, unresolved refs, entities named in prose with no files, or `cross_refs` that do not match the text. |
 | G | Canon value | 1 | Enriches without bloating: new reusable lore is rigorous, documented outside the prose, and generative for later stories; it locks only what should be locked. | Useful but local; promotion adds little the drafts do not already give agents. | Locks something better left open, or adds a reusable element that would have to be reworked before anyone could build on it. |
 
@@ -197,6 +200,8 @@ total:
 
 ## 6. Recommendation Bands
 
+The total sets the band. The craft minimum can then lower it, never raise it.
+
 | Total | Recommendation | Meaning |
 |-------|----------------|---------|
 | 60 to 70 | **Promote** | Ready as written. Only generated artifacts and tier fields change. |
@@ -204,7 +209,32 @@ total:
 | 38 to 49 | **Hold** | Keep at draft. Needs a revision pass against the listed findings; route to `agents/revision_agent.md`. |
 | 0 to 37 | **Hold, consider sandbox or deprecate** | Not on a path to primary canon in its current form. Say why in one paragraph and name what, if anything, is worth salvaging into lore. |
 
-A hard-gate failure is reported in the card's first line and overrides the band.
+**Craft minimum.** Adopted by the author on December 22, 2026. Craft is only 10 of
+the 70 points, so without a minimum a badly built story can reach the Promote
+band on compliance alone.
+
+| Criterion D | Highest recommendation allowed |
+|-------------|--------------------------------|
+| 4 or 5 | Promote |
+| 3 | Promote after fixes |
+| 0 to 2 | Hold |
+
+- **What separates 4 from 3.** At 4 there is no slack scene and no soft ending,
+  and the remaining faults are isolated lines. A slack scene, a soft ending, or
+  a repeated habit of explaining what the prose already showed is a 3.
+- **Clearing a cap at 3.** Name the fixes that would bring D to 4. Trimming a
+  scene or sharpening an ending in place counts as wording. Adding, removing, or
+  reordering scenes, or changing the outcome, is restructuring: recommend Hold.
+  Score D again from the revised text before recommending Promote. Landing the
+  fixes does not raise the score by itself.
+- **Scoring order.** Score D from the evidence before adding up the total. Do
+  not adjust it afterward to clear or miss the minimum.
+- **Scope.** The minimum limits this agent's recommendation. The author can
+  still decide otherwise, and stories that are already `primary_canon` are not
+  reopened by it.
+
+A hard-gate failure is reported in the card's first line and overrides the band
+and the craft minimum.
 
 ---
 
@@ -216,6 +246,7 @@ Use this exact shape for every story, including the novella.
 ### story-#### — Title
 Current tier: <canon_tier> / <status> / metadata.status <value>
 Hard gates: PASS | FAIL (<which gate>, <citation>)
+Craft minimum: MET (D = 4 or 5) | CAPPED at <recommendation> (D = n)
 Depends on: <story IDs or "primary canon only">
 Depended on by: <story IDs or "none">
 
@@ -256,8 +287,8 @@ pattern in `.gitignore` swallows it) or `out/`.
 Sections, in order:
 
 1. **Scope and baseline.** Stories reviewed, `validate:ci` result, commit SHA.
-2. **Summary table.** One row per story: ID, title, total, hard gates, band,
-   fix count, dependencies.
+2. **Summary table.** One row per story: ID, title, total, hard gates,
+   criterion D score, final recommendation, fix count, dependencies.
 3. **Hard-gate failures.** Each with citation.
 4. **Recommended promotion order.** Numbered, with bundles where dependencies
    are mutual, and the reason each item sits where it does.
@@ -372,6 +403,7 @@ When finished, report in the conversation:
 - The path of the report file.
 - The summary table.
 - Every hard-gate failure in one line each.
+- Every story capped by the craft minimum, with its total and D score.
 - The recommended promotion order with bundles.
 - The three most consequential author decisions.
 - Confirmation that no manuscript, entity, lexicon, timeline, or lore file was
@@ -393,5 +425,6 @@ register across six sections."
 
 > The Canon Promotion Review Agent reads every draft in full, scores it
 > against the primary exemplars with cited evidence, applies the hard gates
-> without mercy, orders promotion by dependency, and changes nothing it was not
-> authorized to change. Its report is the author's review, written down.
+> and the craft minimum without mercy, orders promotion by dependency, and
+> changes nothing it was not authorized to change. Its report is the author's
+> review, written down.
