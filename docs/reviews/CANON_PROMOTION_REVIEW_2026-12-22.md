@@ -35,6 +35,11 @@ applied.
 text at **60/70 with D = 4**, which met the author's condition. **Story-0011 is now
 primary canon.** Section 14 is the record.
 
+**Linked profiles and terms, December 22, 2026.** The author approved Oren Vale, Yaret
+Ivo-Senn, Lineage Registration, and Rendering Chip, now named Reliquary Chip, after a
+[separate claim review](STORY_0011_0019_PROFILE_AND_TERM_CLAIM_REVIEW_2026_12_22.md).
+Statements below that these are speculative or draft describe the earlier state.
+
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
 `stories/short_story/the_miniaturists_name/manuscript.md`, line n. Other

@@ -414,22 +414,26 @@ terms:
 
   - id: term-0035
     term: Lineage Registration
-    definition: A Consortium procedure in the Mnemosyne Lattice Core that enters a family or working line as a durable claimant, so its evidence can be weighed against an existing patent or record. It requires a living bearer and spoken consent. A registered line can receive credit, licensing, liability, and summons. It can be deprecated but not released.
+    definition: A records procedure of the Mnemosyne Lattice Core that binds a technical lineage's work samples, witness marks, repair consequences, and a living bearer's attestation into one claimant, so that its archive can weigh the line against a patent. If the line holds, attribution can be corrected without voiding the patent. The bearer must consent aloud to permanence. The registered name becomes durable and searchable, and can receive credit, licensing allocations, liability, procurement exclusions, summons, and settlement offers. It can be deprecated, but not released or thinned.
     category: Mechanics
     related_terms:
       - term-0005  # Coherence
       - term-0030  # Memory Density
     first_appearance: The Miniaturist's Name
+    # Procedure and effects: stories/short_story/the_miniaturists_name/manuscript.md:391-431,575-588.
+    # Bearer and consent: the same manuscript, lines 636-680.
     canonical_source: stories/short_story/the_miniaturists_name/manuscript.md
-    status: draft
+    status: canonical
 
   - id: term-0036
-    term: Rendering Chip
-    definition: A blank reliquary carrier, about the size of a tooth, that lets a trained person render one of their own low-mass personal memories in the field without a tuner's bench. The rendered memory leaves the donor permanently. An unassayed, untuned chip is not a substitute for a tuned memory stone in a drive.
+    term: Reliquary Chip
+    definition: A blank reliquary chip, no larger than a tooth, carried on Archivist Orders survey hulls for voluntary rendering. Used with a rendering plate and a sensorium band, it receives a personal memory that the donor consents to give up. The memory leaves the donor and does not come back. The Orders train field researchers to use one to steady a sample, pay a small coherence debt, or mark a death when no cleric can come.
     category: Technology
     related_terms:
       - term-0014  # Memory Stone
       - term-0016  # Personal Memory
     first_appearance: The Quiet Census
+    # Chip, purposes, and training: stories/short_story/the_quiet_census/manuscript.md:437-446.
+    # Equipment, consent, and loss: the same manuscript, lines 454-493.
     canonical_source: stories/short_story/the_quiet_census/manuscript.md
-    status: draft
+    status: canonical

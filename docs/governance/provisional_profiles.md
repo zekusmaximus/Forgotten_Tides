@@ -11,8 +11,6 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
-| `story-0011` (*The Quiet Census*), primary canon | `char-0015` Oren Vale | Source approved December 22, 2026; the full profile remains speculative pending separate claim review. Two claims have no support in the prose: his species and his guilt over incomplete reporting. The watchlist's "coordinate-memory" should say route memory, because the prose says the route was not held in coordinates. |
-| `story-0019` (*The Miniaturist's Name*), primary canon | `char-0024` Yaret Ivo-Senn | Source approved December 22, 2026; the full profile remains speculative pending separate claim review. Its watchlist refers to "Drift Clade impermanence", which is wider than the single-pod naming custom the author chose. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft
@@ -41,3 +39,17 @@ records source approval. The separate claim review's §§9–10 record editorial
 approval and implementation; the profile status changes follow those author
 decisions, rather than automatically following the story's promotion. The
 `story-0003` hospice remains a separate, unnamed Remembrancer house.
+
+## Completed separate claim approvals — December 22, 2026
+
+After `story-0011` and `story-0019` were promoted, the author approved all four
+choices in the
+[claim review](../reviews/STORY_0011_0019_PROFILE_AND_TERM_CLAIM_REVIEW_2026_12_22.md).
+Each entry is now canonical within the limits stated there:
+
+| Entry | Approved and implemented scope |
+| --- | --- |
+| Oren Vale, `char-0015` | His census work, the refusal, the lost route and star, the release, and the unresolved order to guide the recovery. No species, career history, or later outcome. |
+| Yaret Ivo-Senn, `char-0024` | The attribution of one family part, the registration, and its cost. The naming custom is limited to her line and pod. |
+| Lineage Registration, `term-0035` | The Core records procedure as shown. Who runs the archive is not established. |
+| Reliquary Chip, `term-0036` | The blank chip, its equipment, purposes, and permanent cost. Use in a drive is not established. |

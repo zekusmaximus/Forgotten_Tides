@@ -8,8 +8,8 @@ tags:
   - field-researcher
   - remnant-seas
   - reliquary-shards
-summary_50: Archivist field researcher who finds a suggestive pre-sentient memory shard and hides it from institutional claim at personal cost.
-summary_200: Oren Vale is a field researcher of the Archivist Orders assigned to census work in the Remnant Seas. In story-0011, he catalogs relic fragments from forgotten stars and finds a shard whose stable resonance suggests pre-sentient memory without proving it. Rather than publish usable extraction data, he returns the shard to the Seas and voluntarily renders away the personal memory that held its location, losing both the route and his first star lesson.
+summary_50: Archivist Orders field researcher who releases an unclassified shard in the Remnant Seas and renders away his memory of the way back to it.
+summary_200: "Oren Vale is an Archivist Orders field researcher with a census cell in the Remnant Seas. In story-0011 he assays a shard that may hold pre-sentient memory and logs it as unresolved. The entry draws a custody request from the Orders and a declaration of interest from the Mnemosyne Lattice Consortium. He refuses to transmit coordinates, renders the remembered route and the star it hangs from into a chip, and releases the shard and the chip together. His report keeps the question and marks what it leaves out. The Orders keep their custody claim and order him to guide the recovery, by a route he no longer remembers. He acknowledges the order, and its outcome is open."
 cross_refs:
   characters: []
   locations:
@@ -34,62 +34,63 @@ references:
     - story-0011
 continuity:
   invariants:
-    - 'Species: Human (Mid-Gravity)'
-    - Archivist Orders field researcher assigned to Remnant Seas census work
-    - Discovery in story-0011 remains suggestive evidence only, not proof of a new governing law
+    - Archivist Orders field researcher working a census of the Remnant Seas in story-0011
+    - The shard in story-0011 remains suggestive evidence only, not proof of its origin or of a new governing law
     - At the close of story-0011, Oren no longer remembers the shard's recovery route or the first star his mother taught him to name
-    - Oren does not possess the shard after story-0011
+    - "He keeps the observation gallery, the warmth of his mother's hand, and her sentence: a map is only a promise to return carefully"
+    - He released both the shard and the rendered chip into the scar field, and holds neither at the close of story-0011
+    - The Orders retain custody and order him to hold position and guide a review cell; he acknowledges the order
   watchlist:
-    - The lost first-star lesson and coordinate-memory should not be casually restored
+    - The route and the star should not be casually restored; the only rendered copy went into the scar field with the shard
     - Future references should preserve uncertainty around the shard's origin and avoid treating it as settled proof
-    - Oren's relationship with the Archivist Orders may be strained by the limited report, but no formal disciplinary outcome is established in story-0011
-    - The public record from story-0011 is intentionally incomplete and non-extractive
+    - The recovery attempt, any discipline, and what the Orders make of his logged expenditure are open
+    - His report is incomplete by design and says so; the hull's log gives the field but not the pocket
+    - No species, career history, or private feeling about the report is established
 metadata:
-  status: speculative
+  status: canonical
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-22T19:22:00.000Z'
 ---
 
 # Oren Vale
 
 Archivist Orders field researcher  
-Assignment: Remnant Seas relic census
+Assignment: Remnant Seas census
 
-Oren Vale works the kind of preservation the Orders prefer not to make ceremonial:
-counting unstable remnants in places where claiming them too loudly can damage what
-little coherence remains. He is trained as a field researcher rather than a pilot or
-senior Reliquarist, with enough reliquary handling to distinguish personal, civic, and
-stellar memory traces under extreme forgetting pressure.
+Oren Vale counts and assays fragments aboard a survey hull in the Remnant Seas, where
+numbers and labels loosen before anything else does. He can tell personal, civic, and
+stellar memory apart under an assay plate, and he keeps the first rule of census work:
+do not want.
 
 ## Cognitive Profile
 
 ### Strengths
 
-- Patient census discipline in low-coherence environments
-- Strong resistance to institutional appetite when evidence is incomplete
-- Able to distinguish accuracy from usability in official records
-- Trained in voluntary memory rendering and field assay procedure
+- Patient census discipline in a low-coherence environment
+- Refuses an institutional demand when the evidence is incomplete
+- Distinguishes an accurate record from a usable one
+- Trained in voluntary memory rendering and field assay
 
 ### Vulnerabilities
 
-- Carries guilt around omission and incomplete reporting
-- No longer has access to the childhood star lesson that shaped his mapping practice
-- His professional instincts are tied to preservation, but story-0011 forces him to
-  preserve by refusing possession
+- Has lost the star he began every watch from, and cannot find another place to begin
+- Keeps his mother's lesson without what it pointed to
+- His own careful classification drew the claims he then had to refuse
 
 ## Story-0011 Status
 
-At the opening of *The Quiet Census*, Oren is a functioning Archivist field researcher
-with a stable personal identity and no stated anchor-loss history. By the close, he has
-voluntarily rendered away the memory cluster that held both the shard's location and
-his first star lesson from childhood. The loss is permanent as a story-local cost.
+Oren logs one shard as a candidate pre-sentient structure, provenance unresolved. The
+entry alerts the Archivist Orders and the Mnemosyne Lattice Consortium. He refuses to
+transmit coordinates. Because he could still find the shard's pocket himself, he renders
+the route and the star it hangs from into a blank chip, then releases the shard and the
+chip into the scar field.
 
-He files a limited report that preserves the existence of the question but removes the
-usable extraction location. He does not keep the shard, sell it, publish full
-coordinates, or deliver it to the Archivist Orders or the Mnemosyne Lattice Consortium.
+His report keeps the question and removes the location. It marks both cuts, and he logs
+the memory expenditure under his own name. The hull's log still gives the field. The
+Consortium's claim light goes dark. The Orders retain custody and order him to guide the
+recovery, and he acknowledges the order.
 
-## Narrative Function
+## Theme
 
-Oren embodies preservation through non-possession. His choice is not anti-Archivist so
-much as a hard reading of Archivist doctrine: some memory can only endure if no
-institution is allowed to turn it into property, fuel, proof, or leverage.
+Oren preserves something by declining to hold it. That is the meaning of one choice in
+one story, not a statement of Archivist doctrine.

@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T19:03:03.163Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T19:22:40.945Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -193,7 +193,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0033` — Pull (`data/lexicon/terms.yaml`)
 - `term-0034` — Sleeve (`data/lexicon/terms.yaml`)
 - `term-0035` — Lineage Registration (`data/lexicon/terms.yaml`)
-- `term-0036` — Rendering Chip (`data/lexicon/terms.yaml`)
+- `term-0036` — Reliquary Chip (`data/lexicon/terms.yaml`)
 
 ## Canon Views
 
@@ -205,11 +205,13 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0008` - Lira Voss (character, primary_canon, weight 110, `characters/Lira_Voss.md`)
 - `char-0009` - Maren Holt (character, primary_canon, weight 110, `characters/Maren_Holt.md`)
 - `char-0010` - Inya Solven (character, primary_canon, weight 110, `characters/Inya_Solven.md`)
+- `char-0015` - Oren Vale (character, primary_canon, weight 110, `characters/Oren_Vale.md`)
 - `char-0016` - Nara Oss (character, primary_canon, weight 110, `characters/Nara_Oss.md`)
 - `char-0017` - Elior Ren (character, primary_canon, weight 110, `characters/Elior_Ren.md`)
 - `char-0019` - Tess Vlin (character, primary_canon, weight 110, `characters/Tess_Vlin.md`)
 - `char-0021` - Corin Tave (character, primary_canon, weight 110, `characters/Corin_Tave.md`)
 - `char-0022` - Lysa Korr (character, primary_canon, weight 110, `characters/Lysa_Korr.md`)
+- `char-0024` - Yaret Ivo-Senn (character, primary_canon, weight 110, `characters/Yaret_Ivo-Senn.md`)
 - `char-0026` - Yenu Skather-Ait (character, primary_canon, weight 110, `characters/Yenu_Skather-Ait.md`)
 - `char-0027` - Hol-Vren (character, primary_canon, weight 110, `characters/Hol-Vren.md`)
 - `char-0028` - Ilka Marsk (character, primary_canon, weight 110, `characters/Ilka_Marsk.md`)
@@ -310,6 +312,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0030` - Memory Density (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0031` - Junior Seal (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0032` - Synod Lamp (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
+- `term-0035` - Lineage Registration (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
+- `term-0036` - Reliquary Chip (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 
 ### Active Drafts
 - `lore-doctrine-empty-stars-continuity-brief` - The Doctrine of Empty Stars - Continuity Brief (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/continuity_brief.md`)
@@ -351,8 +355,6 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0023` - Liturgy of the Hull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
-- `term-0035` - Lineage Registration (term, draft, weight 65, `data/lexicon/terms.yaml`)
-- `term-0036` - Rendering Chip (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
 - `char-0005` - Kaelen (character, speculative, weight 60, `characters/Kaelen.md`)
@@ -362,11 +364,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
 - `char-0014` - Sera Venn (character, speculative, weight 60, `characters/Sera_Venn.md`)
-- `char-0015` - Oren Vale (character, speculative, weight 60, `characters/Oren_Vale.md`)
 - `char-0018` - Mael Ivar (character, speculative, weight 60, `characters/Mael_Ivar.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
-- `char-0024` - Yaret Ivo-Senn (character, speculative, weight 60, `characters/Yaret_Ivo-Senn.md`)
 - `char-0025` - Toma Vey (character, speculative, weight 60, `characters/Toma_Vey.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
