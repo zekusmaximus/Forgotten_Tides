@@ -69,3 +69,6 @@ the workers who keep the station functioning.
   practical lower-deck labor.
 - Lower-deck workers can observe evidence of large systems, but the location should
   not become an easy place to solve the flagship conspiracy without cost.
+- `story-0020` places Bay Twelve, an intake bay, between the freight hall and the east
+  lifts, and an unnumbered restricted-disposal room behind the cold stores on Level
+  Seven. Which body restricted custody answers to is not stated.

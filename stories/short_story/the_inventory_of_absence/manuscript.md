@@ -81,7 +81,7 @@ events:
       - char-0032
       - loc-0014
       - mech-0001
-    causal_note: "Holding absence off by attention costs the people who attend to it, as lore/theology/OBLIVION_HERESIES.md section 2 describes."
+    causal_note: "Holding absence off by attention costs the people who attend to it, by analogy with the null stones in lore/theology/OBLIVION_HERESIES.md section 2. The lot is not identified as one."
   - id: event-story-0020-004
     timestamp: T0+first bell
     summary: A custody captain counts seventeen containers aloud into her own log. When the count stalls after eleven, Toma says twelve and loses the answer the number came from.
@@ -113,13 +113,13 @@ themes:
   - conceptual-fragility
 continuity_notes:
   - The lot's sender, contents, and purpose are unknown at the end, and the story does not depend on the novel or commit it to an answer.
-  - Absence that thins nearby meaning, and attention that holds it off at the attender's cost, follow term-0027 and lore/theology/OBLIVION_HERESIES.md section 2. The story never says that the containers hold null stones.
+  - Absence that thins nearby meaning, and attention that holds it off at the attender's cost, are modeled on the null stone (term-0027 and lore/theology/OBLIVION_HERESIES.md section 2). This is an analogy. The story does not identify the containers as null stones.
   - The drifting flake is seal tape that has lost coherence and so its weight (mechanics/MEMORY_PHYSICS.md section 2.2). It is not a creature or a new kind of matter.
   - Toma is not a pilot, and no anchor is burned. He loses the answer to one question, not the memory around it, and nothing returns it.
   - The handlers, the recycler, the compliance voice, and the custody captain are unnamed by design.
 metadata:
   status: draft
-  word_count: 4097
+  word_count: 4072
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-22T00:00:00.000Z'
@@ -158,15 +158,15 @@ The board brightened again.
 BAY TWELVE.
 
 Toma marked the lot on his wrist slate, because the lower-deck boards were loyal to
-whoever paid for their maintenance, and this one carried a Consortium compliance tag
+whoever paid for their maintenance, and this lot carried a Consortium compliance tag
 behind Heavonly's own routing stamp. It was legal, it was common, and he did not like
 it.
 
 Heavonly received everything eventually. Pilgrims, senators, counterfeit reliquary
 filings, spoiled protein sheets, diplomatic gifts with too much insurance, and small
 frightened families from worlds whose names did not survive customs. The upper levels
-called Heavonly a political hub and a gateway between galaxies. The lower decks called
-it a throat. Things entered, were squeezed into countable shapes, and left useful.
+called Heavonly a political hub. The lower decks called it a throat. Things entered,
+were squeezed into countable shapes, and left useful.
 
 Toma worked in the part of the throat where objects became someone else's problem. Bay
 Twelve lay between the freight hall and the east lifts, and everything bound upward had
@@ -272,7 +272,7 @@ The board had given up on compromise and returned to doctrine.
 His slate chimed with a compliance note. *Do not open. Do not weigh. Do not sample. Do
 not classify as cargo. Release to restricted disposal when intake acknowledges receipt.*
 
-The route sleeve was no better. It gave an inward corridor, Heavonly as receiver, and a
+The routing tag was no better. It gave an inward corridor, Heavonly as receiver, and a
 blank where the sender should have been.
 
 Toma had processed restricted lots before. Grain under embargo. Machine parts nobody
@@ -380,13 +380,11 @@ away. Toma got down and put it back.
 
 "The manifest is unsupported by the floor."
 
-The lead handler made a small approving sound and stopped when he glanced at her.
-
 "Auditor Vey, your delay is causing lower-deck congestion."
 
 That was true. Through the bay mouth he could see three trains, three impatient crews,
-and one food supervisor silently inventing new ways to hate him. The lower decks were a
-body with narrow arteries. A clot in one bay became hunger six levels up.
+and one food supervisor silently inventing new ways to hate him. A stoppage in one bay
+became hunger six levels up.
 
 "Then send an Archivist to witness the count."
 
@@ -421,7 +419,7 @@ less false than zero.
 
 OWNER: TOMA VEY. ITEM COUNT: 17.
 
-The field accepted him immediately. Systems loved a living person to blame.
+The field accepted him immediately.
 
 The board flickered. Sixteen. Seventeen. Zero. Seventeen. There it stayed, and on the
 far wall the bay got back its L. Someone at the stripe laughed out loud. Toma
@@ -448,12 +446,12 @@ stripe and stopped with her toes against it.
 Her name was Ansa Ruddock. Toma had known her for six years, mostly as a signature.
 
 "I've got breakfast for Level Seven," she said. "Eleven hundred and sixteen. My cold
-packs are good until first bell, and the west lifts are booked until after it. How long
-are you going to be?"
+packs are good until first bell, the west lifts are booked until after it, and no lift
+takes loose crates. How long are you going to be?"
 
 "Custody collects at first bell."
 
-"Then push them against the wall and let me by."
+"Then have that tug shove them against the wall and let me by."
 
 "If they roll, they are released." He held out his wrist so that she could read it.
 OWNER: TOMA VEY. ITEM COUNT: 0. "As far as the system knows, they have already gone. The
@@ -671,7 +669,7 @@ The lift doors closed. Above Toma's station, the board blinked.
 
 COUNT: 0.
 
-For the first time since last bell, it was right.
+This time it was right.
 
 "Where did you find it?" the lead handler said.
 
@@ -717,8 +715,8 @@ He could hear her saying it all the way down the hall.
 By the time he got to his own block, the lower decks were shifting into morning work.
 Carts moved. Breakfast stalls opened. Recyclers argued over chute priority. It smelled
 of oil and steamed grain and hot wire. His slate still had him down as the owner of
-nothing, and above that, where nineteen years of shifts should have been, it was mostly
-white.
+nothing. The nothing had been working its way up the page, and where nineteen years of
+shifts should have been, it was mostly white.
 
 At his residence door, the reader did not know him.
 

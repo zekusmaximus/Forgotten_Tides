@@ -42,7 +42,7 @@ continuity:
     - He supplies the twelfth number in custody's count and loses the answer it came from, his age when he was registered. He keeps the rest of that memory, and the answer does not come back.
     - He does not know the lot's sender, contents, or purpose.
   watchlist:
-    - He does not know what he lost. Do not have him work it out from the name of Bay Twelve, which he can still read.
+    - He knows that he cannot answer the question. He does not know that the number is twelve. Do not have him work it out from the name of Bay Twelve, which he can still read.
     - Being told the number would give him a fact, not the memory.
     - At the end of story-0020 his meal allocation is suspended, most of his personnel file is gone, and his residence door will not admit him.
     - Do not turn the spoken count into a general defense against erasure. It works because someone with custody answers for the number, and everyone who holds it pays.
