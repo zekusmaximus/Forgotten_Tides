@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Miniaturist's Name
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 summary_50: "A Drift Clade miniaturist registers her family line in Core records to reclaim work absorbed into Consortium patents."
 summary_200: "Yaret Ivo-Senn, a Drift Clade memory-drive miniaturist, discovers that her family's compact drive work has been folded into Mnemosyne Lattice Consortium patents without attribution. The Core will correct the record only if her fluid clade lineage becomes heavy enough to survive in its registry. Yaret wins recognition for the Ivo-Senn hand, but the permanent record alters the physical and cultural weight of a family built around impermanence."
 cross_refs:
@@ -52,7 +52,7 @@ events:
   - id: event-story-0019-001
     timestamp: T0
     summary: "Yaret Ivo-Senn recognizes her family's miniaturization work inside a Consortium compact-drive patent."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_miniaturists_name/manuscript.md
     involved_entities:
       - story-0019
@@ -64,7 +64,7 @@ events:
   - id: event-story-0019-002
     timestamp: T0+3h
     summary: "The Core patent ledger refuses Yaret's claim because the Ivo-Senn line has insufficient permanent record weight."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_miniaturists_name/manuscript.md
     involved_entities:
       - story-0019
@@ -74,7 +74,7 @@ events:
   - id: event-story-0019-003
     timestamp: T0+1 shift+3h
     summary: "Yaret registers the Ivo-Senn lineage in heavy Core records to make the family claim admissible."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_miniaturists_name/manuscript.md
     involved_entities:
       - story-0019
@@ -87,7 +87,7 @@ events:
   - id: event-story-0019-004
     timestamp: T0+1 shift+4h
     summary: "The corrected patent recognizes the Ivo-Senn hand while giving the Consortium a durable handle on the clade lineage."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_miniaturists_name/manuscript.md
     involved_entities:
       - story-0019
@@ -106,11 +106,11 @@ continuity_notes:
   - "The Mnemosyne Lattice Consortium's appropriation pressure stays consistent with fact-0003's centralization agenda and concealed institutional control."
   - "Yaret's cost is cultural and gravitational record-weight, not corridor travel, anchor burn, zero-anchoring, or recoverable memory loss."
 metadata:
-  status: draft
+  status: canonical
   word_count: 4376
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-22T17:43:36.000Z'
+  modified: '2026-12-22T17:50:37.486Z'
 tags:
   - drift-clades
   - mnemosyne-lattice-consortium

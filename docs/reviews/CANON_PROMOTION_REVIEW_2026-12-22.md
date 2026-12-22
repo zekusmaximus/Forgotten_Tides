@@ -17,6 +17,10 @@ unchanged.
 second-round fixes. The author then approved those fixes, and S1 to S3 are all
 applied.
 
+**Promotion, December 22, 2026.** A third reader scored the second revision at
+**61/70 with D = 4**, which met the author's condition. **Story-0019 is now
+primary canon.** Section 11 is the record. Story-0011 remains a draft on Hold.
+
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
 `stories/short_story/the_miniaturists_name/manuscript.md`, line n. Other
@@ -772,3 +776,87 @@ not fully blind. It could see from its session context that fixes had been
 applied and that promotion was wanted. It said so, and scored below the minimum
 anyway. It named D as its least certain score, and the one that decides the
 outcome: at D = 4 the total would be 61.
+
+## 11. Second rescore and promotion of story-0019
+
+**Authorization.** The author approved applying the second-round fixes, a rescore
+by a new reader, and promotion if D reached 4.
+
+**Text scored and promoted:** commit `8f78624`, 4,376 words. The body is
+byte-identical in the promoted file. SHA-256 of the text after the frontmatter:
+
+```text
+4526433589c6087951a09ce53e85afd4876dc7657e60f9cc7eedb7f6993b0639
+```
+
+| Criterion | First review | After round 1 | After round 2 | Points | Evidence for the final score |
+|-----------|--------------|---------------|---------------|--------|------------------------------|
+| A Metaphysical fidelity | 4 | 4 | 4 | 12 | Record weight traces to `mechanics/MEMORY_PHYSICS.md:77, 84`. Deduction: the distant bench reacts before word arrives (0019:510-511). |
+| B Bible compliance | 5 | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 3 | 4 | 4 | 8 | Restrained, with a physical sign in every scene. Deduction: three quips (0019:215, 348, 752). |
+| D Craft and structure | 3 | 3 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 5 | 10 | No contradiction and no story prerequisite. |
+| F Repository hygiene | 2 | 4 | 4 | 4 | `word_count` is exact. The departure has no event. |
+| G Canon value | 4 | 4 | 4 | 4 | First primary story set in the Core. |
+| **Total** | **53** | **59** | **61 / 70** | | |
+
+In this section `0019:n` means a line in that version.
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**
+
+**Why D is 4.** No slack scene and no soft ending. The ending moves: she refuses
+the title from the docent (0019:803), gives in to the gate (0019:847), then lets
+the attendant's use stand (0019:878-880). The reader counted about five lines
+that still explain (0019:417, 433, 648-649, 666, 783) and read them as isolated.
+
+**How firm this is.** Not very. The total clears the band by one point, and the
+reader called D the closest call. Someone who saw those lines as a habit would
+give 3, and the total would be 59. Each score in the table is for a different
+version of the text; no version was scored again in search of a better number.
+This reader could also see that promotion was wanted, and said it set that aside.
+
+### What the promotion changed
+
+- Manuscript: the tier and status fields, `retrieval_role`, the tier of its four
+  events, and `metadata.modified`. The original frontmatter formatting was kept
+  after confirming that its parsed values match the promotion tool's output.
+- The four events stay local. No other story refers to them, so none was added to
+  `data/timeline/events.yaml`.
+- `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`,
+  `docs/EDITORIAL_REVISION_PLAN.md`, and `atlas/Halix_Exchange.md` no longer call
+  the story a draft. The Halix entry still approves no added services.
+
+### What it did not change
+
+- `char-0024` Yaret Ivo-Senn stays `speculative` and `term-0035` Lineage
+  Registration stays `draft`. Each needs separate approval under
+  `docs/governance/source_first_approvals.md`. The profile is now listed in
+  `docs/governance/provisional_profiles.md`.
+- No mechanics, lore, faction, or map file changed. The naming custom belongs to
+  one pod.
+- Section 8, question 2 is still the author's to settle. With story-0019 now
+  locked, drafts 0010 and 0020 share its climactic act with a primary story.
+
+### Optional wording, not applied
+
+None is required. The promoted text is the scored text, so these were left out.
+Any of them would now be an edit to primary canon and needs the author's
+approval.
+
+| Lines | Current | Proposed |
+|-------|---------|----------|
+| 417 | "Not everything needed to stay." | Cut. |
+| 530 | "choose it as yourself. Not as our apology. Not as our rescue." | "choose it as yourself, not as our apology or our rescue." |
+| 542-543 | "expensive enough that clade repairs became infringement if" | "and where a clade repair became infringement if" |
+| 572 | "It was the size of both her hands, thin as a page," | "It was as long as her forearm, thin as a page," |
+| 648-649 | "Perhaps he knew there was no clean apology for making the wound procedural." | Cut. |
+| 666, 668 | "That surprised her." / "The clerk saw the surprise." | Cut the first. "The clerk saw her surprise." |
+| 744-745 | "He closed the plate. The name remained faintly visible under the surface, as if the fiber had bruised around it." | "The plate went dark. The name remained faintly visible under its surface, as if the black had bruised around it." |
+| 760-762 | "She had not meant to return there. Her feet did it, or the Core did, routing her through the fourth terrace with" | "She had meant to go straight to transit. The lift let her out on the fourth terrace instead, with" |
+| 783 | "A minute ago she had been a stranger." | Cut. |
+
+Three have a small logic problem behind them: a plate the size of two hands holds
+three coils and both her palms (0019:572, 655), a plate as thin as a page is
+"closed" (0019:744), and her return to the gallery has no motive (0019:760).
