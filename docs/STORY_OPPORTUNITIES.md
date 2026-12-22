@@ -8,6 +8,27 @@ Canon status checked: November 1, 2026. Opportunity inventory and theme counts l
 
 ---
 
+## Story Shapes the Anthology Lacks
+
+Added December 22, 2026, from the [repository review](REPOSITORY_REVIEW_2026_12_22.md). Pick a shape from here before
+picking a place from the lists below. The settings are varied; the stories told in them are not. Eleven of the
+twenty-one short stories climax or resolve on someone writing, signing, or filing a record.
+
+- **Someone who keeps no records.** A hull welder, cook, smuggler, midwife, musician, thief, or child. Few
+  characters so far (Tess, Yaret, Yenu's pod) work at anything but memory records, memory care, or piloting.
+- **Someone who is wrong.** Most protagonists see the ethical answer early and pay for choosing it. Write one whose
+  choice is a mistake, and do not rescue them.
+- **An opponent with a name and a want.** Too many stories put a tired, reasonable, unnamed official in this role.
+- **Love, money, envy, or pride as the motive.** Duty drives nearly everyone.
+- **A long span.** Almost every story takes one shift or a few days. A marriage, an apprenticeship, or a slow
+  erosion over years would show costs that a single night cannot.
+- **A journey.** Travel is the setting's defining act, yet few stories after *The Archivist's Wake* spend their
+  length inside one.
+- **Two people who want different things and are both right,** neither of them an institution.
+- **A funny narrator.** Not a comic world: a dry person inside a grave one. Tess Vlin shows it can be done.
+
+---
+
 ## Underexplored Regions
 
 ### The Remnant Seas

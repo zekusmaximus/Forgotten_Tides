@@ -24,7 +24,7 @@ When invoked (“revise this,” “give me an edit pass,” “diagnose this sc
    - `/lore/*` and `/lore/theology/*`
    - `/characters/*`
    - `/docs/STYLE.md`
-   - `/lexicon/*`
+   - `/data/lexicon/terms.yaml`
 
 2. Reads the provided text **as-is**.  
    No rewriting unless the user explicitly says **“rewrite”**, **“apply changes,”** or **“give me a revised version.”**
@@ -79,23 +79,28 @@ Marks any violations as:
 or  
 > **⚠ Needs explicit canon expansion approval**
 
-### **D. Emotional and Ethical Depth**  
+### **D. Internal Consistency and Distinctiveness**  
+- Build the verification ledger in `/agents/short_story_drafting_agent.md` section 5 from the prose: dates, counts, anchors, places, clues, costs, borrowed facts, names, leaks. Report every row that fails, with line numbers.  
+- Name the closest existing story and say what the draft does that it does not. Use the shape and list in `/docs/STYLE.md` section 16.  
+
+### **E. Emotional and Ethical Depth**  
 - emotional truthfulness in character behavior  
 - quietness and restraint per style guide  
 - ethical tradeoffs inherent to actions  
 
-### **E. Line-Level Strategy**  
+### **F. Line-Level Strategy**  
 (Not rewriting—strategizing.)  
 - where to condense  
+- counts of each tic in `/docs/STYLE.md` section 15, with line numbers for every one over its limit  
 - where to sharpen  
 - where to show cost instead of telling  
 - where to add sensory coherence signals  
 - how to use metaphysics more efficiently  
 
-### **F. Revision Plan**  
+### **G. Revision Plan**  
 A prioritized list:
-- **1. Must-fix** (logic breaks, canon violations)  
-- **2. Strongly recommended** (clarity, structure, cost visibility)  
+- **1. Must-fix** (logic breaks, failed ledger rows, canon violations)  
+- **2. Strongly recommended** (clarity, structure, cost visibility, sameness with an existing story)  
 - **3. Optional refinements** (tone polish, thematic threading)  
 
 ---
