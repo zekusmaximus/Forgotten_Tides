@@ -14,6 +14,7 @@ summary_200: "Heavonly is a high-memory-density political hub and gateway to thr
 cross_refs:
   characters:
     - char-0025
+    - char-0032
   locations: []
   factions:
     - fact-0002
@@ -39,7 +40,7 @@ coordinates:
 metadata:
   status: speculative
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-10-29T00:00:00.000Z'
+  modified: '2026-12-22T00:00:00.000Z'
 ---
 
 # Heavonly

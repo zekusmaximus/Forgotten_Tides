@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T19:22:40.945Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T21:06:47.523Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -34,6 +34,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0029` — Hael (`characters/Hael.md`)
 - `char-0030` — Jory Fenn (`characters/Jory_Fenn.md`)
 - `char-0031` — Aurel Ket (`characters/Aurel_Ket.md`)
+- `char-0032` — Ansa Ruddock (`characters/Ansa_Ruddock.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -368,6 +369,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
 - `char-0025` - Toma Vey (character, speculative, weight 60, `characters/Toma_Vey.md`)
+- `char-0032` - Ansa Ruddock (character, speculative, weight 60, `characters/Ansa_Ruddock.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)

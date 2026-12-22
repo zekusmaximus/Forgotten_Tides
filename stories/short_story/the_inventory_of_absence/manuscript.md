@@ -8,11 +8,12 @@ story_type: short-story
 status: draft
 canon_tier: draft
 retrieval_role: active_draft
-summary_50: A Heavonly freight auditor misfiles empty cargo under his own identity so absence from a quarantined world remains countable.
-summary_200: "On Heavonly's lower decks, freight auditor Toma Vey receives sealed containers from an administratively quarantined mid-world. The manifest insists the lot contains no cargo, yet the containers lower local coherence and cause inventory systems to forget bay numbers, counts, and handlers. To preserve evidence without opening the sealed lot or exposing the larger conspiracy, Toma files the absence under his own identity record, making himself accountable for cargo the system refuses to count."
+summary_50: A Heavonly freight auditor stops the morning's freight until custody will say aloud how many containers its manifest calls no cargo.
+summary_200: "On Heavonly's lower decks, freight auditor Toma Vey receives seventeen sealed containers on a manifest that insists there is no cargo. The lot makes the bay lose its number, the system lose the count, and the people keeping the count lose numbers of their own. Filing it under his own name only hands compliance the receipt it wanted. Toma leaves the wheels chocked, at the price of a level's breakfast, until a custody captain counts the containers aloud. Her count stalls after eleven, and supplying the next number costs him the answer he once gave his aunt."
 cross_refs:
   characters:
     - char-0025
+    - char-0032
   locations:
     - loc-0014
   factions:
@@ -27,29 +28,28 @@ references:
   locations:
     - loc-0014
   factions:
-    - fact-0002
     - fact-0003
   mechanics:
     - mech-0001
   stories: []
 timeline:
-  setting: Heavonly lower-deck freight intake during an administrative quarantine on an unnamed mid-world route
-  duration: One lower-deck freight shift and the following dawn release
+  setting: Heavonly's lower decks, in the intake bay between the freight hall and the east lifts
+  duration: One night, from last bell to the morning after first bell
   chronology:
-    - event: Toma Vey receives a sealed Consortium-tagged lot whose manifest insists it contains no cargo
+    - event: Toma Vey receives seventeen sealed containers in Bay Twelve on a manifest that says there is no cargo, and the count begins to fall.
       timestamp: T0
-    - event: The empty containers lower bay coherence and cause the inventory system to drop counts and handlers
-      timestamp: T0+2h
-    - event: Toma identifies the lot as an absence that must be preserved as evidence without opening it
-      timestamp: T0+4h
-    - event: Toma misfiles the lot under his own identity record so the system must keep counting it
-      timestamp: T0+6h
-    - event: The record survives, but Toma's personnel identity becomes partially entangled with the zero lot
-      timestamp: T0+1 shift
+    - event: Toma files the lot as his own property, and compliance takes the filing as the receipt it wanted.
+      timestamp: T0+same evening
+    - event: Toma keeps the wheels chocked, the people counting begin to lose numbers of their own, and Ansa Ruddock gives up Level Seven's breakfast.
+      timestamp: T0+overnight
+    - event: The custody captain counts the containers aloud, and Toma supplies the number that nobody can find.
+      timestamp: T0+first bell
+    - event: Ruddock goes up without her breakfasts or their number, and Toma's residence door asks him the one thing he can no longer answer.
+      timestamp: T0+following morning
 events:
   - id: event-story-0020-001
     timestamp: T0
-    summary: Toma Vey receives sealed empty cargo from a quarantined mid-world route into Heavonly lower-deck freight intake.
+    summary: Toma Vey receives a sealed lot in Heavonly's Bay Twelve. Its manifest says no cargo, and the bay begins to lose its count and its own number.
     canon_tier: draft
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
@@ -58,41 +58,53 @@ events:
       - loc-0014
       - fact-0003
       - mech-0001
-    causal_note: "Introduces a logistics-level trace of memory extraction without revealing the conspiracy's source or endpoint."
+    causal_note: "The lot's own paperwork denies it. Its sender and contents stay unknown."
   - id: event-story-0020-002
-    timestamp: T0+2h
-    summary: The sealed containers lower local coherence, causing bay records and physical labels to forget the lot count.
+    timestamp: T0+same evening
+    summary: Toma files the lot under his own name to hold the count. Compliance accepts it as acknowledgment of receipt, and the count returns to zero.
     canon_tier: draft
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
       - char-0025
       - loc-0014
-      - mech-0001
-    causal_note: "Uses established memory physics: absence and forgetting affect structure and records before matter."
-  - id: event-story-0020-003
-    timestamp: T0+6h
-    summary: Toma files the zero lot under his own personnel identity to keep the absence countable.
-    canon_tier: draft
-    source: stories/short_story/the_inventory_of_absence/manuscript.md
-    involved_entities:
-      - story-0020
-      - char-0025
-      - loc-0014
-      - fact-0002
       - fact-0003
-    causal_note: "The evidence survives by attaching to a living worker's record, creating personal and institutional cost rather than a free solution."
-  - id: event-story-0020-004
-    timestamp: T0+1 shift
-    summary: The lot remains in restricted custody, but Toma's own record has become lighter and easier for Heavonly systems to misplace.
+    causal_note: "The filing fails. It leaves his name on an empty record and sets custody's collection for first bell."
+  - id: event-story-0020-003
+    timestamp: T0+overnight
+    summary: The blocked bay becomes the only record of the lot. The youngest handler loses his errand and the lead handler loses her level. Ansa Ruddock gives up her delivery and joins the count.
     canon_tier: draft
     source: stories/short_story/the_inventory_of_absence/manuscript.md
     involved_entities:
       - story-0020
       - char-0025
+      - char-0032
       - loc-0014
       - mech-0001
-    causal_note: "Preserving evidence transfers absence pressure onto the witness without resolving the broader bleaching conspiracy."
+    causal_note: "Holding absence off by attention costs the people who attend to it, as lore/theology/OBLIVION_HERESIES.md section 2 describes."
+  - id: event-story-0020-004
+    timestamp: T0+first bell
+    summary: A custody captain counts seventeen containers aloud into her own log. When the count stalls after eleven, Toma says twelve and loses the answer the number came from.
+    canon_tier: draft
+    source: stories/short_story/the_inventory_of_absence/manuscript.md
+    involved_entities:
+      - story-0020
+      - char-0025
+      - char-0032
+      - loc-0014
+      - mech-0001
+    causal_note: "The count now belongs to custody, which can be asked about it. What custody does with the lot stays open."
+  - id: event-story-0020-005
+    timestamp: T0+following morning
+    summary: Level Seven's breakfast is spoiled. Toma's residence door asks for his age at registration, and he cannot give it.
+    canon_tier: draft
+    source: stories/short_story/the_inventory_of_absence/manuscript.md
+    involved_entities:
+      - story-0020
+      - char-0025
+      - char-0032
+      - loc-0014
+    causal_note: "The number can be read off a wall or recounted from crates. The memory that held it for him does not come back."
 themes:
   - institutional-burden
   - memory-as-cost
@@ -100,22 +112,23 @@ themes:
   - memory-preservation
   - conceptual-fragility
 continuity_notes:
-  - This story does not identify the mastermind, solve planetary bleaching, or require Gorgi's presence.
-  - The sealed containers are treated as evidence of absence and lowered coherence, not as a new technology or reusable metaphysical mechanism.
-  - Filing the lot under Toma's identity preserves countable evidence but makes his own personnel record lighter; it does not restore any extracted memory.
-  - Heavonly is introduced as a speculative location entity based on the existing novel outline and notes.
+  - The lot's sender, contents, and purpose are unknown at the end, and the story does not depend on the novel or commit it to an answer.
+  - Absence that thins nearby meaning, and attention that holds it off at the attender's cost, follow term-0027 and lore/theology/OBLIVION_HERESIES.md section 2. The story never says that the containers hold null stones.
+  - The drifting flake is seal tape that has lost coherence and so its weight (mechanics/MEMORY_PHYSICS.md section 2.2). It is not a creature or a new kind of matter.
+  - Toma is not a pilot, and no anchor is burned. He loses the answer to one question, not the memory around it, and nothing returns it.
+  - The handlers, the recycler, the compliance voice, and the custody captain are unnamed by design.
 metadata:
   status: draft
-  word_count: 4300
+  word_count: 4097
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-22T00:00:00.000Z'
 tags:
   - heavonly
   - lower-decks
   - freight-audit
   - memory-economy
-  - bleaching-conspiracy
+  - no-cargo
 ---
 
 # The Inventory of Absence
@@ -125,19 +138,18 @@ tags:
 The manifest arrived before the containers.
 
 Toma Vey noticed because manifests liked to arrive late. Freight had mass, seals,
-temperature requirements, insurance clauses, and people who could be blamed if it
-went missing. Paperwork had none of those virtues. On Heavonly's lower decks,
-paperwork usually appeared after the cargo had already dented a bay wall and three
-handlers had argued over whose count was wrong.
+temperature requirements, insurance clauses, and people who could be blamed if it went
+missing. Paperwork had none of those virtues. On Heavonly's lower decks, paperwork
+usually appeared after the cargo had already dented a bay wall and three handlers had
+argued over whose count was wrong.
 
 This one entered the system six minutes early.
 
-The intake board woke above Toma's station and displayed a line with no weight.
+The intake board woke above his station and displayed a line with no weight.
 
-LOT HN-0-7741. QUARANTINE TRANSFER. EMPTY CONTAINMENT. NO CARGO.
+LOT HN-0-7741. RESTRICTED TRANSFER. EMPTY CONTAINMENT. NO CARGO.
 
-He stared at the last two words until the board dimmed to save itself the
-embarrassment.
+He stared at the last two words until the board dimmed to save itself the embarrassment.
 
 "No cargo does not need a bay," he said.
 
@@ -145,37 +157,36 @@ The board brightened again.
 
 BAY TWELVE.
 
-Toma marked the lot on his wrist slate because the lower-deck boards were loyal
-to whoever paid for their maintenance, and this one carried a Consortium compliance
-tag behind the Authority routing stamp. Not illegal. Not uncommon. Not comforting.
+Toma marked the lot on his wrist slate, because the lower-deck boards were loyal to
+whoever paid for their maintenance, and this one carried a Consortium compliance tag
+behind Heavonly's own routing stamp. It was legal, it was common, and he did not like
+it.
 
 Heavonly received everything eventually. Pilgrims, senators, counterfeit reliquary
-filings, spoiled protein sheets, diplomatic gifts with too much insurance, and
-small frightened families from worlds whose names did not survive customs. The
-upper levels called Heavonly a political hub and gateway to three galaxies. The
-lower decks called it a throat. Things entered, were squeezed into countable
-shapes, and left useful.
+filings, spoiled protein sheets, diplomatic gifts with too much insurance, and small
+frightened families from worlds whose names did not survive customs. The upper levels
+called Heavonly a political hub and a gateway between galaxies. The lower decks called
+it a throat. Things entered, were squeezed into countable shapes, and left useful.
 
-Toma worked in the part of the throat where objects first became someone else's
-problem.
+Toma worked in the part of the throat where objects became someone else's problem. Bay
+Twelve lay between the freight hall and the east lifts, and everything bound upward had
+to cross it. In nineteen years of watching it cross, he had never once been the last
+name on a bad count.
 
-At third bell, the containers arrived.
+At last bell, while the day crews were pulling off their gloves, the containers arrived.
 
-There were seventeen of them.
+There were seventeen of them, each on its own wheeled bed. Toma counted twice with his
+eyes, once with his slate, and once as his first freight teacher had taught him, by the
+pauses handlers made while steering. A loaded train had a rhythm. Empty beds ran eager.
+Dangerous cargo made people slow down even when they pretended not to know why. This
+crew was taking its time.
 
-Toma counted twice with his eyes, once with his slate, and once the way his first
-freight teacher had taught him: by the pauses handlers made while steering. A
-loaded train had a rhythm. Empty beds ran eager. Dangerous cargo made people slow
-down even when they pretended not to know why.
-
-Seventeen units crossed the threshold into Bay Twelve.
-
-The manifest corrected itself to sixteen.
+As the last bed crossed into the bay, the manifest corrected itself to sixteen.
 
 Toma lifted his hand. "Stop the line."
 
-The lead handler looked back from the tug. She had one boot on the bay stripe and
-one in the hall, which meant the cargo was still intake's problem, and she knew it.
+The lead handler looked up from the tug behind it. She had one boot on the bay stripe
+and one in the hall, which meant the cargo was still intake's problem, and she knew it.
 
 "Why?"
 
@@ -188,37 +199,28 @@ one in the hall, which meant the cargo was still intake's problem, and she knew 
 She did not laugh. Lower-deck workers survived by respecting sentences that sounded
 foolish until they killed someone.
 
-The tug stopped. The bay floor took the weight of the containers and settled too
-far. Not visibly enough for the handlers to step back, but enough for Toma's ankle
-to notice. The painted TWELVE on the far wall blurred at the edges, as if the bay
-were considering whether a number was really necessary.
+The tug stopped. The bay floor took the wheels and gave a little more than it should
+have. The handlers did not notice. Toma's ankle did. On the far wall, the painted TWELVE
+blurred at the edges.
 
-He counted again.
+Each container was waist-high, matte white, and sealed at the corners with Consortium
+memory tape. The tape carried no text, only a gray emblem and a clearance level that
+made Toma's slate refuse to display the origin field.
 
-Seventeen containers. Sixteen in the manifest. No cargo.
+The lead handler wiped her mouth with the back of her glove. "Restricted?"
 
-Each container was waist-high, matte white, sealed at the corners with Consortium
-memory tape. The tape carried no text. Just a gray emblem and a clearance level
-that made Toma's slate refuse to display the origin field.
+"Restricted empties."
 
-The lead handler wiped her mouth with the back of her glove. "Quarantine lot?"
-
-"Administrative."
-
-"That is worse than medical."
+"That's worse than full."
 
 "Usually."
 
-The nearest container made no sound. That was expected. What worried Toma was that
-the bay made no sound around it. Bay Twelve was never quiet. Fans coughed. Lifts
-complained. Old brackets ticked under cargo shifts. Around the sealed lot, the
-ordinary noises thinned to a polite distance.
+The nearest container made no sound, which was expected. What worried Toma was that the
+bay made no sound around it. Bay Twelve was never quiet. Fans coughed. Lifts complained.
+Old brackets ticked under cargo shifts. Around the sealed lot, the ordinary noises
+thinned to a polite distance.
 
-Toma stepped over the bay stripe.
-
-His wrist slate blinked.
-
-LOT HN-0-7741. QUARANTINE TRANSFER. EMPTY CONTAINMENT. NO CARGO.
+He walked down the row, and his wrist slate blinked.
 
 COUNT: 15.
 
@@ -228,104 +230,78 @@ The slate accepted the correction, then forgot it before his thumb left the glas
 
 The lead handler saw his face. "Do we back it out?"
 
-He looked at the containers, then at the hall behind them. Three other freight
-trains waited there, all real enough to be irritated. Food stock for Level Seven.
-Mirror parts for upper concourse repairs. A sealed Archivist pouch riding in a
-lead cradle. If he blocked the throat too long, upper traffic would notice. If
-upper traffic noticed, someone with cleaner cuffs would ask why a lower-deck
-auditor had delayed no cargo.
+He looked at the hall behind her. Three other freight trains had pulled up nose to tail,
+all real enough to be irritated. Breakfast for Level Seven. Mirror parts for the upper
+concourse. A sealed Archivist pouch riding in a lead cradle. The lot was not backing out
+through that. And if he blocked the throat for long, someone upstairs with cleaner cuffs
+would ask why a lower-deck auditor had delayed no cargo.
 
-"Set chocks," Toma said. "Manual count marks. Chalk, not board."
+"Set chocks," Toma said. "One to a bed. And get me marks. Chalk, not board."
 
-The handler nodded and sent two crew for the chalk box.
+She sent two of the crew for the box.
 
 Heavonly's systems could forget numbers. Chalk had the advantage of being stupid.
 
 ## II. The Count
 
-Toma wrote numbers on the floor, not the containers.
+Toma wrote the numbers on the floor, not on the containers: one through seventeen, big
+block figures, white against black bay paint. He wrote slowly, keeping his wrist slate
+turned away so that it would not try to be helpful. Behind him the crew kicked a chock
+under each bed. One of them muttered the count along with him, which made the room feel
+heavier by a usable degree.
 
-One through seventeen. Big block figures, white against black bay paint. He wrote
-slowly, keeping his wrist slate turned away so it would not try to be helpful.
-The handlers watched from the stripe. One of them muttered the count with him,
-which made the room feel heavier by a usable degree.
+Twelve resisted the chalk.
 
-Thirteen resisted the chalk.
-
-The line skipped under his hand, leaving a pale smear where a number should have
-been. Toma wrote it again. The second version held as long as he looked at it.
+The stick skipped under his hand and left a pale smear where a number should have been.
+He wrote it again. The second version held for as long as he looked at it.
 
 "Say it," he told the handlers.
 
-"Thirteen," the lead handler said.
+"Twelve," the lead handler said.
 
 "Again."
 
-"Thirteen."
+"Twelve."
 
-The chalk settled.
-
-Not good. Better.
-
-Toma stood and checked the intake board.
-
-LOT HN-0-7741. QUARANTINE TRANSFER. EMPTY CONTAINMENT. NO CARGO.
+The chalk settled. Toma stood and checked the intake board.
 
 COUNT: 0.
 
 The board had given up on compromise and returned to doctrine.
 
-His slate chimed with a compliance note.
+His slate chimed with a compliance note. *Do not open. Do not weigh. Do not sample. Do
+not classify as cargo. Release to restricted disposal when intake acknowledges receipt.*
 
-Do not open. Do not weigh. Do not sample. Do not classify as cargo. Transfer to
-restricted disposal queue after intake acknowledgement.
+The route sleeve was no better. It gave an inward corridor, Heavonly as receiver, and a
+blank where the sender should have been.
 
-There was no origin. Only a route sleeve: mid-world quarantine, inward corridor,
-Heavonly receiving authority, Consortium compliance.
-
-Mid-world. Not light enough for floaters in the drains. Not old enough to be
-politically heavy. The kind of world that supplied workers, landcraft, and
-statistics in convenient quantities.
-
-Toma had processed many such shipments. Grain. Machine parts. People with stamped
-papers and too many bags. Memory stones packed in private cases, always heavier
-than the hands that carried them.
-
-He had never processed no cargo in seventeen sealed units.
+Toma had processed restricted lots before. Grain under embargo. Machine parts nobody
+would admit to ordering. Memory stones packed in private cases, always heavier than the
+hands that carried them. He had never processed no cargo in seventeen sealed units.
 
 The bay lights dimmed.
 
-One handler whispered, "Toma."
+"Toma," one of the handlers whispered.
 
-On the far wall, TWELVE had become TWE. The last letters had not fallen away like
-paint. They had become undecided. The bay remembered it belonged somewhere in the
-lower decks. It remembered intake. It remembered freight. It was less certain of
-which freight, which bay, which number.
+On the far wall, TWELVE had become TWE. The last letters had not fallen away like paint.
+They had become undecided. The bay still knew that it was in the lower decks, and that
+it was intake, and that intake meant freight. It was less certain which bay it was.
 
-Memory generated coherence. Forgetting did not ask permission before starting with
-labels.
+Toma opened a manual exception. The field offered suggestions.
 
-Toma opened a manual exception.
+RECEIVED AS: FOOD STOCK. MACHINE PART. RELIQUARY. CIVIC RECORD. PERSONAL EFFECTS. WASTE.
 
-RECEIVED AS: he typed.
-
-The field offered suggestions.
-
-Food stock. Machine part. Reliquary. Civic record. Personal effects. Waste.
-
-He typed: absence.
+He typed: *absence.*
 
 The field cleared itself.
 
-He typed: empty containment, physical.
+He typed: *empty containment, physical.*
 
 The field cleared itself.
 
-He typed: sealed lot, count seventeen, lowered local coherence.
+He typed: *sealed lot, count seventeen, lowered local coherence.*
 
-The field accepted the words, displayed them for one heartbeat, then replaced them
-with:
-
+The field accepted the words, displayed them for one heartbeat, and replaced them with
 NO CARGO.
 
 The lead handler crossed her arms. "System won't take it?"
@@ -338,698 +314,433 @@ The lead handler crossed her arms. "System won't take it?"
 
 "Upstairs thinks cargo levitates into their speeches."
 
-Toma almost smiled. Almost. Then the fifteenth chalk mark faded.
+Toma was about to answer when the twelfth chalk mark faded. He crouched to write it
+again, and for a moment he was not in the bay at all.
 
-He crouched and wrote it again.
+He was twelve years old and four days on Heavonly, in the storage room under his aunt's
+bakery. Since he landed, people had been asking him the same question. The registry
+clerk had asked it. The residence door had asked it, so that it would know him again.
+Now a delivery clerk said there were twelve crates of flour, and the shop board said
+twelve, and his aunt put a stick of chalk in his hand and told him to go and see.
 
-The action brought back a memory so abruptly that for a moment Bay Twelve vanished.
-He was twelve years old in a storage room under a neighborhood bakery, counting
-crates for his aunt because the shop board had failed and the delivery clerk had
-insisted the missing flour must be a display error. His aunt had put chalk in his
-hand.
+He numbered the lids. He got as far as eleven.
 
-Systems count what they are built to count, she had said. Hands count what will
-be missed.
+"How old are you?" his aunt said.
 
-He remembered the flour dust on her sleeve. He remembered thinking the sentence
-was too important for crates and too obvious for adulthood.
+"Twelve."
 
-The memory had weight. Not much. Enough.
+"Then you know what comes next, and you can see it isn't there." She had flour to the
+elbows and was already looking around for the clerk. "The board says what it's told. You
+say what's in the room."
 
-Fifteen held.
+She had been dead four years. He still heard her at counts.
 
-Toma stood carefully.
+The memory had a little weight. He leaned on the chalk with it, and twelve held.
 
-"No one leaves the bay alone," he said. "If you step out, tell someone what you
-saw before you cross the stripe."
+"No one leaves the bay alone," he said, getting up. "If you step out, tell someone what
+you saw before you cross the stripe."
 
 The youngest handler swallowed. "Why?"
 
 "Because the lot is trying to become administratively true."
 
-No cargo.
+The youngest handler looked down the row of white containers, and his lips began to
+move.
 
-No count.
+## III. Receipt
 
-No handler.
+The compliance call came from the upper levels with no image. That meant either humility
+or threat, and Toma had never known upper systems to pay for the first.
 
-It was not malice. Malice would have been easier. The containers sat in their row,
-sealed and quiet, teaching the systems around them that absence was a valid answer.
+"Freight Auditor Vey," the voice said. "Bay Twelve shows an intake delay on Lot
+HN-0-7741. Please acknowledge receipt."
 
-## III. Compliance
-
-The compliance call came from the upper levels with no image.
-
-That meant either humility or threat. Toma had never known upper systems to pay
-for the first.
-
-"Freight Auditor Vey," the voice said. "Bay Twelve shows intake delay on Lot
-HN-0-7741."
-
-"Bay Twelve shows several things badly."
-
-"The lot is classified as empty containment."
-
-"It is physically present."
-
-"Presence is not cargo."
-
-Toma looked at the seventeen units, then at the board insisting on zero. "It is
-when it occupies a bay."
-
-"Do not weigh, open, sample, or reclassify."
-
-"I did not ask to open it."
-
-"You attempted an exception."
-
-"The exception failed."
-
-"Good."
-
-There it was. Not a mistake, then. A preference.
-
-The voice continued. "Acknowledge receipt and transfer to restricted disposal.
-Your delay is causing lower-deck congestion."
-
-Toma looked through the bay mouth. The congestion was real. Three delayed trains,
-four impatient crews, one food supervisor silently inventing new ways to hate him.
-Heavonly's lower decks were a body with narrow arteries. A clot in one bay became
-hunger six levels away.
-
-"What am I acknowledging?"
-
-"Receipt."
-
-"Of what?"
+"Receipt of what?"
 
 "Empty containment."
 
 "How many?"
 
-The call paused.
-
-Not long. Long enough.
+The call paused, long enough for him to hear someone else in the room with the voice
+turn a page.
 
 "The manifest indicates no cargo."
 
 "How many containers?"
 
-"Count is not required for no cargo."
+"A count is not required for no cargo. Please acknowledge receipt and release to
+restricted disposal."
 
-Toma felt the bay dip again. The floor under the sealed lot smoothed out one
-chalk mark while everyone watched. Twelve went first. An easy number to lose.
-Even, quiet, forgettable.
+The floor dipped under him. While everyone watched, the chalk twelve smoothed itself
+away. Toma got down and put it back.
 
-Toma pressed his thumb hard against his slate edge until the pressure hurt.
+"I have seventeen physical containers in Bay Twelve," he said from the floor.
 
-"I have seventeen physical containers in Bay Twelve."
-
-"That statement is unsupported by manifest."
+"That statement is unsupported by the manifest."
 
 "The manifest is unsupported by the floor."
 
-The lead handler made a small approving sound and stopped when Toma glanced at her.
+The lead handler made a small approving sound and stopped when he glanced at her.
 
-The compliance voice cooled. "Auditor Vey, you are instructed to acknowledge and
-release."
+"Auditor Vey, your delay is causing lower-deck congestion."
 
-"Send an Archivist witness."
+That was true. Through the bay mouth he could see three trains, three impatient crews,
+and one food supervisor silently inventing new ways to hate him. The lower decks were a
+body with narrow arteries. A clot in one bay became hunger six levels up.
 
-"Not necessary."
+"Then send an Archivist to witness the count."
 
-"Then send a disposal captain willing to sign count responsibility."
+"That is not necessary."
 
-"Responsibility cannot attach to zero cargo."
+"A custody captain, then. Someone who will answer for it."
 
-The sentence tried to settle. Toma felt it enter the bay, polite and poisonous.
-Responsibility could not attach. Count was not required. No cargo.
+"Responsibility cannot attach to zero cargo. Do you acknowledge receipt?"
 
-If he let the sentence stand, the containers would leave the bay without ever
-having become part of Heavonly's memory. Restricted disposal would take them into
-some clean upper queue. The lower deck would remember a delay, maybe. A nuisance.
-No lot. No count. No origin. No one responsible for the thing that made Bay Twelve
-forget its own number.
+Toma looked at the row. He had spent nineteen years making sure that when a thing went
+missing, the last name beside it was not his. If this left as zero, there would be no
+last name. There would be a room somewhere with seventeen sealed boxes in it, doing to
+that room what they were doing to this one, and nobody told to look.
 
-He opened the exception field again.
+He opened the exception again and scrolled past food stock, machine part, reliquary,
+civic record.
 
-The compliance voice sharpened. "Auditor Vey."
+Personal effects required an owner. Heavonly's system would carry almost anything if a
+person signed for it: lost coats, dead workers' tool rolls, a child's box of birthday
+tokens that had crossed three corridors and arrived after the family moved on. Personal
+effects were inefficient, sentimental, and legally annoying, and therefore difficult to
+erase.
 
-"I am still here."
+"If I file it as personal effects," he said, "the system has to keep the count."
 
-The field cleared twice before he touched it.
+The lead handler stared at him. "Whose personal effects?"
 
-RECEIVED AS:
+The compliance line had gone quiet. He took that for alarm.
 
-He scrolled past food stock, machine part, reliquary, civic record.
+The containers were not his. Filing them under his name would be false. It would also be
+less false than zero.
 
-Personal effects.
-
-The field waited.
-
-Personal effects required an owner. Heavonly's system would carry almost anything
-if a person signed their identity under it. Lost coats. Dead workers' tool rolls.
-Unclaimed memory stones. A child's box of birthday tokens that had crossed three
-corridors and arrived after the family had moved on.
-
-Personal effects were inefficient, sentimental, legally annoying, and therefore
-difficult to erase.
-
-Toma selected the field.
-
-OWNER:
-
-He did not type his name yet.
-
-"If I file the lot under personal effects," he said, "the system keeps count."
-
-The lead handler stared at him. "Under whose?"
-
-The compliance line went silent.
-
-That was answer enough.
-
-Toma looked at the sealed containers. They were not his. That was the moral
-problem. They belonged to whoever had been made into emptiness, if that was what
-had happened. They belonged to a place that might already be too administratively
-quiet to claim them.
-
-Filing them under his name would be false.
-
-It would also be less false than zero.
-
-"Get me a witness," he told the handler.
-
-"Archivist?"
-
-"Anyone with a live mouth. Then an Archivist if we can make upstairs dislike the
-noise."
-
-The handler stepped to the bay mouth and began calling for names.
-
-Toma typed:
-
-OWNER: TOMA VEY.
+OWNER: TOMA VEY. ITEM COUNT: 17.
 
 The field accepted him immediately. Systems loved a living person to blame.
 
-## IV. Personal Effects
+The board flickered. Sixteen. Seventeen. Zero. Seventeen. There it stayed, and on the
+far wall the bay got back its L. Someone at the stripe laughed out loud. Toma
+straightened up with a hand on his back and was briefly, foolishly pleased.
 
-The first cost was small.
+"Thank you, Auditor Vey," the voice said. "Receipt is acknowledged by owner. Restricted
+custody will collect at first bell."
 
-His lunch credit vanished.
+He read the form again. The voice had asked him for one thing since the call began, and
+he had just typed it.
 
-Toma saw the notice appear on his slate just as the personal-effects record opened.
-Meal allocation unavailable. Employee status pending cargo review.
+While he was reading, the 17 went to 0. The name above it stayed where it was.
 
-He laughed once, too quietly for anyone else to hear.
+"Compliance," he said, but the line had closed.
 
-Bay Twelve did not change. That would have made the choice theatrical, and reality
-rarely had the decency. The containers remained sealed. The chalk marks remained
-mostly visible. The intake board still preferred zero.
+His slate chimed. *Meal allocation suspended pending cargo review.* It was the fastest
+the system had ever processed anything of his.
 
-But the personal-effects field held.
+## IV. Breakfast
 
-OWNER: TOMA VEY.
+When the hall fans dropped to their night speed, the food supervisor came up to the bay
+stripe and stopped with her toes against it.
 
-ITEM COUNT:
+Her name was Ansa Ruddock. Toma had known her for six years, mostly as a signature.
 
-He typed 17.
+"I've got breakfast for Level Seven," she said. "Eleven hundred and sixteen. My cold
+packs are good until first bell, and the west lifts are booked until after it. How long
+are you going to be?"
 
-The system flickered. Sixteen. Seventeen. Zero. Seventeen.
+"Custody collects at first bell."
 
-"Say it," he told the bay.
+"Then push them against the wall and let me by."
 
-By then there were seven lower-deck workers at the stripe: handlers, the delayed
-food supervisor, a mirror-parts clerk, and an old recycler who had come because
-someone said Bay Twelve was being strange and old recyclers collected useful
-strangeness.
+"If they roll, they are released." He held out his wrist so that she could read it.
+OWNER: TOMA VEY. ITEM COUNT: 0. "As far as the system knows, they have already gone. The
+only thing telling anyone they are still here is that they are in the way."
 
-"Seventeen," the lead handler said.
+"They're in my way."
 
-"Seventeen," the others repeated.
+"Yes."
 
-The number held.
+Ruddock looked at the containers. He watched her eyes slide off them to the wall, and
+come back, and slide off again. She noticed it too, and did not like it.
 
-DESCRIPTION:
+"They're empty," she said.
 
-Toma typed: Sealed absence-bearing containers received from quarantined mid-world
-route under Consortium compliance tag. Physical units present. Manifest denies
-cargo. Local coherence reduced.
+"So I am told."
 
-The system highlighted absence-bearing in red and suggested deletion.
+"You've stopped eleven hundred and sixteen breakfasts for a row of nothing."
 
-He deleted only the hyphen.
+"For seventeen," Toma said, but she was already walking back to her train.
 
-absence bearing containers.
+He wanted someone from outside the bay, whose word would stand up somewhere. He also
+wanted everyone inside it to go on counting. So he broke his own rule. He wrote 17 on
+the back of the youngest handler's hand and sent him up alone to find an Archivist.
 
-The field accepted ugly grammar more readily than clean truth. He let it. Style
-was for records that already believed him.
+The rest of them counted. The lead handler called the numbers, the crew answered, and
+Toma went along the row with the chalk, mending. After a while he saw that the tape on
+the twelfth container had grown a pale grain, like frost without the cold. As long as
+they counted, it stayed where it was. When they stopped to drink some water, it spread
+by the width of a finger.
 
-Compliance came back on the line with a second voice behind it. "Auditor Vey, you
-are misusing personal-effects custody."
+A flake of it came loose and did not fall.
 
-"Correct."
+It hung over the lot, white, smaller than a fingernail, weighing nothing. It turned
+toward the bay lights, forgot the direction halfway, and wandered up to the ceiling.
 
-"Remove the filing."
+"That's seal tape," said the old recycler, who had come down because someone had told
+him Bay Twelve was being strange. "That's the tape forgetting it's stuck to something."
 
-"No."
+"What happens when the rest of it forgets?" the lead handler said.
 
-"You are assuming personal liability for restricted material."
+Nobody had a suggestion.
 
-"No," Toma said. "I am assuming personal liability for the count."
+The flake fetched up against a conduit label and passed halfway through it. The label
+now read OX instead of OXYGEN. The recycler climbed on a crate and pinned the flake to
+the ceiling with a rag on a broom handle, and for the rest of the night he did not look
+away from it.
 
-The distinction mattered to him. It did not matter to the line.
+The youngest handler came back with a cup of soup.
 
-His slate updated again.
+"Where is the Archivist?" Toma said.
 
-RESIDENCE ACCESS: VERIFY AT LOCAL DESK.
+"What Archivist?" He looked where Toma was looking, at the back of his own hand. There
+was a smear on it. He looked at the white containers politely, as if they were someone's
+luggage. "Am I on tonight?"
 
-He frowned.
+The lead handler took the soup away from him, turned him by the shoulders to face the
+row, and told him to count it. By the time he got to nine he had begun to look
+frightened, which was an improvement.
 
-The youngest handler saw it. "What?"
+"He should go home after this," Toma told her. "So should you. What level are you on?"
 
-"Nothing."
+"I take the lift," she said. "I turn left."
 
-Not nothing. The system had attached the lot to his personnel identity and found
-the attachment distasteful. It was starting at the edges. Meal allocation. Residence
-access. Small institutional memories that made a worker easy to house, feed, and
-ignore.
+She stood with one hand held out a little in front of her, turning it left.
 
-He kept typing.
+"Four," said the youngest handler. "You're on Four. You're next door to my mother."
 
-CHAIN OF CUSTODY:
+"Four," she said. She took the chalk out of Toma's fingers and wrote it on her glove.
 
-Toma Vey, lower freight audit.
+"That's you doing that."
 
-Witnesses:
+Ruddock was at the stripe again. He did not know how long she had been there.
 
-The field asked for approved names.
+"Never mind the boxes. She was all right until you had her holding numbers all night.
+You keep asking them for one, and it's coming out of somewhere."
 
-"Names," he said.
+"Yes," Toma said. He had got there himself about a minute before her, and had been
+hoping to be wrong.
 
-One by one, the workers gave them.
+"So stop. Your name's on it already. Let it go up. Let it be custody's."
 
-The food supervisor hesitated before hers. Toma did not blame her. Witness was a
-hook. Hooks held. Hooks caught.
+It was what he was best at. He knew exactly how it would go: the wheels, the lift doors,
+the hall moving again, and a long sleep. He would have liked to be able to say,
+afterward, that he had not considered it.
 
-When the last name entered, Bay Twelve's far wall recovered the LVE in TWELVE.
-The full word held unsteadily. Toma had never felt grateful to a wall before.
-He decided not to start now.
+"Where does restricted disposal stage?" he asked the lead handler.
 
-The old recycler pointed at the nearest container. "Seal's sweating."
+She thought about it with care, trying each part before she put weight on it. "Seven,"
+she said. "There's a room behind the cold stores. I've driven up there. It hasn't got a
+number."
 
-It was not moisture. It was frost without cold, a pale grain forming along the
-memory tape. One flake lifted and drifted away from the unit.
+"Behind my cold stores," said Ruddock.
 
-For a moment it hung in the air with no visible means of support.
+"Other side of the wall."
 
-Tiny. White. Lighter than dust.
+Ruddock looked at the tape.
 
-It turned toward the bay lights, then forgot the direction halfway and wandered
-toward the ceiling.
+"If it goes up as seventeen," Toma said, "then someone has to go and look when there are
+sixteen. Nobody goes to check on a zero."
 
-No one moved.
+She looked back along the hall at her train, and the wet shine on the cold packs. He
+watched her work it out: eleven hundred and sixteen people and one morning, and then the
+same eleven hundred and sixteen, and a wall.
 
-Toma watched the small thing drift above the sealed lot.
+"I want it on record that I hate you," she said.
 
-He knew the word for it from maintenance briefings and lower-deck jokes. Floater.
-Usually harmless. Usually a nuisance. Usually not inside a sealed quarantine lot
-from a mid-world route.
+"There isn't any record."
 
-"Do not touch it," he said.
+"No." She stepped over the stripe. "Where do you want me?"
 
-The lead handler's voice came out flat. "Was that cargo?"
+## V. One
 
-Toma looked back at the personal-effects record.
+Restricted custody came out of the lift at first bell, six officers and a captain, all
+in upper-deck gray. The captain had a manifest in her hand and a recorder on her collar.
+Custody logged everything it said, so that it could prove afterward what it had not
+said.
 
-The system still said seventeen.
+"Lot HN-0-7741," she read. "Zero units. Owner, Toma Vey."
 
-"No," he said. "That was what cargo becomes when no one counts it in time."
+"Here," said Toma, from the floor.
 
-It was a guess. He hated guesses in records. He did not write it down.
+He was kneeling by the first bed with his hand on the chock. He had been up all night,
+and it was the most comfortable position he had found.
 
-Instead he opened a secondary note.
+The captain looked along the row. Her eyes slid, and she brought them back faster than
+most people had. Then she looked past it to the bay mouth, where the three crews and a
+good part of the night shift had filled the hall as far as the turning.
 
-Visible zero-memory residue observed after custody attachment. Do not classify as
-proof of contents without Archivist review.
+"Clear these, please," she told the lead handler. "Pull the chocks."
 
-The note held.
+"Which ones?"
 
-The compliance line ended.
+"All of them."
 
-Five minutes later, an Archivist novice arrived out of breath from the upper lifts.
-She wore her robe over dock boots, which made Toma like her immediately and trust
-her not at all.
+"How many is that?"
 
-"Who filed this under personal effects?" she asked.
+The captain consulted the manifest. She did not read out what it said.
 
-Toma raised his hand.
+"I could have you moved," she said.
 
-She looked at the board, the chalk, the containers, the floating speck near the
-lights, and the workers at the stripe.
+"You could. Can any of yours drive a tug?"
 
-"That was irregular," she said.
+The six officers looked at the tug.
 
-"It was zero before."
+The captain crossed to Toma and crouched until their heads were level, and closed her
+hand over the recorder.
 
-The novice's face changed.
+"If I say one," she said quietly, "then there was one, and I had it. And some day
+someone asks me where it went."
 
-Not fear. Recognition. The kind institutions disliked because it happened before
-permission.
+"Yes."
 
-"Show me the record," she said.
+"You could have let this go by last night."
 
-## V. Intake
+"I tried to give it to someone," Toma said. "Nobody would take it."
 
-The Archivist did not open the containers.
+"I've thrown away eleven hundred and sixteen breakfasts for this." Ruddock was standing
+at the far end of the row, and her voice was hoarse from the count. "You can spare it a
+word."
 
-That was the first thing she did right.
+The captain looked at her, and then for some time at the tape. She took her hand off the
+recorder and stood up.
 
-She walked the row with a witness stone in one hand and Toma's slate in the other.
-At each chalk number she stopped long enough for the stone to hear the workers say
-the count. By the end, the stone had gone from dull gray to a thin, cold white.
+"One," she said.
 
-"Seventeen physical units," she said.
+Toma pulled the chock. The lead handler put the tug to the bed and ran it past the
+officers into the lift.
 
-The intake board displayed:
+"Two."
 
-COUNT: 17.
+The crew said it after her. He had not told them to. By the fourth bed the hall was
+saying it as well. At the sixth, one of the bay's own fans coughed, and he realized that
+he had not heard it all night.
 
-Then:
+"Eleven," said the captain. The bed rolled. She walked on to the next one and stopped.
+
+There was a smear on the floor in front of it.
+
+She opened her mouth. She looked at the smear, and at Toma. He looked at the lead
+handler. He saw it go down the row and out into the hall, the same face on all of them,
+people who had put a foot out for a stair and not found one. On the far wall, the bay
+had gone back to TWE.
+
+Then the captain's expression cleared. It was only relief, and he did not blame her for
+it.
+
+"Eleven units," she told the recorder.
+
+Behind her the row looked shorter. He could not have said by how much. The fan had
+stopped again, or had moved farther off.
+
+There was something after eleven. He had been stuck here before, with the clerk wanting
+to be gone and eleven white lids in front of him. His aunt had not told him what came
+next. She had asked him how old he was.
+
+"Twelve," said Toma.
+
+It came out high and quick, a boy's answer, and it left him like a tooth.
+
+The captain turned around. Then the crew had it, and the hall had it, and the wall had
+it, six letters as hard-edged as the day they were stenciled.
+
+"Correction," the captain told the recorder. "Twelve."
+
+He pulled the chock.
+
+After that it went quickly. At seventeen she did not wait for the bed to roll. She said
+the number again, and then the lot, and then her own name and rank, and she walked into
+the lift ahead of it. The old recycler got down off his crate with the rag folded small
+and put it in the last officer's hand.
+
+"That's off number twelve," he said. "It wants watching."
+
+The lift doors closed. Above Toma's station, the board blinked.
 
 COUNT: 0.
 
-Then:
+For the first time since last bell, it was right.
 
-COUNT: 17, contested.
+"Where did you find it?" the lead handler said.
 
-"Contested is better than gone," Toma said.
+"Find what?"
 
-"Usually." The novice looked at his slate. "You used your own identity."
+"Twelve."
 
-"It was available."
+"It's on the wall," said Toma, and it was.
 
-"So is an airlock, in many rooms."
+She looked at the wall for a while. She started to say something. Then she looked at her
+glove instead, and did not.
 
-"I did not have your witness stone."
+## VI. Secondary Identity
 
-"You have it now."
+The mirror parts went up, and the Archivist pouch in its lead cradle. Breakfast did not.
+Ruddock's cold packs had gone soft before the hall was clear. The old recycler opened
+the first crate, smelled it, and shook his head. It would all have to go down to him.
 
-She sounded angry. Good. Anger had more weight than courtesy if the person holding
-it knew where to put it.
+"How many?" he said. "It's for the form."
 
-The floating speck reached the ceiling and passed halfway through a conduit label
-before stopping. The label now read OX instead of OXYGEN. The old recycler threw
-a rag at it. The speck dodged without intention and vanished into a vent.
+Ruddock opened her mouth.
 
-No one said anything for three breaths.
+"I had it," she said. "I said it to that captain."
 
-The Archivist closed her eyes.
+Toma and the lead handler walked the length of her train, one on each side, and met at
+the end.
 
-"This is not a disposal lot," she said.
+"Thirty-one crates," said the lead handler.
 
-"No."
+"Thirty-six to a crate." It was printed on the lids.
 
-"It is also not evidence in any form a court will like."
+Ruddock did the sum with a finger on her palm. "Eleven hundred and sixteen," she said,
+as if she were reading it off someone else's form. "That's a lot of people." She went up
+to tell them herself. She did not say anything to Toma, and he had not expected her to.
 
-"Courts are upper-level rooms. I am lower freight."
+The lead handler stopped at the stripe and read her glove. "Four. Out of the lift and
+left."
 
-"That is not a defense."
+"Say it on the way."
 
-"It is a location."
+He could hear her saying it all the way down the hall.
 
-She almost smiled, then thought better of it.
-
-Together they wrote the intake addendum. Not cleanly. Clean records were too easy
-for hostile systems to smooth. They wrote redundantly, with count, witness, chalk
-marks, bay number, worker names, the board's refusals, the coherence change, and
-the observed zero-memory residue described as observation, not conclusion.
-
-The personal-effects owner field remained.
-
-The novice tried three times to transfer it to Archivist custody. Each time the
-system flashed:
-
-SOURCE CATEGORY: NO CARGO.
-
-Then it cleared the lot.
-
-Each time, Toma's name brought it back.
-
-OWNER: TOMA VEY.
-
-ITEM COUNT: 17.
-
-He watched the novice understand.
-
-"It believes you more than it believes the lot," she said.
-
-"It believes I can be punished."
-
-"Yes."
-
-"Do you need me to keep it?"
-
-She did not answer quickly enough to be cruel.
-
-That was answer enough.
-
-Toma rested both hands on the slate. The bay around him felt thick now, not with
-stability but with attention. Workers at the stripe. An Archivist witness. Chalk
-numbers. His own name tied like a poor rope around seventeen units of not-cargo.
-
-The rope would fray. He could feel it already. His employee profile had dropped
-his middle initial. His residence access wanted local verification. The slate's
-corner no longer showed his shift history before the current year.
-
-The absence had found a place to press.
-
-He thought of his aunt in the bakery storage room, flour on her sleeve.
-
-Hands count what will be missed.
-
-He wondered, suddenly, whether he had ever told anyone she taught him that. The
-memory felt private. Not protected. Those were different things.
-
-"Keep it under me," he said.
-
-The Archivist's mouth tightened. "Until I can get a senior seal."
-
-"Until then."
-
-"This may affect your record."
-
-"It already has."
-
-"More than lunch."
-
-"I know."
-
-He did not know. Not fully. Knowing a cost before paying it was a luxury pilots
-pretended at and clerks envied from a distance.
-
-The novice set the witness stone on the nearest container.
-
-"Toma Vey," she said, formal now. "Do you attest that seventeen sealed containers
-entered Bay Twelve under Lot HN-0-7741, that the manifest denied cargo, that local
-systems repeatedly reduced count, and that you attached the lot to your identity
-to prevent administrative erasure?"
-
-"Yes."
-
-"Do you attest without claiming knowledge of contents, origin beyond available
-route sleeve, or responsible party?"
-
-"Yes."
-
-"Do you understand this does not make you owner in moral fact?"
-
-That one almost undid him.
-
-The bay waited. The workers waited. Somewhere above, upper levels moved heavy with
-names that did not have to fight for fields.
-
-"Yes," he said.
-
-The witness stone brightened.
-
-The containers became easier to see.
-
-Not safe. Not solved. Only present.
-
-## VI. Restricted Hold
-
-They moved the lot near dawn.
-
-By then Bay Twelve had remembered its name, though it kept looking embarrassed
-about it. The chalk marks survived under boot dust. The intake board displayed
-the count with a caution bracket.
-
-LOT HN-0-7741. PERSONAL EFFECTS HOLD. OWNER: TOMA VEY. COUNT: 17. ARCHIVIST
-WITNESS PENDING SENIOR SEAL.
-
-The phrase personal effects looked obscene beside the white containers. Toma left
-it. Obscenity was sometimes the record telling the truth by accident.
-
-Restricted custody arrived with six upper-deck officers, two disposal handlers,
-and a supervisor who used Toma's full name without looking at his face. The
-Archivist novice made them count aloud before each unit crossed the bay stripe.
-The lead handler counted louder than necessary. The old recycler counted with his
-eyes closed. The food supervisor counted like someone signing a debt she had not
-wanted and would not disown.
-
-Seventeen entered the restricted lift.
-
-Seventeen left Bay Twelve.
-
-The lift doors closed.
-
-The intake board blinked.
-
-COUNT: 0.
-
-Toma stepped toward it, but the Archivist caught his sleeve.
-
-"Wait."
-
-The board blinked again.
-
-COUNT TRANSFERRED.
-
-Then, in smaller letters:
-
-OWNER RECORD RETAINED.
-
-Toma let out a breath. It did not feel like relief. Relief implied weight leaving.
-This was weight moving somewhere less visible.
-
-His slate chimed.
-
-Residence access suspended pending identity review.
-
-Meal allocation remained unavailable. Shift history displayed only the current
-watch. Under family contact, the system showed a blank line where his aunt's bakery
-district should have been. Not gone from him. Not yet. But the record no longer
-helped hold it.
-
-The Archivist read the notice because his slate was still in witness mode.
-
-"I can write a temporary credential," she said.
-
-"Will it hold?"
-
-"For doors, probably."
-
-"Probably is an upper-deck word for making someone else stand in front of the
-door."
-
-This time she did smile. Briefly. Tiredly.
-
-"Yes."
-
-She wrote the credential anyway.
-
-When the bay cleared, Toma picked up the chalk box. He should have sent it back
-to stores. Instead he put it in his work bag. Theft, technically. Evidence, if
-anyone understood tools.
-
-The lead handler stopped beside him. "You all right?"
-
-"No."
-
-"Good. I would worry if you said yes."
-
-He looked at the empty bay. "Do you remember seventeen?"
-
-"Yes."
-
-"Say it later."
-
-She nodded. "You too."
-
-That was the trouble.
-
-On the walk to his residence block, Heavonly's lower decks shifted into morning
-work. Carts moved. Breakfast stalls opened. Recyclers argued over chute priority.
-The station was a political hub, a gateway to three galaxies, a bright heavy name
-in speeches made far above. Down here it smelled of oil, steamed grain, hot wire,
-and people keeping systems honest by touching them.
+By the time he got to his own block, the lower decks were shifting into morning work.
+Carts moved. Breakfast stalls opened. Recyclers argued over chute priority. It smelled
+of oil and steamed grain and hot wire. His slate still had him down as the owner of
+nothing, and above that, where nineteen years of shifts should have been, it was mostly
+white.
 
 At his residence door, the reader did not know him.
 
-Toma placed the temporary credential against it. The reader considered, asked for
-secondary identity, forgot the question halfway, and asked again.
+It read his palm, considered it, and read his palm again. Most of what it would have
+checked him against was gone. It had one thing left on file, and it asked him for that.
 
-He could have gone back to freight. Someone there would have let him sleep in a
-break room. He could have waited for the Archivist to file the next patch over his
-life.
+AGE AT REGISTRATION?
 
-Instead he took chalk from his bag and wrote on the door:
+Toma nearly laughed. It was the easy one.
 
-TOMA VEY LIVES HERE.
+He remembered all of it. The registry clerk had asked him, and this door had, and then
+his aunt, in the storage room, with eleven white lids in front of them and flour to her
+elbows. *How old are you?* And he had told her, straight off, and she had liked it that
+he did not have to think.
 
-The letters were ugly. Too large. The kind of statement a child made before
-systems learned to be offended.
+He thought.
 
-He wrote beneath it:
+The reader asked again.
 
-SEVENTEEN.
+He could remember how sure he had been. He tried eleven, because of the lids. He tried
+thirteen. The reader thanked him and suggested the local desk, which opened at third
+bell.
 
-The reader clicked.
-
-Perhaps it accepted the temporary credential. Perhaps the door remembered him.
-Perhaps chalk had embarrassed the system into generosity. Toma did not care which
-explanation survived review.
-
-The door opened.
-
-Inside, his room was almost as he had left it. Cup on the shelf. Work shirt over
-the chair. A repair bill he had meant to ignore until it became urgent. Ordinary
-objects with ordinary memory. He touched each one in turn, not ceremonially. He
-was too tired for ceremony. He touched them to see whether the room still pushed
-back.
-
-The cup did.
-
-The chair did.
-
-The repair bill unfortunately did.
-
-He sat on the bed and tried to remember the bakery storage room. Flour dust. His
-aunt's sleeve. Chalk in his hand. Systems count what they are built to count.
-
-The rest answered slowly.
-
-Hands count what will be missed.
-
-Toma held the sentence until it steadied.
-
-Above him, somewhere in Heavonly's restricted levels, seventeen sealed containers
-sat in a room that had been forced to admit they existed. Somewhere else, a
-quarantined mid-world remained unnamed in the route sleeve. Somewhere far above
-both, people with polished voices would decide whether absence could be owned,
-disposed of, studied, denied, or sold.
-
-He had not stopped them.
-
-He had made them count around him.
-
-That was not victory. It was inventory.
-
-Before sleeping, Toma opened his slate and checked the lot.
-
-For a moment the screen was blank.
-
-Then, reluctantly, it displayed:
-
-HN-0-7741. COUNT: 17. WITNESS: ACTIVE.
-
-His own employee header flickered above it, lighter than it had been yesterday.
-
-Toma Vey.
-
-The name held.
-
-He set the slate beside the cup, lay back without taking off his boots, and slept
-under a door that remembered him in chalk.
+There was a bench by the lifts. Toma stood and looked at it for a while. Then he picked
+up his bag and went back to Bay Twelve, where nobody would ask.

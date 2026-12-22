@@ -14,7 +14,9 @@ either, can keep the climax they share with story-0019, now primary canon.
 - **Story-0010 should keep its central idea and change its ending.** A system that can
   remember the truth only as an employee's fault belongs to this story alone.
 
-Nothing has been edited. Every change below is a proposal.
+Sections 1 to 9 are the review as written, before any edit. Story-0020 has since been
+revised at the author's request, and section 10 records what changed. Its scores, line
+numbers, and quotations below refer to the earlier text. Story-0010 has not been edited.
 
 Citations such as `0010:747` give a line in that story's `manuscript.md`.
 
@@ -380,3 +382,75 @@ because the climax also has to change. Each story needs a new score from its rev
   reader's score. The scores come from the text at `5440ff7`.
 - **Counts.** Fragments and short paragraphs were counted by script. Short paragraphs leave
   out dialogue and all-capitals screen text but include lines such as "Then:".
+
+## 10. Revision of story-0020
+
+On December 22, 2026, asked whether to revise story-0020 first, with the new climax and the
+novel's plot removed, the author answered: **"Revise 0020."** That is a yes to decisions 1 and
+2 in section 8 as far as they concern this story. It did not cover a new score or promotion.
+The story is still `draft`, and the scores above have not been changed.
+
+### What changed
+
+| Item | Result |
+|---|---|
+| R1, a new climax | Done. The captain says "One" at 78% of the text, and the count breaks at 84%. The filing is now a failure at 45%. |
+| R2, the second oath and the ending | The oath is gone. The ending is **not** the one proposed. See below. |
+| F1, the novel in the metadata | Done. The summaries, chronology, events, and continuity notes were rewritten, and the tag was removed. |
+| F2, floaters | Done. The drifting speck is now a flake of the containers' own seal tape. |
+| F3, F7 | Done as proposed. |
+| F4, F5 | No longer apply. The novice and the witness stone were cut, so decision 5 now concerns only draft 0018. |
+| F6 | No longer applies. Twelve is the only number that will not hold. |
+| F8, tics | Done or cut with their passages. Negation fragments fell from 26 to 0, and paragraphs of eight words or fewer from 31% to 8%. |
+| F9 | Done. `word_count` is 4,097. |
+
+In scenes I to III, 39 of 114 paragraphs are unchanged word for word. Scenes IV to VI are new.
+
+### Where the revision departs from section 6
+
+- **The door does not open.** The proposed ending had the chalked `SEVENTEEN` open his door.
+  That would have been a rescue, and it would have left him paying only in paperwork.
+- **He pays with a memory instead.** The captain's count stops after eleven. Toma finds the
+  next number in his aunt's old question, "How old are you?", and answers it. At home, his
+  door asks for his age at registration, and he can no longer say it. The question is set
+  up in scene II.
+- **No Archivist comes.** Toma sends the youngest handler for one, alone and against his own
+  rule, and the handler forgets the errand. With no outside witness, the captain is the only
+  person left who can hold the count.
+
+### Design gate
+
+- **Want:** to pass the lot to somebody else without being the last name on it.
+- **Opponent:** Ansa Ruddock, food supervisor. She is right that people will miss a meal, and
+  right that the count is hurting the crew. After her, the custody captain, who knows what
+  saying "one" will commit her to.
+- **Climactic act:** a spoken count, forced by chocked wheels.
+- **Price paid by others:** 1,116 breakfasts, the youngest handler's errand, the lead
+  handler's level, and Ruddock's own number.
+- **Turn:** the filing he is proud of turns out to be the receipt compliance wanted.
+- **Against story-0010:** the premise still matches. The climactic act, the cost, and the
+  final image no longer do. The opponent matches only in part, because compliance leaves
+  after scene III.
+
+### Ledger rows that forced a change
+
+- **Breakfasts:** 31 crates of 36 make 1,116, the number Ruddock gives at the start.
+- **Cold packs:** they last until first bell, so they now fail while the hall is clearing and
+  not "sometime in the night."
+- **The aunt's crates:** the board said twelve and he found eleven, so the memory is of a
+  number that is missing. It is the same gap the captain reaches.
+- **Lifts:** Ruddock cannot go around, because the west lifts are booked until after first bell.
+
+### New facts for the author to accept or change
+
+- **Ansa Ruddock** has a `speculative` profile, `char-0032`.
+- **Toma** came to Heavonly at twelve and was registered then.
+- **Restricted disposal** stages in an unnumbered room on Level Seven, behind the cold stores.
+
+### Weak points to test in a new score
+
+- Ruddock changes sides because the disposal room shares a wall with her stores. That is
+  motivated, but it is also convenient.
+- The captain speaks into a recorder, so the climax still makes a record. It differs from the
+  anthology's other record endings in who has to make it, and in being forced.
+- He goes back to work in the last line. It is a loss, but several stories end near a desk.
