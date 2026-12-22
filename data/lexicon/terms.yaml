@@ -411,3 +411,14 @@ terms:
     first_appearance: The Light Inheritance
     canonical_source: stories/short_story/spend_what_you_can_afford/manuscript.md
     status: draft
+
+  - id: term-0035
+    term: Lineage Registration
+    definition: A Consortium procedure in the Mnemosyne Lattice Core that enters a family or working line as a durable claimant, so its evidence can be weighed against an existing patent or record. It requires a living bearer and spoken consent. A registered line can receive credit, licensing, liability, and summons. It can be deprecated but not released.
+    category: Mechanics
+    related_terms:
+      - term-0005  # Coherence
+      - term-0030  # Memory Density
+    first_appearance: The Miniaturist's Name
+    canonical_source: stories/short_story/the_miniaturists_name/manuscript.md
+    status: draft

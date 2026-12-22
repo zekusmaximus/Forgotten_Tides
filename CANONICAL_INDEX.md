@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-11-01T19:23:42.428Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T17:50:37.876Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -192,6 +192,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0032` — Synod Lamp (`data/lexicon/terms.yaml`)
 - `term-0033` — Pull (`data/lexicon/terms.yaml`)
 - `term-0034` — Sleeve (`data/lexicon/terms.yaml`)
+- `term-0035` — Lineage Registration (`data/lexicon/terms.yaml`)
 
 ## Canon Views
 
@@ -274,6 +275,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0013` - The Smallest Burn (story, primary_canon, weight 110, `stories/short_story/the_smallest_burn/manuscript.md`)
 - `story-0015` - The Halix Aftermarket (story, primary_canon, weight 110, `stories/short_story/the_halix_aftermarket/manuscript.md`)
 - `story-0017` - The Loss Ledger (story, primary_canon, weight 110, `stories/short_story/the_loss_ledger/manuscript.md`)
+- `story-0019` - The Miniaturist's Name (story, primary_canon, weight 110, `stories/short_story/the_miniaturists_name/manuscript.md`)
 - `story-0021` - Receipt for a Voice (story, primary_canon, weight 110, `stories/short_story/receipt_for_a_voice/manuscript.md`)
 - `story-0022` - Spend What You Can Afford (story, primary_canon, weight 110, `stories/short_story/spend_what_you_can_afford/manuscript.md`)
 - `term-0001` - Anchor (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
@@ -343,12 +345,12 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0014` - The Public Weight of a Private Lie (story, draft, weight 65, `stories/short_story/the_public_weight_of_a_private_lie/manuscript.md`)
 - `story-0016` - The Lie That Learned the Hallway (story, draft, weight 65, `stories/short_story/the_lie_that_learned_the_hallway/manuscript.md`)
 - `story-0018` - The Navigator Who Forgot Enough (story, draft, weight 65, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
-- `story-0019` - The Miniaturist's Name (story, draft, weight 65, `stories/short_story/the_miniaturists_name/manuscript.md`)
 - `story-0020` - The Inventory of Absence (story, draft, weight 65, `stories/short_story/the_inventory_of_absence/manuscript.md`)
 - `term-0022` - Continuity Cleric (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0023` - Liturgy of the Hull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
+- `term-0035` - Lineage Registration (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
 - `char-0005` - Kaelen (character, speculative, weight 60, `characters/Kaelen.md`)
