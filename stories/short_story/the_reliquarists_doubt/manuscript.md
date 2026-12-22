@@ -114,10 +114,10 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#71-anchor-rules
 metadata:
   status: canonical
-  word_count: 2703
+  word_count: 2686
   author: AI Generated (Claude)
   created: '2026-05-27T00:00:00.000Z'
-  modified: '2026-10-20T16:47:54.649Z'
+  modified: '2026-12-22T14:43:10.000Z'
 tags:
   - archivist-orders
   - reliquarist
@@ -183,9 +183,9 @@ She reached to log the audit as clean.
 
 Then she stopped.
 
-The ring on the third finger. The hand had been a woman's hand, older woman, and the steel band had been worn to the thickness of a thread. That kind of wear was forty years, fifty.
+She read her own line again. *Harbor scene. Candidate provenance Sleeve Four origin.* She had written both halves in the same hand, a minute apart.
 
-In a memory from when the donor was a small child.
+Sleeve Four had no harbors.
 
 Inya put her stylus down.
 
@@ -203,7 +203,7 @@ She queried the donor.
 
 *Tellis Aru, citizen, Drift Sleeve Four. Born Sleeve Four, year 2244. Mother's lineage Sleeve Four, four generations attested. Father's lineage Sleeve Two, three generations attested. No coastal-system relocation in pedigree.*
 
-Inya already knew the geography. Sleeve Four had no harbors. The Helios Drift's outer sleeve was a deep-orbit ring; the closest body of standing water in Sleeve Four was the recycled brine of a single hydroponic spine. The smell of barnacles drying on stone was not in this woman's life, and had not been in her parents' lives, or her grandparents' lives, by any pedigree the Vault could attest.
+Inya checked the geography anyway. The Helios Drift's outer sleeve was a deep-orbit ring; the closest body of standing water in Sleeve Four was the recycled brine of a single hydroponic spine. The smell of barnacles drying on stone was not in this woman's life, and had not been in her parents' lives, or her grandparents' lives, by any pedigree the Vault could attest.
 
 She queried again, more specific. *Coastal harbors, low gravity, ringed by basalt step, gull-bearing.* The station's reference returned three known sites. Two were on Tessarine-aligned worlds and would have shown up in any normal donor pedigree as a relocation event. The third had been a small fishing colony on a moon in the Lattice Gap's near sleeve, scoured in a Synod-adjacent event a hundred and eighty years before Tellis Aru was born.
 
@@ -263,7 +263,7 @@ She wrote:
 
 She paused. The slate hummed under her stylus.
 
-She thought of the granddaughters. She had never met them. She knew their names from the pledge slip. She thought of Tellis Aru in a hospice chamber somewhere on Sleeve Four, having given up one of her last anchors to make a clean light for a family she would not live to see again. She thought of the small scoured colony in the Lattice Gap's near sleeve, where no one had recorded a survivor, and where a forty-year eddy had thinned a hundred and forty years ago into background void.
+She thought of the granddaughters. She had never met them. She knew their names from the pledge slip. She thought of Tellis Aru in a hospice chamber somewhere on Sleeve Four, having given up one of her last anchors to make a clean light for a family she would not live to see again. She thought of the small scoured colony in the Lattice Gap's near sleeve, where no one had recorded a survivor, and where a forty-year eddy had thinned into background void a hundred and forty years before Tellis Aru was born.
 
 She thought of doctrine, which said: *report what you cannot audit.*
 
@@ -297,7 +297,7 @@ The sensorium ring cooled against her scalp. The cradle's amber flickered once, 
 
 The cradle dimmed.
 
-She sat very still for a moment, taking stock. She remembered her mother — that knot was untouched. She remembered the resin chapel. She remembered Hael's voice. She tried to remember the cold harbor where her mother had worked, and found, in its place, a clean shape that knew it had once been a memory and was no longer.
+She sat very still for a moment, taking stock. She remembered her first teacher — that knot was untouched. She remembered the resin chapel. She remembered Hael's voice. She tried to remember the cold harbor where her mother had worked, and found, in its place, a clean shape that knew it had once been a memory and was no longer.
 
 She did not cry. Juniors were not supposed to cry in the audit hall. She wrote the routine close on the slate and carried the tray back to the porter.
 

@@ -17,7 +17,10 @@ alongside this report.
 - **The promotion rubric can approve a badly built story.** A zero for craft and full marks elsewhere scores 60 of
   70, which is the Promote band.
 
-The highest-value next steps, in order: approve the three corrections to story-0008 (section 6), add a craft floor
+**Update, December 22, 2026:** the author approved the three story-0008 corrections in section 6 and they are applied.
+The rest of this report describes the repository as reviewed.
+
+The highest-value next steps, in order: approve the three corrections to story-0008 (done), add a craft floor
 to the rubric (section 8), review 0011 and 0019 for promotion, and write the next story from the shapes list in
 [Story Opportunities](STORY_OPPORTUNITIES.md#story-shapes-the-anthology-lacks) rather than from the settings list.
 
@@ -142,7 +145,10 @@ These are recommendations. Which drafts to promote is your decision.
 
 ## 6. Defects Found
 
-### In locked canon: proposed, not applied
+### In locked canon
+
+The three story-0008 corrections were approved and applied on December 22, 2026. Those for 0012 and 0017 are proposed
+only. Quotations show the text as reviewed.
 
 **Story-0008, the clue does not work (lines 176-206).** Inya stops because the hand in a child's memory wears a ring
 worn for forty or fifty years. It is an older woman's hand, so that is unremarkable. The true anomaly is that Sleeve
@@ -241,7 +247,7 @@ been stretched "two seasons." Changing "decades" to "years" settles it. See sect
 
 ## 8. Author Decisions
 
-1. **Story-0008 corrections.** Three small edits to a locked manuscript. *Recommendation: approve.*
+1. **Story-0008 corrections.** Three small edits to a locked manuscript. *Approved and applied December 22, 2026.*
 2. **Craft floor for promotion.** *Recommendation: require criterion D of at least 4 for Promote and at least 3 for
    Promote after fixes, whatever the total.*
 3. **Length of a cycle.** *Recommendation: about one month, with "decades" changed to "years" at 0017:711.* Then

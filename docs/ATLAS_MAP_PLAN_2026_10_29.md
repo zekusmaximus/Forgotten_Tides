@@ -89,7 +89,7 @@ primary canon.
 
 | Fact | Tier | Source |
 |------|------|--------|
-| "The Helios Drift's outer sleeve was a deep-orbit ring"; Sleeve Four "had no harbors," with "a single hydroponic spine" | P | `ss/the_reliquarists_doubt:206` |
+| "The Helios Drift's outer sleeve was a deep-orbit ring"; Sleeve Four "had no harbors," with "a single hydroponic spine" | P | `ss/the_reliquarists_doubt:188,206` |
 | The silo bank's "nine housings," one per sleeve, hold the outer sleeve's civic memory for "more than a quarter of a million people" | P | `ss/spend_what_you_can_afford:505-512` |
 | A sleeve holds "stations and tethers and the small pods that clung to its edges" | P | `ss/spend_what_you_can_afford:509-510` |
 | Populations: Second, "Eleven stations and the city-ship. Two hundred thousand"; Fifth, eighty thousand; Seventh, "Forty. A little more."; Ninth, "Four stations. Nine hundred." The Fourth is not given. | P | `ss/spend_what_you_can_afford:650-663` |
