@@ -8,8 +8,13 @@ lore file was changed, and nothing was promoted.
 **Update, December 22, 2026.** The author approved story-0019 F1 to F15, with the
 naming custom treated as one pod's (question 3). All 15 are applied, and the
 lexicon entry took `term-0035`, so story-0011's entry needs the next free ID. The
-scores below describe the text before those fixes. Story-0019 is still a draft,
-and D has not been scored again. Story-0011 is unchanged.
+scores in sections 2 and 6 describe the text before those fixes. Story-0011 is
+unchanged.
+
+**Rescore, December 22, 2026.** A new reader scored the revised story-0019 at
+**59/70 with D = 3**. The author had approved promotion only if D reached 4, so
+**story-0019 was not promoted** and is still a draft. Section 10 has the scores
+and the remaining fixes.
 
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
@@ -661,3 +666,107 @@ again from the revised manuscripts.
   it.
 - **Not checked.** Neither reader reread every other draft in full, so a closer
   neighbor than the ones named is possible.
+
+## 10. Rescore of story-0019 after F1 to F15
+
+Text scored: commit `bcb2d04`, 4,635 words. In this section `0019:n` means a line
+in that version.
+
+| Criterion | Before fixes | Rescore | Points | Evidence for the rescore |
+|-----------|--------------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 4 | 4 | 12 | Institutional weight follows `mechanics/MEMORY_PHYSICS.md:75-84`, and the cost is paid on the page (0019:708-724) and still felt later (0019:864-880). Deduction: the distant bench steadies at once (0019:521-523), which no mechanics text covers. |
+| B Bible compliance | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 3 | 4 | 8 | A physical sign in every scene. Deduction: pointed retorts remain (0019:215, 353, 778). |
+| D Craft and structure | 3 | 3 | 6 | See below. |
+| E Cross-canon coherence | 4 | 5 | 10 | No contradiction left with primary canon. |
+| F Repository hygiene | 2 | 4 | 4 | `word_count` and summaries are right. Three timestamps are still early. |
+| G Canon value | 4 | 4 | 4 | Lineage Registration is documented and usable by later stories. |
+| **Total** | **53** | **59 / 70** | | |
+
+Hard gates: PASS
+Craft minimum: CAPPED at Promote after fixes (D = 3)
+Recommendation: **Promote after fixes.** The band and the cap agree.
+
+**Why D is still 3.** The first round fixed the ending. The reader found no slack
+scene and no soft ending, and called this a high 3. What remains is the third
+thing the rubric names, a repeated habit of explaining what the prose already
+showed, in five of the six scenes. For example, 0019:327-336 shows a heavy patent
+beside a thin file, and 0019:340 then says "It was too heavy." Four separate
+lines also rate the clerk's decency (0019:467, 588, 693, 782).
+
+**Ledger errors both earlier readers missed.**
+
+- **Objects.** Yaret lifts her hand from the seal (0019:226), then "took her hand
+  away from the seal" (0019:257).
+- **Counts.** "One sentence" introduces two sentences (0019:485-487).
+- **Dates.** F1 in section 7 was incomplete. The clerk refuses her at `T0+3h`, and
+  she spends a full shift after that, so registration cannot fall at `T0+1
+  shift`. Every later time moves with it.
+
+### Second-round fixes
+
+All are wording, trimming, or metadata, and none is applied. Each passage was
+checked against the manuscript at `bcb2d04`. On a scratch copy they take the
+story from 4,635 to 4,376 words and from 12 negation fragments to 5, with no
+scene over the limit of one except scene I, which keeps three.
+
+**S1. Correct the ledger errors.** Required.
+
+| Line | Current | Proposed |
+|------|---------|----------|
+| 257 | "She took her hand away from the seal and went looking for the stairs." | "She shifted the tool case on her shoulder and went looking for the stairs." |
+| 485 | "she sent only the patent projection and one sentence." | "she sent only the patent projection and two sentences." |
+| 39 | "Two Core shifts, from patent discovery" | "A little over two Core shifts, from patent discovery" |
+| 46, 75 | `T0+1 shift` | `T0+1 shift+3h` |
+| 48, 88 | `T0+1 shift+1h` | `T0+1 shift+4h` |
+| 50 | `T0+2 shifts` | `T0+2 shifts+3h` |
+
+**S2. Cut the explaining.** These are the edits that could bring D to 4.
+
+| Lines | Current | Proposed |
+|-------|---------|----------|
+| 340 | "The patent did not need to argue. It was too heavy." | Cut. |
+| 357-358 | "The corrected name landed again: Ms. The hyphen. The presumption that a name could be owned by civility." | "The corrected name landed again, with a title in front of it." |
+| 439 | "There it was. A simple sentence with a large door behind it." | Cut. |
+| 441-444 | From "If she registered the name, Ivo-Senn would no longer" to "more than their hands could choose." | "If she registered the name, it would persist after the living line wanted to put it down. The children who learned at the old bench would inherit more than their hands could choose." |
+| 467 | "He was decent enough for that." | Cut. |
+| 473 | "Of course it would. The Core was very good at remaining." | Cut. The scene ends on "The patent will remain." |
+| 553-554 | From "At home, a name could be tried on" to "It also blocked doors." | Cut. |
+| 558-559 | "A name could be a nail. It could also be a wedge in a closing seam." | Cut. |
+| 567 | "The Core liked refusals. They made good evidence later." | Cut. |
+| 588 | "That was almost kind. Yaret disliked needing kindness from him." | Cut. |
+| 616 | "The sentence entered the room and stayed." | Cut. |
+| 619-620 | "No names beyond the line. No private dead for the Core to turn into handles." | "She gave no names beyond the line." |
+| 650-651 | "Joined, they meant the people currently answerable for this work. Not blood exactly. Not property. A promise with an exit." | "Joined, they meant the people currently answerable for this work, a promise with an exit." |
+| 653 | "The Core was waiting to remove the exit." | Cut. |
+| 697 | "She thought of her mother's sentence. A fixed name is a nail." | Cut. |
+| 699 | "She thought of future apprentices paying licensing fees to repair their own inheritance." | Cut. |
+| 782 | "It was the first answer from him she wholly trusted." | Cut. The scene ends on "Yes," he said. |
+| 807 | "No travel status. No temporary holder. No current-use name." | "The lines for travel status and temporary holder were gone." |
+| 811-813 | From "He had learned her from the room." to "his mind had obeyed." | "A minute ago she had been a stranger." |
+| 829-830 | "Properly. Officially. With the small caution given to people whose names had acquired institutional density." | Cut. |
+| 842 | "He nodded, but the room did not. The room had learned the formal version and preferred it." | "He nodded." |
+
+The reader also proposed cutting "She thought of release" (0019:703). It is kept
+here. With the other two thoughts gone, it is the only line that puts the price
+beside the reason at the moment she consents.
+
+**S3. Small corrections.** Optional.
+
+| Line | Current | Proposed |
+|------|---------|----------|
+| 247 | "The gallery wanted a permanent answer." | Cut. |
+| 270-271 | "Core bodies aged through density more than years." | Cut. No source supports it. |
+| 734 | "The mother's coil" | "Her mother's coil" |
+| 786 | "The public gallery updated before Yaret reached the stairs." | "The public gallery had updated before Yaret got back to it." |
+| 866 | "recognition plate" | "registry plate" |
+| 882 | "second reply" | "second message" |
+
+`word_count` has to be updated after any of these land.
+
+**Independence of this reader.** The reader was told not to open this report, the
+repository review, or the git history, and reported opening none of them. It was
+not fully blind. It could see from its session context that fixes had been
+applied and that promotion was wanted. It said so, and scored below the minimum
+anyway. It named D as its least certain score, and the one that decides the
+outcome: at D = 4 the total would be 61.
