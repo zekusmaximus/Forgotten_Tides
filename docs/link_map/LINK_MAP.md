@@ -1,8 +1,8 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-22T17:50:37.876Z
+Generated: 2026-12-22T18:43:45.646Z
 
-## Entities (176)
+## Entities (177)
 
 - `char-0001` (character, primary_canon, weight 110)
 - `char-0002` (character, primary_canon, weight 110)
@@ -180,8 +180,9 @@ Generated: 2026-12-22T17:50:37.876Z
 - `term-0033` (term, draft, weight 65)
 - `term-0034` (term, draft, weight 65)
 - `term-0035` (term, draft, weight 65)
+- `term-0036` (term, draft, weight 65)
 
-## Relationships (822)
+## Relationships (825)
 
 - `char-0001` → `char-0002` (characters; cross_refs, references)
 - `char-0001` → `char-0003` (characters; cross_refs, references)
@@ -804,6 +805,7 @@ Generated: 2026-12-22T17:50:37.876Z
 - `story-0011` → `char-0015` (characters; cross_refs, references)
 - `story-0011` → `fact-0002` (factions; cross_refs, references)
 - `story-0011` → `fact-0003` (factions; cross_refs, references)
+- `story-0011` → `fact-0004` (factions; cross_refs)
 - `story-0011` → `loc-0004` (locations; cross_refs, references)
 - `story-0011` → `mech-0001` (mechanics; cross_refs, references)
 - `story-0012` → `char-0016` (characters; cross_refs, references)
@@ -1005,6 +1007,8 @@ Generated: 2026-12-22T17:50:37.876Z
 - `term-0034` → `term-0028` (related_terms; related_terms)
 - `term-0035` → `term-0005` (related_terms; related_terms)
 - `term-0035` → `term-0030` (related_terms; related_terms)
+- `term-0036` → `term-0014` (related_terms; related_terms)
+- `term-0036` → `term-0016` (related_terms; related_terms)
 
 ## Orphaned Reference Targets (0)
 
@@ -1012,10 +1016,10 @@ _none_
 
 ## Statistics
 
-- **Total Entities**: 176
-- **Total Relationships**: 822
+- **Total Entities**: 177
+- **Total Relationships**: 825
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
 - **Primary / Working Canon**: 111
-- **Draft Entities**: 41
+- **Draft Entities**: 42
 - **Test / Sandbox / Deprecated Entities**: 7

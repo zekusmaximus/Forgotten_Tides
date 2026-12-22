@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T17:50:37.876Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T18:43:45.646Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -193,6 +193,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0033` — Pull (`data/lexicon/terms.yaml`)
 - `term-0034` — Sleeve (`data/lexicon/terms.yaml`)
 - `term-0035` — Lineage Registration (`data/lexicon/terms.yaml`)
+- `term-0036` — Rendering Chip (`data/lexicon/terms.yaml`)
 
 ## Canon Views
 
@@ -351,6 +352,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0035` - Lineage Registration (term, draft, weight 65, `data/lexicon/terms.yaml`)
+- `term-0036` - Rendering Chip (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
 - `char-0005` - Kaelen (character, speculative, weight 60, `characters/Kaelen.md`)

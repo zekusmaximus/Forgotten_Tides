@@ -21,6 +21,11 @@ applied.
 **61/70 with D = 4**, which met the author's condition. **Story-0019 is now
 primary canon.** Section 11 is the record. Story-0011 remains a draft on Hold.
 
+**Revision, December 22, 2026.** The author approved revising story-0011 from the
+brief in section 7. R1, R2, and F1 to F13 are applied, some in different words.
+Section 12 lists what changed and where it departs from the brief. The scores for
+story-0011 in sections 2 and 6 describe the text before the revision.
+
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
 `stories/short_story/the_miniaturists_name/manuscript.md`, line n. Other
@@ -860,3 +865,68 @@ approval.
 Three have a small logic problem behind them: a plate the size of two hands holds
 three coils and both her palms (0019:572, 655), a plate as thin as a page is
 "closed" (0019:744), and her return to the gallery has no motive (0019:760).
+
+## 12. Revision of story-0011
+
+The author approved revising the story from the brief in section 7. The prose goes
+from 3,085 to 3,049 words. No scene is added, removed, or reordered. The outcome
+changes in one respect: the custody claim now stays open at the end.
+
+### Where the revision departs from the brief
+
+**R1 needed more than the sample text.** The sample makes the pocket move, so that
+only Oren's memory can lead back to it. Two gaps were left.
+
+- *Nothing sent the shard back to the pocket.* He gives up the way to a place the
+  shard is no longer in. Scene II already had the answer: the shard shifts to
+  point at the scar tissue. Scene III now uses it. "Released, it would find its way
+  back there, and he would know where to look." This is his inference, and the
+  continuity notes say so.
+- *Nothing required the star.* The lesson went because it happened to be attached.
+  Now he finds the star "at the start of every watch" in scene I, and gives it up
+  in scene IV "because with that left to him he could work out the rest."
+
+**R2 goes past the sample text.** A light that stays red is a mark with no
+consequence. The clerk already warned that custody could compel recovery, so that
+line now adds that Oren would be ordered to guide the cell in. In scene V the order
+arrives, and he acknowledges it. The Orders are coming, and they have named as
+guide the one person who can no longer find the way. No penalty is invented, and
+`characters/Oren_Vale.md` still holds.
+
+**Smaller departures.**
+
+| Item | Brief | Applied |
+|------|-------|---------|
+| F6 | "the first star he had ever found without help" | "the first star he had ever learned," because his mother teaches it to him in scene II |
+| F11, line 537 | "It was true, and no one could use it." | Applied. The report also marks both of its cuts, so that the sentence holds. |
+| F13 | `term-0035` | `term-0036`; story-0019 took the earlier ID |
+
+### Changes the brief did not list
+
+All of these answer a fault the review counted, or a slip found while tracing the
+revised text.
+
+- **Negation fragments and negated definitions.** Rephrased in every scene. By
+  script, fragments fall from 23 to 2, at most one in any scene.
+- **Aphorisms.** Cut "Resenting clerks was a waste of gravity," "A chapel for
+  custody," "Starved of shame," "That was the mercy and the terror of the place,"
+  and "Then it understood emptiness."
+- **The mother's first maxim.** "Make the body small and accurate" becomes
+  something she did: she put a cup in his hands before a hard question and made
+  him finish it. That leaves the map as her one saying, and gives the last line
+  something to answer.
+- **A physical trace instead of a coined term.** "Kin pressure" becomes a slight
+  settling of dark matter around the cup.
+- **A fact he could not know.** The band is no longer cold "in the same intimate
+  way" as a pilot's ring. He is not a pilot.
+- **Frontmatter.** The report now has an event, `event-story-0011-005`. Summaries
+  no longer say the memory held coordinates, because the prose says it did not.
+
+### Still open
+
+- Section 8, question 1. This story keeps the mother's lesson about maps, as it
+  did before. Draft story-0016 is untouched.
+- `docs/STYLE.md` section 16. The story still ends at the bench with the record
+  made, which is the anthology's most repeated shape. What now differs is that the
+  record is not the end of the matter.
+- The craft score. It has to come from a new reader.
