@@ -26,6 +26,10 @@ brief in section 7. R1, R2, and F1 to F13 are applied, some in different words.
 Section 12 lists what changed and where it departs from the brief. The scores for
 story-0011 in sections 2 and 6 describe the text before the revision.
 
+**Rescore of story-0011, December 22, 2026.** A new reader scored the revision at
+**60/70 with D = 4**, which is **Promote** with no margin. Section 13 has the scores
+and ten suggested edits. The story stays a draft until the author decides.
+
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
 `stories/short_story/the_miniaturists_name/manuscript.md`, line n. Other
@@ -929,4 +933,86 @@ revised text.
 - `docs/STYLE.md` section 16. The story still ends at the bench with the record
   made, which is the anthology's most repeated shape. What now differs is that the
   record is not the end of the matter.
-- The craft score. It has to come from a new reader.
+- The craft score, which had to come from a new reader. Section 13 has it.
+
+## 13. Rescore of story-0011 after the revision
+
+Text scored: commit `4f0133b`, 3,049 words. In this section `0011:n` means a line in
+that version.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 4 | 4 | 12 | The cost is paid on the page and never reversed (0011:473-488, 585-586). Deduction: the shard's return is inferred from one shift but stated flatly (0011:374-375), and the moving pocket has a rule with no reason (0011:360-361). |
+| B Bible compliance | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 4 | 8 | The refusal is restrained (0011:384-432). Deduction: whimsy near the climax (0011:502, 556-557), and doctrine explained at the moment of consent (0011:470-471). |
+| D Craft and structure | 2 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 10 | No contradiction and no story prerequisite. |
+| F Repository hygiene | 3 | 4 | 4 | Events match the chronology. Deduction: `summary_200` says the shard "sings," and the prose says it gave no sound (0011:211). |
+| G Canon value | 3 | 3 | 3 | Useful but local. The map lesson repeats in draft story-0016. |
+| **Total** | **53** | **60 / 70** | | |
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**, with no margin. One point lost anywhere makes it
+Promote after fixes.
+
+**Why D is 4.** Every scene ends on a changed state. The star, the empty third cup,
+the tea, and the shard's shift are planted early and paid off. The order to guide
+arrives after the loss that defeats it, so the ending is not soft. The reader
+counted two lines that still explain, and part of a third (0011:539, 590-591,
+371-372), and read them as isolated.
+
+**Why not 5.** The route logic asks for some goodwill (0011:357-375), the clerk's
+best argument is never answered (0011:400-401), and the last page returns to the
+report's accuracy after its strongest line.
+
+**What the reader understood unaided.** Asked before scoring to say what Oren loses
+and why, the reader gave the intended answer: the star has to go because the route
+hangs on it, and the Orders have named a guide who can no longer guide. That was the
+fault behind the Hold.
+
+**The gap that is left.** The chip still holds the way in, and it leaves by the same
+lock as the shard. T1 below closes it.
+
+### Suggested edits, not applied
+
+None is required by the contract. T1 to T5 are worth making before the text locks.
+Where the wording differs from the reader's, the reason is given.
+
+| # | Lines | Current | Proposed |
+|---|-------|---------|----------|
+| T1 | 494-495 | "It was the only way in now, and it could not stay aboard. Oren put it into the sample cup with the black shard." | "It was the only way in now, so it would go in with the shard. Oren put them in the same cup." |
+| T2 | 590-591 | "Two absences, one of them entered accurately enough to trouble anyone who read carefully." | "Two absences." |
+| T3 | 360-361 | "someone had to have made a memory of the way in." | "someone had to have made a memory of the way in, and a remembered way kept its shape while the folds moved around it." |
+| T4 | 166-167 | "He had brought in the morning's catch alone, and now" | "He had gone out alone for the morning's catch, and now" |
+| T5 | 12 | "one shard sings with stable memory"; "Publishing the full assay would trigger Archivist custody and Mnemosyne Lattice Consortium extraction claims." | "one shard holds stable memory"; "His preliminary classification triggers an Archivist custody request and a Mnemosyne Lattice Consortium declaration of interest." |
+| T6 | 483-484 | "He found the warmth at his neck and a sentence with its center removed." | "He found the warmth between his shoulders, and one sentence." |
+| T7 | 272-273, 466 | "her hand on the back of his neck"; "hand at the back of his neck" | "her hand between his shoulders"; "hand between his shoulders" |
+| T8 | 497-498 | "He would not have called it gratitude, and was glad of that." | Cut. |
+| T9 | 470-471 | "Ethical rendering required consent. Coercion left scars in the stone, and the Orders, for all their failures, had taught him that much with severity." | "Coercion left scars in the stone. The Orders had taught him that much." |
+| T10 | 556 | "The white light went dark." | "The white light went dark, its threshold unmet." |
+
+- **T1.** The reader proposed that the chip begin to clear as it falls. The slate has
+  just called it stable (0011:490-492), so that would contradict the text and add a
+  rule about chips. Sending the key in with the shard needs neither.
+- **T6.** The sentence is quoted whole in the next line, so its center is not
+  missing. The reader's wording explains that. This wording lets the next two lines
+  show it.
+- **T7.** The hand on the back of the neck is also the central image of primary
+  story-0004 (its line 512). The reader noted this and proposed no change.
+
+On a scratch copy these take the story to 3,019 words.
+
+**Nearest story.** Primary story-0015, three of five: premise, opponent, and the
+release through a lock. Cost and final image differ. That is below the four-match
+threshold.
+
+**If this story is promoted,** question 1 in section 8 is settled in practice. The
+map lesson becomes locked here, and draft story-0016 has to change its version
+(0016:542-545) before it can be promoted.
+
+**Independence of this reader.** It reported opening none of the barred files and no
+git history. It could see that the story had been revised, and the review contract
+itself mentions the lesson shared with story-0016. It named A as its least certain
+score and D as the next. Either one falling to 3 would take the story out of the
+Promote band.
