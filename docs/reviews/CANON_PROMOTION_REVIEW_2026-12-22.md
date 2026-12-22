@@ -28,7 +28,8 @@ story-0011 in sections 2 and 6 describe the text before the revision.
 
 **Rescore of story-0011, December 22, 2026.** A new reader scored the revision at
 **60/70 with D = 4**, which is **Promote** with no margin. Section 13 has the scores
-and ten suggested edits. The story stays a draft until the author decides.
+and ten suggested edits. The author then approved the edits, and T1 to T10 are all
+applied.
 
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
@@ -974,14 +975,15 @@ fault behind the Hold.
 **The gap that is left.** The chip still holds the way in, and it leaves by the same
 lock as the shard. T1 below closes it.
 
-### Suggested edits, not applied
+### Suggested edits
 
-None is required by the contract. T1 to T5 are worth making before the text locks.
+None is required by the contract. They were proposals when this section was written
+and have since been applied. T1 to T5 matter most.
 Where the wording differs from the reader's, the reason is given.
 
 | # | Lines | Current | Proposed |
 |---|-------|---------|----------|
-| T1 | 494-495 | "It was the only way in now, and it could not stay aboard. Oren put it into the sample cup with the black shard." | "It was the only way in now, so it would go in with the shard. Oren put them in the same cup." |
+| T1 | 494-495 | "It was the only way in now, and it could not stay aboard. Oren put it into the sample cup with the black shard." | "It was the only way in now, so it would go in with the shard. Oren put it into the same cup." |
 | T2 | 590-591 | "Two absences, one of them entered accurately enough to trouble anyone who read carefully." | "Two absences." |
 | T3 | 360-361 | "someone had to have made a memory of the way in." | "someone had to have made a memory of the way in, and a remembered way kept its shape while the folds moved around it." |
 | T4 | 166-167 | "He had brought in the morning's catch alone, and now" | "He had gone out alone for the morning's catch, and now" |
@@ -1001,7 +1003,7 @@ Where the wording differs from the reader's, the reason is given.
 - **T7.** The hand on the back of the neck is also the central image of primary
   story-0004 (its line 512). The reader noted this and proposed no change.
 
-On a scratch copy these take the story to 3,019 words.
+These take the story to 3,019 words.
 
 **Nearest story.** Primary story-0015, three of five: premise, opponent, and the
 release through a lock. Cost and final image differ. That is below the four-match

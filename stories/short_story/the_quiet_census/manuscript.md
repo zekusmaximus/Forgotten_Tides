@@ -9,7 +9,7 @@ status: draft
 canon_tier: draft
 retrieval_role: active_draft
 summary_50: A field researcher in the Remnant Seas finds an anomalous shard that may carry pre-sentient memory and hides it from institutional claim.
-summary_200: "In the Remnant Seas, Archivist field researcher Oren Vale catalogs relics from forgotten stars. A routine count turns dangerous when one shard sings with stable memory but no viewpoint, no culture, and no donor. The evidence suggests, without proving, that memory may exist before civilization can witness or preserve it. Publishing the full assay would trigger Archivist custody and Mnemosyne Lattice Consortium extraction claims. To keep the shard from use, Oren renders away the only memory that leads back to it, his first star with it, and then returns it to the Seas. The Orders name him guide for the recovery."
+summary_200: "In the Remnant Seas, Archivist field researcher Oren Vale catalogs relics from forgotten stars. A routine count turns dangerous when one shard holds stable memory but no viewpoint, no culture, and no donor. The evidence suggests, without proving, that memory may exist before civilization can witness or preserve it. His preliminary classification triggers an Archivist custody request and a Mnemosyne Lattice Consortium declaration of interest. To keep the shard from use, Oren renders away the only memory that leads back to it, his first star with it, and then returns it to the Seas. The Orders name him guide for the recovery."
 cross_refs:
   characters:
     - char-0015
@@ -118,10 +118,10 @@ continuity_notes:
   - The order naming Oren as guide is unresolved. No recovery, discipline, or discovery of the shard is established.
 metadata:
   status: draft
-  word_count: 3049
+  word_count: 3019
   author: AI Generated
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-22T18:43:12.000Z'
+  modified: '2026-12-22T18:56:37.000Z'
 tags:
   - remnant-seas
   - archivist-orders
@@ -163,11 +163,11 @@ gravity arrived late, apologetic, as if it had misplaced its purpose.
 Past them all, very small, was a living star that Oren had known since he was a boy. He
 found it at the start of every watch and placed everything else by it.
 
-He had been with the field cell for seventeen watches. He had brought in the morning's
-catch alone, and now the rest of the crew slept behind two sealed doors and left him to
-the quiet machinery of preservation. Alone was safer for census work. Attention changed
-things. Too many witnesses made a shard heavy before anyone knew what kind of weight it
-carried.
+He had been with the field cell for seventeen watches. He had gone out alone for the
+morning's catch, and now the rest of the crew slept behind two sealed doors and left him
+to the quiet machinery of preservation. Alone was safer for census work. Attention
+changed things. Too many witnesses made a shard heavy before anyone knew what kind of
+weight it carried.
 
 He opened the first cup.
 
@@ -270,9 +270,9 @@ it.
 
 He had been eight when she taught him his first star. They had stood in an observation
 gallery with their foreheads nearly touching the glass. He remembered the warmth of her
-hand on the back of his neck, the practiced patience in her voice, the star's name
-opening in him like a latch. It was the one he still began every watch from. A map, she
-had told him, is only a promise to return carefully.
+hand between his shoulders, the practiced patience in her voice, the star's name opening
+in him like a latch. It was the one he still began every watch from. A map, she had told
+him, is only a promise to return carefully.
 
 Oren set the tea down.
 
@@ -358,7 +358,8 @@ His hand hovered over the slate. Through the glass, the Remnant Seas shifted in 
 folds. Memory-scar tissue opened and closed under no wind. The pocket the shard had come
 from would already be moving. The hull could log the field. It could not log the pocket,
 which by the next hour would lie somewhere else in the folds. To find it twice, someone
-had to have made a memory of the way in.
+had to have made a memory of the way in, and a remembered way kept its shape while the
+folds moved around it.
 
 Oren had made one.
 
@@ -463,12 +464,12 @@ He offered the route: the pale fold, the black seam, the dead star's angle. Then
 offered the star they hung from, because with that left to him he could work out the
 rest.
 
-His mother's hand at the back of his neck came with it.
+His mother's hand between his shoulders came with it.
 
 Oren inhaled once, sharply.
 
-The machine waited. Ethical rendering required consent. Coercion left scars in the
-stone, and the Orders, for all their failures, had taught him that much with severity.
+The machine waited. Coercion left scars in the stone. The Orders had taught him that
+much.
 
 "Yes," he said.
 
@@ -479,9 +480,9 @@ hand in the dark. For a moment the hand still held the shape.
 
 The chip clouded.
 
-Oren tried to remember the observation gallery and found glass without a star beyond
-it. He found his mother's hand, but not what she had pointed toward. He found the
-warmth at his neck and a sentence with its center removed.
+Oren tried to remember the observation gallery and found glass without a star beyond it.
+He found his mother's hand, but not what she had pointed toward. He found the warmth
+between his shoulders, and one sentence.
 
 A map is only a promise to return carefully.
 
@@ -491,11 +492,10 @@ He unstrapped the band with fingers that had become awkward. On the slate, the r
 chip registered as personal memory, low-mass, stable. His signature stood for consent.
 Nothing in the entry said it had been a way of finding anything.
 
-The chip lay on the plate, a small cloudy tooth. It was the only way in now, and it
-could not stay aboard. Oren put it into the sample cup with the black shard.
+The chip lay on the plate, a small cloudy tooth. It was the only way in now, so it would
+go in with the shard. Oren put it into the same cup.
 
-The shard's pressure changed. He would not have called it gratitude, and was glad of
-that.
+The shard's pressure changed.
 
 He carried the cup to the external lock.
 
@@ -553,9 +553,9 @@ Oren left it in the body text.
 
 Then he transmitted.
 
-The white light went dark. The blue remained for three breaths, considering whether a
-question without coordinates could become public property. At last it dimmed to a thin
-line and held there.
+The white light went dark, its threshold unmet. The blue remained for three breaths,
+considering whether a question without coordinates could become public property. At last
+it dimmed to a thin line and held there.
 
 The red light stayed as it was. Under it, a reply opened on the slate.
 
@@ -587,7 +587,6 @@ first one. He could not find where to begin.
 
 He put one hand against the window. The red light lay across the back of it.
 
-Behind him, the census table hummed. Four cups. Two fragments. Two absences, one of them
-entered accurately enough to trouble anyone who read carefully.
+Behind him, the census table hummed. Four cups. Two fragments. Two absences.
 
 Oren drank his tea.
