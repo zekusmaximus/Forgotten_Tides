@@ -282,7 +282,7 @@ Common lint failures for new contributors:
 
 ## Step 6b: Promote a Story to Primary Canon (Optional but Recommended)
 
-After `npm run validate:ci` passes and the author has reviewed the story for thematic and metaphysical fidelity, promote it from `draft` / `working_canon` to `primary_canon`. Preview first, then apply:
+After `npm run validate:ci` passes and the author has reviewed the story for thematic and metaphysical fidelity, promote it from `draft` / `working_canon` to `primary_canon`. For a scored review, including the minimum craft score, use [`agents/canon_promotion_review_agent.md`](../agents/canon_promotion_review_agent.md). Preview first, then apply:
 
 ```bash
 node scripts/promote_story.js --id story-#### --dry-run   # e.g. story-0007; prints the plan, writes nothing
