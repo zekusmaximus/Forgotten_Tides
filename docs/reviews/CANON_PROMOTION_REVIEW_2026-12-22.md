@@ -31,6 +31,10 @@ story-0011 in sections 2 and 6 describe the text before the revision.
 and ten suggested edits. The author then approved the edits, and T1 to T10 are all
 applied.
 
+**Promotion of story-0011, December 22, 2026.** Another new reader scored the edited
+text at **60/70 with D = 4**, which met the author's condition. **Story-0011 is now
+primary canon.** Section 14 is the record.
+
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
 `stories/short_story/the_miniaturists_name/manuscript.md`, line n. Other
@@ -612,7 +616,8 @@ again from the revised manuscripts.
 
 ## 8. Author decisions
 
-1. **Which story keeps the mother's lesson that a map is a promise?**
+1. **Which story keeps the mother's lesson that a map is a promise?** *Settled
+   December 22, 2026: story-0011, by its promotion.*
    - *Story-0011 keeps it (recommended).* The line is what the rendering damages:
      he still has "A map is only a promise to return carefully" and no longer
      knows where to return (0011:475-479). Story-0016 would need a different
@@ -1018,3 +1023,99 @@ git history. It could see that the story had been revised, and the review contra
 itself mentions the lesson shared with story-0016. It named A as its least certain
 score and D as the next. Either one falling to 3 would take the story out of the
 Promote band.
+
+## 14. Second rescore and promotion of story-0011
+
+**Authorization.** The author approved applying T1 to T10, a rescore by a new reader,
+and promotion if the story still qualified: a total of at least 60, D of at least 4,
+and no hard-gate failure.
+
+**Text scored and promoted:** commit `e38e81c`, 3,019 words. The body is
+byte-identical in the promoted file. SHA-256 of the text after the frontmatter:
+
+```text
+612491fd3002b919637612e2592a381061b25c0832f6b8761a1559de27376ffd
+```
+
+| Criterion | First review | After revision | After T1 to T10 | Points | Evidence for the final score |
+|-----------|--------------|----------------|-----------------|--------|------------------------------|
+| A Metaphysical fidelity | 4 | 4 | 4 | 12 | The route as memory rests on `lore/MEMORY_ECONOMY.md:40` and `mechanics/MEMORY_PHYSICS.md:77`. Deductions: the shard's return is stated as certain from one small shift (0011:375-376), and its change of pressure is not explained (0011:498). |
+| B Bible compliance | 5 | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 4 | 4 | 8 | Restrained. Deductions: two light touches (0011:220, 428) and crowded personification. |
+| D Craft and structure | 2 | 4 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 5 | 10 | No contradiction and no story prerequisite. |
+| F Repository hygiene | 3 | 4 | 4 | 4 | `word_count` is exact and events match the chronology. Deduction: one false causal note, corrected at promotion. |
+| G Canon value | 3 | 3 | 3 | 3 | First primary story set in the Remnant Seas. Deduction: close to primary story-0008, and a conceit shared with draft story-0016. |
+| **Total** | **53** | **60** | **60 / 70** | | |
+
+In this section `0011:n` means a line in that version.
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**, with no margin
+
+**Why D is 4.** The setup is planted early: the trip alone, the star, the lesson, the
+shard turning. Scene IV holds a real and irreversible act, and scene V adds a turn.
+The reader found no slack scene and no soft ending, and read three lines that still
+explain as isolated (0011:539, 541-542, 590).
+
+**How firm this is.** Two readers in a row reached 60 with D at 4, on two versions of
+the text, without seeing each other's scores. That is some support. It is still the
+lowest score that promotes, and the ten edits did not raise it. Both readers named A
+as the least certain score; at 3 the total would be 57. This reader could also see
+that promotion was hoped for, and said it set that aside.
+
+**The weakest point in the story.** Recovery is unlikely, not impossible. The Orders
+have the field, the resonance curve, and a shard that was first found by an ordinary
+collecting trip. The prose claims only that nobody can be led there, so this is a
+limit and not a contradiction. A sequel may use it.
+
+**Nearest story.** This reader put primary story-0008 first, three of five: an
+Archivist assayer with an anomalous stone, the Orders' review chain, and one memory
+tied to a mother's place. Earlier readers put primary story-0015 first, also three of
+five. Both are below the four-match threshold.
+
+### What the promotion changed
+
+- Manuscript: the tier and status fields, `retrieval_role`, the tier of its five
+  events, and `metadata.modified`. The original frontmatter formatting was kept after
+  confirming that its parsed values match the promotion tool's output.
+- One sentence of metadata, corrected before the text locked. The causal note on
+  `event-story-0011-002` said the anomaly was "explicitly framed as evidence with
+  several possible explanations." The prose names none. It now reads "The prose treats
+  the anomaly as evidence of unresolved origin, not as settled canon."
+- The five events stay local. No other story refers to them, so none was added to
+  `data/timeline/events.yaml`.
+- `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`, and
+  `docs/EDITORIAL_REVISION_PLAN.md` no longer call the story a draft.
+- `atlas/Remnant_Seas.md` now lists story-0011 in `cross_refs`.
+  `atlas/Mnemosyne_Lattice_Core.md` now lists story-0019, which section 7 called for
+  and the earlier promotion missed. No other field changed in either, apart from the
+  modified date.
+- The review contract's note on the map lesson now says that story-0016 has to change.
+
+### What it did not change
+
+- `char-0015` Oren Vale stays `speculative` and `term-0036` Rendering Chip stays
+  `draft`. Each needs separate approval. The profile is now listed in
+  `docs/governance/provisional_profiles.md`, with the three points to settle.
+- No mechanics, lore, faction, or map file changed. The shard proves nothing about
+  the origin of memory, and the moving pocket sets no general rule.
+- Draft story-0016 is untouched.
+
+### Optional wording, not applied
+
+None is required. The promoted text is the scored text, so these were left out. Any
+of them would now be an edit to primary canon and needs the author's approval.
+
+| Lines | Current | Proposed |
+|-------|---------|----------|
+| 372-373 | "He could give the institutions nothing and still betray the shard by remembering too well." | "He could refuse them tonight. He did not trust himself to go on refusing while he still knew the way." |
+| 376 | "Released, it would find its way back there," | "Released, it would likely go back there," |
+| 467 | "His mother's hand between his shoulders came with it." | "He felt his mother's hand between his shoulders, and did not know whether it would go too." |
+| 498 | "The shard's pressure changed." | Cut. |
+| 539 | "It was true, and no one could use it." | Cut. |
+| 556-558 | From "The blue remained for three breaths, considering" to "held there." | "The blue remained for three breaths. Then it dimmed to a thin line and held there." |
+
+The first is the most useful. He has just refused one order, and the prose does not
+say why he could not refuse the next.

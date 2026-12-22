@@ -11,6 +11,7 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
+| `story-0011` (*The Quiet Census*), primary canon | `char-0015` Oren Vale | Source approved December 22, 2026; the full profile remains speculative pending separate claim review. Two claims have no support in the prose: his species and his guilt over incomplete reporting. The watchlist's "coordinate-memory" should say route memory, because the prose says the route was not held in coordinates. |
 | `story-0019` (*The Miniaturist's Name*), primary canon | `char-0024` Yaret Ivo-Senn | Source approved December 22, 2026; the full profile remains speculative pending separate claim review. Its watchlist refers to "Drift Clade impermanence", which is wider than the single-pod naming custom the author chose. |
 
 Promoting a source story starts a separate review of its linked profiles. It

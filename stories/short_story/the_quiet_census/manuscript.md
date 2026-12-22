@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Quiet Census
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 summary_50: A field researcher in the Remnant Seas finds an anomalous shard that may carry pre-sentient memory and hides it from institutional claim.
 summary_200: "In the Remnant Seas, Archivist field researcher Oren Vale catalogs relics from forgotten stars. A routine count turns dangerous when one shard holds stable memory but no viewpoint, no culture, and no donor. The evidence suggests, without proving, that memory may exist before civilization can witness or preserve it. His preliminary classification triggers an Archivist custody request and a Mnemosyne Lattice Consortium declaration of interest. To keep the shard from use, Oren renders away the only memory that leads back to it, his first star with it, and then returns it to the Seas. The Orders name him guide for the recovery."
 cross_refs:
@@ -51,7 +51,7 @@ events:
   - id: event-story-0011-001
     timestamp: T0
     summary: Oren Vale begins a routine Remnant Seas census of relic fragments in an unnamed Archivist survey hull.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_quiet_census/manuscript.md
     involved_entities:
       - story-0011
@@ -62,18 +62,18 @@ events:
   - id: event-story-0011-002
     timestamp: T0+2h
     summary: Oren identifies an anomalous shard whose resonance suggests pre-sentient memory without proving a new metaphysical law.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_quiet_census/manuscript.md
     involved_entities:
       - story-0011
       - char-0015
       - loc-0004
       - mech-0001
-    causal_note: The anomaly is explicitly framed as evidence with several possible explanations, not as settled canon.
+    causal_note: The prose treats the anomaly as evidence of unresolved origin, not as settled canon.
   - id: event-story-0011-003
     timestamp: T0+4h
     summary: The preliminary assay activates institutional claim paths from the Archivist Orders and the Mnemosyne Lattice Consortium.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_quiet_census/manuscript.md
     involved_entities:
       - story-0011
@@ -83,7 +83,7 @@ events:
   - id: event-story-0011-004
     timestamp: T0+6h
     summary: Oren voluntarily renders away the memory that leads back to the shard, with his first star lesson, and returns the shard to the Remnant Seas.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_quiet_census/manuscript.md
     involved_entities:
       - story-0011
@@ -94,7 +94,7 @@ events:
   - id: event-story-0011-005
     timestamp: T0+7h
     summary: Oren files a limited report without a recovery location; the Archivist Orders keep their custody claim and assign him to guide a review cell.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_quiet_census/manuscript.md
     involved_entities:
       - story-0011
@@ -117,11 +117,11 @@ continuity_notes:
   - The scar pocket moves within its field, so a hull can log the field but not the pocket. That is true of this pocket and sets no general rule for locating objects in the Remnant Seas. The shard's return to it is Oren's inference from one small shift, not an established behavior.
   - The order naming Oren as guide is unresolved. No recovery, discipline, or discovery of the shard is established.
 metadata:
-  status: draft
+  status: canonical
   word_count: 3019
   author: AI Generated
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-22T18:56:37.000Z'
+  modified: '2026-12-22T19:03:02.817Z'
 tags:
   - remnant-seas
   - archivist-orders

@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T18:43:45.646Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T19:03:03.163Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -272,6 +272,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0004` - The Light Inheritance (story, primary_canon, weight 110, `stories/short_story/the_light_inheritance/manuscript.md`)
 - `story-0007` - The Hospice Knot (story, primary_canon, weight 110, `stories/short_story/the_hospice_knot/manuscript.md`)
 - `story-0008` - The Reliquarist's Doubt (story, primary_canon, weight 110, `stories/short_story/the_reliquarists_doubt/manuscript.md`)
+- `story-0011` - The Quiet Census (story, primary_canon, weight 110, `stories/short_story/the_quiet_census/manuscript.md`)
 - `story-0012` - The Mercy Doctrine (story, primary_canon, weight 110, `stories/short_story/the_mercy_doctrine/manuscript.md`)
 - `story-0013` - The Smallest Burn (story, primary_canon, weight 110, `stories/short_story/the_smallest_burn/manuscript.md`)
 - `story-0015` - The Halix Aftermarket (story, primary_canon, weight 110, `stories/short_story/the_halix_aftermarket/manuscript.md`)
@@ -342,7 +343,6 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0006` - The Anchorless Tide (story, draft, weight 65, `stories/short_story/the_anchorless_tide/manuscript.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
 - `story-0010` - The Error That Remembered Itself (story, draft, weight 65, `stories/short_story/the_error_that_remembered_itself/manuscript.md`)
-- `story-0011` - The Quiet Census (story, draft, weight 65, `stories/short_story/the_quiet_census/manuscript.md`)
 - `story-0014` - The Public Weight of a Private Lie (story, draft, weight 65, `stories/short_story/the_public_weight_of_a_private_lie/manuscript.md`)
 - `story-0016` - The Lie That Learned the Hallway (story, draft, weight 65, `stories/short_story/the_lie_that_learned_the_hallway/manuscript.md`)
 - `story-0018` - The Navigator Who Forgot Enough (story, draft, weight 65, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)

@@ -364,8 +364,9 @@ from this list; a flag here is a reason to look, not a score.
   route table (line 550) while she is still on Deck Six.
 - story-0010 puts repository language in dialogue and narration ("the faction
   file," lines 329-331; "summary line," line 186).
-- story-0011 and story-0016 both render away a mother's childhood lesson about
-  maps being promises. Raise it as an author decision.
+- story-0016 renders away a mother's childhood lesson about maps being promises
+  (`manuscript.md:542-545`). That lesson is now locked in primary story-0011, so
+  story-0016 needs a different memory there before it can be promoted.
 - story-0020 (`The Inventory of Absence`) is written against the unpublished
   novel's context (Heavonly, the bleaching conspiracy, Gorgi). Decide whether
   that is a dependency on a draft or a self-standing use of a speculative

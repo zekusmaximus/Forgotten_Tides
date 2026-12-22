@@ -20,7 +20,8 @@ cross_refs:
     - fact-0002
   mechanics:
     - mech-0001
-  stories: []
+  stories:
+    - story-0011
 references:
   characters: []
   locations: []
@@ -35,7 +36,7 @@ coordinates:
 metadata:
   status: canonical
   created: '2026-05-23T00:00:00.000Z'
-  modified: '2026-05-23T00:00:00.000Z'
+  modified: '2026-12-22T19:03:00.000Z'
 ---
 
 # Remnant Seas
