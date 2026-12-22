@@ -36,18 +36,18 @@ references:
   stories: []
 timeline:
   setting: Mnemosyne Lattice Core, inside a Consortium patent ledger and recognition archive
-  duration: Two Core shifts, from patent discovery through lineage registration and departure
+  duration: A little over two Core shifts, from patent discovery through lineage registration and departure
   chronology:
     - event: Yaret identifies the Ivo-Senn miniature drive hand inside a Consortium compact-drive patent
       timestamp: T0
     - event: The patent ledger rejects her first claim because Drift Clade lineage records are too light
       timestamp: T0+3h
     - event: Yaret agrees to register the Ivo-Senn lineage in the Core's heavy records
-      timestamp: T0+1 shift
+      timestamp: T0+1 shift+3h
     - event: The corrected patent recognizes the family work and makes the Ivo-Senn name permanent in Consortium systems
-      timestamp: T0+1 shift+1h
+      timestamp: T0+1 shift+4h
     - event: Yaret leaves the Core carrying the cultural contamination of recognition
-      timestamp: T0+2 shifts
+      timestamp: T0+2 shifts+3h
 events:
   - id: event-story-0019-001
     timestamp: T0
@@ -72,7 +72,7 @@ events:
       - loc-0005
       - fact-0003
   - id: event-story-0019-003
-    timestamp: T0+1 shift
+    timestamp: T0+1 shift+3h
     summary: "Yaret registers the Ivo-Senn lineage in heavy Core records to make the family claim admissible."
     canon_tier: draft
     source: stories/short_story/the_miniaturists_name/manuscript.md
@@ -85,7 +85,7 @@ events:
       - mech-0001
     causal_note: "Recognition has physical and cultural memory weight, stabilizing the name at a permanent cost."
   - id: event-story-0019-004
-    timestamp: T0+1 shift+1h
+    timestamp: T0+1 shift+4h
     summary: "The corrected patent recognizes the Ivo-Senn hand while giving the Consortium a durable handle on the clade lineage."
     canon_tier: draft
     source: stories/short_story/the_miniaturists_name/manuscript.md
@@ -107,10 +107,10 @@ continuity_notes:
   - "Yaret's cost is cultural and gravitational record-weight, not corridor travel, anchor burn, zero-anchoring, or recoverable memory loss."
 metadata:
   status: draft
-  word_count: 4635
+  word_count: 4376
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-22T17:31:26.000Z'
+  modified: '2026-12-22T17:43:36.000Z'
 tags:
   - drift-clades
   - mnemosyne-lattice-consortium
@@ -244,8 +244,6 @@ carried the lighter half of her mother's pod-name. Someday, if she left drive wo
 line chose to thin, Ivo-Senn would pass off her like dust from a sleeve. That was the
 discipline. Carry only what the current task required.
 
-The gallery wanted a permanent answer.
-
 "Yaret Ivo-Senn," she said.
 
 The docent repeated it into the cuff. The room accepted the name badly. It held for three
@@ -254,7 +252,7 @@ intended to become easy to search.
 
 Yaret felt the correction under her tongue.
 
-She took her hand away from the seal and went looking for the stairs.
+She shifted the tool case on her shoulder and went looking for the stairs.
 
 ## II. Insufficient Weight
 
@@ -267,9 +265,8 @@ fraction to keep her from floating too lightly against the Core's standards.
 
 She sat because arguing with furniture wasted strength.
 
-The clerk behind the desk was neither old nor young. Core bodies aged through density more
-than years. He had the compact stillness of a person who had spent too long near records
-that outlived objection.
+The clerk behind the desk was neither old nor young. He had the compact stillness of a
+person who had spent too long near records that outlived objection.
 
 "Attribution challenge," he said.
 
@@ -337,8 +334,6 @@ market broker's witness mark. Truths, all of them. Light truths.
 
 The two records sat side by side.
 
-The patent did not need to argue. It was too heavy.
-
 "This archive cannot remove authorship from a high-density patent on low-density witness,"
 the clerk said. "It can append a disputed prior-art note pending further record weight."
 
@@ -354,8 +349,7 @@ the clerk said. "It can append a disputed prior-art note pending further record 
 
 He folded his hands. "Ms. Ivo-Senn."
 
-The corrected name landed again: Ms. The hyphen. The presumption that a name could be
-owned by civility.
+The corrected name landed again, with a title in front of it.
 
 "Do not make it heavier by being polite," she said.
 
@@ -436,12 +430,8 @@ The clerk considered lying. She watched him decide not to.
 
 "Not in Core systems."
 
-There it was. A simple sentence with a large door behind it.
-
-If she registered the name, Ivo-Senn would no longer be only a working bridge. It would
-become infrastructure. It would persist after the living line wanted to put it down. It
-would answer searches. It would stabilize the old workshop in public memory and make the
-children who learned at its bench inherit more than their hands could choose.
+If she registered the name, it would persist after the living line wanted to put it down.
+The children who learned at the old bench would inherit more than their hands could choose.
 
 It would also keep the Consortium from calling their work a proprietary tolerance.
 
@@ -464,13 +454,11 @@ Yaret stared at him.
 She stood too quickly. The chair's gravity caught at her hips. For one humiliating second
 she had to press both palms on the desk to stay upright.
 
-The clerk did not offer help. He was decent enough for that.
+The clerk did not offer help.
 
 "I need one shift," she said.
 
 "The patent will remain."
-
-Of course it would. The Core was very good at remaining.
 
 ## III. The Reply
 
@@ -482,7 +470,7 @@ believed discomfort was an error in environment rather than a useful form of kno
 
 She opened the private channel to the pod twice and closed it twice.
 
-The third time, she sent only the patent projection and one sentence.
+The third time, she sent only the patent projection and two sentences.
 
 *They took the throat. Correction requires lineage registration.*
 
@@ -550,13 +538,9 @@ mother's caution was useful metadata.
 For a while she sat in the alcove with the tool case open and her name waiting on every
 system around her.
 
-At home, a name could be tried on, carried, amended, released. In the Core, a name was a
-load-bearing beam. The beam held. It also blocked doors.
-
 She thought of the apprentices. Some of them not yet born. Some of them already in
 workshops where Consortium parts arrived labeled as licensed originals, expensive enough
-that clade repairs became infringement if the wrong person looked too closely. A name could
-be a nail. It could also be a wedge in a closing seam.
+that clade repairs became infringement if the wrong person looked too closely.
 
 Yaret closed the case.
 
@@ -564,7 +548,7 @@ The rest alcove asked if she required gravity assistance to stand.
 
 "No," she said.
 
-The wall recorded the refusal. The Core liked refusals. They made good evidence later.
+The wall recorded the refusal.
 
 ## IV. Heavy Record
 
@@ -584,8 +568,6 @@ chairs.
 "You sound surprised."
 
 "I am not. I am acknowledging choice."
-
-That was almost kind. Yaret disliked needing kindness from him.
 
 He placed a blank plate on the table. It was the size of both her hands, thin as a page,
 black at the edges. The center held no reflection.
@@ -613,11 +595,8 @@ your owner. It will make the Consortium able to find you."
 
 "They will now, if they use this one."
 
-The sentence entered the room and stayed.
-
 Yaret opened the tool case. She set the three coils on the blank plate in order of age.
-Grandmother. Mother. Herself. No names beyond the line. No private dead for the Core to
-turn into handles.
+Grandmother. Mother. Herself. She gave no names beyond the line.
 
 The clerk's brow shifted. "The registry will ask for individual contributors."
 
@@ -646,11 +625,9 @@ The projection trembled.
 Yaret's mouth dried.
 
 In her pod's speech, Ivo-Senn was two obligations leaning together. Ivo, the bench hand.
-Senn, the line that had left stable habitats three generations back and learned how to
-make parts behave in rooms that forgot corners. Joined, they meant the people currently
-answerable for this work. Not blood exactly. Not property. A promise with an exit.
-
-The Core was waiting to remove the exit.
+Senn, the line that had left stable habitats three generations back and learned how to make
+parts behave in rooms that forgot corners. Joined, they meant the people currently
+answerable for this work, a promise with an exit.
 
 "Ivo-Senn," she said.
 
@@ -694,9 +671,6 @@ Yaret almost liked him then, which was inconvenient.
 
 "State permanence consent," he repeated.
 
-She thought of her mother's sentence. A fixed name is a nail.
-
-She thought of future apprentices paying licensing fees to repair their own inheritance.
 She thought of the patent calling the old notch proprietary tolerance variation until the
 words became truer than the hands that had cut it.
 
@@ -731,7 +705,7 @@ which theft becomes infrastructure. The room hummed with it.
 
 The old coil answered.
 
-It held its shape under attention. The mother's coil held beside it. Yaret's coil held
+It held its shape under attention. Her mother's coil held beside it. Yaret's coil held
 beside both. Three small objects, cut wrong in the same exact way, refused to be separate
 accidents.
 
@@ -779,11 +753,9 @@ Yaret laughed again. Quietly this time.
 
 "Yes," he said.
 
-It was the first answer from him she wholly trusted.
-
 ## V. Corrected Use
 
-The public gallery updated before Yaret reached the stairs.
+The public gallery had updated before Yaret got back to it.
 
 She had not meant to return there. Her feet did it, or the Core did, routing her through
 the fourth terrace with the patience of a place that wanted witnesses for its own
@@ -804,13 +776,11 @@ the throat, then the line, then at Yaret's travel badge. The badge had already u
 
 YARET IVO-SENN.
 
-No travel status. No temporary holder. No current-use name.
+The lines for travel status and temporary holder were gone.
 
 The student recognized her.
 
-Recognition crossed his face with no intimacy in it. He had learned her from the room. A
-minute ago she had been a stranger. Now the gallery had introduced her as a record, and his
-mind had obeyed.
+Recognition crossed his face with no intimacy in it. A minute ago she had been a stranger.
 
 Yaret looked away first.
 
@@ -826,8 +796,7 @@ ached. Somewhere very far away, perhaps only in her imagination and perhaps not,
 bench in a low-gravity pod received a little more weight than it had asked for.
 
 The docent from the previous shift appeared at the edge of the terrace. He recognized her
-now too. Properly. Officially. With the small caution given to people whose names had
-acquired institutional density.
+now too.
 
 "Ms. Ivo-Senn," he said.
 
@@ -839,7 +808,7 @@ The word had come out sharper than she intended. She steadied it.
 
 "Yaret is enough."
 
-He nodded, but the room did not. The room had learned the formal version and preferred it.
+He nodded.
 
 "The correction is visible," he said. "I am glad the process resolved."
 
@@ -863,9 +832,9 @@ stopped complaining.
 
 Her name did not lighten.
 
-It sat in the badge, in the travel record, in the patent gallery, in the recognition plate
-below the archive. It sat behind her tongue with its new cooled-metal bridge. When the
-lane asked for passenger identity, she said, "Yaret."
+It sat in the badge, in the travel record, in the patent gallery, in the registry plate
+below the archive. It sat behind her tongue with its new cooled-metal bridge. When the lane
+asked for passenger identity, she said, "Yaret."
 
 The gate displayed:
 
@@ -879,7 +848,7 @@ The gate waited, courteous and immovable.
 
 It opened.
 
-The outbound shuttle was most of a shift late. Her pod's second reply arrived while she
+The outbound shuttle was most of a shift late. Her pod's second message arrived while she
 waited for it. This one was text, brief enough to survive poor relays.
 
 *The old bench holds level. Children are touching the left leg and saying the line. We have

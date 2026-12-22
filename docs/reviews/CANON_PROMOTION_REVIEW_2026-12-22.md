@@ -13,8 +13,9 @@ unchanged.
 
 **Rescore, December 22, 2026.** A new reader scored the revised story-0019 at
 **59/70 with D = 3**. The author had approved promotion only if D reached 4, so
-**story-0019 was not promoted** and is still a draft. Section 10 has the scores
-and the remaining fixes.
+**story-0019 was not promoted** at that point. Section 10 has the scores and the
+second-round fixes. The author then approved those fixes, and S1 to S3 are all
+applied.
 
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
@@ -705,8 +706,9 @@ lines also rate the clerk's decency (0019:467, 588, 693, 782).
 
 ### Second-round fixes
 
-All are wording, trimming, or metadata, and none is applied. Each passage was
-checked against the manuscript at `bcb2d04`. On a scratch copy they take the
+All are wording, trimming, or metadata. They were proposals when this section was
+written and have since been applied. Each passage was checked against the
+manuscript at `bcb2d04`. On a scratch copy they take the
 story from 4,635 to 4,376 words and from 12 negation fragments to 5, with no
 scene over the limit of one except scene I, which keeps three.
 
@@ -762,7 +764,7 @@ beside the reason at the moment she consents.
 | 866 | "recognition plate" | "registry plate" |
 | 882 | "second reply" | "second message" |
 
-`word_count` has to be updated after any of these land.
+`word_count` was updated to match when these landed.
 
 **Independence of this reader.** The reader was told not to open this report, the
 repository review, or the git history, and reported opening none of them. It was
