@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-22T19:03:33.025Z
+Generated: 2026-12-22T19:22:40.945Z
 
 ## Entities (177)
 
@@ -18,7 +18,7 @@ Generated: 2026-12-22T19:03:33.025Z
 - `char-0012` (character, speculative, weight 60)
 - `char-0013` (character, speculative, weight 60)
 - `char-0014` (character, speculative, weight 60)
-- `char-0015` (character, speculative, weight 60)
+- `char-0015` (character, primary_canon, weight 110)
 - `char-0016` (character, primary_canon, weight 110)
 - `char-0017` (character, primary_canon, weight 110)
 - `char-0018` (character, speculative, weight 60)
@@ -27,7 +27,7 @@ Generated: 2026-12-22T19:03:33.025Z
 - `char-0021` (character, primary_canon, weight 110)
 - `char-0022` (character, primary_canon, weight 110)
 - `char-0023` (character, speculative, weight 60)
-- `char-0024` (character, speculative, weight 60)
+- `char-0024` (character, primary_canon, weight 110)
 - `char-0025` (character, speculative, weight 60)
 - `char-0026` (character, primary_canon, weight 110)
 - `char-0027` (character, primary_canon, weight 110)
@@ -179,8 +179,8 @@ Generated: 2026-12-22T19:03:33.025Z
 - `term-0032` (term, primary_canon, weight 110)
 - `term-0033` (term, draft, weight 65)
 - `term-0034` (term, draft, weight 65)
-- `term-0035` (term, draft, weight 65)
-- `term-0036` (term, draft, weight 65)
+- `term-0035` (term, primary_canon, weight 110)
+- `term-0036` (term, primary_canon, weight 110)
 
 ## Relationships (827)
 
@@ -1022,6 +1022,6 @@ _none_
 - **Total Relationships**: 827
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
-- **Primary / Working Canon**: 112
-- **Draft Entities**: 41
+- **Primary / Working Canon**: 116
+- **Draft Entities**: 39
 - **Test / Sandbox / Deprecated Entities**: 7

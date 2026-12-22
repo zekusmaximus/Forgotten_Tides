@@ -1,10 +1,10 @@
 # Claim review: Oren Vale, Yaret Ivo-Senn, and two lexicon terms
 
-**December 22, 2026. All four decisions are pending.** This report changes no
-profile, term, status, or story. It proposes exact text for each entry and asks the
-author to approve, change, or defer it.
+**December 22, 2026. The author approved all four choices, and they are applied.**
+Section 8 is the record. Sections 1 to 7 are the review as it stood before the decision,
+so "current" there means the earlier text.
 
-| Choice | Entry | Current status | Recommendation |
+| Choice | Entry | Status at review | Recommendation |
 |--------|-------|----------------|----------------|
 | A | `char-0015` Oren Vale | speculative | Approve the rewritten profile in section 2 |
 | B | `char-0024` Yaret Ivo-Senn | speculative | Approve the rewritten profile in section 3 |
@@ -203,17 +203,18 @@ resonance throat in a Consortium patent. The uneven third notch, copied and rela
 is the proof.
 
 She refuses a disputed note, which would leave the patent's claim as it is. She refuses
-to be named its inventor, because her grandmother made the first throat. She registers the Ivo-Senn line instead. The record then credits
-the throat to the line, and the Consortium keeps the rest of the package. The correction
-also makes the patent harder to challenge on theft grounds.
+to be named its inventor, because her grandmother made the first throat. She registers
+the Ivo-Senn line instead. The record then credits the throat to the line, and the
+Consortium keeps the rest of the package. The correction also makes the patent harder to
+challenge on theft grounds.
 
 ## Post-Story Status
 
 Yaret leaves the Core with the lineage entered in its records. Her badge, her travel
 record, and the registry plate hold the full name, the patent gallery credits the line,
-and the transit gate will not open to the short one. The Consortium can find the line for licensing,
-audit, summons, procurement screening, and future disputes. A claim office is expected
-to contact her about a settlement she has already declined.
+and the transit gate will not open to the short one. The Consortium can find the line
+for licensing, audit, summons, procurement screening, and future disputes. A claim
+office is expected to contact her about a settlement she has already declined.
 
 At home, the old workshop bench now holds level. Children have begun touching it and
 saying the line, and the adults have covered it while they decide whether to be grateful.
@@ -325,3 +326,27 @@ the provisional register and the editorial plan, and rebuild the generated files
 
 If Oren's species matters to a later story, the author can declare it now. It would
 then rest on that decision and not on the prose.
+
+## 8. Approval and implementation
+
+On December 22, 2026, asked whether to apply the replacement text to all four entries
+and mark them canonical, the author answered: **"Approve all four."**
+
+| Choice | Applied |
+|--------|---------|
+| A | Section 2 summaries, `continuity` block, and body; `metadata.status: canonical` |
+| B | Section 3 summaries, `continuity` block, and body; `metadata.status: canonical` |
+| C | Section 4 entry; `status: canonical` |
+| D | Section 5 entry, renamed Reliquary Chip; `status: canonical` |
+
+- The text is as proposed. The body of Yaret's profile, and its copy in section 3, had
+  two paragraphs rewrapped with no change of wording.
+- In both profiles, only the summaries, `continuity`, body, status, and modified date
+  changed. IDs, names, tags, `cross_refs`, `references`, and creation dates did not.
+- Oren's species was not kept. It stays unestablished until the author decides it.
+- `docs/governance/provisional_profiles.md` and `docs/EDITORIAL_REVISION_PLAN.md` now
+  record the approvals.
+- No manuscript, event, mechanics, lore, faction, or map file changed.
+
+Approval covers the stated limits only. The open points listed at the end of each
+section are still open.

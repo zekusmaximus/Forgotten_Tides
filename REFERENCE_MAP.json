@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T19:03:33.025Z",
+  "generated": "2026-12-22T19:22:40.945Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -132,9 +132,9 @@
       "type": "character",
       "name": "Oren Vale",
       "path": "characters/Oren_Vale.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0016",
@@ -213,9 +213,9 @@
       "type": "character",
       "name": "Yaret Ivo-Senn",
       "path": "characters/Yaret_Ivo-Senn.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0025",
@@ -1581,18 +1581,18 @@
       "type": "term",
       "name": "Lineage Registration",
       "path": "data/lexicon/terms.yaml",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "term-0036",
       "type": "term",
-      "name": "Rendering Chip",
+      "name": "Reliquary Chip",
       "path": "data/lexicon/terms.yaml",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     }
   ],
   "edges": [
