@@ -18,6 +18,10 @@ Sections 1 to 9 are the review as written, before any edit. Story-0020 has since
 revised at the author's request, and section 10 records what changed. Its scores, line
 numbers, and quotations below refer to the earlier text. Story-0010 has not been edited.
 
+**Rescore of story-0020, December 22, 2026.** A new reader scored the revision at **59/70
+with D = 4**, which is **Promote after fixes**. Section 11 has the scores and the fixes.
+None of them has been applied, and the story is still `draft`.
+
 Citations such as `0010:747` give a line in that story's `manuscript.md`.
 
 ## 1. Scope and baseline
@@ -454,3 +458,97 @@ In scenes I to III, 39 of 114 paragraphs are unchanged word for word. Scenes IV 
 - The captain speaks into a recorder, so the climax still makes a record. It differs from the
   anthology's other record endings in who has to make it, and in being forced.
 - He goes back to work in the last line. It is a loss, but several stories end near a desk.
+
+## 11. Rescore of story-0020 after the revision
+
+Text scored: commit `aff0d10`, 4,097 words. In this section `0020:n` means a line in that
+version. The author asked for the rescore. The scorer was a new reader, because the
+reviewer who wrote sections 1 to 9 also wrote the revision.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 3 | 4 | 12 | The flake fails in the canonical order (0020:487-500), and the costs stay paid (0020:695-706, 737-743). Deductions: nothing shows why Toma's file goes white (0020:719-726), and the cost of attention rests on a source that covers only null stones. |
+| B Bible compliance | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 4 | 8 | Scenes IV to VI are restrained, with a physical sign in each. Deduction: scenes I to III joke more than the style guide's rare, dry humor allows (0020:152, 315, 379-383). |
+| D Craft and structure | 3 | 4 | 8 | See below. |
+| E Cross-canon coherence | 2 | 4 | 8 | No contradiction with primary canon. Deduction: "a gateway between galaxies" (0020:168) comes from the novel draft and is an open question there. |
+| F Repository hygiene | 3 | 4 | 4 | Events match the chronology, and `word_count` is right. Deduction: `atlas/Heavonly.md` records none of the new setting. |
+| G Canon value | 2 | 4 | 4 | Two usable working characters and a cost shared across a crew. Deduction: the chalk line nearly repeats draft story-0014. |
+| **Total** | **47** | **59 / 70** | | |
+
+Hard gates: PASS. The novel dependency is gone. The prose has no bleaching, no floaters,
+and no event from the novel.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes.** Three fixes are required, all wording.
+
+**Why D is 4.** The story turns five times: the filing, the handler who comes back blank,
+Ruddock's change of side, the count that stalls, and the question at the door. The last is
+planted in scene II. No scene can be removed, and the ending changes who he is.
+
+**Why not 5.** One sentence is false (S1), one obstacle has a hole in it (S2), and the
+three rejected entries in scene II mark time (0020:290-305). Scenes I to III also add a wry
+remark to things they have just shown (0020:243, 270, 424). The reader counted these as
+isolated lines. If a later reader calls them a habit, D falls to 3.
+
+**What the reader understood unaided.** Asked before scoring to say what Toma loses and
+why, the reader gave the intended answer: twelve is the number nobody can find, and his
+answer to his aunt is where he keeps it. The one thing the reader had to infer was why his
+personnel file goes white.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| S1 | 674 | "For the first time since last bell, it was right." | "This time it was right." | The board already showed the right number once: "Seventeen. There it stayed" (0020:426). |
+| S2 | 450-452 | "My cold packs are good until first bell, and the west lifts are booked until after it." | "My cold packs are good until first bell, the west lifts are booked until after it, and no lift takes loose crates." | People walk past the row all night, and her load is 31 crates. As written, three idle crews could carry breakfast through by hand. |
+| S3 | 167-168 | "The upper levels called Heavonly a political hub and a gateway between galaxies." | "The upper levels called Heavonly a political hub." | Promotion would lock the gateway, which the novel's `notes.md:264-265` still lists as undecided. F7 in section 6 removed the number and left the claim, which was not enough. |
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| S4 | 719-721 | "the owner of nothing, and above that, where nineteen years" becomes "the owner of nothing. The nothing had been working its way up the page, and where nineteen years" | Apply. It gives the white file a cause. |
+| S5 | 424 | Delete "Systems loved a living person to blame." | Apply. It hints at the trap before the trap closes. |
+| S6 | 383 | Delete "The lead handler made a small approving sound and stopped when he glanced at her." | Apply. It applauds his retort. |
+| S7 | 388-389 | "The lower decks were a body with narrow arteries. A clot in one bay became" becomes "A stoppage in one bay became" | Apply. The station is already a throat. |
+| S8 | 456 | "Then push them against the wall" becomes "Then have that tug shove them against the wall" | Apply. Later the officers are stuck because none of them can drive the tug (0020:597). |
+| S9 | 275 | "The route sleeve" becomes "The routing tag" | Apply. Sleeve is `term-0034`, with another meaning. |
+| S10 | 161 | "this one carried" becomes "this lot carried" | Apply. The reader suggested "this board," but the stamp belongs to the lot. |
+| S11 | 84, 116 | Say that the cost of attention is by analogy with null stones, and that the lot is not identified as one. | Apply. Metadata only. |
+| S12 | `atlas/Heavonly.md` | Add a continuity note placing Bay Twelve and the disposal room on Seven. | Apply. |
+| S13 | `characters/Toma_Vey.md` | "He does not know what he lost" becomes "He knows that he cannot answer the question. He does not know that the number is twelve." | Apply. The reader called the current line loose. |
+| S14 | 243 | Delete "Heavonly's systems could forget numbers. Chalk had the advantage of being stupid." | **Keep the line.** It is within the limits, and the echo is in a draft. Section 5 already asks story-0014 to give way. |
+
+### Nearest story
+
+**Primary story-0011, not 0019 or 0010.** The reader found two full matches of five and two
+partial ones, which is below the threshold of four.
+
+- **Cost matches.** Each man loses a childhood lesson from the person who raised him.
+- **Final image matches.** Each reaches for it during routine and cannot find it.
+- **A smaller echo.** Story-0011 opens on "A tray marked twelve might hold eleven" (0011:139).
+  Toma's aunt has a board that says twelve and eleven crates.
+- **The difference.** Oren gives up his memory on purpose and knows what it was. Toma's goes
+  before he notices.
+
+The revision record in section 10 did not catch this. Whether two stories in one anthology may
+end this close is a judgment for the author. The contract does not require a change.
+
+Against story-0010, the reader found two full matches (premise and opponent) and two partial.
+Against story-0019, there are no full matches and three partial.
+
+### Before promotion
+
+- S1 to S3 have to land. The band is Promote after fixes, so the contract does not demand
+  another score, but stories 0011 and 0019 each had one before they were promoted.
+- **59 is one point short of Promote.** The reader's least certain score was G. A 3 there
+  makes 58, in the same band.
+- Toma, Ansa Ruddock, and Heavonly stay `speculative` until their claims are reviewed
+  separately.
+- Section 10 of the review contract still says that this story is written against the novel's
+  bleaching plot. That flag is out of date.
+
+**Independence of this reader.** It reported opening none of the barred files and no git
+history. It knew that earlier scores existed but had not seen them. It read
+`CANONICAL_INDEX.md` only in part and took each story's tier from its own frontmatter. Every
+passage quoted in this section was checked against the file.
