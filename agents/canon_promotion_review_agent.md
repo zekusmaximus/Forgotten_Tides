@@ -46,8 +46,10 @@ reading.
 10. `data/lexicon/terms.yaml`
 11. `stories/short_story/the_archivists_wake/manuscript.md` (primary exemplar one)
 12. `stories/short_story/spend_what_you_can_afford/manuscript.md` (primary exemplar two)
-13. `docs/PLAYBOOK_NEW_STORY.md` and `docs/SCHEMA_QUICK_REFERENCE.md`
-14. `CANONICAL_INDEX.md` (note which entities already sit in the Authoritative Canon view)
+13. `stories/short_story/receipt_for_a_voice/manuscript.md` (primary exemplar three; the
+    prose standard for criterion D)
+14. `docs/PLAYBOOK_NEW_STORY.md` and `docs/SCHEMA_QUICK_REFERENCE.md`
+15. `CANONICAL_INDEX.md` (note which entities already sit in the Authoritative Canon view)
 
 Then, for each story under review, read the manuscript in full and every
 entity file it lists in `cross_refs` and `references`, including the
@@ -129,6 +131,14 @@ retrieved correctly, and worth locking.
    across stories.
 3. **Per-story review.** For each story in ID order:
    - Read the full manuscript. Then read its entity files and lexicon terms.
+   - Build the verification ledger in `agents/short_story_drafting_agent.md`,
+     section 5, from the prose alone. Do not take the author's or a prior
+     review's word that it reconciles. Every row that fails is a required fix
+     with line numbers, cited under criterion D, or under criterion E when it
+     conflicts with another story. Do this before scoring: story-0008 was
+     promoted with a wrong date interval and a knot that was never on its list.
+   - Count the tics in `docs/STYLE.md`, section 15, and report the numbers
+     under criterion D.
    - Apply the seven criteria in section 5, writing citations as you go.
    - Apply the hard gates. If any fails, say so in the first line of the card.
    - Check the frontmatter against `docs/schemas/story.schema.json` and the
@@ -144,7 +154,11 @@ retrieved correctly, and worth locking.
 4. **Cross-story pass.** With all cards written, search for contradictions
    between stories: the same entity described incompatibly, anchor counts that
    do not reconcile, timeline order that cannot hold, a mechanic used two ways.
-   Record each in the contradiction register with both locations.
+   Record each in the contradiction register with both locations. Then search
+   for sameness. For each story name its nearest existing neighbor and compare
+   premise, opponent, climactic act, kind of cost, and final image. Grep for
+   shared aphorisms and devices. Four or more matches of five, or a repeated
+   signature line, is a finding under criterion G with a proposed change.
 5. **Promotion order.** Produce an ordered list. A story appears only after
    every story and event it depends on is approved, or in a bundle with
    mutually dependent stories. Stories that depend on unapproved novel or
@@ -221,6 +235,10 @@ Recommendation: Promote | Promote after fixes | Hold | Hold, consider sandbox or
 
 Required fixes before promotion (if any):
 - <file, exact current text, exact proposed text>
+
+Ledger rows that fail: <none, or each row with line numbers>
+
+Nearest existing story: <story-####, and which of premise / opponent / climactic act / cost / final image match>
 
 Contradictions found: <none, or entries mirrored in the register>
 
@@ -302,12 +320,21 @@ These are structural facts and prior flags known at the time this agent was
 written. Verify each against the current files. Do not inherit a conclusion
 from this list; a flag here is a reason to look, not a score.
 
-- Dependency chains in the current drafts: story-0004 → story-0015 →
-  story-0021; story-0014 → story-0016; story-0007 → story-0018;
-  story-0013 → story-0021. Story-0022 (already primary canon) depends on
-  events `event-story-0008-004` and `event-story-0013-003`, plus story-0012
-  and story-0001; its former story-0021 reference was a metadata overstatement.
-  Verify these edges against current `references` before scoring.
+- Dependency chains in the current drafts (checked December 22, 2026):
+  story-0014 → story-0016 (both drafts); story-0007 (primary) → story-0018.
+  Stories 0002, 0003, 0005, 0006, 0010, 0011, 0019, and 0020 declare no story
+  prerequisite. Verify these edges against current `references` before scoring.
+- story-0018 uses a witness stone that dims at an insincere answer and
+  brightens at a sincere one (`manuscript.md:500-647`). The same device failed
+  criterion A for story-0007 and was removed (its review, F1). Weigh that
+  precedent. Line 189 also uses "three pulls ago" as a duration, against
+  `term-0033`.
+- story-0016 loses two clerks between lines 312 and 809, and places Nessa at the
+  route table (line 550) while she is still on Deck Six.
+- story-0010 puts repository language in dialogue and narration ("the faction
+  file," lines 329-331; "summary line," line 186).
+- story-0011 and story-0016 both render away a mother's childhood lesson about
+  maps being promises. Raise it as an author decision.
 - story-0020 (`The Inventory of Absence`) is written against the unpublished
   novel's context (Heavonly, the bleaching conspiracy, Gorgi). Decide whether
   that is a dependency on a draft or a self-standing use of a speculative
@@ -331,10 +358,8 @@ from this list; a flag here is a reason to look, not a score.
   line that amnesiacs can navigate the Void freely and complicates it. Check
   that the complication is framed as the story's finding and not as a revision
   of the lore line.
-- Entity status is inconsistent across drafts today: Lira Voss is `canonical`
-  and Maren Holt is `speculative` from the same story; Inya Solven was
-  `canonical` while her story was a draft. Note the inconsistency in the author
-  decisions section rather than resolving it per story.
+- Entity status is decided claim by claim after story approval, never by the
+  story's promotion alone. See `docs/governance/source_first_approvals.md`.
 - `events` are required by the playbook when `timeline.chronology` has three
   or more entries, and nothing in the lint suite enforces it. Check manually.
 

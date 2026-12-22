@@ -17,7 +17,8 @@ When invoked (“start a brainstorm,” “let’s riff,” “give me possibili
    - `/manuals/PILOT_MANUAL.md`  
    - `/lore/*` and `/lore/theology/*`  
    - `/characters/*`  
-   - `/data/lexicon/terms.yaml` (legacy: `/data/lexicon/legacy/GLOSSARY.md`)  
+   - `/data/lexicon/terms.yaml`  
+   - `/docs/STYLE.md` section 16 and `/docs/STORY_OPPORTUNITIES.md` (what the anthology already has)  
 
 2. **Respects all red lines**
    - No anchor restoration  
@@ -49,12 +50,16 @@ Each should be:
 - concise  
 - canon-respectful  
 - pressure-based (what stressors act on characters or structures?)
+- distinct in shape, not only in setting. No more than one vector may center on a clerk, auditor, archivist, or
+  other record-keeper, or climax with a written entry. For each vector state the protagonist's work, who opposes
+  them by name or role, and what they physically do at the climax.
 
 ### **B. Constraint Checks**  
 A brief note showing how each idea:
 - fits canon  
 - avoids contradictions  
 - honors tone & metaphysics  
+- differs from its nearest existing story, named by ID  
 
 ### **C. Escalation Paths**  
 At least 2–3 ways each idea could deepen:

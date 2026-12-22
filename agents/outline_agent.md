@@ -17,7 +17,7 @@ When invoked (“outline this,” “help me structure,” “break this into be
    - `/manuals/PILOT_MANUAL.md`
    - `/lore/*` and `/lore/theology/*`
    - `/characters/*`
-   - `/lexicon/*`
+   - `/data/lexicon/terms.yaml`
    - `/docs/STYLE.md`
 
 2. Identifies the requested **narrative scale**:
@@ -78,11 +78,10 @@ Varying depth depending on scale (see §6).
 
 ### **C. Character Pressure Map**  
 What is at stake internally for:
-- Rell (if present)  
-- Sutira  
-- Estavan  
-- Tari  
-- any new POV  
+- the POV character  
+- the person who opposes them, and why that person could be right  
+- whoever else pays for the outcome  
+- Rell, Sutira, Estavan, or Tari, only when present  
 
 List:
 - anchors at risk  
@@ -98,6 +97,8 @@ Each beat should state:
 - cost to characters  
 - cost to stability  
 - cost to coherence or memory  
+
+For short stories, also answer the six design-gate items in `/agents/short_story_drafting_agent.md` section 3.
 
 ### **F. Canon Check**  
 Final section:

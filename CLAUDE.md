@@ -33,7 +33,8 @@ Locked continuity lives in `bible/ARCHIVISTS_WAKE_STORY_BIBLE.md`,
 | Review drafts for promotion | `agents/canon_promotion_review_agent.md` (section 0 is the invocation) |
 | Promote a story | `docs/PLAYBOOK_NEW_STORY.md` Step 6b |
 | Brainstorm, outline, or revise | `agents/brainstorm_agent.md`, `agents/outline_agent.md`, `agents/revision_agent.md` |
-| Prose-level editing | `docs/STYLE.md`, especially section 12 (Prohibited Moves) and section 13 (Tone Checklist) |
+| Prose-level editing | `docs/STYLE.md`, especially sections 12 (Prohibited Moves), 13 (Tone Checklist), and 15 (House Tics) |
+| Choose or judge a premise | `docs/STYLE.md` section 16, `docs/STORY_OPPORTUNITIES.md`, and the design gate in `agents/short_story_drafting_agent.md` |
 | Frontmatter and enums | `docs/SCHEMA_QUICK_REFERENCE.md`; schemas in `docs/schemas/` |
 | Scripts, CI, tooling | `docs/STATUS.md`, `docs/USAGE.md`, and sections 3 and 6 of `docs/PROCESS_REVIEW_STORY_DRAFTING_2026_10_20.md` |
 
@@ -51,10 +52,13 @@ session:
 - Change the meaning of anything in `bible/`, `mechanics/`, `manuals/`, or
   `lore/`, including locked numeric values such as `memory_density`.
 - Rewrite manuscript prose outside a drafting task or an authorized revision.
-- Settle an item in section 7 (Open Author Decisions) of the process review:
-  the entity status rule, the commit type for new fiction, the glossary
-  enforcer's purpose, the novella and novel dependency policy, or which drafts
-  to promote. Surface these; do not decide them.
+- Settle an open item in section 7 (Open Author Decisions) of the process
+  review: the commit type for new fiction, the novella and novel dependency
+  policy, or which drafts to promote. Surface these; do not decide them. The
+  same goes for section 8 of `docs/REPOSITORY_REVIEW_2026_12_22.md`.
+- Reopen what the author has settled there: entity status follows
+  `docs/governance/source_first_approvals.md`, and the glossary scanner is
+  advisory.
 
 ## Repository Mechanics
 
@@ -66,8 +70,9 @@ session:
 - **Entities:** `characters/<Name>.md`; `atlas/<Name>.md` for locations,
   ships, stations, artifacts, and regions; `factions/<Name>.md`. Entity
   `metadata.status` allows only `canonical`, `speculative`, or `deprecated`.
-- **`cross_refs` and `references`:** both are required and usually
-  identical. `CONTRIBUTING.md` explains the distinction.
+- **`cross_refs` and `references`:** both are required and recorded
+  independently. `cross_refs` lists what appears; `references` lists causal
+  prerequisites. Never copy one into the other. See `CONTRIBUTING.md`.
 - **Generated artifacts:** `CANONICAL_INDEX.md`, `REFERENCE_MAP.json`, and
   `docs/link_map/LINK_MAP.md`. Never edit them by hand. Regenerate with
   `npm run linkmap:build` and commit them with the change that produced them.
@@ -80,6 +85,11 @@ session:
   `scripts/` are not wired into any npm script.
 
 ## Validation
+
+A green run proves the metadata is sound. No script reads the prose for sense,
+so wrong dates, miscounted rooms, and repeated premises all pass. Those are
+caught only by the verification ledger and craft pass in
+`agents/short_story_drafting_agent.md`, sections 5 and 6.
 
 ```bash
 npm ci                # node_modules is not committed; CI uses Node 20

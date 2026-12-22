@@ -4,18 +4,9 @@ This is the authoritative step-by-step recipe for contributing a new short story
 
 ## Prerequisites
 
-Before writing a single word, read the following in this order:
+Before writing a single word, complete the reading order in [`QUICKSTART_AGENT.md`](../QUICKSTART_AGENT.md). That is the only copy of the list.
 
-1. [`AGENT.md`](../AGENT.md) — non-negotiable canon rules and prohibited moves
-2. [`docs/STYLE.md`](STYLE.md) — prose voice, register, and sentence-level guidance
-3. [`mechanics/MEMORY_PHYSICS.md`](../mechanics/MEMORY_PHYSICS.md) — the core physics engine
-4. [`mechanics/ANCHOR_THEORY.md`](../mechanics/ANCHOR_THEORY.md) — pilot mechanics
-5. [`mechanics/CORRIDOR_MECHANICS.md`](../mechanics/CORRIDOR_MECHANICS.md) — corridor costs and failure states
-6. [`lore/POLITIES_AND_FACTIONS.md`](../lore/POLITIES_AND_FACTIONS.md) — political landscape
-7. [`bible/ARCHIVISTS_WAKE_STORY_BIBLE.md`](../bible/ARCHIVISTS_WAKE_STORY_BIBLE.md) — locked canon for Rell, Sutira, Estavan, Tari, Heliodrome, the Lattice Gap, and corridor mechanics
-8. At least one existing story in [`stories/short_story/`](../stories/short_story/) — the exemplar format
-9. [`docs/SCHEMA_QUICK_REFERENCE.md`](SCHEMA_QUICK_REFERENCE.md) — all allowed enum values at a glance
-10. [`agents/short_story_drafting_agent.md`](../agents/short_story_drafting_agent.md) — short-story drafting workflow for AI agents
+Then pass the design gate in [`agents/short_story_drafting_agent.md`](../agents/short_story_drafting_agent.md), section 3. It costs six lines and catches the most common failure in the current drafts: a sound premise the anthology has already used.
 
 ---
 
@@ -97,6 +88,12 @@ only on primary-canon stories and shared events sourced from primary-canon
 stories or the story bible. Do not turn a related draft into a causal
 prerequisite by copying the `cross_refs` list.
 See `CONTRIBUTING.md` for the full explanation.
+
+---
+
+### After the draft: verify, then revise
+
+No script reads the story for sense. Before creating entity files, run the verification ledger and then the craft pass ([`agents/short_story_drafting_agent.md`](../agents/short_story_drafting_agent.md), sections 5 and 6). Fix the prose first, because entity summaries, `events`, and timeline entries copy facts from it.
 
 ---
 
@@ -343,7 +340,10 @@ Before opening the PR, fill out `.github/pull_request_template.md`, including th
 Before submitting, confirm:
 
 - [ ] I know the next available IDs and have assigned them
-- [ ] I have read at least one canonical short story
+- [ ] I have read every `primary_canon` story and every draft whose entities mine touches
+- [ ] The premise passed the design gate, and the three differences from recent stories are real
+- [ ] The verification ledger reconciles: dates, counts, anchors, places, clues, costs, borrowed facts, names, leaks
+- [ ] The craft pass is done and the `docs/STYLE.md` section 15 limits hold
 - [ ] I have read `bible/ARCHIVISTS_WAKE_STORY_BIBLE.md` if using its locked characters, locations, or mechanics
 - [ ] My `themes` values are from the allowed enum list
 - [ ] All `metadata.status` values in entity files use `canonical`, `speculative`, or `deprecated`
