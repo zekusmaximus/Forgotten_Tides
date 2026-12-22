@@ -11,6 +11,7 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
+| `story-0020` (*The Inventory of Absence*), primary canon | `char-0025` Toma Vey; `char-0032` Ansa Ruddock; `loc-0014` Heavonly | Source approved December 22, 2026; the full profiles remain speculative pending separate claim review. Heavonly still says it is a "gateway to three galaxies", which the story no longer supports and the novel's notes list as undecided. Its `memory_density: 0.82` and upper-level detail also come from outside the story. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft

@@ -14,6 +14,7 @@ summary_200: "Heavonly is a high-memory-density political hub and gateway to thr
 cross_refs:
   characters:
     - char-0025
+    - char-0032
   locations: []
   factions:
     - fact-0002
@@ -39,7 +40,7 @@ coordinates:
 metadata:
   status: speculative
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-10-29T00:00:00.000Z'
+  modified: '2026-12-22T00:00:00.000Z'
 ---
 
 # Heavonly
@@ -68,3 +69,6 @@ the workers who keep the station functioning.
   practical lower-deck labor.
 - Lower-deck workers can observe evidence of large systems, but the location should
   not become an easy place to solve the flagship conspiracy without cost.
+- `story-0020` places Bay Twelve, an intake bay, between the freight hall and the east
+  lifts, and an unnumbered restricted-disposal room behind the cold stores on Level
+  Seven. Which body restricted custody answers to is not stated.

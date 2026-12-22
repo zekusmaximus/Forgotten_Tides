@@ -27,7 +27,7 @@ change or new story selection.
 | PR #62 | Story-0007 promoted to primary canon at `d9ec94d`. Approved prose unchanged; all six events primary and local. No profile status changes. |
 
 Current primary stories: **0001, 0004, 0007, 0008, 0011, 0012, 0013, 0015,
-0017, 0019, 0021, 0022** (0011 and 0019 added December 22, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
+0017, 0019, 0020, 0021, 0022** (0011, 0019, and 0020 added December 22, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
 this dated list does not override later source changes.
 
 PR #62 passed final-head local CI parity and all eleven GitHub checks,
@@ -114,7 +114,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
-| Other drafts and standalone definition reviews | 0010/0020; draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | 0010; draft Pull/Sleeve; wider Drift Clades claims; Toma Vey, Ansa Ruddock, and Heavonly profiles. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's

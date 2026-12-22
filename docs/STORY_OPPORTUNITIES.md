@@ -2,7 +2,7 @@
 
 A living document listing underexplored territory in *The Forgotten Tides* universe. Use this as a menu when deciding what to write next. Each entry describes a narrative gap, an open character arc, or thematic territory that is thin. Where a draft already touches an area, it is named so you can read it first and build on it rather than reinvent it.
 
-`story-0001`, `story-0004`, `story-0007`, `story-0008`, `story-0011`, `story-0012`, `story-0013`, `story-0015`, `story-0017`, `story-0019`, `story-0021`, and `story-0022` are primary canon. Other stories cited below are drafts: prior claims to reconcile with, not locked canon. Check `CANONICAL_INDEX.md` before trusting any coverage statement here.
+`story-0001`, `story-0004`, `story-0007`, `story-0008`, `story-0011`, `story-0012`, `story-0013`, `story-0015`, `story-0017`, `story-0019`, `story-0020`, `story-0021`, and `story-0022` are primary canon. Other stories cited below are drafts: prior claims to reconcile with, not locked canon. Check `CANONICAL_INDEX.md` before trusting any coverage statement here.
 
 Canon status checked: December 22, 2026. Opportunity inventory and theme counts last reviewed: October 20, 2026.
 
