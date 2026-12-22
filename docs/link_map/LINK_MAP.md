@@ -1,8 +1,8 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-11-01T19:23:42.428Z
+Generated: 2026-12-22T17:31:32.413Z
 
-## Entities (175)
+## Entities (176)
 
 - `char-0001` (character, primary_canon, weight 110)
 - `char-0002` (character, primary_canon, weight 110)
@@ -179,8 +179,9 @@ Generated: 2026-11-01T19:23:42.428Z
 - `term-0032` (term, primary_canon, weight 110)
 - `term-0033` (term, draft, weight 65)
 - `term-0034` (term, draft, weight 65)
+- `term-0035` (term, draft, weight 65)
 
-## Relationships (818)
+## Relationships (822)
 
 - `char-0001` → `char-0002` (characters; cross_refs, references)
 - `char-0001` → `char-0003` (characters; cross_refs, references)
@@ -865,9 +866,11 @@ Generated: 2026-11-01T19:23:42.428Z
 - `story-0018` → `story-0001` (stories; cross_refs, references)
 - `story-0018` → `story-0007` (stories; cross_refs, references)
 - `story-0019` → `char-0024` (characters; cross_refs, references)
+- `story-0019` → `fact-0002` (factions; cross_refs)
 - `story-0019` → `fact-0003` (factions; cross_refs, references)
 - `story-0019` → `fact-0004` (factions; cross_refs, references)
 - `story-0019` → `loc-0005` (locations; cross_refs, references)
+- `story-0019` → `loc-0013` (locations; cross_refs)
 - `story-0019` → `mech-0001` (mechanics; cross_refs, references)
 - `story-0020` → `char-0025` (characters; cross_refs, references)
 - `story-0020` → `fact-0002` (factions; cross_refs, references)
@@ -1000,6 +1003,8 @@ Generated: 2026-11-01T19:23:42.428Z
 - `term-0033` → `term-0013` (related_terms; related_terms)
 - `term-0034` → `term-0004` (related_terms; related_terms)
 - `term-0034` → `term-0028` (related_terms; related_terms)
+- `term-0035` → `term-0005` (related_terms; related_terms)
+- `term-0035` → `term-0030` (related_terms; related_terms)
 
 ## Orphaned Reference Targets (0)
 
@@ -1007,10 +1012,10 @@ _none_
 
 ## Statistics
 
-- **Total Entities**: 175
-- **Total Relationships**: 818
+- **Total Entities**: 176
+- **Total Relationships**: 822
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
 - **Primary / Working Canon**: 110
-- **Draft Entities**: 41
+- **Draft Entities**: 42
 - **Test / Sandbox / Deprecated Entities**: 7

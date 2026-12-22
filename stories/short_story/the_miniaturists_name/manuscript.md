@@ -15,7 +15,9 @@ cross_refs:
     - char-0024
   locations:
     - loc-0005
+    - loc-0013
   factions:
+    - fact-0002
     - fact-0003
     - fact-0004
   mechanics:
@@ -43,9 +45,9 @@ timeline:
     - event: Yaret agrees to register the Ivo-Senn lineage in the Core's heavy records
       timestamp: T0+1 shift
     - event: The corrected patent recognizes the family work and makes the Ivo-Senn name permanent in Consortium systems
-      timestamp: T0+2 shifts
+      timestamp: T0+1 shift+1h
     - event: Yaret leaves the Core carrying the cultural contamination of recognition
-      timestamp: T0+2 shifts+1h
+      timestamp: T0+2 shifts
 events:
   - id: event-story-0019-001
     timestamp: T0
@@ -83,7 +85,7 @@ events:
       - mech-0001
     causal_note: "Recognition has physical and cultural memory weight, stabilizing the name at a permanent cost."
   - id: event-story-0019-004
-    timestamp: T0+2 shifts
+    timestamp: T0+1 shift+1h
     summary: "The corrected patent recognizes the Ivo-Senn hand while giving the Consortium a durable handle on the clade lineage."
     canon_tier: draft
     source: stories/short_story/the_miniaturists_name/manuscript.md
@@ -105,10 +107,10 @@ continuity_notes:
   - "Yaret's cost is cultural and gravitational record-weight, not corridor travel, anchor burn, zero-anchoring, or recoverable memory loss."
 metadata:
   status: draft
-  word_count: 5300
+  word_count: 4635
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-22T17:31:26.000Z'
 tags:
   - drift-clades
   - mnemosyne-lattice-consortium
@@ -134,11 +136,11 @@ had been allowed to pass into usefulness without first being named.
 
 Yaret moved lightly among them.
 
-That was not metaphor. She was Drift Clade, raised in low memory and low gravity, built
-long-boned and careful. The Core pressed on her shoulders. It found the unreinforced spaces
-in her posture and corrected them. Her travel shoes kept trying to remember the lighter
-walk of home; the floor insisted on a public gait. By the third terrace her knees had begun
-to ache in the old way, the way clade bodies ached when architecture had too much opinion.
+She was Drift Clade, raised in low memory and low gravity, built long-boned and careful.
+The Core pressed on her shoulders. It found the unreinforced spaces in her posture and
+corrected them. Her travel shoes kept trying to remember the lighter walk of home; the
+floor insisted on a public gait. By the third terrace her knees had begun to ache in the
+old way, the way clade bodies ached when architecture had too much opinion.
 
 She had not come to the gallery to admire anything. She had come because a courier from
 Halix had sent her a quiet notice with no greeting and one line of warning:
@@ -179,7 +181,7 @@ deliberately uneven third notch.
 There.
 
 The third notch was the signature. Not a mark. A mistake preserved because removing it
-made the whole assembly lie. Stable-faction engineers smoothed everything. They believed
+made the whole assembly lie. Core engineers smoothed everything. They believed
 symmetry meant trust. Drift Clade miniaturists knew better. A part that small had to be
 left one honest imperfection or it began to believe it was an ideal object, and ideal
 objects were too vain to work under corridor stress.
@@ -193,7 +195,7 @@ Yaret had cut the third notch wrong on purpose every time since.
 The projection rotated. A fine line of annotation passed over the notch and called it
 proprietary tolerance variation.
 
-Yaret laughed once. It was not amusement. It was breath leaving a struck place.
+Yaret laughed once, as if someone had struck her below the ribs.
 
 A docent across the terrace looked up. He was young by Core standards, dense in the chest,
 dressed in the gray that meant Consortium authority pretending to be public service.
@@ -235,7 +237,7 @@ At last he touched his cuff.
 
 That was always the first violence.
 
-Drift Clade names were not built for Core rooms. They were working structures, temporary
+Ivo-Senn names were not built for Core rooms. They were working structures, temporary
 bridges between recent obligation and older release. Yaret had been Yaret Ivo-Senn for
 twelve years because her hand had remained in that work. Before that, in childhood, she had
 carried the lighter half of her mother's pod-name. Someday, if she left drive work or the
@@ -301,7 +303,7 @@ throat was copied badly and bloomed under load. Workshop diagrams."
 
 "Registered inheritance claim?"
 
-"It is not an inheritance stone."
+"It is not a light-bequest."
 
 "That is not what I asked."
 
@@ -329,9 +331,9 @@ made it more itself.
 
 Beside it, the clerk opened her submitted file.
 
-It was thin. Halix receipts. A repair log from an outer sleeve courier. Workshop diagrams
-with no institutional seal. A dead pod's maintenance note. A market broker's witness mark.
-Truths, all of them. Light truths.
+It was thin. Halix receipts. Three service logs from outer sleeve couriers. Two failure
+reports. Workshop diagrams with no institutional seal. A dead pod's maintenance note. A
+market broker's witness mark. Truths, all of them. Light truths.
 
 The two records sat side by side.
 
@@ -370,8 +372,7 @@ one. It preserves what enters with enough density to be preserved."
 
 "I believe you."
 
-That was worse than refusal. Belief without correction was a chair offered beside a locked
-door.
+That was worse than refusal.
 
 Yaret closed the tool case. The click sounded weak in the room.
 
@@ -389,9 +390,7 @@ She had expected it. The expectation did not soften the word.
 
 "Those are the two clean options."
 
-Drift Clade people distrusted clean options. Cleanliness hid the cut.
-
-"Say the dirty one," Yaret said.
+"Then say how the registration works," Yaret said.
 
 The clerk's eyes lifted.
 
@@ -456,11 +455,11 @@ Yaret stared at him.
 
 "Many patents compress contribution histories."
 
-"That is a beautiful sentence for theft."
+"Then write that she made it and I learned it."
 
-His mouth tightened. "It is an available sentence."
+"She would have to be registered. By name."
 
-"Not to me."
+"No."
 
 She stood too quickly. The chair's gravity caught at her hips. For one humiliating second
 she had to press both palms on the desk to stay upright.
@@ -499,11 +498,11 @@ survive indignity if it has been told the truth about itself. Her mother's coil 
 but the third notch remained stubborn and asymmetric. Yaret's was smallest. She had been
 proud of that once. Now it looked like a child trying to win an argument with scale.
 
-No breakthrough lived in the case. Nothing the galaxy had not already used. That was the
-insult. The work had succeeded so well that it had become background. Couriers ran lighter
-because clade hands had made drives less hungry. Lattice offices filed schedules as if
-their messages moved through space by administrative virtue. Inner-ring engineers gave
-lectures on regulation packages and never once asked why the little throat did not bloom.
+The galaxy already used everything in the case. That was the insult. The work had succeeded
+so well that it had become background. Couriers ran lighter because clade hands had made
+drives less hungry. Lattice offices filed schedules as if their messages moved through
+space by administrative virtue. Inner-ring engineers gave lectures on regulation packages
+and never once asked why the little throat did not bloom.
 
 Yaret touched the old coil.
 
@@ -511,11 +510,11 @@ Memory gathered through use. Even an object that stored nothing deliberately cou
 heavy with handling. The coil had crossed enough palms to know it was not alone. Under her
 finger, it answered with a faint warmth.
 
-Not a memory stone. Not a reliquary. Just work, remembered by hands.
+It was only work, remembered by hands.
 
 Her badge chimed near the end of the shift.
 
-The pod reply arrived as a voice packet. No image. Drift Clade elders avoided image when
+The pod reply arrived as a voice packet. No image. The pod's elders avoided image when
 the room receiving it belonged to another power.
 
 The voice was her mother's, thinned by relay and restraint.
@@ -576,9 +575,9 @@ rank. Yaret descended in a lift that named each tier in a calm voice and ignored
 her ears tightened. By the time the doors opened, her tool case felt as if it had filled
 with water.
 
-The clerk was waiting at a long table of dark fiber. Not the same desk. Not the same room.
-This room did not pretend comfort. Its walls were lined with inactive registry plates, each
-one dull until called. The table had no chairs.
+The clerk was waiting at a long table of dark fiber. This room did not pretend comfort. Its
+walls were lined with inactive registry plates, each one dull until called. The table had no
+chairs.
 
 "You returned," he said.
 
@@ -610,7 +609,7 @@ your owner. It will make the Consortium able to find you."
 
 "And anyone who later claims the line."
 
-"No one claims a clade line forever."
+"No one in my pod claims a line forever."
 
 "They will now, if they use this one."
 
@@ -646,7 +645,7 @@ The projection trembled.
 
 Yaret's mouth dried.
 
-In clade speech, Ivo-Senn was two obligations leaning together. Ivo, the bench hand.
+In her pod's speech, Ivo-Senn was two obligations leaning together. Ivo, the bench hand.
 Senn, the line that had left stable habitats three generations back and learned how to
 make parts behave in rooms that forgot corners. Joined, they meant the people currently
 answerable for this work. Not blood exactly. Not property. A promise with an exit.
@@ -681,9 +680,9 @@ She placed both palms on the plate beside the coils.
 Cold moved into her hands. The plate was reading not her thoughts but the memory pressure
 around them: the bench, the coil, the hand over hers correcting the notch, the old lesson
 that a small part must be allowed one honest flaw. Personal memory. Low mass. Stable.
-Enough to carry shape, not enough to overpower. She did not give the Core her mother's
-voice. She did not give it the pod's galley or the names of dead apprentices. She gave it
-only the work as work had touched her.
+Enough to carry shape, not enough to overpower. She kept back her mother's voice, and the
+pod's galley, and the names of dead apprentices. She let it read only the work as work had
+touched her.
 
 The plate accepted the boundary.
 
@@ -708,10 +707,9 @@ work."
 
 The room grew heavy.
 
-Not dramatically. No alarms. No shining. The registry plates along the walls woke one by
-one in a low sequence, each accepting a duplicate. Yaret's hands pressed harder against the
-table. The coils did not move, but their projections deepened, lines becoming grooves the
-room could lean on.
+The registry plates along the walls woke one by one in a low sequence, each accepting a
+duplicate. Yaret's hands pressed harder against the table. The coils did not move, but their
+projections deepened, lines becoming grooves the room could lean on.
 
 The name entered the plate.
 
@@ -723,7 +721,7 @@ Then it became a thing.
 
 Yaret felt it in her wrists first, a small downward pull. Then behind the tongue, where the
 name had always been light enough to alter. The hyphen, which had once been a bridge, set
-like cooled metal. Not painful. Worse: accurate.
+like cooled metal.
 
 The plate weighed the lineage against the patent.
 
@@ -733,9 +731,9 @@ which theft becomes infrastructure. The room hummed with it.
 
 The old coil answered.
 
-Not loudly. It was not a reliquary. It did not sing. It simply held its shape under
-attention. The mother's coil held beside it. Yaret's coil held beside both. Three small
-objects, cut wrong in the same exact way, refused to be separate accidents.
+It held its shape under attention. The mother's coil held beside it. Yaret's coil held
+beside both. Three small objects, cut wrong in the same exact way, refused to be separate
+accidents.
 
 The registry plate sank a fraction into the table.
 
@@ -753,9 +751,6 @@ belonged to them.
 Yaret exhaled.
 
 The room did not lighten.
-
-That was the part she had known and still hoped against. Corrected records did not weigh
-less. They weighed differently.
 
 The clerk removed the coils from the plate and returned them to her cloth with more care
 than she expected.
@@ -798,9 +793,8 @@ The compact drive throat still lay under glass.
 
 The display text had changed.
 
-The line was smaller than the Consortium names. Of course it was. The Core loved hierarchy
-as much as it loved preservation. But the line was there, fixed into the exhibit's
-provenance:
+The line was smaller than the Consortium names. The registry had wanted contributors, and
+she had refused it any. But the line was there, fixed into the exhibit's provenance:
 
 Ivo-Senn Drift Clade miniaturist line, prior art basis.
 
@@ -825,11 +819,7 @@ know."
 
 "Most people didn't," the student said.
 
-Yaret wanted to say, *That is the point.*
-
-She wanted to say, *Now you know too much in the wrong way.*
-
-She said nothing.
+Yaret said nothing.
 
 The display glass warmed under the attention of three viewers. The line held. Her wrist
 ached. Somewhere very far away, perhaps only in her imagination and perhaps not, a workshop
@@ -853,11 +843,7 @@ He nodded, but the room did not. The room had learned the formal version and pre
 
 "The correction is visible," he said. "I am glad the process resolved."
 
-Resolved. A Core word. A word for knots tightened until they stopped looking like knots.
-
-"It has not resolved," she said. "It has acquired a label."
-
-He had no training for that. He gave a small professional bow and left.
+She did not answer. He gave a small professional bow and left.
 
 Yaret remained until the student and courier moved on. Then she touched the glass again.
 
@@ -865,19 +851,6 @@ The throat unfolded in projection. The third notch turned through the light, no 
 for being public. Under it, the annotation had changed.
 
 INTENTIONAL ASYMMETRY, IVO-SENN HAND.
-
-There was justice in seeing that.
-
-The justice did not purify anything. It did not return the uncredited years. It did not
-make the patent less useful to the Consortium's centralizing work. It did not keep claim
-offices from finding the pod or contractors from offering licensed correction services to
-people who had repaired these parts before the Core learned to pronounce their names.
-
-But the notch was no longer called proprietary.
-
-Yaret let herself stand with that much.
-
-Only that much.
 
 ## VI. The Name's Weight
 
@@ -902,15 +875,12 @@ YARET IVO-SENN.
 
 The gate waited, courteous and immovable.
 
-Yaret Ivo-Senn, then.
+"Yaret Ivo-Senn, then."
 
 It opened.
 
-She disliked how easy the admission became once she gave the Core what it had already
-decided she was.
-
-Her pod's second reply arrived while she waited for the outbound shuttle. This one was
-text, brief enough to survive poor relays.
+The outbound shuttle was most of a shift late. Her pod's second reply arrived while she
+waited for it. This one was text, brief enough to survive poor relays.
 
 *The old bench holds level. Children are touching the left leg and saying the line. We have
 covered it with cloth until the adults decide whether to be grateful.*
@@ -923,23 +893,6 @@ A second line arrived after a delay.
 correctly.*
 
 Yaret laughed. This time it nearly became laughter.
-
-Then the ache followed.
-
-Children saying the line. The bench holding level. The Core's heavy record traveling
-outward through market relays, courier training updates, procurement corrections, public
-curiosity. A family name becoming a small gravity well in a culture that survived by not
-letting wells grow too deep.
-
-The apprentices would benefit. They would also inherit a hook.
-
-The old workshop would firm. It would also become easier to find.
-
-The Ivo-Senn hand would not vanish into Consortium patent language. It would also be less
-able to vanish at all.
-
-Recognition was not the opposite of erasure. It was another pressure placed on the same
-bone.
 
 The shuttle docked with a clean Core chime. Around Yaret, travelers rose and gathered
 their bags. Her tool case sat at her feet. It felt heavier than it had when she arrived.
@@ -955,49 +908,8 @@ official and mild.
 
 Yaret almost corrected him.
 
-Instead she paused.
-
-The correction would not release the name. Not here. Not anymore. It would only make the
-attendant apologize for a weight he had not built and could not lift.
-
 "Safe transit," she said.
 
 She stepped into the shuttle.
-
-The cabin was narrow, built for Core passengers who trusted mass. Yaret took a seat by the
-small window and set the tool case across her lap. As the clamps withdrew, the Core filled
-the glass: terraces, archive spines, transit rings, public corridors bright with the dense
-confidence of a place remembered by too many systems to fail honestly.
-
-Somewhere inside it, her name was cooling into permanence.
-
-She rested one hand on the case.
-
-"Ivo-Senn," she said quietly, testing the weight.
-
-The name answered. Not with comfort. Not with accusation. With presence.
-
-At home, perhaps, they would learn a new ritual for it. Not a release. The Core had taken
-that option. Something smaller and more difficult: a way to carry the nail without
-mistaking it for the hand, a way to hang tools on it without letting it fasten the living
-to the wall.
-
-Yaret did not know the ritual yet.
-
-She knew only the work.
-
-The shuttle turned toward the outer relays. The Core slid behind them, still bright, still
-heavy. Ahead, the Drift waited with its lighter rooms, its soft corners, its benches that
-remembered just enough to hold and forgot just enough to let go.
-
-Yaret carried the corrected patent in the public record and the contaminated name in her
-mouth.
-
-Justice had mass.
-
-So did a wound.
-
-She held both, because the part was small, the notch was ugly, and the drive would fail if
-anyone smoothed it clean.
 
 **END**

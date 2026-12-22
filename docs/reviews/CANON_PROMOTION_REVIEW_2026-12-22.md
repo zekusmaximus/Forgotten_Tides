@@ -2,8 +2,14 @@
 
 Review date: December 22, 2026
 Contract: [canon_promotion_review_agent.md](../../agents/canon_promotion_review_agent.md)
-Status: findings only. No manuscript, entity, lexicon, timeline, or lore file was
-changed, and nothing was promoted.
+Status at review: findings only. No manuscript, entity, lexicon, timeline, or
+lore file was changed, and nothing was promoted.
+
+**Update, December 22, 2026.** The author approved story-0019 F1 to F15, with the
+naming custom treated as one pod's (question 3). All 15 are applied, and the
+lexicon entry took `term-0035`, so story-0011's entry needs the next free ID. The
+scores below describe the text before those fixes. Story-0019 is still a draft,
+and D has not been scored again. Story-0011 is unchanged.
 
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
@@ -235,7 +241,8 @@ the custom (question 3), and the surname (question 4).
 
 ## 7. Fix list by story
 
-All replacement text is proposed, not applied. Each quoted passage was checked
+All replacement text was proposed, not applied, at the time of review; see the
+update at the top for what has landed since. Each quoted passage was checked
 against the manuscript at `1da08b9`. "Cut" means delete the passage and close
 the gap.
 
@@ -574,7 +581,9 @@ again from the revised manuscripts.
 - `characters/Oren_Vale.md` and `characters/Yaret_Ivo-Senn.md` are
   `speculative`. Each needs a claim-by-claim review after its story is approved.
   Two of Oren's claims have no support in the prose: his species (line 37) and
-  his guilt over incomplete reporting (line 75).
+  his guilt over incomplete reporting (line 75). Yaret's file still speaks of
+  "Drift Clade impermanence" in its watchlist, which is wider than the single-pod
+  custom the author chose.
 - `atlas/Halix_Exchange.md:148` and `docs/STORY_OPPORTUNITIES.md:35, 92` call
   these stories drafts and would need rewording.
 - `atlas/Remnant_Seas.md:23` and `atlas/Mnemosyne_Lattice_Core.md:24` list no
