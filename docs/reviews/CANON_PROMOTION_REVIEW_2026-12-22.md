@@ -21,6 +21,20 @@ applied.
 **61/70 with D = 4**, which met the author's condition. **Story-0019 is now
 primary canon.** Section 11 is the record. Story-0011 remains a draft on Hold.
 
+**Revision, December 22, 2026.** The author approved revising story-0011 from the
+brief in section 7. R1, R2, and F1 to F13 are applied, some in different words.
+Section 12 lists what changed and where it departs from the brief. The scores for
+story-0011 in sections 2 and 6 describe the text before the revision.
+
+**Rescore of story-0011, December 22, 2026.** A new reader scored the revision at
+**60/70 with D = 4**, which is **Promote** with no margin. Section 13 has the scores
+and ten suggested edits. The author then approved the edits, and T1 to T10 are all
+applied.
+
+**Promotion of story-0011, December 22, 2026.** Another new reader scored the edited
+text at **60/70 with D = 4**, which met the author's condition. **Story-0011 is now
+primary canon.** Section 14 is the record.
+
 Short references: `0011:n` is
 `stories/short_story/the_quiet_census/manuscript.md`, line n. `0019:n` is
 `stories/short_story/the_miniaturists_name/manuscript.md`, line n. Other
@@ -602,7 +616,8 @@ again from the revised manuscripts.
 
 ## 8. Author decisions
 
-1. **Which story keeps the mother's lesson that a map is a promise?**
+1. **Which story keeps the mother's lesson that a map is a promise?** *Settled
+   December 22, 2026: story-0011, by its promotion.*
    - *Story-0011 keeps it (recommended).* The line is what the rendering damages:
      he still has "A map is only a promise to return carefully" and no longer
      knows where to return (0011:475-479). Story-0016 would need a different
@@ -860,3 +875,247 @@ approval.
 Three have a small logic problem behind them: a plate the size of two hands holds
 three coils and both her palms (0019:572, 655), a plate as thin as a page is
 "closed" (0019:744), and her return to the gallery has no motive (0019:760).
+
+## 12. Revision of story-0011
+
+The author approved revising the story from the brief in section 7. The prose goes
+from 3,085 to 3,049 words. No scene is added, removed, or reordered. The outcome
+changes in one respect: the custody claim now stays open at the end.
+
+### Where the revision departs from the brief
+
+**R1 needed more than the sample text.** The sample makes the pocket move, so that
+only Oren's memory can lead back to it. Two gaps were left.
+
+- *Nothing sent the shard back to the pocket.* He gives up the way to a place the
+  shard is no longer in. Scene II already had the answer: the shard shifts to
+  point at the scar tissue. Scene III now uses it. "Released, it would find its way
+  back there, and he would know where to look." This is his inference, and the
+  continuity notes say so.
+- *Nothing required the star.* The lesson went because it happened to be attached.
+  Now he finds the star "at the start of every watch" in scene I, and gives it up
+  in scene IV "because with that left to him he could work out the rest."
+
+**R2 goes past the sample text.** A light that stays red is a mark with no
+consequence. The clerk already warned that custody could compel recovery, so that
+line now adds that Oren would be ordered to guide the cell in. In scene V the order
+arrives, and he acknowledges it. The Orders are coming, and they have named as
+guide the one person who can no longer find the way. No penalty is invented, and
+`characters/Oren_Vale.md` still holds.
+
+**Smaller departures.**
+
+| Item | Brief | Applied |
+|------|-------|---------|
+| F6 | "the first star he had ever found without help" | "the first star he had ever learned," because his mother teaches it to him in scene II |
+| F11, line 537 | "It was true, and no one could use it." | Applied. The report also marks both of its cuts, so that the sentence holds. |
+| F13 | `term-0035` | `term-0036`; story-0019 took the earlier ID |
+
+### Changes the brief did not list
+
+All of these answer a fault the review counted, or a slip found while tracing the
+revised text.
+
+- **Negation fragments and negated definitions.** Rephrased in every scene. By
+  script, fragments fall from 23 to 2, at most one in any scene.
+- **Aphorisms.** Cut "Resenting clerks was a waste of gravity," "A chapel for
+  custody," "Starved of shame," "That was the mercy and the terror of the place,"
+  and "Then it understood emptiness."
+- **The mother's first maxim.** "Make the body small and accurate" becomes
+  something she did: she put a cup in his hands before a hard question and made
+  him finish it. That leaves the map as her one saying, and gives the last line
+  something to answer.
+- **A physical trace instead of a coined term.** "Kin pressure" becomes a slight
+  settling of dark matter around the cup.
+- **A fact he could not know.** The band is no longer cold "in the same intimate
+  way" as a pilot's ring. He is not a pilot.
+- **Frontmatter.** The report now has an event, `event-story-0011-005`. Summaries
+  no longer say the memory held coordinates, because the prose says it did not.
+
+### Still open
+
+- Section 8, question 1. This story keeps the mother's lesson about maps, as it
+  did before. Draft story-0016 is untouched.
+- `docs/STYLE.md` section 16. The story still ends at the bench with the record
+  made, which is the anthology's most repeated shape. What now differs is that the
+  record is not the end of the matter.
+- The craft score, which had to come from a new reader. Section 13 has it.
+
+## 13. Rescore of story-0011 after the revision
+
+Text scored: commit `4f0133b`, 3,049 words. In this section `0011:n` means a line in
+that version.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 4 | 4 | 12 | The cost is paid on the page and never reversed (0011:473-488, 585-586). Deduction: the shard's return is inferred from one shift but stated flatly (0011:374-375), and the moving pocket has a rule with no reason (0011:360-361). |
+| B Bible compliance | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 4 | 8 | The refusal is restrained (0011:384-432). Deduction: whimsy near the climax (0011:502, 556-557), and doctrine explained at the moment of consent (0011:470-471). |
+| D Craft and structure | 2 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 10 | No contradiction and no story prerequisite. |
+| F Repository hygiene | 3 | 4 | 4 | Events match the chronology. Deduction: `summary_200` says the shard "sings," and the prose says it gave no sound (0011:211). |
+| G Canon value | 3 | 3 | 3 | Useful but local. The map lesson repeats in draft story-0016. |
+| **Total** | **53** | **60 / 70** | | |
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**, with no margin. One point lost anywhere makes it
+Promote after fixes.
+
+**Why D is 4.** Every scene ends on a changed state. The star, the empty third cup,
+the tea, and the shard's shift are planted early and paid off. The order to guide
+arrives after the loss that defeats it, so the ending is not soft. The reader
+counted two lines that still explain, and part of a third (0011:539, 590-591,
+371-372), and read them as isolated.
+
+**Why not 5.** The route logic asks for some goodwill (0011:357-375), the clerk's
+best argument is never answered (0011:400-401), and the last page returns to the
+report's accuracy after its strongest line.
+
+**What the reader understood unaided.** Asked before scoring to say what Oren loses
+and why, the reader gave the intended answer: the star has to go because the route
+hangs on it, and the Orders have named a guide who can no longer guide. That was the
+fault behind the Hold.
+
+**The gap that is left.** The chip still holds the way in, and it leaves by the same
+lock as the shard. T1 below closes it.
+
+### Suggested edits
+
+None is required by the contract. They were proposals when this section was written
+and have since been applied. T1 to T5 matter most.
+Where the wording differs from the reader's, the reason is given.
+
+| # | Lines | Current | Proposed |
+|---|-------|---------|----------|
+| T1 | 494-495 | "It was the only way in now, and it could not stay aboard. Oren put it into the sample cup with the black shard." | "It was the only way in now, so it would go in with the shard. Oren put it into the same cup." |
+| T2 | 590-591 | "Two absences, one of them entered accurately enough to trouble anyone who read carefully." | "Two absences." |
+| T3 | 360-361 | "someone had to have made a memory of the way in." | "someone had to have made a memory of the way in, and a remembered way kept its shape while the folds moved around it." |
+| T4 | 166-167 | "He had brought in the morning's catch alone, and now" | "He had gone out alone for the morning's catch, and now" |
+| T5 | 12 | "one shard sings with stable memory"; "Publishing the full assay would trigger Archivist custody and Mnemosyne Lattice Consortium extraction claims." | "one shard holds stable memory"; "His preliminary classification triggers an Archivist custody request and a Mnemosyne Lattice Consortium declaration of interest." |
+| T6 | 483-484 | "He found the warmth at his neck and a sentence with its center removed." | "He found the warmth between his shoulders, and one sentence." |
+| T7 | 272-273, 466 | "her hand on the back of his neck"; "hand at the back of his neck" | "her hand between his shoulders"; "hand between his shoulders" |
+| T8 | 497-498 | "He would not have called it gratitude, and was glad of that." | Cut. |
+| T9 | 470-471 | "Ethical rendering required consent. Coercion left scars in the stone, and the Orders, for all their failures, had taught him that much with severity." | "Coercion left scars in the stone. The Orders had taught him that much." |
+| T10 | 556 | "The white light went dark." | "The white light went dark, its threshold unmet." |
+
+- **T1.** The reader proposed that the chip begin to clear as it falls. The slate has
+  just called it stable (0011:490-492), so that would contradict the text and add a
+  rule about chips. Sending the key in with the shard needs neither.
+- **T6.** The sentence is quoted whole in the next line, so its center is not
+  missing. The reader's wording explains that. This wording lets the next two lines
+  show it.
+- **T7.** The hand on the back of the neck is also the central image of primary
+  story-0004 (its line 512). The reader noted this and proposed no change.
+
+These take the story to 3,019 words.
+
+**Nearest story.** Primary story-0015, three of five: premise, opponent, and the
+release through a lock. Cost and final image differ. That is below the four-match
+threshold.
+
+**If this story is promoted,** question 1 in section 8 is settled in practice. The
+map lesson becomes locked here, and draft story-0016 has to change its version
+(0016:542-545) before it can be promoted.
+
+**Independence of this reader.** It reported opening none of the barred files and no
+git history. It could see that the story had been revised, and the review contract
+itself mentions the lesson shared with story-0016. It named A as its least certain
+score and D as the next. Either one falling to 3 would take the story out of the
+Promote band.
+
+## 14. Second rescore and promotion of story-0011
+
+**Authorization.** The author approved applying T1 to T10, a rescore by a new reader,
+and promotion if the story still qualified: a total of at least 60, D of at least 4,
+and no hard-gate failure.
+
+**Text scored and promoted:** commit `e38e81c`, 3,019 words. The body is
+byte-identical in the promoted file. SHA-256 of the text after the frontmatter:
+
+```text
+612491fd3002b919637612e2592a381061b25c0832f6b8761a1559de27376ffd
+```
+
+| Criterion | First review | After revision | After T1 to T10 | Points | Evidence for the final score |
+|-----------|--------------|----------------|-----------------|--------|------------------------------|
+| A Metaphysical fidelity | 4 | 4 | 4 | 12 | The route as memory rests on `lore/MEMORY_ECONOMY.md:40` and `mechanics/MEMORY_PHYSICS.md:77`. Deductions: the shard's return is stated as certain from one small shift (0011:375-376), and its change of pressure is not explained (0011:498). |
+| B Bible compliance | 5 | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 4 | 4 | 4 | 8 | Restrained. Deductions: two light touches (0011:220, 428) and crowded personification. |
+| D Craft and structure | 2 | 4 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 5 | 10 | No contradiction and no story prerequisite. |
+| F Repository hygiene | 3 | 4 | 4 | 4 | `word_count` is exact and events match the chronology. Deduction: one false causal note, corrected at promotion. |
+| G Canon value | 3 | 3 | 3 | 3 | First primary story set in the Remnant Seas. Deduction: close to primary story-0008, and a conceit shared with draft story-0016. |
+| **Total** | **53** | **60** | **60 / 70** | | |
+
+In this section `0011:n` means a line in that version.
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**, with no margin
+
+**Why D is 4.** The setup is planted early: the trip alone, the star, the lesson, the
+shard turning. Scene IV holds a real and irreversible act, and scene V adds a turn.
+The reader found no slack scene and no soft ending, and read three lines that still
+explain as isolated (0011:539, 541-542, 590).
+
+**How firm this is.** Two readers in a row reached 60 with D at 4, on two versions of
+the text, without seeing each other's scores. That is some support. It is still the
+lowest score that promotes, and the ten edits did not raise it. Both readers named A
+as the least certain score; at 3 the total would be 57. This reader could also see
+that promotion was hoped for, and said it set that aside.
+
+**The weakest point in the story.** Recovery is unlikely, not impossible. The Orders
+have the field, the resonance curve, and a shard that was first found by an ordinary
+collecting trip. The prose claims only that nobody can be led there, so this is a
+limit and not a contradiction. A sequel may use it.
+
+**Nearest story.** This reader put primary story-0008 first, three of five: an
+Archivist assayer with an anomalous stone, the Orders' review chain, and one memory
+tied to a mother's place. Earlier readers put primary story-0015 first, also three of
+five. Both are below the four-match threshold.
+
+### What the promotion changed
+
+- Manuscript: the tier and status fields, `retrieval_role`, the tier of its five
+  events, and `metadata.modified`. The original frontmatter formatting was kept after
+  confirming that its parsed values match the promotion tool's output.
+- One sentence of metadata, corrected before the text locked. The causal note on
+  `event-story-0011-002` said the anomaly was "explicitly framed as evidence with
+  several possible explanations." The prose names none. It now reads "The prose treats
+  the anomaly as evidence of unresolved origin, not as settled canon."
+- The five events stay local. No other story refers to them, so none was added to
+  `data/timeline/events.yaml`.
+- `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`, and
+  `docs/EDITORIAL_REVISION_PLAN.md` no longer call the story a draft.
+- `atlas/Remnant_Seas.md` now lists story-0011 in `cross_refs`.
+  `atlas/Mnemosyne_Lattice_Core.md` now lists story-0019, which section 7 called for
+  and the earlier promotion missed. No other field changed in either, apart from the
+  modified date.
+- The review contract's note on the map lesson now says that story-0016 has to change.
+
+### What it did not change
+
+- `char-0015` Oren Vale stays `speculative` and `term-0036` Rendering Chip stays
+  `draft`. Each needs separate approval. The profile is now listed in
+  `docs/governance/provisional_profiles.md`, with the three points to settle.
+- No mechanics, lore, faction, or map file changed. The shard proves nothing about
+  the origin of memory, and the moving pocket sets no general rule.
+- Draft story-0016 is untouched.
+
+### Optional wording, not applied
+
+None is required. The promoted text is the scored text, so these were left out. Any
+of them would now be an edit to primary canon and needs the author's approval.
+
+| Lines | Current | Proposed |
+|-------|---------|----------|
+| 372-373 | "He could give the institutions nothing and still betray the shard by remembering too well." | "He could refuse them tonight. He did not trust himself to go on refusing while he still knew the way." |
+| 376 | "Released, it would find its way back there," | "Released, it would likely go back there," |
+| 467 | "His mother's hand between his shoulders came with it." | "He felt his mother's hand between his shoulders, and did not know whether it would go too." |
+| 498 | "The shard's pressure changed." | Cut. |
+| 539 | "It was true, and no one could use it." | Cut. |
+| 556-558 | From "The blue remained for three breaths, considering" to "held there." | "The blue remained for three breaths. Then it dimmed to a thin line and held there." |
+
+The first is the most useful. He has just refused one order, and the prose does not
+say why he could not refuse the next.

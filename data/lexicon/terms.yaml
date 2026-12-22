@@ -422,3 +422,14 @@ terms:
     first_appearance: The Miniaturist's Name
     canonical_source: stories/short_story/the_miniaturists_name/manuscript.md
     status: draft
+
+  - id: term-0036
+    term: Rendering Chip
+    definition: A blank reliquary carrier, about the size of a tooth, that lets a trained person render one of their own low-mass personal memories in the field without a tuner's bench. The rendered memory leaves the donor permanently. An unassayed, untuned chip is not a substitute for a tuned memory stone in a drive.
+    category: Technology
+    related_terms:
+      - term-0014  # Memory Stone
+      - term-0016  # Personal Memory
+    first_appearance: The Quiet Census
+    canonical_source: stories/short_story/the_quiet_census/manuscript.md
+    status: draft
