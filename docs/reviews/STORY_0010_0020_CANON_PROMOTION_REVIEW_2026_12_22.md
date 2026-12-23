@@ -3,7 +3,8 @@
 This review scores drafts 0010 and 0020 and settles one question: which of them, if
 either, can keep the climax they share with story-0019, now primary canon.
 
-**Answer: neither.** Both stay at draft.
+**Answer: neither.** Both stay at draft. (Both were later revised and promoted; see the
+updates below.)
 
 - **Story-0019 keeps the climax.** It is locked, and it is the only one of the three
   where giving a name weight is the injury.
@@ -32,7 +33,12 @@ Sera Venn is now Sera Dask. Section 13 is the record.
 
 **Rescore of story-0010, December 23, 2026.** A new reader scored the revision at **61/70
 with D = 4**, which is in the Promote band. Two failing ledger rows have to be fixed first.
-Section 14 has the scores and the fixes. None is applied yet, and the story is still `draft`.
+Section 14 has the scores and the fixes. The author then approved the fixes, and T1 to T13
+are applied.
+
+**Promotion of story-0010, December 23, 2026.** Another new reader scored the edited text at
+**61/70 with D = 4** and no failing ledger row, which met the author's condition.
+**Story-0010 is now primary canon.** Section 15 is the record.
 
 **Linked profiles, December 23, 2026.** The author approved Toma Vey, Ansa Ruddock, and
 Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md).
@@ -861,3 +867,112 @@ history. It knew that earlier scores existed but had not seen them. It read a pr
 also ends at 61/70, settled D before adding up, and said that it could not rule out some
 anchoring. It skimmed short stretches near the ends of stories 0019 and 0022. I checked every
 passage quoted in this section against the file.
+
+## 15. Second rescore and promotion of story-0010
+
+**Authorization.** The author approved applying the fixes in section 14, a rescore by a new
+reader, and promotion if the story reached Promote: a total of at least 60, D of at least 4,
+and no hard-gate failure.
+
+**Text scored:** commit `053e7d5`, 4,676 words. In this section `0010:n` means a line in that
+version. The promoted file has the same line numbers.
+
+**What was applied:** T1 to T13. T14 was not, so "The institution had found a way to blame her
+for remembering" stays. Two edits differ slightly from section 14. T7 reads "The first night,
+I had dropped a stylus," so that Garrow's account keeps its starting point. T11 reads "it had
+been in and out of there since third bell. It had not left a mark on the cloth."
+
+| Criterion | First review | After revision | After T1 to T13 | Points | Evidence for the final score |
+|-----------|--------------|----------------|-----------------|--------|------------------------------|
+| A Metaphysical fidelity | 4 | 4 | 4 | 12 | Orientation is lost on the page, and no cost is refunded (0010:392-396, 684-685). Deductions: looking makes a colleague "heavier" (0010:234), which the bible says only of corridors, and Garrow's hand resets the seam at no stated cost (0010:523-524). |
+| B Bible compliance | 5 | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 3 | 4 | 4 | 8 | A physical sign in every scene. Deductions: a retort (0010:306) and a narrator's verdict (0010:330). |
+| D Craft and structure | 2 | 4 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 5 | 10 | No contradiction, no story prerequisite, and both character profiles match the prose. |
+| F Repository hygiene | 4 | 4 | 4 | 4 | Events match the chronology. Deductions: one inaccurate event note (0010:125), and no link back from the Core's or the Consortium's file. |
+| G Canon value | 2 | 4 | 4 | 4 | Gives the Consortium's concealment a face and leaves the cause of the drift open. |
+| **Total** | **51** | **61** | **61 / 70** | | |
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**, with one point to spare and no required fix
+
+**Why D is 4.** Every scene ends in a changed state. The rule of looking away is planted, fails
+to certify the seam, and then convicts Garrow. The last image changes the relationship and does
+not summarize it. **Why not 5.** The obstacle at the climax depends partly on Sera leaving out
+things she knows and never promised to hide.
+
+**How firm this is.** Two readers gave the same total and the same score on every criterion, on
+two versions, without seeing each other's work. The margin is still one point. A drop of one in
+A, B, C, D, or E would put the total at 58 or 59. The second reader named A as the least
+certain score. A at 3 would make 58, and A at 5 would make 64. This reader could also see that
+promotion was hoped for, and said it set that aside.
+
+**Nearest stories.** Story-0020: one full match of five and one partial. Story-0017: one full
+and two partial. The threshold is four.
+
+### What the promotion changed
+
+- **Prose:** nothing. The promoted text is byte for byte the text that was scored. SHA-256 of
+  the text after the frontmatter:
+
+```text
+13729f67c8be83a379b3ab5e9d22683df74c589ca66e06af5c1cae7867e62df8
+```
+
+- **Manuscript frontmatter:** the tier and status fields, `retrieval_role`, the tier of its
+  seven events, and `metadata.modified`. The original formatting was kept after confirming that
+  its parsed values match the promotion tool's output.
+- **One metadata correction before the text locked.** The note on the sixth event said that the
+  sealing stops because the crew learns the drift is spreading. In the prose it stops at Sera's
+  warning, so the note now says that. Garrow's readings are what get the tier cleared.
+- **Events:** the seven stay local. No other story refers to them, so none was added to
+  `data/timeline/events.yaml`.
+- **Lists:** `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`, and
+  `docs/EDITORIAL_REVISION_PLAN.md` now count the story as primary canon.
+- **Review contract:** its notes on story-0010 were out of date and have been replaced.
+
+### What it did not change
+
+- `char-0014` Sera Dask and `char-0033` Emmet Garrow stay `speculative`. Each needs separate
+  approval, and both are now listed in `docs/governance/provisional_profiles.md`.
+- No mechanics, lore, faction, atlas, or map file changed.
+
+### What this locks for the drafts
+
+- **Story-0014** shares Garrow's argument that telling frightened people the truth can bring a
+  station down (0014:221-223, 273-274, 525). It has to give its version a different basis or a
+  different outcome, as well as giving up its praise of chalk (0014:836-839).
+
+### Weak rows left in the text
+
+The reader found no failing row. These are the ones it called weak that matter most.
+
+- **What Sera leaves out.** The lead asks whether the seam is getting worse. Sera knows from
+  the captures that it is (0010:204), but says only that there are six nights of pictures. The
+  obstacle holds because the lead needs a name as well as a trend (0010:628-629).
+- **Seams not counted.** By Garrow's readings two seams were wrong when Sera looked, and three
+  when the lead did (0010:721-723). Each mentions only the one in front of them.
+- **The white mark.** It does not brush off, and he had been behind the pipe for six nights, yet
+  Sera had "never before seen anything on his jacket" (0010:258-259).
+
+### Optional wording, not applied
+
+None is required. Any of these would now be an edit to primary canon and needs the author's
+approval.
+
+| Line | Current | Proposed |
+|------|---------|----------|
+| 258-259 | "jacket, and she had never before seen anything on his jacket." | "jacket. Until that week she had never seen anything on his jacket." |
+| 583 | "nobody had called her" | "nobody else had called her" |
+| 609 | "She got down into it" | "The lead got down into it" |
+| 624 | "In my file. It's locked." | Sera gave her the drawing. The lead turned it over, to see who had signed it, and gave it back. "The pictures are in my file," Sera said. "It's locked." |
+| 633 | "There are six nights of pictures," she said. "I saw it myself yesterday." | "There are six nights of pictures," she said. "It gets worse. I saw it myself yesterday." |
+| 639 | "Then it's yesterday," said the lead. "One look isn't worse. One look's just a look." | "Then they're nobody's," said the lead. "I can't get people out of bed on nobody's pictures. One look isn't worse. One look's just a look." |
+| 649 | "bent, put his left shoulder to the pipe, and looked at the seam." | "stooped into the gap with his left shoulder to the pipe, and looked at the seam." |
+| Atlas, faction | No link to this story. | Add `story-0010` to `cross_refs.stories` for the Core and the Consortium. |
+
+The changes at 633 and 639 go together and are worth the most. They let Sera say that it is
+getting worse, and they make the missing name the whole obstacle. The wording is mine. The
+reader's version has Sera say one seam became two and the lead count three, and that would give
+the lead the trend she asks for with no reason left to refuse.

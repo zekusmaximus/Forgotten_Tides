@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Error That Remembered Itself
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 summary_50: A junior Consortium auditor looks for the author of an unsigned drift report, and has to break her word to him to save it.
 summary_200: "In the Mnemosyne Lattice Core, junior auditor Sera Dask receives an unsigned report of drift in an inner node. The audit system cannot hold it, except as evidence against her. She enters the seam in the maintenance ledger, loses her role, and learns that the report came from the senior auditor who trained her, Emmet Garrow. She promises not to say so. When he brings an order to seal the seam, her entry has already lost her name, and a worker's fingers go into the wall. Sera names Garrow in front of the crew. He gives his readings, the tier is cleared, and the two are left to watch the seam together without his speaking to her."
 cross_refs:
@@ -53,7 +53,7 @@ events:
   - id: event-story-0010-001
     timestamp: T0-6 nights
     summary: On his way home, Emmet Garrow sees from behind a pipe that an inner node seam on tier nineteen lies wrong. He looks again, finds it right, and takes the first of six nightly captures.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -65,7 +65,7 @@ events:
   - id: event-story-0010-002
     timestamp: T0
     summary: Sera Dask receives an unsigned report of drift in a Core inner node. The audit system erases it, and the senior auditor opens a variance under her name.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -78,7 +78,7 @@ events:
   - id: event-story-0010-003
     timestamp: T0+same day
     summary: The six captures return inside Sera's personnel record as evidence of her error. She finds the seam and sees that it lies two ways at once.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -90,7 +90,7 @@ events:
   - id: event-story-0010-004
     timestamp: T0+seventh bell
     summary: Sera enters the seam in the maintenance ledger as its first observer and loses her role. She recognizes pipe lagging on her jacket as the mark she saw on Garrow's.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -102,7 +102,7 @@ events:
   - id: event-story-0010-005
     timestamp: T0+next morning
     summary: Suspended and shut out, Sera confronts Emmet Garrow, who admits that he wrote the report. She promises not to say so. Her name drops out of her own ledger entry.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -114,7 +114,7 @@ events:
   - id: event-story-0010-006
     timestamp: T0+next morning, before second bell
     summary: While the seam is being sealed, a worker's fingers go into the wall. Garrow sees it and says nothing. Sera tells the crew that he took the first reading, and he gives all seven nights.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -122,11 +122,11 @@ events:
       - char-0033
       - loc-0005
       - mech-0001
-    causal_note: "The sealing stops because the crew learns that the drift is spreading, and from whom."
+    causal_note: "Sera's warning stops the sealing. The readings under Garrow's name are what get the tier cleared."
   - id: event-story-0010-007
     timestamp: T0+next morning, after second bell
     summary: Tier nineteen is cleared while the drift spreads from three seams to six. Garrow and Sera are set to watch it until the node engineers come, and he does not speak to her.
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_error_that_remembered_itself/manuscript.md
     involved_entities:
       - story-0010
@@ -148,11 +148,11 @@ continuity_notes:
   - "No Memory Corridor traversal, anchor burn, zero-anchoring, or anchor restoration occurs. Sera loses her standing and Garrow's trust, not memories."
   - "Respects the Consortium's concealment of node drift (atlas/Mnemosyne_Lattice_Core.md and factions/Mnemosyne_Lattice_Consortium.md). The copyists are told only that it is maintenance. Four workers, Sera, and Garrow know more, and the cause of the drift stays unknown."
 metadata:
-  status: draft
+  status: canonical
   word_count: 4676
   author: AI Generated
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-23T00:00:00.000Z'
+  modified: '2026-12-23T16:52:42.048Z'
 tags:
   - mnemosyne-lattice-consortium
   - mnemosyne-lattice-core

@@ -362,17 +362,17 @@ from this list; a flag here is a reason to look, not a score.
   `term-0033`.
 - story-0016 loses two clerks between lines 312 and 809, and places Nessa at the
   route table (line 550) while she is still on Deck Six.
-- story-0010 puts repository language in dialogue and narration ("the faction
-  file," lines 329-331; "summary line," line 186).
+- Primary story-0010 (`The Error That Remembered Itself`) was revised before
+  promotion, and its earlier flags no longer apply. Its senior auditor argues
+  that telling people about a fault can bring a building down. Draft story-0014
+  makes the same argument (`manuscript.md:221-223, 273-274, 525`) and yields.
 - story-0016 renders away a mother's childhood lesson about maps being promises
   (`manuscript.md:542-545`). That lesson is now locked in primary story-0011, so
   story-0016 needs a different memory there before it can be promoted.
 - Primary story-0020 (`The Inventory of Absence`) was revised to remove the
   unpublished novel's plot, and it leaves its cargo's sender and purpose unknown.
-  Two drafts now overlap it. story-0010 has a form that refuses the same fact
-  three times and a system limited to what "had a category"
-  (`manuscript.md:211-225, 281`). story-0014 praises chalk for being simple
-  (`manuscript.md:836-839`). Both drafts yield.
+  Draft story-0014 overlaps it by praising chalk for being simple
+  (`manuscript.md:836-839`), and yields.
 - story-0009 is a novella under `stories/novella/`; `promote_story.js` scans
   only `stories/short_story/`. Score it; do not attempt to promote it with the
   tool.

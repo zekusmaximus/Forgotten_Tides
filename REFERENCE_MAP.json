@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:08:25.240Z",
+  "generated": "2026-12-23T16:53:14.004Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -1176,9 +1176,9 @@
       "type": "story",
       "name": "The Error That Remembered Itself",
       "path": "stories/short_story/the_error_that_remembered_itself/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "story-0011",

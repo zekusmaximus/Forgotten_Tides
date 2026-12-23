@@ -26,8 +26,9 @@ change or new story selection.
 | PR #59 | Story-0007 F1–F7 revision implemented, 62/70. Consent-detecting stone removed; written testimony, consistent evacuation knot, scoped clinical outcome, prose cuts, six local draft events and source links added. Three speculative profiles corrected; faction causal provenance cleaned up. |
 | PR #62 | Story-0007 promoted to primary canon at `d9ec94d`. Approved prose unchanged; all six events primary and local. No profile status changes. |
 
-Current primary stories: **0001, 0004, 0007, 0008, 0011, 0012, 0013, 0015,
-0017, 0019, 0020, 0021, 0022** (0011, 0019, and 0020 added December 22, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
+Current primary stories: **0001, 0004, 0007, 0008, 0010, 0011, 0012, 0013, 0015,
+0017, 0019, 0020, 0021, 0022** (0011, 0019, and 0020 added December 22, 2026; 0010 added
+December 23, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
 this dated list does not override later source changes.
 
 PR #62 passed final-head local CI parity and all eleven GitHub checks,
@@ -119,7 +120,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
-| Other drafts and standalone definition reviews | 0010, revised and rescored December 23, 2026 (61/70, two required fixes not yet applied); draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims; Sera Dask and Emmet Garrow profiles. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's
