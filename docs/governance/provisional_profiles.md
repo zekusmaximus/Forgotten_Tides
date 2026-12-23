@@ -11,7 +11,6 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
-| `story-0010` (*The Error That Remembered Itself*), primary canon | `char-0014` Sera Dask; `char-0033` Emmet Garrow | Source approved December 23, 2026; the full profiles remain speculative pending separate claim review. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft
@@ -66,3 +65,12 @@ now canonical within the limits stated there:
 | Toma Vey, `char-0025` | His work in Bay Twelve, the failed filing, the count, and the one answer he loses. His age, and what the local desk does next, are open. |
 | Ansa Ruddock, `char-0032` | Her cold stores on Level Seven, the delivery she gives up, and the number she loses. No reconciliation with Toma is established. |
 | Heavonly, `loc-0014` | The two names for the place and what the story shows of its lower decks, with Q16/T11 placement labeled working canon. The gateway claim, the `memory_density` of 0.82, and the novel's upper-level detail were removed. The approved entity is eligible for the public map build. |
+
+After `story-0010` was promoted, the author approved both choices in the
+[claim review](../reviews/STORY_0010_PROFILE_CLAIM_REVIEW_2026_12_23.md). Each profile is
+now canonical within the limits stated there:
+
+| Entry | Approved and implemented scope |
+| --- | --- |
+| Sera Dask, `char-0014` | Her work in Garrow's office, the ledger entry, the promise, and naming him to the crew. The review, her desk, and her apprenticeship are open. |
+| Emmet Garrow, `char-0033` | The readings, the unsigned report, the order, and the account he gives once named. The east stair rests on his word. What the Consortium does to him is open. |
