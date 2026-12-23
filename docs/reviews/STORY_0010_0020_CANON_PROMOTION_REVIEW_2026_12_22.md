@@ -26,6 +26,10 @@ The author then approved the fixes, and S1 to S13 are applied.
 at **61/70 with D = 4**, which met the author's condition. **Story-0020 is now primary
 canon.** Section 12 is the record. Story-0010 remains a draft on Hold.
 
+**Linked profiles, December 23, 2026.** The author approved Toma Vey, Ansa Ruddock, and
+Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md).
+Statements below that these are speculative describe the earlier state.
+
 Citations such as `0010:747` give a line in that story's `manuscript.md`.
 
 ## 1. Scope and baseline

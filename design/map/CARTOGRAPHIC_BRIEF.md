@@ -46,7 +46,7 @@ the Phase 4 decisions of 2026-10-30 (section 2, third pass).
 | D1 | Topology is working canon. Geometry stays cartographic and carries *P.A.* notes. The map never becomes primary canon on its own authority. |
 | D2 | **Shape:** a spiral disk whose arms carry the density gradient. **Layout:** the Core at the center; the Drift as a galactic belt whose outer sleeve is a sparse deep-orbit ring; the Lattice Gap as a rift at the Lattice's outer reach, its outer sleeve touching a Void Region; the Remnant Seas as pockets beyond the Drift; Voids scattered, densest at the margins; the Black Horizon as the perimeter, its interior uncharted. Q1 amends how the Gap meets the Drift. |
 | D3 | A 2D chart is the canonical artifact. An optional 2.5D gravity-well view may follow. No z-coordinates. |
-| D4 | Heavonly sits at the Drift–Core boundary, in the author build only. No other galaxies are drawn until the novel settles the count. |
+| D4 | Heavonly sits at the Drift–Core boundary. No other galaxies are drawn until the novel settles the count. (First limited to the author build; the limit ended on 2026-12-23, when the author approved the entity.) |
 | D5 | **Sleeve:** a band of any region, named relative to the region's inward edge. The Drift's outer sleeve holds nine numbered sleeves, counted outward. **Pull:** a count of drive engagements, never converted to distance or time. Both are lexicon `draft` terms. |
 | D6 | Solace Hospice at the Gap–Void contact; Ostra-Vael on a Seas boundary; black-hole knots; Ebbhaven *E.D.*; Halix on a circuit through the outer sleeve; the Vault at the outer sleeve's inner edge; "the Tides" is not a mapped region. |
 | D7 | **Two builds.** The author build shows every tier, with speculative entities faded. The public build includes only primary and working canon, and excludes draft data at build time. Halix and Skather-Ait received their source-first review in PR #45 and are now primary canon. |
@@ -149,14 +149,14 @@ sleeve, per T18).
 | T8 | "Sleeve" names a band of any region, relative to its inward edge. | D5; `ss/the_reliquarists_doubt:208` | Approved |
 | T9 | The inner relay is a corridor and courier node in the inner sleeve. | Q3 | Approved |
 | T10 | The Navigant house is at the inner relay. The run bound for it from the Vault after the breach was stated as two pulls (amended by Q32). | `ss/spend_what_you_can_afford:903` | Canon |
-| T11 | Heavonly is at the Drift's inner edge, where it meets the Core. | D4, Q5 | Approved; speculative entity |
+| T11 | Heavonly is at the Drift's inner edge, where it meets the Core. | D4, Q5 | Approved |
 | T12 | No galaxy beyond the home galaxy is drawn. | D4 | Approved |
 | T13 | The Lattice Gap is a rift at the Lattice's outer reach. It touches the outer edge of the Drift's outer sleeve, cuts into no sleeve, and runs outward. | D2, Q1 | Approved |
 | T14 | The Ninth Sleeve is the frontier band, facing the void margins and the Gap. | Q2 | Approved |
 | T15 | The Heliodrome is at the Gap's epicenter. | `atlas/Lattice_Gap.md` | Canon |
 | T16 | The Gap has a near sleeve on the Drift side and an outer sleeve beyond it. | D5; `ss/the_reliquarists_doubt:208`; `atlas/Solace_Hospice.md:11` | Approved |
 | T17 | A fishing-colony moon in the Gap's near sleeve was scoured 180 years before Tellis Aru's birth. It is drawn as an unnamed historical site. | `ss/the_reliquarists_doubt:208`; Q10 | Canon; drawing approved |
-| T18 | A Void Region touches the Gap's outer sleeve, and Solace Hospice is at that contact. | D6 | Approved; speculative entity |
+| T18 | A Void Region touches the Gap's outer sleeve, and Solace Hospice is at that contact. | D6 | Approved |
 | T19 | The Remnant Seas are pockets beyond the Drift. | D2 | Approved |
 | T20 | Ostra-Vael is on a Remnant Seas boundary; the side is not specified. | D6, Q7 | Approved; speculative entity |
 | T21 | Void Regions are scattered beyond the Drift, densest at its margins. | D2; `atlas/Helios_Drift.md` | Approved |
@@ -219,7 +219,7 @@ The Voids are holes at 0.00. Sites may peak above their surroundings.
 | Sounding | Value | Sketch *r* | Note |
 |----------|-------|------------|------|
 | Mnemosyne Lattice Core | 0.97 | 0–0.12 | |
-| Heavonly | 0.82 | 0.135 | Speculative; between the Core and the Drift |
+| Heavonly | none | 0.135 | The unsourced 0.82 was removed when the entity was approved on 2026-12-23. No sounding is drawn. |
 | Tessarine Vault | 0.78 | 0.45 | Site peak above the Drift band; pre-breach, unmeasured after |
 | Helios Drift | 0.65 | 0.12–0.62 | Region value; pre-breach |
 | Halix Exchange | none | 0.535 | PR #45 removed the unsourced 0.56 when it approved Halix. No sounding is drawn. |

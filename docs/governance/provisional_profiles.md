@@ -11,7 +11,6 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
-| `story-0020` (*The Inventory of Absence*), primary canon | `char-0025` Toma Vey; `char-0032` Ansa Ruddock; `loc-0014` Heavonly | Source approved December 22, 2026; the full profiles remain speculative pending separate claim review. Heavonly still says it is a "gateway to three galaxies", which the story no longer supports and the novel's notes list as undecided. Its `memory_density: 0.82` and upper-level detail also come from outside the story. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft
@@ -54,3 +53,15 @@ Each entry is now canonical within the limits stated there:
 | Yaret Ivo-Senn, `char-0024` | The attribution of one family part, the registration, and its cost. The naming custom is limited to her line and pod. |
 | Lineage Registration, `term-0035` | The Core records procedure as shown. Who runs the archive is not established. |
 | Reliquary Chip, `term-0036` | The blank chip, its equipment, purposes, and permanent cost. Use in a drive is not established. |
+
+## Completed separate claim approvals — December 23, 2026
+
+After `story-0020` was promoted, the author approved all three choices in the
+[claim review](../reviews/STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md). Each entry is
+now canonical within the limits stated there:
+
+| Entry | Approved and implemented scope |
+| --- | --- |
+| Toma Vey, `char-0025` | His work in Bay Twelve, the failed filing, the count, and the one answer he loses. His age, and what the local desk does next, are open. |
+| Ansa Ruddock, `char-0032` | Her cold stores on Level Seven, the delivery she gives up, and the number she loses. No reconciliation with Toma is established. |
+| Heavonly, `loc-0014` | The two names for the place and what the story shows of its lower decks, with Q16/T11 placement labeled working canon. The gateway claim, the `memory_density` of 0.82, and the novel's upper-level detail were removed. The approved entity is eligible for the public map build. |

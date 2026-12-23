@@ -73,6 +73,11 @@ the limits in their
 Oren Vale (`char-0015`), Yaret Ivo-Senn (`char-0024`), Lineage Registration
 (`term-0035`), and Reliquary Chip (`term-0036`, formerly Rendering Chip).
 
+On December 23, 2026, the author approved three more, within the limits in their
+[claim review](reviews/STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md): Toma Vey
+(`char-0025`), Ansa Ruddock (`char-0032`), and Heavonly (`loc-0014`). Heavonly's approval
+makes its existing placement eligible for the public map build.
+
 ## Preserved editorial boundaries
 
 - Story-0007's signed consent assessment is Lira's local, disputed judgment.
@@ -114,7 +119,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
-| Other drafts and standalone definition reviews | 0010; draft Pull/Sleeve; wider Drift Clades claims; Toma Vey, Ansa Ruddock, and Heavonly profiles. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | 0010; draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's
