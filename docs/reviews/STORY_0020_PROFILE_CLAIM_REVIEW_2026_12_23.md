@@ -1,8 +1,10 @@
 # Claim review: Toma Vey, Ansa Ruddock, and Heavonly
 
-**December 23, 2026. Awaiting the author's decision. No profile has been changed.**
+**December 23, 2026. The author approved all three choices, and they are applied.**
+Section 7 is the record. Sections 1 to 6 are the review as it stood before the decision,
+so "current" text and line numbers there mean the earlier files.
 
-| Choice | Entry | Status | Recommendation |
+| Choice | Entry | Status at review | Recommendation |
 |--------|-------|--------|----------------|
 | A | `char-0025` Toma Vey | speculative | Approve with the edits in section 2 |
 | B | `char-0032` Ansa Ruddock | speculative | Approve with the edits in section 3 |
@@ -394,3 +396,30 @@ claim. These belong to the next novel pass (map decision Q20).
 
 Approval makes an entry primary canon within its stated limits. It would also update the
 provisional register and the editorial plan, and rebuild the generated files.
+
+## 7. Approval and implementation
+
+On December 23, 2026, asked whether to apply the replacement text and mark all three
+profiles canonical, including Heavonly's public map pin, the author answered:
+**"Approve all three."**
+
+| Choice | Applied |
+|--------|---------|
+| A | Section 2 summary, `continuity` block, body, and `references` change; `metadata.status: canonical` |
+| B | Section 3 tags, summary, `continuity` block, body, and `references` change; `metadata.status: canonical` |
+| C | Section 4 tags, summaries, `coordinates`, links, and body; `metadata.status: canonical` |
+
+- The text is as proposed. IDs, names, and creation dates did not change.
+- The 0.82 density was not kept. Heavonly has no `memory_density`.
+- The edits listed in section 5 are applied. The cartographic brief records the change to
+  D4, and T18 was corrected with T11. The browser map test now uses the Narthex of Low
+  Mercy as its speculative example.
+- Heavonly's placement in `design/map/cartography.yaml` did not change. It will appear the
+  next time the public map is built. Nothing was deployed.
+- `docs/governance/provisional_profiles.md` and `docs/EDITORIAL_REVISION_PLAN.md` now
+  record the approvals.
+- No manuscript, event, mechanics, lore, lexicon, or faction file changed. The novel's
+  notes still list the gateway claim and wait for the next novel pass.
+
+Approval covers the stated limits only. The open points listed at the end of each
+section are still open.

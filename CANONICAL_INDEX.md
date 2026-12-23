@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-22T21:46:16.898Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-23T01:04:39.684Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -213,12 +213,14 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0021` - Corin Tave (character, primary_canon, weight 110, `characters/Corin_Tave.md`)
 - `char-0022` - Lysa Korr (character, primary_canon, weight 110, `characters/Lysa_Korr.md`)
 - `char-0024` - Yaret Ivo-Senn (character, primary_canon, weight 110, `characters/Yaret_Ivo-Senn.md`)
+- `char-0025` - Toma Vey (character, primary_canon, weight 110, `characters/Toma_Vey.md`)
 - `char-0026` - Yenu Skather-Ait (character, primary_canon, weight 110, `characters/Yenu_Skather-Ait.md`)
 - `char-0027` - Hol-Vren (character, primary_canon, weight 110, `characters/Hol-Vren.md`)
 - `char-0028` - Ilka Marsk (character, primary_canon, weight 110, `characters/Ilka_Marsk.md`)
 - `char-0029` - Hael (character, primary_canon, weight 110, `characters/Hael.md`)
 - `char-0030` - Jory Fenn (character, primary_canon, weight 110, `characters/Jory_Fenn.md`)
 - `char-0031` - Aurel Ket (character, primary_canon, weight 110, `characters/Aurel_Ket.md`)
+- `char-0032` - Ansa Ruddock (character, primary_canon, weight 110, `characters/Ansa_Ruddock.md`)
 - `event-0001` - The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0002` - Corridor instability detected; Tari fades semi-permanent; Rell performs illegal zero-anchoring and burns one anchor to stabilize. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0003` - Galley aftermath; Sutira and Estavan confront Rell; Heliodrome telemetry shows conceptual dementia expanding. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
@@ -262,6 +264,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `loc-0010` - Solace Hospice (location, primary_canon, weight 110, `atlas/Solace_Hospice.md`)
 - `loc-0011` - Tessarine Vault (location, primary_canon, weight 110, `atlas/Tessarine_Vault.md`)
 - `loc-0013` - Halix Exchange (location, primary_canon, weight 110, `atlas/Halix_Exchange.md`)
+- `loc-0014` - Heavonly (location, primary_canon, weight 110, `atlas/Heavonly.md`)
 - `loc-0015` - Skather-Ait pod (location, primary_canon, weight 110, `atlas/Skather-Ait_Pod.md`)
 - `loc-0016` - H-37 Route Chart (location, primary_canon, weight 110, `atlas/H_37_Route_Chart.md`)
 - `lore-0001` - COSMIC REGIONS (lore, working_canon, weight 95, `lore/COSMIC_REGIONS.md`)
@@ -368,12 +371,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0018` - Mael Ivar (character, speculative, weight 60, `characters/Mael_Ivar.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
-- `char-0025` - Toma Vey (character, speculative, weight 60, `characters/Toma_Vey.md`)
-- `char-0032` - Ansa Ruddock (character, speculative, weight 60, `characters/Ansa_Ruddock.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
-- `loc-0014` - Heavonly (location, speculative, weight 60, `atlas/Heavonly.md`)
 
 ### Test / Dev / Sample Material
 - `novella_test` - Test (story, test, weight 10, `stories/novella/NOVELLA_TEST/manuscript.md`)

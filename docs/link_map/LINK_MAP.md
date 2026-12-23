@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-22T21:46:16.898Z
+Generated: 2026-12-23T01:04:39.684Z
 
 ## Entities (178)
 
@@ -28,14 +28,14 @@ Generated: 2026-12-22T21:46:16.898Z
 - `char-0022` (character, primary_canon, weight 110)
 - `char-0023` (character, speculative, weight 60)
 - `char-0024` (character, primary_canon, weight 110)
-- `char-0025` (character, speculative, weight 60)
+- `char-0025` (character, primary_canon, weight 110)
 - `char-0026` (character, primary_canon, weight 110)
 - `char-0027` (character, primary_canon, weight 110)
 - `char-0028` (character, primary_canon, weight 110)
 - `char-0029` (character, primary_canon, weight 110)
 - `char-0030` (character, primary_canon, weight 110)
 - `char-0031` (character, primary_canon, weight 110)
-- `char-0032` (character, speculative, weight 60)
+- `char-0032` (character, primary_canon, weight 110)
 - `event-0001` (event, primary_canon, weight 105)
 - `event-0002` (event, primary_canon, weight 105)
 - `event-0003` (event, primary_canon, weight 105)
@@ -82,7 +82,7 @@ Generated: 2026-12-22T21:46:16.898Z
 - `loc-0011` (location, primary_canon, weight 110)
 - `loc-0012` (location, speculative, weight 60)
 - `loc-0013` (location, primary_canon, weight 110)
-- `loc-0014` (location, speculative, weight 60)
+- `loc-0014` (location, primary_canon, weight 110)
 - `loc-0015` (location, primary_canon, weight 110)
 - `loc-0016` (location, primary_canon, weight 110)
 - `lore-0001` (lore, working_canon, weight 95)
@@ -183,7 +183,7 @@ Generated: 2026-12-22T21:46:16.898Z
 - `term-0035` (term, primary_canon, weight 110)
 - `term-0036` (term, primary_canon, weight 110)
 
-## Relationships (834)
+## Relationships (836)
 
 - `char-0001` → `char-0002` (characters; cross_refs, references)
 - `char-0001` → `char-0003` (characters; cross_refs, references)
@@ -344,7 +344,7 @@ Generated: 2026-12-22T21:46:16.898Z
 - `char-0024` → `mech-0001` (mechanics; cross_refs, references)
 - `char-0024` → `story-0019` (stories; cross_refs, references)
 - `char-0025` → `char-0032` (characters; cross_refs)
-- `char-0025` → `fact-0002` (factions; cross_refs, references)
+- `char-0025` → `fact-0002` (factions; cross_refs)
 - `char-0025` → `fact-0003` (factions; cross_refs, references)
 - `char-0025` → `loc-0014` (locations; cross_refs, references)
 - `char-0025` → `mech-0001` (mechanics; cross_refs, references)
@@ -411,7 +411,7 @@ Generated: 2026-12-22T21:46:16.898Z
 - `char-0031` → `story-0004` (stories; cross_refs, references)
 - `char-0031` → `story-0015` (stories; cross_refs)
 - `char-0031` → `story-0021` (stories; cross_refs)
-- `char-0032` → `char-0025` (characters; cross_refs)
+- `char-0032` → `char-0025` (characters; cross_refs, references)
 - `char-0032` → `loc-0014` (locations; cross_refs, references)
 - `char-0032` → `mech-0001` (mechanics; cross_refs, references)
 - `char-0032` → `story-0020` (stories; cross_refs, references)
@@ -701,10 +701,12 @@ Generated: 2026-12-22T21:46:16.898Z
 - `loc-0013` → `story-0019` (stories; cross_refs)
 - `loc-0013` → `story-0021` (stories; cross_refs, references)
 - `loc-0013` → `story-0022` (stories; cross_refs, references)
-- `loc-0014` → `char-0025` (characters; cross_refs, references)
+- `loc-0014` → `char-0025` (characters; cross_refs)
 - `loc-0014` → `char-0032` (characters; cross_refs)
-- `loc-0014` → `fact-0002` (factions; cross_refs, references)
-- `loc-0014` → `fact-0003` (factions; cross_refs, references)
+- `loc-0014` → `fact-0002` (factions; cross_refs)
+- `loc-0014` → `fact-0003` (factions; cross_refs)
+- `loc-0014` → `loc-0005` (locations; cross_refs, references)
+- `loc-0014` → `loc-0008` (locations; cross_refs, references)
 - `loc-0014` → `mech-0001` (mechanics; cross_refs, references)
 - `loc-0014` → `story-0020` (stories; cross_refs, references)
 - `loc-0015` → `char-0026` (characters; cross_refs, references)
@@ -1027,9 +1029,9 @@ _none_
 ## Statistics
 
 - **Total Entities**: 178
-- **Total Relationships**: 834
+- **Total Relationships**: 836
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
-- **Primary / Working Canon**: 117
+- **Primary / Working Canon**: 120
 - **Draft Entities**: 38
 - **Test / Sandbox / Deprecated Entities**: 7
