@@ -28,8 +28,11 @@ at **61/70 with D = 4**, which met the author's condition. **Story-0020 is now p
 canon.** Section 12 is the record.
 
 **Revision of story-0010, December 23, 2026.** The climax and most of the text are new, and
-Sera Venn is now Sera Dask. Section 13 is the record. It has not been rescored, so the Hold
-above still stands, and the story is still `draft`.
+Sera Venn is now Sera Dask. Section 13 is the record.
+
+**Rescore of story-0010, December 23, 2026.** A new reader scored the revision at **61/70
+with D = 4**, which is in the Promote band. Two failing ledger rows have to be fixed first.
+Section 14 has the scores and the fixes. None is applied yet, and the story is still `draft`.
 
 **Linked profiles, December 23, 2026.** The author approved Toma Vey, Ansa Ruddock, and
 Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md).
@@ -762,3 +765,99 @@ Of 204 paragraphs, 21 are unchanged word for word, mostly in scene I.
 - **His argument is close to drafts 0014 and 0016,** where a truth told in public could also
   weaken a station. Those drafts are not locked.
 - **I wrote both this review and the revision,** so this section is not an independent opinion.
+
+## 14. Rescore of story-0010 after the revision
+
+Text scored: commit `b0c30a3`, 4,577 words. In this section `0010:n` means a line in that
+version. The author asked for the rescore. The scorer was a new reader, because I wrote both
+the earlier review and the revision.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 4 | 4 | 12 | Orientation fails before material, and both are shown (0010:367-378, 636-655). Deductions: seven nights of holding the seam cost Garrow nothing visible (0010:497-498), and losing her name has no physical effect on Sera (0010:557-559). |
+| B Bible compliance | 5 | 5 | 15 | Nothing locked is touched. |
+| C Tonal fidelity | 3 | 4 | 8 | Restrained, with a physical sign in every scene. Deductions: a retort under pressure (0010:282) and a narrator's verdict (0010:306). |
+| D Craft and structure | 2 | 4 | 8 | See below. |
+| E Cross-canon coherence | 4 | 5 | 10 | No contradiction with primary canon, and no story dependency. |
+| F Repository hygiene | 4 | 4 | 4 | `word_count` and summary lengths are right. Deductions: seven chronology entries but five events, and three loose phrases in the profiles. |
+| G Canon value | 2 | 4 | 4 | The first node drift inside the Core that a story shows. |
+| **Total** | **51** | **61 / 70** | | |
+
+Hard gates: PASS. No new law is stated. Garrow's claim that certainty holds the building up is
+his own belief, and the crew lead questions it (0010:535, 708).
+Craft minimum: MET (D = 4)
+Recommendation: **Promote, once T1 and T2 land.** The total is in the Promote band, but
+section 4 of the review contract makes every failing ledger row a required fix. Both are
+wording.
+
+**Why D is 4.** Every scene ends in a changed state. The clues planted early pay off later: the
+count of ten, the grip on the glove, the white mark, and the line that closes. The opponent has
+a real argument, and events partly support it. The climax is an act, and the written entry
+fails.
+
+**Why not 5.** Two ledger rows fail, and several joints around the climax are weaker than they
+should be. **Why not 3.** There is no slack scene and no soft ending, and explaining what was
+already shown is limited to isolated lines.
+
+**What the reader understood unaided.** Reading the prose alone, the reader gave the intended
+account of what Sera wants, what she does, and who pays. The reader took Garrow's last silence
+as either anger or care, which is also intended.
+
+### The weak points from section 13
+
+- **Overlap with story-0020:** one full match of five (premise) and three partial, below the
+  threshold of four. Primary story-0017 has one full and two partial.
+- **Guessing Garrow early:** the reader suspected him in the service passage and was sure when
+  he looked at Sera's shoulder (0010:382-384). It "mostly helped," at the cost of "a little
+  drag" in scene III.
+- **The late climax:** not raised as a fault.
+- **Drafts 0014 and 0016:** 0014 shares Garrow's argument. The draft yields.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| T1 | 594-595 | "She tried Sera's name in it, twice, and shook her head." | "Sera told her the name that ought to be there. The lead tried it, twice, and shook her head." | Nobody has told the lead her name. |
+| T2 | 264, 266 | "Then someone filed a false report in a Core queue, and I would like to know who." / "Nobody filed it. There is no author." | "Then there is a false report in a Core queue, and it should be looked into." / "There is nothing to look into. There is no author." | Sera's line all but tells him that the report was unsigned, so his reply gives nothing away. Scene III treats it as a slip (0010:469-471). |
+
+T2 is mine in part. The reader proposed "It has no author," which would have him admit that the
+report exists while he is denying it. T2 also undoes half of F2 in section 6, which was my
+wording and caused the problem.
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| T3 | 607-609 | "I saw it yesterday," she said. / "One look isn't worse. One look's just a look." becomes "There are six nights of pictures," she said. "I saw it myself yesterday." / "Who took them?" / Sera did not answer. / "Then it's yesterday," said the lead. "One look isn't worse. One look's just a look." | Apply. It is the strongest of these. She promised only to protect his name, so she can mention the captures, and the promise is then tested out loud. |
+| T4 | 689 | "The left," said Garrow. becomes "The right," said Garrow. "Then the left, when I looked again." | Apply. He told Sera that it was wrong the first time he looked (0010:495), and the left is how it should lie. |
+| T5 | 586 | Add after "They're both on top," she said: She looked away, and back. "Still are." | Apply. It explains why the lead can believe that the seam does not move. |
+| T6 | 636 | "Where it crossed the lip, his last two fingers had gone in" becomes "He had stopped to press it down where it crossed the lip, and his last two fingers had gone in" | Apply. His hand has to stay in one place for a count of ten. |
+| T7 | 494-496 | "The first time, it was wrong, and I looked away and counted, and when I looked again" becomes "I look in on the passages, going home. I had dropped a stylus behind the pipe, and from down there it was wrong. I looked away and counted, and when I looked again" | Apply. Nothing says how he came to be behind the pipe. The reader proposed only the stylus. |
+| T8 | 356 | After "let her in," add: She asked it who else had been through that week. It said that nobody had. | Apply. An auditor looking for a visitor would ask. |
+| T9 | 563-564 | "so she went down by the stair" becomes "so she went down as she had come up, by the stair" | Apply. She reached the forty-third tier that morning with no role. |
+| T10 | 520 | Delete "Four people." | Apply. She cannot know the number. He can, and he says it (0010:536). |
+| T11 | 466-467 | "it had been folded against the dark cloth since third bell" becomes "it had been in and out of the dark cloth since third bell" | Apply. She took it out on nineteen. |
+| T12 | 719 | "There was still only the one place to see it from. They got down into the gap together," becomes "There was still only the one place to see it from, and it was a tight fit for one. They got down into it together," | Apply. She was jammed in there alone earlier. |
+| T13 | Frontmatter, profiles | Add events for the first capture and the ledger entry. Cite section 8.3 of the bible for the order of failure (0010:121). In `Sera_Dask.md`, "audit building" becomes "building," and "it costs him his standing" becomes "it puts his standing at risk." In `Emmet_Garrow.md`, "once the tier is told" becomes "once the crew is told and the tier is cleared." | Apply. Metadata only. |
+| T14 | 306 | Delete "The institution had found a way to blame her for remembering." | **Keep the line.** The reader calls it a verdict on what the screen has just shown. It is inside the limit, and scene IV makes it only half true. |
+
+T10 to T12 are my wording for faults the reader listed without proposing a change.
+
+### Before promotion
+
+- **61 is one point above the line.** One point off C, D, or E would make it 59. The reader
+  thought E the likeliest, because the atlas says Core stations resist drift "for centuries
+  without maintenance" and tier thirty-one needed a panel corrected six years ago. The atlas's
+  next paragraph, on the concealed drift, covers it. The reader's least certain score was C,
+  where a 5 would make 63.
+- T1 to T4 and T7 change what characters say or know. Stories 0011, 0019, and 0020 were each
+  scored again after their fixes, and this one should be too.
+- Sera Dask and Emmet Garrow stay `speculative` until their claims are reviewed separately.
+- Section 10 of the review contract still lists the old text's faults for this story. The
+  reader checked those flags and found that they no longer apply.
+
+**Independence of this reader.** It reported opening none of the barred files and no git
+history. It knew that earlier scores existed but had not seen them. It read a precedent that
+also ends at 61/70, settled D before adding up, and said that it could not rule out some
+anchoring. It skimmed short stretches near the ends of stories 0019 and 0022. I checked every
+passage quoted in this section against the file.

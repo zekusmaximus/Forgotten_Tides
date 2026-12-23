@@ -119,7 +119,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
-| Other drafts and standalone definition reviews | 0010, revised December 23, 2026 and not yet rescored; draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | 0010, revised and rescored December 23, 2026 (61/70, two required fixes not yet applied); draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's
