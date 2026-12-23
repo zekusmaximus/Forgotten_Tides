@@ -45,7 +45,7 @@ Primary *The Quiet Census* (story-0011) is set here: a field researcher finds an
 ### The Mnemosyne Lattice Core
 Draft *The Error That Remembered Itself* (story-0010) and primary *The Miniaturist's Name* (story-0019) are set in the Core and show the Consortium's machinery from the clerk's level. Still open:
 - The concealed drift crisis at the level of the Consortium's leadership, not its auditors
-- A whistleblower who goes past the ledger: story-0010 saves one report; nobody has tried to surface the pattern
+- A whistleblower who goes past the ledger: story-0010 gets one seam looked at; nobody has tried to surface the pattern
 - The contrast between apparent stability and hidden collapse, seen by someone who has the authority to act
 - Political intrigue in the most information-controlled environment in the galaxy
 

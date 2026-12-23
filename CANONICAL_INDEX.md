@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-23T01:04:39.684Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-23T16:08:25.240Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -16,7 +16,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0011` — Sael Orro (`characters/Sael_Orro.md`)
 - `char-0012` — Ives Mar (`characters/Ives_Mar.md`)
 - `char-0013` — Veyr Anik (`characters/Veyr_Anik.md`)
-- `char-0014` — Sera Venn (`characters/Sera_Venn.md`)
+- `char-0014` — Sera Dask (`characters/Sera_Dask.md`)
 - `char-0015` — Oren Vale (`characters/Oren_Vale.md`)
 - `char-0016` — Nara Oss (`characters/Nara_Oss.md`)
 - `char-0017` — Elior Ren (`characters/Elior_Ren.md`)
@@ -35,6 +35,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0030` — Jory Fenn (`characters/Jory_Fenn.md`)
 - `char-0031` — Aurel Ket (`characters/Aurel_Ket.md`)
 - `char-0032` — Ansa Ruddock (`characters/Ansa_Ruddock.md`)
+- `char-0033` — Emmet Garrow (`characters/Emmet_Garrow.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -367,10 +368,11 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0014` - Sera Venn (character, speculative, weight 60, `characters/Sera_Venn.md`)
+- `char-0014` - Sera Dask (character, speculative, weight 60, `characters/Sera_Dask.md`)
 - `char-0018` - Mael Ivar (character, speculative, weight 60, `characters/Mael_Ivar.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
+- `char-0033` - Emmet Garrow (character, speculative, weight 60, `characters/Emmet_Garrow.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)

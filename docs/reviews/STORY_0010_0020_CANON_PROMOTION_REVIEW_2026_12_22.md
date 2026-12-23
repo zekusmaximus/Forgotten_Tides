@@ -16,7 +16,8 @@ either, can keep the climax they share with story-0019, now primary canon.
 
 Sections 1 to 9 are the review as written, before any edit. Story-0020 has since been
 revised at the author's request, and section 10 records what changed. Its scores, line
-numbers, and quotations below refer to the earlier text. Story-0010 has not been edited.
+numbers, and quotations below refer to the earlier text. Story-0010 was revised on December
+23, 2026, and section 13 records what changed. The same applies to its scores and citations.
 
 **Rescore of story-0020, December 22, 2026.** A new reader scored the revision at **59/70
 with D = 4**, which is **Promote after fixes**. Section 11 has the scores and the fixes.
@@ -24,7 +25,11 @@ The author then approved the fixes, and S1 to S13 are applied.
 
 **Promotion of story-0020, December 22, 2026.** Another new reader scored the edited text
 at **61/70 with D = 4**, which met the author's condition. **Story-0020 is now primary
-canon.** Section 12 is the record. Story-0010 remains a draft on Hold.
+canon.** Section 12 is the record.
+
+**Revision of story-0010, December 23, 2026.** The climax and most of the text are new, and
+Sera Venn is now Sera Dask. Section 13 is the record. It has not been rescored, so the Hold
+above still stands, and the story is still `draft`.
 
 **Linked profiles, December 23, 2026.** The author approved Toma Vey, Ansa Ruddock, and
 Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md).
@@ -669,3 +674,91 @@ Three are worth the most. The addition at 457 supports the weakest link in the p
 that moving the containers would lose them. The changes at 184 and 490 fix small slips: the
 manifest shows no number before it "corrects" one, and the recycler comes "down" to a bay that
 sends its waste down to him.
+
+## 13. Revision of story-0010
+
+On December 23, 2026, the author was asked whether to revise story-0010 next, with the senior
+auditor as the report's author and Venn renamed Dask. The answer was: **"Revise 0010 that
+way."** That is a yes to decisions 3 and 4 in section 8. It did not cover a new score or
+promotion. The story is still `draft`, and the scores above have not been changed.
+
+### What changed
+
+| Item | Result |
+|---|---|
+| R1, a new climax | Done. Sera names him at 87% of the text. Everything between the boy's hand and the readings is one scene. |
+| R2, the repeated proofs | Done. The concourse scene and the closing summary are gone, and Sera files only once, in the maintenance ledger. The story is 4,577 words, down from 5,227. That is over the 4,000 I proposed. |
+| F1, F2, F3 | Done. F2 keeps the line that plants the author: "Nobody filed it. There is no author." |
+| F4, F5 | Done or cut with their passages. There is one reader, and the entry is quoted in her own words. |
+| F6 | Done. |
+| F7, tics | Negation fragments fell from 36 to 0, and paragraphs of eight words or fewer from 39% to 6%. |
+| F8, the name | Done. `characters/Sera_Venn.md` is now `characters/Sera_Dask.md`. The ID is still `char-0014`. |
+| F9 | Done. The summaries, chronology, events, and continuity notes were rewritten. |
+| Section 12's two lines | Done. The form refuses her once, and the line about categories is gone. |
+
+Of 204 paragraphs, 21 are unchanged word for word, mostly in scene I.
+
+### Where the revision goes beyond section 6
+
+- **He used her name first.** Garrow put the captures in Sera's personnel record himself,
+  because it was the only place that kept them. The best line in the draft, "The institution
+  had found a way to blame her for remembering," stays, and turns out to be only part of the
+  truth. When she uses his name without his leave, she is doing what he did to her.
+- **She promises first.** He tells her why he will not sign, and she agrees to keep quiet.
+  Without the promise, naming him would be a disclosure and not a betrayal.
+- **What forces her hand is a hand.** While the seam is being sealed, a worker's fingers go
+  into the wall. Garrow sees it and says nothing. She gives him a count of ten, his own rule
+  for deciding what is really there, and then she speaks.
+- **"The same observer" has a reason.** The crew lead wants somebody who knew the seam when it
+  was right, because her own crews rotate. That is personal memory steadying a structure
+  (`mechanics/MEMORY_PHYSICS.md`, section 1.1), not a new rule about observation.
+- **The seal order is not his idea alone.** The assurance office sends it. He carries it and
+  lies for it.
+
+### Design gate
+
+- **Want:** to find the other person who has seen it, so as not to be the only one.
+- **Opponent:** Emmet Garrow. He may be right that telling people makes the Core weaker. After
+  the tier is told, the drift goes from three seams to six by second bell.
+- **Climactic act:** she breaks her word and says his name.
+- **Price paid by others:** Garrow's standing, and the trust between them. She also leaves a
+  boy's fingers in the wall for a count of ten, to give Garrow the chance to speak.
+- **Turn:** the author she hopes is an ally is the man who put her under review.
+- **Against the most repeated shape** (`docs/STYLE.md`, section 16): the tired, reasonable
+  superior is named, wrote the report himself, and is the one who gets hurt. The last image is
+  two people looking away from each other.
+
+### Ledger rows that forced a change
+
+- **How he could know there was no author.** The old draft had Sera ask the column for
+  "unattributed" arrivals, so he could have learned it from her. She now asks only for
+  arrivals, and her note says only that a report was received.
+- **The white mark.** Real fiber does not shed. She proves it with the drawing that she has
+  carried against her jacket since third bell, so the mark on his shoulder has to be pipe
+  lagging.
+- **His name would fade too.** Once he is suspended, his reading has the same weakness as her
+  entry. The text says so. Hers took a night, and his has to last until fourth bell.
+- **The unsaid name.** The reader has already refused Sera's name from the crew lead. It
+  "might have taken it from him," and the story does not promise more.
+
+### New facts for the author to accept or change
+
+- **Emmet Garrow** has a `speculative` profile, `char-0033`.
+- **The east stair:** a landing failed after a mistaken safety notice, with two people on it.
+  That was when Garrow was an apprentice.
+- **Tier nineteen** holds about two hundred copyists. It has been cleared, and they were told
+  only that it was maintenance.
+- **The drift** reached the sixth seam. Its cause is unknown, and node engineers are due.
+
+### Weak points to test in a new score
+
+- **It is close to story-0020 in one place.** In both, somebody in authority has to say a
+  reading aloud in front of a crew, and in both, a filing under the protagonist's own name
+  fails first. Here the climax is the broken promise that comes before the reading, but a new
+  reader should say whether that is enough.
+- **The reader will probably guess him early.** The mark on his jacket is in scene I, and Sera
+  works it out at 55%. The story is built on what she does about it, but it is a risk.
+- **The climax is late.** It comes at 87%, against 78% to 84% in story-0020.
+- **His argument is close to drafts 0014 and 0016,** where a truth told in public could also
+  weaken a station. Those drafts are not locked.
+- **I wrote both this review and the revision,** so this section is not an independent opinion.
