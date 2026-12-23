@@ -41,7 +41,7 @@ continuity:
     - He tells the crew that the seam is an old fault and does not move. He knows that this is false.
     - Once named, he gives a full and accurate account of seven nights.
   watchlist:
-    - He may be right. The east stair failed after people stopped trusting it, and the drift speeds up once the tier is told. Story-0010 does not settle whether telling caused either one.
+    - He may be right. The east stair failed after people stopped trusting it, and the drift speeds up once the crew is told and the tier is cleared. Story-0010 does not settle whether telling caused either one.
     - He had seen the worker's hand in the wall and kept quiet. His doctrine explains the silence but does not excuse it.
     - The story withholds his name until Sera says it. Before that he is only the senior auditor.
     - At the close he does not give the reader Sera's name. Spite and care are both possible readings, and the story leaves it there.

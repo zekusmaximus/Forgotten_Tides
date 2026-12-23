@@ -34,14 +34,14 @@ references:
     - story-0010
 continuity:
   invariants:
-    - Junior auditor of the Mnemosyne Lattice Consortium, on the forty-third tier of an audit building in the Core. She has worked there for three years under Emmet Garrow.
+    - Junior auditor of the Mnemosyne Lattice Consortium, on the forty-third tier of a building in the Core. She has worked there for three years under Emmet Garrow.
     - Uses the Consortium's own records and maintenance practice. She has no special power over memory.
     - Does not perform corridor traversal, zero-anchoring, anchor burn, or anchor restoration in story-0010.
     - Promises Garrow that she will not name him, and names him the same morning.
     - Ends story-0010 suspended, with her name gone from the ledger entry and her memories intact.
   watchlist:
     - She waited for a count of ten while a worker's fingers were in the wall, to give Garrow time to speak. Do not tidy this away.
-    - Do not treat naming Garrow as a clean win. It stops the seal and clears the tier, and it costs him his standing. The drift spreads faster afterward, and nobody knows whether that is why.
+    - Do not treat naming Garrow as a clean win. It stops the seal and clears the tier, and it puts his standing at risk. The drift spreads faster afterward, and nobody knows whether that is why.
     - At the close Garrow is not speaking to her. No reconciliation is shown.
     - Her ledger entry failed once her name went out of it. Do not turn the ledger into a general way around erasure.
     - 'Keep her relationship to the Consortium ambivalent: she still admires what records are for.'

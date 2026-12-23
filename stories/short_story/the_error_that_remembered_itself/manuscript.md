@@ -51,6 +51,18 @@ timeline:
       timestamp: T0+next morning, after second bell
 events:
   - id: event-story-0010-001
+    timestamp: T0-6 nights
+    summary: On his way home, Emmet Garrow sees from behind a pipe that an inner node seam on tier nineteen lies wrong. He looks again, finds it right, and takes the first of six nightly captures.
+    canon_tier: draft
+    source: stories/short_story/the_error_that_remembered_itself/manuscript.md
+    involved_entities:
+      - story-0010
+      - char-0033
+      - loc-0005
+      - fact-0003
+      - mech-0001
+    causal_note: "By his own rule there is nothing to write down, so he reports nothing until the sixth night, when the seam will not go back."
+  - id: event-story-0010-002
     timestamp: T0
     summary: Sera Dask receives an unsigned report of drift in a Core inner node. The audit system erases it, and the senior auditor opens a variance under her name.
     canon_tier: draft
@@ -63,7 +75,7 @@ events:
       - fact-0003
       - mech-0001
     causal_note: "The senior auditor filed the report himself, without his name, after six nights at the seam."
-  - id: event-story-0010-002
+  - id: event-story-0010-003
     timestamp: T0+same day
     summary: The six captures return inside Sera's personnel record as evidence of her error. She finds the seam and sees that it lies two ways at once.
     canon_tier: draft
@@ -75,7 +87,19 @@ events:
       - loc-0005
       - fact-0003
     causal_note: "Garrow put them there, because it was the only place that would keep them."
-  - id: event-story-0010-003
+  - id: event-story-0010-004
+    timestamp: T0+seventh bell
+    summary: Sera enters the seam in the maintenance ledger as its first observer and loses her role. She recognizes pipe lagging on her jacket as the mark she saw on Garrow's.
+    canon_tier: draft
+    source: stories/short_story/the_error_that_remembered_itself/manuscript.md
+    involved_entities:
+      - story-0010
+      - char-0014
+      - char-0033
+      - loc-0005
+      - fact-0003
+    causal_note: "The entry sends an inspection crew down at first bell, and it tells her who wrote the report."
+  - id: event-story-0010-005
     timestamp: T0+next morning
     summary: Suspended and shut out, Sera confronts Emmet Garrow, who admits that he wrote the report. She promises not to say so. Her name drops out of her own ledger entry.
     canon_tier: draft
@@ -87,7 +111,7 @@ events:
       - loc-0005
       - fact-0003
     causal_note: "Without a name the entry cannot stand against the assurance office's order to seal the seam."
-  - id: event-story-0010-004
+  - id: event-story-0010-006
     timestamp: T0+next morning, before second bell
     summary: While the seam is being sealed, a worker's fingers go into the wall. Garrow sees it and says nothing. Sera tells the crew that he took the first reading, and he gives all seven nights.
     canon_tier: draft
@@ -99,7 +123,7 @@ events:
       - loc-0005
       - mech-0001
     causal_note: "The sealing stops because the crew learns that the drift is spreading, and from whom."
-  - id: event-story-0010-005
+  - id: event-story-0010-007
     timestamp: T0+next morning, after second bell
     summary: Tier nineteen is cleared while the drift spreads from three seams to six. Garrow and Sera are set to watch it until the node engineers come, and he does not speak to her.
     canon_tier: draft
@@ -118,14 +142,14 @@ themes:
   - identity-erosion
   - duty-vs-faith
 continuity_notes:
-  - "Introduces no new mechanics. The order of failure (meaning, orientation, material) and the hold that personal, institutional, and shared memory have on a structure follow mechanics/MEMORY_PHYSICS.md sections 1.1, 2.1, and 5."
+  - "Introduces no new mechanics. The order of failure (meaning, orientation, material) and the hold that personal, institutional, and shared memory have on a structure follow mechanics/MEMORY_PHYSICS.md sections 1.1, 2.1, and 5, and section 8.3 of the story bible."
   - "Garrow's belief that public doubt weakens a structure is his own reading of cultural reinforcement. The crew lead questions it, and the story does not settle it."
   - "The worker's glove is turned by lost orientation. The hand is unharmed."
   - "No Memory Corridor traversal, anchor burn, zero-anchoring, or anchor restoration occurs. Sera loses her standing and Garrow's trust, not memories."
   - "Respects the Consortium's concealment of node drift (atlas/Mnemosyne_Lattice_Core.md and factions/Mnemosyne_Lattice_Consortium.md). The copyists are told only that it is maintenance. Four workers, Sera, and Garrow know more, and the cause of the drift stays unknown."
 metadata:
   status: draft
-  word_count: 4577
+  word_count: 4676
   author: AI Generated
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-23T00:00:00.000Z'
@@ -261,9 +285,9 @@ drift."
 
 "Core nodes do not drift."
 
-"Then someone filed a false report in a Core queue, and I would like to know who."
+"Then there is a false report in a Core queue, and it should be looked into."
 
-"Nobody filed it. There is no author."
+"There is nothing to look into. There is no author."
 
 "It had six captures. That was a sensor record."
 
@@ -353,7 +377,8 @@ On nineteen, her badge opened the first door and hesitated at the second.
 
 "Audit variance follow-up," she said.
 
-The door thought it over and let her in.
+The door thought it over and let her in. She asked it who else had been through that
+week. It said that nobody had.
 
 The service passage was narrow and badly lit, and it smelled of hot dust and old
 sealant. A lagged pipe ran along the left-hand wall. At the far end the floor made a
@@ -463,8 +488,8 @@ on it, as long as a finger.
 "That's nineteen," the clerk said. "Anybody who gets in behind that pipe comes out with
 it. You can brush at it all you like. You have to let it wear off."
 
-Sera took the drawing out of her jacket. It was real fiber, and it had been folded
-against the dark cloth since third bell. It had not left a mark.
+Sera took the drawing out of her jacket. It was real fiber, and it had been in and out
+of there since third bell. It had not left a mark on the cloth.
 
 She thought of a frame on a wall, and of a mild voice telling her that there was no
 author. She had told him that a report had come. She had not told him that it came
@@ -492,10 +517,11 @@ the glass, and she went with him.
 "Six nights," she said.
 
 "Seven. I went down again last night." He spoke as if he were reading from somebody
-else's file. "The first time, it was wrong, and I looked away and counted, and when I
-looked again there was nothing the matter with it. I took the capture to show myself
-that there was nothing the matter with it. After that it would go back if I put my hand
-on it. On the sixth night it did not go back."
+else's file. "I look in on the passages, going home. The first night, I had dropped a
+stylus behind the pipe, and from down there it was wrong. I looked away and counted, and
+when I looked again there was nothing the matter with it. I took the capture to show
+myself that there was nothing the matter with it. After that it would go back if I put
+my hand on it. On the sixth night it did not go back."
 
 "So you sent it to me."
 
@@ -517,8 +543,8 @@ and nobody would have had to say why. I thought that you would pick one."
 For a whole day she had wanted somebody to tell her that they had seen it too. She had
 thought it would feel like company.
 
-"There's a crew down there now," she said. "Four people. Go and tell them what you've
-told me. You needn't tell anyone else."
+"There's a crew down there now," she said. "Go and tell them what you've told me. You
+needn't tell anyone else."
 
 "When I was an apprentice, somebody put up a notice on the east stair to say that it was
 unsafe. They had the wrong stair. There was nothing wrong with it at all. But nine
@@ -561,7 +587,7 @@ the building where her name still worked.
 ## V. Work Order
 
 She did mean to go home. The lifts wanted a role before they would take her, so she went
-down by the stair, which had never asked anybody for anything.
+down as she had come up, by the stair, which had never asked anybody for anything.
 
 On the nineteenth landing, she stopped to look at her entry.
 
@@ -583,7 +609,7 @@ They all looked at her. The crew lead looked at the gap, and then at the white o
 shoulder. She got down into it with a grunt, and put her head back, and was quiet for a
 time.
 
-"They're both on top," she said.
+"They're both on top," she said. She looked away, and back. "Still are."
 
 "Yes."
 
@@ -591,9 +617,9 @@ time.
 
 "I wrote the entry."
 
-"Nobody wrote the entry." The lead held up her reader to show the empty line. She tried
-Sera's name in it, twice, and shook her head. "It won't take you. Is there anything
-else? Pictures?"
+"Nobody wrote the entry." The lead held up her reader to show the empty line. Sera told
+her the name that ought to be there. The lead tried it, twice, and shook her head. "It
+won't take you. Is there anything else? Pictures?"
 
 "In my file. It's locked."
 
@@ -604,9 +630,13 @@ to know who says so. How long has it been doing it?"
 
 Sera had an answer to that. She had also given her word.
 
-"I saw it yesterday," she said.
+"There are six nights of pictures," she said. "I saw it myself yesterday."
 
-"One look isn't worse. One look's just a look."
+"Who took them?"
+
+Sera did not answer.
+
+"Then it's yesterday," said the lead. "One look isn't worse. One look's just a look."
 
 There were steps on the stair. The senior auditor came in past the crates with a sheet
 of fiber in his hand. He did not look at Sera.
@@ -633,9 +663,9 @@ behind it. Sera could feel the weight of it from where she stood. The lead nodde
 boy. He peeled the backing off the strip, set one end against the housing, and began to
 smooth it along with the flat of his hand.
 
-He was watching the strip. Where it crossed the lip, his last two fingers had gone in
-under the edge of the panel. The panel was lying flat against the next one, and there
-was no room under there for fingers.
+He was watching the strip. He had stopped to press it down where it crossed the lip, and
+his last two fingers had gone in under the edge of the panel. The panel was lying flat
+against the next one, and there was no room under there for fingers.
 
 Sera looked at the senior auditor. He had seen it. His hand, at his side, had closed. If
 nobody noticed, the boy might draw his fingers out again as easily as they had gone in.
@@ -686,7 +716,7 @@ He said it quietly. She did not think he knew that he had said it in front of an
 
 "Which side was up?" said the lead. "First night."
 
-"The left," said Garrow.
+"The right," said Garrow. "Then the left, when I looked again."
 
 After that he gave it to her as he would have wanted it from any of the sixty: the
 night, the reading, the extent. It had been one seam for the first four nights, two for
@@ -716,10 +746,10 @@ you been using that stair?"
 you see, every count of ten, and she checks you. I don't care what you think of each
 other."
 
-There was still only the one place to see it from. They got down into the gap together,
-he against the pipe and she against him. His badge chimed once, gently. He did not look
-at it. Her own name had taken a night to go out of the record. His had thirty years
-behind it, and might last until fourth bell.
+There was still only the one place to see it from, and it was a tight fit for one. They
+got down into it together, he against the pipe and she against him. His badge chimed
+once, gently. He did not look at it. Her own name had taken a night to go out of the
+record. His had thirty years behind it, and might last until fourth bell.
 
 "Both," he told the reader.
 
