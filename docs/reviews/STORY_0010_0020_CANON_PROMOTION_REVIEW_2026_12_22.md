@@ -41,7 +41,8 @@ are applied.
 **Story-0010 is now primary canon.** Section 15 is the record.
 
 **Linked profiles, December 23, 2026.** The author approved Toma Vey, Ansa Ruddock, and
-Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md).
+Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md),
+and Sera Dask and Emmet Garrow after [another](STORY_0010_PROFILE_CLAIM_REVIEW_2026_12_23.md).
 Statements below that these are speculative describe the earlier state.
 
 Citations such as `0010:747` give a line in that story's `manuscript.md`.

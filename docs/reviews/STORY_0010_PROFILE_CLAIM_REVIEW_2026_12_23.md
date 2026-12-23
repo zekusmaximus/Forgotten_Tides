@@ -1,9 +1,10 @@
 # Claim review: Sera Dask and Emmet Garrow
 
-**December 23, 2026. Awaiting the author's decision.** Nothing here is applied. Both
-profiles are still `speculative`.
+**December 23, 2026. The author approved both choices, and they are applied.** Section 6 is
+the record. Sections 1 to 5 are the review as it stood before the decision, so quoted
+profile text and line numbers there mean the earlier files.
 
-| Choice | Entry | Status | Recommendation |
+| Choice | Entry | Status at review | Recommendation |
 |--------|-------|--------|----------------|
 | A | `char-0014` Sera Dask | speculative | Approve with the text in section 2 |
 | B | `char-0033` Emmet Garrow | speculative | Approve with the text in section 3 |
@@ -212,7 +213,7 @@ and IDs were searched by hand across the repository.
   locked notes require.
 - **The map:** characters are not on it, so nothing changes there.
 
-The proposed text was applied to scratch copies of the repository, not to this branch.
+For the test, the proposed text was applied to scratch copies of the repository.
 
 | Copy | Result |
 |------|--------|
@@ -231,3 +232,21 @@ The proposed text was applied to scratch copies of the repository, not to this b
 
 Approval makes a profile primary canon within its stated limits. It would also update the
 provisional register and the editorial plan, and rebuild the generated files.
+
+## 6. Approval and implementation
+
+On December 23, 2026, asked whether to apply the corrected text and mark both profiles
+canonical, the author answered: **"Approve both."**
+
+| Choice | Applied |
+|--------|---------|
+| A | Section 2 summaries, `continuity` block, and body; `metadata.status: canonical` |
+| B | Section 3 long summary, `continuity` block, and body; `metadata.status: canonical` |
+
+- The text is as proposed. IDs, names, tags, links, and creation dates did not change.
+- `docs/governance/provisional_profiles.md` and `docs/EDITORIAL_REVISION_PLAN.md` now
+  record the approvals.
+- No manuscript, event, mechanics, lore, lexicon, atlas, faction, or map file changed.
+
+Approval covers the stated limits only. The open points listed at the end of sections 2 and
+3 are still open.
