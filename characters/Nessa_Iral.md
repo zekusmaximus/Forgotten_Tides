@@ -37,10 +37,10 @@ references:
     - story-0016
 continuity:
   invariants:
-    - Iral works in the route office and draws the cards that residents find their way by. She is young, and she holds no senior post.
+    - Iral works in the route office and draws the cards that residents find their way by. She is young.
     - She counted the east hall on Deck Six the day before it folded, and knocked at all sixteen doors. It was empty then. She left it off the new cards because its floor had begun to go soft.
     - She did not know that a crew had been ordered into the hall for the next morning.
-    - She understands what the card has done before Agda Pike does, and she asks the residents at once to say the hall. They have never been down it, and it does not help. She has them say the loop as well, which steadies the floor and does nothing for the frame.
+    - She understands what the card has done before Agda Pike does, and she asks the residents at once to say the hall. They have never been down it, and it does not help. She says it with them, and she has only been down it once. She has them say the loop as well, which steadies the floor and does nothing for the frame.
     - She asks Pike to hold the frame until the last fifty residents are out. She agrees with Pike that there is not enough time to save the man behind the second door as well.
     - When Rafe Danby is under the frame, she asks Pike not to cut. When she sees that Pike will, she takes hold of his sleeve from outside the door and pulls when the frame shuts. She is left with the cuff.
     - Two days later the hall is on the cards again, marked as shut, with Danby's name beside it, in her handwriting.

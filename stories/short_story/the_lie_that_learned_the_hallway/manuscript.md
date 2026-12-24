@@ -114,7 +114,7 @@ continuity_notes:
   - Follows primary story-0014. The displaced elders, their recitation, the lost east market, the key-cutter without a name, and walls that keep what they hear all come from there.
   - The whole story is told aloud by Agda Pike to Rafe Danby's sister. Nothing in it is confirmed by anybody else.
   - Whether a person was ever tapping is left open on purpose, both before and after Tolliver is brought out. The characters offer three explanations, and no rule about walls giving back sounds is established here.
-  - The hall fails in the order given in section 8.3 of the story bible. It is left out of the recitation, then it cannot be found, and then it folds.
+  - The hall fails in the order given in section 8.3 of the story bible. It is left out of the recitation, then Pike walks straight past it, and when it is found it has folded.
   - A frame is held up by somebody saying what it is, and what is said is used up. Pike loses what a door frame is, and Danby loses his sister's door.
   - The Heliodrome's conceptual dementia is not cured, reversed, or solved. The loop settles, a hall and a man are lost, and the elders go back to the same floor.
   - The unnamed Archivist matches the witness in story-0014 (gray robe, maintenance boots, dull stone). The Archivist Orders gain no new doctrine, hierarchy, or named group.
@@ -125,7 +125,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#83-drift-logic-test
 metadata:
   status: draft
-  word_count: 4425
+  word_count: 4488
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
@@ -229,13 +229,15 @@ taken it off. The floor had started to go soft down at the far end, and nobody w
 she'd left it off, so none of them would go wandering in there in the night looking for the toilet.
 She'd done new cards that afternoon and put one on every mattress.
 
-It wasn't stupid. It's what I'd have done. But you'll have heard about the old ones off Three. They
-sit up of an evening and say the place over to each other, every door, and wherever they're sitting
-the walls stand up straighter for it. I expect that's why somebody put them on the loop. The night
-before, they'd had their nice new cards, all hundred and forty of them, and they'd gone round that
-loop out loud from one end to the other, twice. And when they came to the corner they'd gone
-straight on, because that was what it said. That hall had been going all night. Then our lot went in
-and shut the door after them, and there was nobody left out there on the loop who knew it was there.
+It wasn't stupid. It's what I'd have done. But the old ones off Three sit up of an evening and say
+the place over to each other, every door, and wherever they're sitting the walls stand up straighter
+for it. I expect that's why somebody put them on the loop. It never did a thing for their own walls.
+Their bedrooms went soft behind them, down on Three, the whole time they were holding up the market.
+The night before, they'd had their nice new cards, all hundred and forty of them, and they'd gone
+round that loop out loud from one end to the other, twice. And when they came to the corner they'd
+gone straight on, because that was what it said. That hall had been going all night. Then our lot
+went in and shut the door after them, and there was nobody left out there on the loop who knew it
+was there.
 
 I was still looking at the card. She'd got there before me, and I saw her do it. She put her hand on
 the wall, quite gently, as if it might be hot.
@@ -245,7 +247,8 @@ the wall, quite gently, as if it might be hot.
 She went straight round the corner, and I heard her asking them to say it. The east hall on Six,
 sixteen rooms, would they please say it now, as loud as they liked. They were very willing. But
 there wasn't one of them who'd ever been down it. All they had was the name, and she'd given them
-that a minute ago. They said it beautifully, and it went on folding.
+that a minute ago. They said it beautifully, and it went on folding. She said it with them, door by
+door, and she'd only been down it the once.
 
 Then she got her plan down on the floor and showed me the rest of it. The frame of that hall door is
 the corner of the loop as well. It's all one piece. Whoever built the deck had wanted to save
@@ -282,11 +285,12 @@ had half of them up there on his arm. You could hear him the whole way, three an
 banister.
 
 I took the first door out left-handed, with the frame on my right, and it was third watch before I
-was through. And there they were, three of them, standing up one behind the other in about this much
-room, like coats. The clerk still had her pencil. Your brother came back down and handed them out
-under my arm, one at a time, minding their heads for them, and walked them round to a mattress, and
-somebody found them some tea. One of the floor men kept putting his hand out for a wall that was on
-his other side. The other one sat where he was put, and I don't think he knew he'd been anywhere.
+was through. I never stopped saying it. Whatever else I tell you I said that morning, I was saying
+that underneath. And there they were, three of them, standing up one behind the other in about this
+much room, like coats. The clerk still had her pencil. Your brother came back down and handed them
+out under my arm, one at a time, minding their heads for them, and walked them round to a mattress,
+and somebody found them some tea. One of the floor men kept putting his hand out for a wall that was
+on his other side. The other one sat where he was put, and I don't think he knew he'd been anywhere.
 There was nothing the matter with the clerk. She thought they'd been in there ten minutes, and she
 was short with me about the door.
 
@@ -376,8 +380,8 @@ He said it was blue, and you'd let him pick the blue. He said the seven had lost
 swung round, so it said forty-L, and neither of you could ever find a screw to fit it. He said you
 had to lift the handle before you turned it. He said there was a dent down at the bottom, where he'd
 kicked it when he was eleven, and it just took the toe of his boot. And that frame went up off my
-shoulder a good half inch. I'd had it for two watches, and I never once got it as straight as that.
-The Archivist said, "Oh, well done," and he went red. He still had his eyes shut.
+shoulder a good half inch. I'd had it for a whole watch, and I never once got it as straight as
+that. The Archivist said, "Oh, well done," and he went red. He still had his eyes shut.
 
 I looked down, and he had both his feet inside the sill. I'd had one of mine out in the loop since
 second watch. I'd told him about that once. I didn't tell him again, because he'd have had to stop
@@ -410,9 +414,9 @@ backward, and Tolliver came out into the loop on top of me, the whole of him, wi
 still lit on his belt.
 
 And I shouted. Nobody's going to tell you this but me, because I don't think it's crossed anyone
-else's mind. Your brother had that frame in his head, all of it, and the one thing he had to do was
-not think about anything else. And I sat up on that floor with Tolliver by the arm, and I shouted,
-"I've got him!"
+else's mind. Your brother had that whole corner standing on one word, and the one thing he had to do
+was not think about anything else. And I sat up on that floor with Tolliver by the arm, and I
+shouted, "I've got him!"
 
 So he looked. Of course he did. He opened his eyes, and he was grinning all over his face, and he
 said, "Is that him?"
@@ -456,11 +460,11 @@ He looked at my hand, and then he looked at me, to see what I wanted.
 
 "Was what me, Agda?"
 
-I asked him what he'd been doing in there, then. "Waiting for you," he said.
+I asked him what he'd been doing in there, then. "Waiting for you," he said. I didn't ask him again.
 
 People do come out short. There's that man at the water office who cuts keys and can't tell you his
-name. And I've done it. You saw me read you that frame off the docket. I had it on my shoulder for
-two watches, saying it over, and this morning I was in stores, in front of a whole rack of them, and
+name. And I've done it. You saw me read you that frame off the docket. I had it on my shoulder for a
+whole watch, saying it over, and this morning I was in stores, in front of a whole rack of them, and
 I had to ask Tolliver what they were. He had to show me which way up it went. So I thought, well,
 he's been tapping in there since first watch, and it's gone the same way. He's used it. I was sorry,
 because it was his, and he was proud of it. But I thought we'd manage. He could do the frames and

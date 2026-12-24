@@ -9,7 +9,7 @@ tags:
   - deck-six
   - civic-memory
 summary_50: Heliodrome maintenance cutter who puts a failing door frame on her newest hand's shoulder so that she can cut her partner out, and loses the boy.
-summary_200: "Agda Pike leads a maintenance crew on the Heliodrome and has worked with Wim Tolliver for nineteen years. In story-0016 she is fetching a full gas bottle when a hall on Deck Six folds up with Tolliver and three others inside. She holds the hall's front frame on her shoulder for two watches and gets three of them out. Nessa Iral asks her to go on holding it. She has already told Rafe Danby, who is nineteen and has been with the crew for five weeks, that he is not to go under it. She gives it to him because he will not refuse, and she cuts toward a tapping behind the second door. She gets Tolliver out, shouts that she has him, and Danby looks round. The frame shuts on him. She tells his sister that it was quick, and then goes back and tells her the rest."
+summary_200: "Agda Pike leads a maintenance crew on the Heliodrome and has worked with Wim Tolliver for nineteen years. In story-0016 she is fetching a full gas bottle when a hall on Deck Six folds up with Tolliver and three others inside. She holds the hall's front frame on her shoulder for a whole watch and gets three of them out. Nessa Iral asks her to go on holding it. She has already told Rafe Danby, who is nineteen and has been with the crew for five weeks, that he is not to go under it. She gives it to him because he will not refuse, and she cuts toward a tapping behind the second door. She gets Tolliver out, shouts that she has him, and Danby looks round. The frame shuts on him. She tells his sister that it was quick, and then goes back and tells her the rest."
 cross_refs:
   characters:
     - char-0020
@@ -38,7 +38,7 @@ continuity:
   invariants:
     - Pike has worked with Wim Tolliver for nineteen years. The crew's signal, three taps, a wait, and two, was his invention, after a job in their first year when she nearly had his thumb.
     - She was not in the hall because she had drawn an empty gas bottle without lifting it to check, and went back for a full one. She took Rafe Danby to help carry it.
-    - She holds the front frame for two watches by going over what it is made of. Two days later she stands in front of a rack of door frames and has to ask Tolliver what they are.
+    - She holds the front frame for a whole watch by going over what it is made of. Two days later she stands in front of a rack of door frames and has to ask Tolliver what they are.
     - Danby offers that morning to hold the frame, and she refuses. She tells him that whoever comes out from under it has to have one foot outside already. When she gives it to him later, she sees that both his feet are inside, and she does not tell him again.
     - She chooses Danby because he is the one who will not say no, and she knows that when she does it. Nessa Iral asks her not to go on, and she cuts.
     - Danby takes his mind off the frame because she shouts that she has got Tolliver.
@@ -58,7 +58,7 @@ metadata:
 # Agda Pike
 
 Agda Pike cuts and hangs doors on the Heliodrome. She has done it with the same partner for
-nineteen years, and she was sure that she would know his tapping anywhere.
+nineteen years, and she says that he never let a wrong signal go by.
 
 In *The Lie That Learned the Hallway*, a hall on Deck Six folds up with him inside it. She can
 hold the frame that keeps the people outside alive, or she can cut toward the tapping. She does
