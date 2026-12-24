@@ -9,7 +9,7 @@ status: draft
 canon_tier: draft
 retrieval_role: active_draft
 summary_50: A Heliodrome cutter tells a young man's sister how she put a failing door frame on his shoulder so that she could cut her partner out.
-summary_200: "Agda Pike's crew goes into a hall on Deck Six to look for beds. The hall has been left off the residents' route cards to keep them safe, and it folds up behind its door with four people inside. Its frame is also the corner of a loop where a hundred and forty displaced elders are sleeping. Pike holds the frame, refuses to let the youngest of the crew take a turn, and gets three people out. Something is still tapping her crew's signal behind the second door, and it may be her partner or only the wall. Nessa Iral asks her to keep holding. Pike puts the frame on the boy after all, Rafe Danby, who is nineteen, and cuts. She gets her partner out and Danby is lost in the wall. Her partner no longer knows the signal. Two days later it is coming from the wall again, and she goes back to Danby's sister to tell her everything."
+summary_200: "Agda Pike's crew goes into a hall on Deck Six to look for beds. The hall has been left off the residents' route cards to keep them safe, and it folds up behind its door with four people inside. Its frame is also the corner of a loop where a hundred and forty displaced elders are sleeping. Pike holds the frame, refuses to let the newest of the crew take a turn, and gets three people out. Something is still tapping her crew's signal behind the second door, and it may be her partner or only the wall. Nessa Iral asks her to keep holding. Pike puts the frame on the boy after all, Rafe Danby, who is nineteen, and cuts. She gets her partner out and Danby is lost in the wall. Her partner no longer knows the signal. Two days later it is coming from the wall again, and she goes back to Danby's sister to tell her everything."
 cross_refs:
   characters:
     - char-0020
@@ -37,7 +37,7 @@ references:
   stories:
     - story-0014
 timeline:
-  setting: The Heliodrome, at the door of a flat on an unnamed residential deck. The events that are told take place at the corner of the west loop on Deck Six
+  setting: The Heliodrome, inside a flat on an unnamed residential deck. The events that are told take place at the corner of the west loop on Deck Six
   duration: One visit, two days after the hall is lost. The account covers those two days and the evening before them
   chronology:
     - event: Nessa Iral leaves the east hall off the new route cards. The displaced elders on the west loop recite the cards that night, and the hall goes unsaid.
@@ -125,7 +125,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#83-drift-logic-test
 metadata:
   status: draft
-  word_count: 4372
+  word_count: 4425
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
@@ -235,8 +235,7 @@ the walls stand up straighter for it. I expect that's why somebody put them on t
 before, they'd had their nice new cards, all hundred and forty of them, and they'd gone round that
 loop out loud from one end to the other, twice. And when they came to the corner they'd gone
 straight on, because that was what it said. That hall had been going all night. Then our lot went in
-and shut the door after them, and there was nobody left out there on the loop who'd ever heard of
-it.
+and shut the door after them, and there was nobody left out there on the loop who knew it was there.
 
 I was still looking at the card. She'd got there before me, and I saw her do it. She put her hand on
 the wall, quite gently, as if it might be hot.
@@ -258,8 +257,9 @@ nobody says a post.
 I put two jacks under the head and turned round to get my set. When I turned back, the jacks were
 standing there holding up nothing, and the frame was a hand farther in. There was an Archivist with
 us by then, in the gray robe, with a dull little stone in one hand and a decent pair of boots on
-underneath. They said it would have to be a person, somebody who could keep their mind on it. A jack
-doesn't know what it's got.
+underneath. They'd tried saying the hall themselves, and they'd never been down it either. They said
+it would have to be a person, somebody who could keep their mind on it. A jack doesn't know what
+it's got.
 
 I got under it. I've hung more of those than I could count. I put my shoulder up into the corner,
 and I said over to myself what it was. I've got it here on the docket, if you want it. Pressed
@@ -320,8 +320,8 @@ same day.
 
 "Has he said anything?"
 
-I'd shouted through it, and so had your brother, and we'd got nothing. You can't get a voice through
-a fold. You can get a tap through anything, that's what it's for.
+I'd shouted through it, and so had your brother, and we'd got nothing back but that. That's what
+it's for, it's for when you can't hear each other.
 
 The Archivist said that they do pick things up, the walls. "It's generally words," they said. They
 weren't taking her side. They thought somebody ought to mention it.
@@ -456,6 +456,8 @@ He looked at my hand, and then he looked at me, to see what I wanted.
 
 "Was what me, Agda?"
 
+I asked him what he'd been doing in there, then. "Waiting for you," he said.
+
 People do come out short. There's that man at the water office who cuts keys and can't tell you his
 name. And I've done it. You saw me read you that frame off the docket. I had it on my shoulder for
 two watches, saying it over, and this morning I was in stores, in front of a whole rack of them, and
@@ -487,11 +489,11 @@ somewhere to put it down. He never turned his head.
 "All night," she said.
 
 I've had this every way up, coming here. Say Tolliver never touched it. Say he was only standing in
-there in the dark, and it was ten minutes to him, like it was to the clerk. Then it was the wall,
-and it had it off your brother, off that door, and this is the wall again, and it'll just go on
-doing it, and there's nobody there. Or say it was Tolliver, and he tapped until there wasn't any
-left in him. Then I've never heard a wall do it in my life. And he's out. He was standing next to
-me. So who's that?
+there in the dark, and it was ten minutes to him, like it was to the clerk, and he came out short
+because people do. Then it was the wall, and it had it off your brother, off that door, and this is
+the wall again, and it'll just go on doing it, and there's nobody there. Or say it was Tolliver, and
+he tapped until there wasn't any left in him. Then I've never heard a wall do it in my life. And
+he's out. He was standing next to me. So who's that?
 
 And she had another one, that I hadn't thought of. She said it might be them. They'd all met him,
 you see. They'd had him on the stairs all that morning, with that going on the banister, and now
@@ -504,9 +506,10 @@ my hands out of the way, and he's told me to cut. And I stood there with my set 
 looked at it.
 
 They're all back on that loop. It's a hundred and thirty-nine, she'd just counted, the wrist's still
-in the infirmary. There isn't anywhere else to put them. And there's nothing left there you could
-get a shoulder under, I'd be cutting the corner itself. She said if I did it she'd have to write
-down that she'd told me not to. She didn't say she'd stop me.
+in the infirmary. There isn't anywhere else to put them. You could sit them on the stairs while I
+did it, and if the corner went, that's where they'd be living. And there's nothing left there you
+could get a shoulder under, I'd be cutting the corner itself. She said if I did it she'd have to
+write down that she'd told me not to. She didn't say she'd stop me.
 
 There's one more thing, and then that's all of it. If it's him, I don't think he'd know your door.
 He'd got down to the blue.

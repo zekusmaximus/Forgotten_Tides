@@ -37,6 +37,7 @@ continuity:
     - He is behind the second door when the hall folds, because he sent the two floor men and the clerk out ahead of him.
     - He comes out uninjured. He knows Pike, he knows what deck he is on, and he asks where Danby is.
     - He does not know the signal, and he does not turn his head when it comes from the sealed wall.
+    - When Pike asks what he had been doing in there, he says that he was waiting for her. That is true whether he tapped or not.
   watchlist:
     - Whether he tapped in there until the signal was used up, or never tapped at all, is left open on purpose. He cannot say, because he does not know that there is anything to say.
     - The clerk, and the one floor man who could answer, heard no tapping. The clerk thought they had been in there for ten minutes.

@@ -55,7 +55,7 @@ continuity:
     - The account on file blames his mother. By the author's decision of December 24, 2026, no sealed or corrective record of the truth exists.
     - His mother asks the clerk whether his bulletin is true, and not him. No reconciliation is shown.
     - He does not appear in story-0001. Do not put him in charge of its characters or events.
-    - Draft story-0016 adds later scenes for him, and this profile does not cover them. His exact age, his father, and how long he has worked for the Authority are not given.
+    - He does not appear in story-0016. His exact age, his father, and how long he has worked for the Authority are not given.
 metadata:
   status: canonical
   created: '2026-07-07T00:00:00.000Z'

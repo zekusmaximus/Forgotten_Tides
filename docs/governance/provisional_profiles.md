@@ -83,7 +83,7 @@ Heliodrome's file, which was already canonical:
 
 | Entry | Approved and implemented scope |
 | --- | --- |
-| Mael Ivar, `char-0018` | His bulletins, the three false answers, his admission in the corridor, and the account he leaves uncorrected. His voice is not a power. His exact age, his father, and his career are open, and draft `story-0016` is not covered. |
+| Mael Ivar, `char-0018` | His bulletins, the three false answers, his admission in the corridor, and the account he leaves uncorrected. His voice is not a power. His exact age, his father, and his career are open. |
 | Hedda Brannic, `char-0034` | The recitation she plots, her trade with Mael, the market, and the account she files knowing better. Whether her plan would have worked, how she was chosen, and the old director are open. |
 | Linnet Ivar, `char-0035` | Her forty years at Eleven, the answer she passed on, the blame she takes, and the ban. Where she lives now, and whether her neighbors learn the truth, are open. |
 | Heliodrome, `loc-0001` | An added section on the lost east market, the forty lost sleeping rooms, the emptied Deck Three, and walls that take up sentences. Nothing earlier in the file changed. |

@@ -8,7 +8,7 @@ tags:
   - maintenance-crew
   - deck-six
   - civic-memory
-summary_50: Heliodrome maintenance cutter who puts a failing door frame on her youngest hand's shoulder so that she can cut her partner out, and loses the boy.
+summary_50: Heliodrome maintenance cutter who puts a failing door frame on her newest hand's shoulder so that she can cut her partner out, and loses the boy.
 summary_200: "Agda Pike leads a maintenance crew on the Heliodrome and has worked with Wim Tolliver for nineteen years. In story-0016 she is fetching a full gas bottle when a hall on Deck Six folds up with Tolliver and three others inside. She holds the hall's front frame on her shoulder for two watches and gets three of them out. Nessa Iral asks her to go on holding it. She has already told Rafe Danby, who is nineteen and has been with the crew for five weeks, that he is not to go under it. She gives it to him because he will not refuse, and she cuts toward a tapping behind the second door. She gets Tolliver out, shouts that she has him, and Danby looks round. The frame shuts on him. She tells his sister that it was quick, and then goes back and tells her the rest."
 cross_refs:
   characters:
