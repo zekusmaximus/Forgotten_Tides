@@ -20,7 +20,7 @@ that story's `manuscript.md`.
 section 10. The scores and line numbers in sections 1 to 9 belong to the text at commit
 `e424e8c`. The revised story is scored in section 11: **59/70 with D = 4, Promote after fixes.**
 After those fixes a second new reader scored it at 61/70, and it is now `primary_canon`
-(section 12).
+(section 12). Section 13 records three wording changes made after the promotion.
 
 ## 1. Scope and baseline
 
@@ -577,7 +577,7 @@ d6e9b6b565405ae1abff35e5dd31f70dbbfe4eda330c311fcd4a33f7ef1ff2ff
 ### Optional wording, not applied
 
 None is required. The first three are worth making, and it is easiest to do so before the
-promotion is merged.
+promotion is merged. (The author then approved those three, and section 13 records them.)
 
 | Line | Current | Proposed | View |
 |------|---------|----------|------|
@@ -587,3 +587,28 @@ promotion is merged.
 | 526-527 | "On the other side of that wall" | "On the other side of the far wall" | Optional. |
 | 689-690 | "She knew perfectly well what he had said at fourth watch. She had put it on this same pane" | "She had put the other answer on this same pane" | Leave. The reader needs to be sure that Brannic knows. |
 | 670 | "It took a quarter of an hour, and we got them out" | "It took a quarter of an hour, and the clinic stair after it, and we got them out" | Leave. It adds a second loss that nothing later uses. |
+
+## 13. Wording changes to story-0014 after promotion
+
+**Authorization.** On December 24, 2026, the author approved the first three changes in the last
+table of section 12, and then merging. They were made before the promotion reached `main`.
+
+| Line in section 12 | Line now | Change | What it repairs |
+|--------------------|----------|--------|-----------------|
+| 588 | 588 | Added before "The floor leaned.": "Overhead something heavy went over, and then a great many things went after it." | "You'll have heard the market" now refers to a sound in the scene. |
+| 607 | 608-609 | Added after "he did not like to say it of me.": "So I asked him again out here, where you could all hear him." | His mother's story now explains why she asked him twice. |
+| 768 | 770 | "They had got as far as the stairwells" is now "The two of them had got as far as the stairwells" | Both readers had to work out who "They" were. |
+
+- **Line numbers.** Citations in section 12 of lines after 588 are now off by one, and of lines
+  after 607 by two.
+- **Not scored again.** The 61/70 belongs to the text at commit `99b1838`. These changes answer
+  three of the four weak rows in section 12. They were not made to raise the score, and no new
+  score is claimed.
+- **Facts.** No event, summary, profile, or place changes. The market was already lost at that
+  moment (0014:669), and the corridor now hears it.
+
+SHA-256 of the text after the frontmatter, 5,348 words. It replaces the one in section 12:
+
+```text
+aa1bf5cfc3f24eebc6200b27d8ecf9e58c693f44cf92d488a081519b8e043c1b
+```

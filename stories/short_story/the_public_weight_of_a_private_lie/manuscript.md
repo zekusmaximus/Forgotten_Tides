@@ -147,7 +147,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#1-canonical-timeline-of-events
 metadata:
   status: canonical
-  word_count: 5318
+  word_count: 5348
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
@@ -585,10 +585,11 @@ gone, the arrow went, and then there was a wall at the east end with coats on it
 Twelve had come out of his door with the boy held against his chest, and he ran that way as fast
 as his knee would let him. He ran past the barometer. A little farther on, he ran past it again.
 
-The floor leaned. It did not lean far, but it leaned in toward the front doors, and the empty
-chairs began to go, one and then several, across the corridor and in over the sills toward the
-back rooms. One of the sisters was still sitting in hers. It took her in at the door of Fourteen
-and stopped hard against the frame, with her leg on the wrong side of it, and she screamed.
+Overhead something heavy went over, and then a great many things went after it. The floor leaned.
+It did not lean far, but it leaned in toward the front doors, and the empty chairs began to go,
+one and then several, across the corridor and in over the sills toward the back rooms. One of the
+sisters was still sitting in hers. It took her in at the door of Fourteen and stopped hard against
+the frame, with her leg on the wrong side of it, and she screamed.
 
 "Stop running!" said Mael. "The stair is at the east end. It's thirty doors down."
 
@@ -604,7 +605,8 @@ where they were, holding on to the coats.
 "I made it up," she said. "I asked him whether he was afraid, and he told me yes. He said that we
 were to go up with the clerk, every one of us, tonight. I did not want to go. I have been in those
 rooms since I was married. So I came out here, and I told you the other thing. He did not say so
-when he came in, because he did not like to say it of me."
+when he came in, because he did not like to say it of me. So I asked him again out here, where you
+could all hear him."
 
 The man from Twelve had his hand spread over the back of the boy's head.
 
@@ -765,8 +767,8 @@ card and turned it face down.
 
 "Which?" said his mother.
 
-They had got as far as the stairwells when his voice came to the end, and started again from the
-beginning.
+The two of them had got as far as the stairwells when his voice came to the end, and started again
+from the beginning.
 
 ---
 
