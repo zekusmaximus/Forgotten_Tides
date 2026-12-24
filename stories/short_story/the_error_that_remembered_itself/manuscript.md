@@ -149,10 +149,10 @@ continuity_notes:
   - "Respects the Consortium's concealment of node drift (atlas/Mnemosyne_Lattice_Core.md and factions/Mnemosyne_Lattice_Consortium.md). The copyists are told only that it is maintenance. Four workers, Sera, and Garrow know more, and the cause of the drift stays unknown."
 metadata:
   status: canonical
-  word_count: 4676
+  word_count: 4689
   author: AI Generated
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-23T16:52:42.048Z'
+  modified: '2026-12-24T00:00:00.000Z'
 tags:
   - mnemosyne-lattice-consortium
   - mnemosyne-lattice-core
@@ -630,13 +630,15 @@ to know who says so. How long has it been doing it?"
 
 Sera had an answer to that. She had also given her word.
 
-"There are six nights of pictures," she said. "I saw it myself yesterday."
+"There are six nights of pictures," she said. "It gets worse. I saw it myself
+yesterday."
 
 "Who took them?"
 
 Sera did not answer.
 
-"Then it's yesterday," said the lead. "One look isn't worse. One look's just a look."
+"Then they're nobody's," said the lead. "I can't get people out of bed on nobody's
+pictures. One look isn't worse. One look's just a look."
 
 There were steps on the stair. The senior auditor came in past the crates with a sheet
 of fiber in his hand. He did not look at Sera.
