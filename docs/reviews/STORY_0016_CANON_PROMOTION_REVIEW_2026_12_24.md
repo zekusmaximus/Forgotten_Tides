@@ -1,0 +1,269 @@
+# Canon Promotion Review: Story 0016
+
+This review scores draft story-0016, *The Lie That Learned the Hallway*, against the canon that
+story-0014 settled today.
+
+**Result: 42/70 with D = 3, which is Hold.** An independent reader scored craft at 2, which would
+make it 40. Both are Hold, and wording fixes alone cannot reach 60.
+
+- **Locked story-0014 already does most of it:** the board that swallows its warnings, the truth
+  that shakes the floor until Mael's voice steadies it, and the call from a worried mother.
+- **The sacrifice and the rescue are not connected.** Nessa gives up a memory to correct a map.
+  The hard choice at the door comes later, takes one line, and a stranger pays for it.
+- **The people behind the door cannot be counted.** Two clerks disappear, and nobody is left
+  holding the door.
+- **One thing here belongs to no other story:** a tapping behind a second door, and no way to know
+  whether anyone is there. Section 7 proposes a revision built on that.
+
+No manuscript, profile, or canon file was changed. Citations such as `0016:312` give a line in that
+story's `manuscript.md`.
+
+## 1. Scope and baseline
+
+- **Story:** story-0016, `draft` / `draft` / metadata.status `draft`.
+- **Commit:** `6ed6c9d`.
+- **Checks:** every step of `npm run validate:ci` passed, with 0 hard failures and 0 soft
+  warnings.
+- **Compared against:** primary stories 0010, 0011, 0014, 0017, and 0022.
+
+## 2. Summary table
+
+| ID | Title | Total | Hard gates | Craft (D) | Final recommendation | Fixes | Depends on |
+|----|-------|-------|------------|-----------|----------------------|-------|------------|
+| story-0016 | The Lie That Learned the Hallway | 42 / 70 | PASS | 3 | **Hold** | 1 revision, 12 fixes | primary canon only |
+
+## 3. Hard-gate failures
+
+None. One point was close enough to check. The witness says that a duplicated door can answer in a
+human voice: "Of course they are. That is what duplicates do." (0016:752) No mechanics document says
+so. It is one character's opinion and nothing in the story confirms it, so I count it under
+criterion A. Decision 2 in section 8 asks about it.
+
+## 4. Recommended order of work
+
+Story-0016 now depends only on primary canon, and no story depends on it. It can be revised, left,
+or retired without holding anything else up.
+
+## 5. Cross-story register
+
+### Nearest stories
+
+| | 0016 (draft) | 0017 (primary) | 0014 (primary) |
+|---|---|---|---|
+| **Premise** | A clean map hides a damaged hall | A clean chart hides a burned anchor | A calming sentence hides failing walls |
+| **Opponent** | An unseen director, and the board | An unnamed supervisor | Hedda Brannic |
+| **Climactic act** | Corrects the map, with an Archivist witness | Corrects the ledger, with an Archivist witness | Tells the truth, then lets his mother take the blame |
+| **Cost** | A childhood memory, and perhaps her post | His standing | His mother's name |
+| **Final image** | At the route table, with the corrected map | In the annex, with the corrected ledger | Two people in a queue, going through his words |
+
+- **Against 0017: three matches of five, and part of a fourth** (both opponents are official voices
+  that threaten the clerk's post). Both openings distrust a clean display (0016:135, 0017:169), and
+  both endings add one more sentence at the bottom of the record (0016:938-950, 0017:870-872).
+- **Against 0014: one of five by the table, but three whole scenes repeat.** See the register.
+- **It follows the shape that `docs/STYLE.md` section 16 asks writers to avoid:** a clerk finds a
+  discrepancy, makes an accurate entry, pays with one memory, and ends beside the record.
+
+### Contradiction and sameness register
+
+Primary canon is favored in every row, so the draft yields.
+
+| Item | Evidence | Finding |
+|------|----------|---------|
+| The rule she pays for | 0016:632-633, 699-700; 0014:284-285 | Nessa's order that live clerks override the board is treated as new. Mael has already broadcast it: "If a route sign contradicts a live clerk, trust the live clerk." |
+| Warnings fading on a board | 0016:161, 612; 0014:300-310 | The same event with the same cause. |
+| The truth shakes the floor, and his voice steadies it | 0016:675-702; 0014:567-646 | This is 0014's climax, smaller and with no visible cost. Mael's profile warns against that. |
+| A mother calls | 0016:890-936; 0014:344-398 | In both, a mother on a private channel asks a plain question, her child gives a partial answer, and she says, "That is not what I asked." (0016:919, 0014:378, and also primary 0019:305) |
+| The sentence on the far wall | 0016:216-218; 0014:721-722 | It appears here as a new event. It is already there at the end of 0014. |
+| Five saved, the sixth lost | 0016:735-809; 0014:321-322, 671-673 | The same numbers. In both, the lost person's name is kept from the reader (0016:802, 0014:336). |
+| What the station has lost | 0014:671-672, 702-704; `atlas/Heliodrome.md`, "After the Rescue" | The east market, forty rooms, and everyone moved off Deck Three. The draft mentions none of it. |
+| The map lesson | 0016:542-545; primary 0011:274-275, 487 | A mother teaches that a map is a promise. Story-0011 owns it. |
+| Mael | 0016:470-474; `characters/Mael_Ivar.md` | He agrees that "we" lied "without flinching." In canon he has just let his mother take the blame for his lie. The line may stand, but the scene should know it. |
+
+## 6. Card
+
+### story-0016 — The Lie That Learned the Hallway
+
+Current tier: draft / draft / metadata.status draft
+Hard gates: PASS
+Craft minimum: CAPPED at Promote after fixes (D = 3); the total is lower, so Hold applies
+Depends on: primary canon only (story-0014; story-0001 is listed but not used, see F12)
+Depended on by: none
+
+**What it establishes:** Nessa Iral (char-0020), a junior cartographer on the Heliodrome, finds that
+the route board has dropped a damaged hall on Deck Six because residents repeat Mael Ivar's
+reassurance. She seals a childhood memory in a stone to force the hall back onto the map. Five
+residents and four workers get out, and one person does not. Public trust in the Authority falls.
+
+| Criterion | Score | Weight | Points | Evidence |
+|-----------|-------|--------|--------|----------|
+| A Metaphysical fidelity | 3 | 3 | 9 | The memory is spent on the page and stays spent (558-566, 905-909). How it works is not explained: a memory of one hallway must "teach the map what a true hallway costs" (451-452). Duplicates that answer have no source (752). |
+| B Bible compliance | 4 | 3 | 12 | The dementia is not cured, and all three `bible_refs` resolve. Deduction: a broadcast stops the floor dipping, and no cost is shown (687-702), against bible section 7.7. |
+| C Tonal fidelity | 3 | 2 | 6 | Grave throughout, but people trade maxims under pressure: "Ugly does not travel well" and "That is why it might survive" (485-487). |
+| D Craft and structure | 3 | 2 | 6 | See below. |
+| E Cross-canon coherence | 2 | 2 | 4 | Nothing flatly contradicts canon, but the draft presents settled facts as new and leaves out the station's losses. See section 5. |
+| F Repository hygiene | 3 | 1 | 3 | The summaries and events never say that someone is lost (12, 55, 88). `references` repeats `cross_refs` exactly (13-42). |
+| G Canon value | 2 | 1 | 2 | Story-0014 already locks the strongest device. |
+| **Total** | | | **42 / 70** | |
+
+**Recommendation: Hold.** Even with full marks for A, B, E, and F, the other three scores would leave
+it at 59.
+
+#### Why craft is a 3 and not a 4
+
+1. **The sacrifice does not reach the climax.** The story says so itself: "Enough for the map. Not
+   enough for rescue." (768) The map brings a crew that a call to maintenance would have brought.
+2. **The hard choice is barely felt.** Nessa makes it in one line, from another deck, about someone
+   she has never met (784). Nothing comes back to her for it.
+3. **Scene III is slack.** Mael supplies the solution (444), the witness explains it (451-452), and
+   nobody opposes her. The director never appears.
+4. **The ending is soft.** Nessa is back at the route table, rewording a maxim (938-950). Whether she
+   loses her key is never settled (831).
+5. **It explains what it has just shown** (249, 319-321, 671, 815, 888, 935-936).
+
+**The case for a 2:** the reader gave it 60 to 40. The climax rests on a headcount that does not add
+up, on top of the faults above.
+
+**The case for a 3:** the scenes are in a sound order, the losses are permanent, and the rescue heard
+over audio (708-809) is tense.
+
+#### Tic counts
+
+| Tic | Limit | Count |
+|-----|-------|-------|
+| One-line verdicts | 2 per scene | 21 in six scenes. Scenes II, IV, V, and VI are over |
+| Closing aphorisms | 1 per story | About 14, such as "Truth was not kinder than lies. It only failed differently." (888) |
+| Negation fragments | 1 per scene, never two in a row | Over in scenes II, IV, and V. Two in a row at 648 and at 823-825 |
+
+#### Ledger rows that fail
+
+| Row | Lines | Problem |
+|-----|-------|---------|
+| People behind the door | 195, 312, 375, 610, 649, 809 | Six residents are missing, and four workers and two clerks go in after them. That is up to twelve. Then it is six people. Nine come out and one is lost. The two clerks are never mentioned again. |
+| The door | 349-355, 414, 593-594 | The witness can hold it only for minutes, then walks back to the office with Nessa. Nobody is left holding it. |
+| Where Nessa is | 550, 593 | She grips the route table while she is still on Deck Six. |
+| The clock | 140, 167, 209, 269, 307, 596, 853 | Third watch, a clerk on night duty, a dawn queue, and "all morning" do not fit story-0014, where first watch is dawn. The same "night clerk" is still at work that night. |
+| Which day | 172, 209-218 | It is at least one dawn after Mael's first bulletin. The first such dawn is 0014's last scene, and this queue does not match that one. |
+| The stone | 860, 868 | It is sealed in a pouch, and then Nessa says: "The route table still needs it." |
+
+**Checked and sound:** the director is "her" (837), which fits Hedda Brannic. Deck Six was already
+losing its orientation in 0014 (0014:184), and a soft wall beside a mural of mirrors is there too
+(0014:188).
+
+**Contradictions found:** none that cannot be reconciled. See section 5.
+
+## 7. Fix list
+
+### The revision
+
+The present plot belongs to 0014 and 0017. The door does not. I would rebuild the story around it,
+with a different person at the center.
+
+1. **The door.** A maintenance cutter has been working on a folded door on Deck Six since first
+   watch. From the other side come three taps, a pause, and two taps. It is her crew's signal. Four
+   of them went in to look at rooms for the people brought up from Deck Three, and one is her work
+   partner of many years.
+2. **The map.** Nessa Iral comes down in person. The hall is not on the board because she took it
+   off. Last night's count of the hall came back empty, so she drew the west loop clean to keep people
+   out of it. The people from Deck Three said the loop over to one another all evening, and nobody
+   said this hall. That is why it is going.
+3. **What Nessa wants.** The first door frame also carries the west loop, and those people are asleep
+   along it. She wants the frame held, the reachable people brought out, and the rest sealed.
+4. **Three come out.** The tapping goes on behind the second frame. The witness points out that the
+   station keeps what it hears (0014:259-260), and the cutter has been tapping back all morning.
+   Nessa tells her to hold.
+5. **The cut.** The cutter has the frame on her shoulder. She gives it to the youngest of the crew
+   and cuts toward the tapping. She gets her partner out. The frame folds on the one she gave it to.
+   The last thing they hear from him is "Tell my sister I was not lost."
+6. **The partner.** He knows his name, his deck, and her. He does not know the signal.
+7. **The sister.** The cutter takes her the message, and tells her who handed him the frame.
+8. **The last image.** The hall is sealed, and everyone is accounted for. The two of them walk past it
+   on the next shift. Three taps, a pause, two taps. Her partner does not turn his head.
+
+The reader never learns whether he lost the signal in there or never sent it. Both fit canon: people
+come out of such places with something missing, as the key-cutter does (0014:677-678), and the walls
+keep what they hear. The story should not choose. The title then covers Nessa's map, the count that
+says everyone is accounted for, and the tapping.
+
+| Design gate | Answer |
+|-------------|--------|
+| Want | Her partner back |
+| Opponent | Nessa Iral, who took the hall off the map and needs the frame held. She is probably right |
+| Climactic act | She puts the frame on someone else's shoulder and cuts |
+| Price | The crew member who takes the frame, and his sister |
+| Difference | A manual worker, not a clerk. A choice about whom to save, not about what to say. An ending with no record, desk, or queue |
+| Turn | The reader believes the tapping proves that someone is there |
+
+**What stays:** the taps, the folded door, "hold the first frame or cut toward the voice," the
+message to the sister, Nessa, the witness, and the west loop. **What goes:** the duel with the board,
+the call to Mael, the memory stone, the mother's call, and the ugly map.
+
+**What it costs:** nearly all the text would be new. The cutter, her partner, and the crew member
+need names and profiles, and Nessa's speculative profile would need rewriting. Primary story-0012
+also has knocking behind a wall (0012:263-284). There it leads to a living person, so the scenes
+should not be staged alike.
+
+This is a proposal and has not been scored. The new protagonist, with Nessa as her opponent, came from
+the independent reader. The canon-safe ending and the link to Deck Three are mine.
+
+### Fixes to the current text
+
+These would make a cleaner draft, but not a promotable one. The revision would replace most of them.
+
+| # | Line | Current | Proposed |
+|---|------|---------|----------|
+| F1 | 312 | "Four workers. Two residential clerks. They were checking the unaccounted rooms." | "Four workers. They were looking for the six who never got to their rooms." |
+| F1 | 375 | "Six people are behind an uncertain door on Deck Six." | "Ten people are behind an uncertain door on Deck Six." |
+| F1 | 377 | "The restricted report says two workers." | "The restricted report says six." |
+| F1 | 610 | "Six people inside." | "Ten people inside." |
+| F1 | 649 | "a jagged break and six small resident marks behind it" | "a jagged break, with six small resident marks behind it and four for the workers" |
+| F2 | 550 | "gripped the edge of the route table" | "gripped the rail under the mural" |
+| F3 | 351-353 | "For minutes." and "How many?" | "For a while." and "How long?" |
+| F3 | 593 | "They returned to the route office by the unsafe way." | "Two live clerks came through from the west loop and took over the door, and the list of what it was made of. Nessa and the witness returned to the route office by the unsafe way." |
+| F4 | 542-545 | "She remembered being told that maps were promises" to "because we keep correcting them." | "She remembered asking what you did if a door had gone, and her mother saying, you stand where it was and shout, and somebody who lives there will come." |
+| F5 | 919 | "That is not what I asked." | "I said safe." |
+| F6 | 209-210 | "The concourse below had formed its dawn line around the water station." | "The concourse below had formed its dawn line around the water office. It was twice as long as it used to be. The east market was gone, and the people from Deck Three were still living out of one bag each." |
+| F6 | 216 | "Mael's shorter sentence had appeared without anyone authorizing it." | "the station still had Mael's sentence up, in the short form it had made for itself." |
+| F7 | 700 | "They added one more line now: live clerk over board. Live clerk over board." | "They added a line that Mael had given them in his first bulletin: trust the live clerk." |
+| F8 | 659, 831 | "The director will revoke your key." and "Director wants your key." | "Brannic will revoke your key." and "Brannic wants your key." |
+| F9 | 140, 167, 269, 307 | "at third watch"; "the Authority clerk on night detail"; "People passed here all morning."; "after first watch" | "in the night"; "the Authority clerk on the desk"; "People have been passing here since first watch."; "at first watch" |
+| F9 | 596, 626, 651, 706, 853 | "the night clerk" | "the desk clerk" |
+| F10 | 860 | "sealed the memory stone in a gray pouch" | "held out a gray pouch for the memory stone" |
+| F11 | 357, 621, 671, 815, 823-827, 888 | "That was also an answer."; "Not metaphor. Weight."; "That was the first cost."; "Trust did not break like glass. It lost density."; "Not collapse." to "Work."; "Truth was not kinder than lies. It only failed differently." | Delete all six |
+| F12 | 88 | "The corrective route saves stranded residents but erodes public trust in Heliodrome Authority signs." | "The corrective route brings out five residents and four workers. One resident is lost behind the duplicated door, and public trust in Heliodrome Authority signs falls." |
+| F12 | 12, 55 | The summary and the chronology leave out the loss | Add it to both |
+| F12 | 26, 41 | `story-0001` in both lists | Remove it. The prose never mentions the rescue or the ship |
+
+## 8. Author decisions
+
+**1. Which route for 0016?**
+
+| Option | What it costs |
+|--------|---------------|
+| **A. Rebuild it around the door (recommended)** | In effect a new story under the same title and ID. Needs new names, new profiles, and a new score. |
+| B. Apply the fixes only | Little work, but it stays a draft. |
+| C. Retire it | Nothing depends on it, and 0014 stands without a sequel. The rescue is lost. |
+
+I recommend A because many of the anthology's recent protagonists are clerks, auditors, or
+officials deciding whether to say something. This would be a worker deciding whom to save.
+
+**2. May the station give back a sound?** In canon the walls keep what they hear and show it as
+lettering. A tapping that might be the wall's own goes one step further.
+
+- **Yes, as a possibility the story never confirms (recommended).** It locks no new rule.
+- **No.** The partner must then clearly be the one tapping, and the ending needs another last image.
+
+**3. May Nessa be the opponent?** Her profile is speculative, so either answer is open. She would no
+longer spend her childhood route, and the profile calls that her first major act.
+
+## 9. Method note
+
+- I read story-0016, both linked character profiles, and primary stories 0014 and 0017 in full for
+  this review, and story-0022 apart from its frontmatter. I read the memory mechanics, the
+  Heliodrome's file, both linked factions, and the bible sections on its timeline, metaphysics,
+  setting, and red lines. For stories 0010, 0011, 0012, and 0019 I reread only the passages compared
+  here.
+- I fixed my scores before opening the independent reader's report and did not change them.
+- The reader had not seen my notes, the earlier reviews, or Nessa's profile. We differ on craft, 3
+  against 2, and agree on Hold. The reader also found that the live-clerk rule had already been
+  broadcast, the repeated five and one, and the pouch. I checked each against the text.
+- Every quotation was checked against the file.

@@ -125,7 +125,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 
 | Candidate | Dependency or unresolved input | Status |
 | --- | --- | --- |
-| 0016 | Depends on 0014, now primary, and must account for the east market and the Deck Three rooms lost there. Locked Heliodrome constraints govern it. | Dependency cleared; unselected. |
+| 0016 | Depends on 0014, now primary, and must account for the east market and the Deck Three rooms lost there. Locked Heliodrome constraints govern it. | [Reviewed December 24, 2026](reviews/STORY_0016_CANON_PROMOTION_REVIEW_2026_12_24.md): 42/70, Hold. The author chooses whether to rebuild, fix, or retire it. |
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
