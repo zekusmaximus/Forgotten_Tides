@@ -18,7 +18,7 @@ that story's `manuscript.md`.
 
 **Update, later the same day:** the author approved the revision, and it is recorded in
 section 10. The scores and line numbers in sections 1 to 9 belong to the text at commit
-`e424e8c`. The revised story has not been scored.
+`e424e8c`. The revised story is scored in section 11: **59/70 with D = 4, Promote after fixes.**
 
 ## 1. Scope and baseline
 
@@ -374,3 +374,99 @@ not decided that she is Brannic.
 - **Brannic's error is only implied.** She meant to move people from behind twenty-three doors, and
   forty went. Nobody in the story says so.
 - **I wrote both this review and the revision,** so this section is not an independent opinion.
+
+## 11. Rescore of story-0014 after the revision
+
+Text scored: commit `8df6581`, 5,269 words. In this section `0014:n` means a line in that
+version. The author asked for the rescore. The scorer was a new reader, because I wrote both the
+review and the revision.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 3 | 4 | 12 | Failure runs in the canonical order: the sentence, then the arrow and the looping corridor, then the floor (0014:571-593). Costs are shown and stay paid. Deduction: Brannic says recitation holds up what is above it (0014:235), and no mechanics file explains why only above. |
+| B Bible compliance | 4 | 5 | 15 | The station gets worse, every rescue is paid for, and the right sections are cited. |
+| C Tonal fidelity | 3 | 4 | 8 | Restrained and subtextual. Deduction: `docs/STYLE.md` asks for rare humor, and scenes I and II have several dry jokes. |
+| D Craft and structure | 2 | 4 | 8 | See below. |
+| E Cross-canon coherence | 3 | 4 | 8 | No contradiction. Deduction: the clerics who recite for whole stations are never mentioned. |
+| F Repository hygiene | 3 | 4 | 4 | Deduction: `references` is a copy of `cross_refs`. |
+| G Canon value | 2 | 4 | 4 | Brannic's map of loads, the elders, and the marked route card can carry later stories. |
+| **Total** | **42** | **59 / 70** | | |
+
+Hard gates: PASS. No new law. Walls that take up repeated sentences trace to
+`mechanics/MEMORY_PHYSICS.md`, sections 1.1 and 2.1, and to the bible, section 3.3.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes.** The total is one point below the Promote band. Every fix
+is wording or metadata.
+
+**Why D is 4.** Every scene ends in a changed state. The nod is planted at the end of scene III
+and changes its meaning when it comes back (0014:409, 627). Brannic's question comes back too
+(0014:251, 692), when both of them know the answer. She is right often enough to be a real
+opponent.
+
+**Why not 5.** Scene II is more a run of consequences than a choice with a cost. Three lines
+explain what was shown (0014:620, 650, 689). One doubt about the crowd is left open (U5 below).
+**Why not 3.** No scene is slack, the ending is not soft, and three such lines in 5,269 words are
+not a habit.
+
+**What the reader understood unaided.** Reading the prose alone, the reader gave the intended
+account of what Mael wants, what he does, and who pays, including his chance to clear her name at
+dawn.
+
+### The weak points from section 10
+
+- **Length.** Attention dipped once, between the transit board and the storage bay (0014:302-342).
+  The Deck Three scene did not drag.
+- **Story-0010.** It is the nearest story, with about two matches of five. The threshold is four.
+  The held door is a minor echo. Stories 0016 and 0020 have about one and a half each.
+- **The narrator** is clearly distinct from story-0020's, and related to story-0010's but
+  distinguishable.
+- **His mother's lie.** It works, except for U5. The reader guessed that she would take the blame
+  as soon as she spoke, and says that this cost nothing, because the question becomes whether he
+  will let her.
+- **Brannic's error** was not raised.
+- **The stair that comes back** was not raised as a problem.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| U1 | 421 | "A little later the Deck Three clerk came up to his office, by the stair." | "Toward sixth watch the Deck Three clerk came up to his office, by the stair." | A failing ledger row. A watch is about three hours, and two of them go missing between fifth watch and the bulletin. |
+| U2 | 719-720 | "On the far wall the station had been at work in the night, and had got his sentence down to five words." | "On the far wall the station had been at work on his sentence in the night, and had got the critical systems out of it altogether." | A failing ledger row. The transit board's version was already five words long (0014:304). The new wording is mine. |
+| U3 | 245 | "and something else to hold the market up with. I need a week." | "and something else to hold the market up with. Every cleric we have is on the arrays. I need a week." | Clerics hold stations against drift (`lore/POLITIES_AND_FACTIONS.md:49`), and they were on this one eleven days earlier (0001:178). |
+| U4 | 27-40 | `references` repeats `cross_refs` | Keep `char-0018`, `loc-0001`, `fact-0007`, `mech-0001`, and `story-0001` | The two lists must be recorded independently. The copying is my mistake. Mael's profile needs the same correction. |
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| U5 | 608 | After "I told you the other thing." add: "He did not say so when he came in, because he did not like to say it of me." | Apply. It is the most useful of these. Minutes earlier the man from Twelve said "you'd tell your own mother" (0014:525), and Mael walked past him without a word. |
+| U6 | 669 | "The market went at the same time as the chairs," becomes "You'll have heard the market," she said. "It went at the same time as the chairs. | Apply. He was leading people up a stair beside it. |
+| U7 | 602 | "in thirty years" becomes "in twenty-five years" | Apply. He lived there until he was nineteen. |
+| U8 | 650-651 | Cut "It was costing them." | Apply. The next sentence shows it, and the barometer confirms it. |
+| U9 | 292 | "From the office window" becomes "Afterward, from the office window," | Apply. He was in the booth a line earlier. |
+| U10 | 645 | After "there was the door." add: "The sentence over the coats had not changed, and nobody was reading it." | Apply. The wall is otherwise forgotten. |
+| U11 | 235 | "whatever's above them stays where it is" becomes "whatever's around them stays where it is" | Apply. It removes the reader's deduction under A. The wording is mine. |
+| U12 | 222 | "Residents should remain in their quarters." becomes "Residents should remain in their quarters when they are not at work." | Apply. The bulletin he reads has the longer version. |
+| U13 | 141, profiles | Limit the claim that every steadying shows its cost. In Mael's profile, add his mother to those who know. In Linnet's, "the one person there who knows" becomes "the one person there, apart from her son, who knows." | Apply. Metadata only. |
+| U14 | 380 | "That is not what I asked." becomes "I asked you whether it was true." The line is also in draft story-0016 (919) and locked story-0019 (305). | **Keep the line.** The call is built on it, and story-0019 uses it for something else. Change it in 0016. |
+
+### Before promotion
+
+- **59 is one point short.** The reader's least certain score was E, where a 5 would make 61. U3
+  answers the reason for that deduction. A strict reading of A would be 3, for 56, and the
+  recommendation would be the same.
+- **Landing the fixes does not raise the score by itself.** U3 and U5 change what characters say,
+  so the story should be scored again.
+- Mael Ivar, Hedda Brannic, and Linnet Ivar stay `speculative` until their claims are reviewed
+  separately.
+- `atlas/Heliodrome.md` is canonical and records neither the lost market nor the lost corridor.
+  Whether to add them is a separate choice for the author, after promotion.
+- Section 10 of the review contract still lists the old text's faults for this story. The chalk
+  flag no longer applies. The other, that telling people about a fault can bring a building down,
+  is now something the story tests.
+
+**Independence of this reader.** It reported opening none of the barred files and no git history.
+It could see that the story had been revised and scored before, but not the scores or anyone's
+opinion of it. It read eight stories in full and only the summaries and endings of eleven others,
+so its search for repeated images is weaker there. I checked every line cited in this section
+against the file.
