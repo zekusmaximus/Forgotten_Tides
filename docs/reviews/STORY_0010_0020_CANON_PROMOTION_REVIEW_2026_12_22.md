@@ -40,6 +40,9 @@ are applied.
 **61/70 with D = 4** and no failing ledger row, which met the author's condition.
 **Story-0010 is now primary canon.** Section 15 is the record.
 
+**Wording change to story-0010, December 24, 2026.** With the author's approval, two lines of
+the climax changed after promotion. Section 16 is the record.
+
 **Linked profiles, December 23, 2026.** The author approved Toma Vey, Ansa Ruddock, and
 Heavonly after a [separate claim review](STORY_0020_PROFILE_CLAIM_REVIEW_2026_12_23.md),
 and Sera Dask and Emmet Garrow after [another](STORY_0010_PROFILE_CLAIM_REVIEW_2026_12_23.md).
@@ -973,7 +976,54 @@ approval.
 | 649 | "bent, put his left shoulder to the pipe, and looked at the seam." | "stooped into the gap with his left shoulder to the pipe, and looked at the seam." |
 | Atlas, faction | No link to this story. | Add `story-0010` to `cross_refs.stories` for the Core and the Consortium. |
 
+(The changes at 633 and 639 were approved later, and section 16 records them.)
+
 The changes at 633 and 639 go together and are worth the most. They let Sera say that it is
 getting worse, and they make the missing name the whole obstacle. The wording is mine. The
 reader's version has Sera say one seam became two and the lead count three, and that would give
 the lead the trend she asks for with no reason left to refuse.
+
+## 16. Wording change to story-0010 after promotion
+
+On December 24, 2026, the author approved the paired change that section 15 lists for lines
+633 and 639, and it was applied. After a new reader checked the scene, the author also
+approved a shorter form of the lead's reply. The table shows the final text.
+
+| Line in section 15 | Before | After |
+|------|--------|-------|
+| 633 | "There are six nights of pictures," she said. "I saw it myself yesterday." | "There are six nights of pictures," she said. "It gets worse. I saw it myself yesterday." |
+| 639 | "Then it's yesterday," said the lead. "One look isn't worse. One look's just a look." | "Then they're nobody's," said the lead, "and all I've got is yesterday. One look isn't worse. One look's just a look." |
+
+**Why.** The lead has just said that she would clear the tier if the fault is getting worse.
+Sera knew that it was, had promised to hide only Garrow's name, and said nothing. Now the
+missing name is the whole obstacle. This closes the first weak row in section 15.
+
+**What else changed:** `word_count` is 4,685, and `metadata.modified` is updated. Lines after
+633 move down by one, and lines after 639 by two. No event, profile, or summary needed an edit.
+SHA-256 of the text after the frontmatter:
+
+```text
+e60f361f03bb13f9cfa153cb1aed9e432c2180f50e8d5ad7a2608675b4c70b74
+```
+
+**Check by a new reader.** The reader read the whole story, judged the scene, and only then
+compared the original wording with section 15's, without being told which was newer.
+
+- The reader preferred section 15's wording, at about 70% confidence. It called Sera's silence in
+  the old one "a real fault" and found that the new one "introduces no logic fault."
+- **The cost was repetition.** The lead made her point twice, "nobody's" and then "nobody's
+  pictures," and "get people out of bed" repeated her previous speech.
+- The old line "Then it's yesterday" was the best in either version, and it was gone.
+- The reader had seen the new wording in place first, and said that this may have favored it.
+
+The story was not scored again. The 61/70 in section 15 belongs to the earlier text.
+
+**The shorter reply.** The reader proposed it to fix the repetition and bring back
+"yesterday," and was about 80% sure that it beats both versions. The author approved it the
+same day.
+
+| Section 15's wording | Final |
+|---------|----------|
+| "Then they're nobody's," said the lead. "I can't get people out of bed on nobody's pictures. One look isn't worse. One look's just a look." | "Then they're nobody's," said the lead, "and all I've got is yesterday. One look isn't worse. One look's just a look." |
+
+The final wording is the reader's own. No reader has read it in place.
