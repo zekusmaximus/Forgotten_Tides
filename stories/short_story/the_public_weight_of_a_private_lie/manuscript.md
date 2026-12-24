@@ -147,7 +147,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#1-canonical-timeline-of-events
 metadata:
   status: draft
-  word_count: 5320
+  word_count: 5318
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
@@ -697,7 +697,7 @@ The palm of his hand had begun to bleed again. He shifted his hold on the mouth-
 
 * * *
 
-They were all up by the middle of the night, every one of them, and none of them had run. At
+The rest were all up by the middle of the night, every one of them, and none of them had run. At
 eighth watch the inner side of the south corridor went, forty sleeping rooms and the frost with
 them, and there was nobody in it. The Deck Three clerk told him so at first watch, down in the
 concourse, when he came to find his mother. She said it as she might have told him that the water
@@ -751,10 +751,10 @@ He watched it go down the line. People stopped shuffling, and their shoulders dr
 blankets. The man from Twelve, back in his place, nodded along with the parts he knew. *Critical
 systems are being held by active work.* Mael felt the floor settle under his shoes, by a degree.
 
-His mother heard it through to the end with her head a little on one side. The clerk had worked
-her way up the queue by then, with the key-cutter in tow, and was holding out her hand for the
-card. There was a line of Authority type across it that had not been there the day before. His
-mother kept hold of the other edge.
+His mother listened to it with her head a little on one side. The clerk had worked her way up the
+queue by then, with the key-cutter in tow, and was holding out her hand for the card. There was a
+line of Authority type across it that had not been there the day before. His mother kept hold of
+the other edge.
 
 "Is it true?" she asked.
 

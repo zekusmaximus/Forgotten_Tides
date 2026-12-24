@@ -44,7 +44,7 @@ continuity:
     - Mael's public bulletins can influence civic memory but cannot cure, reverse, or solve Heliodrome's conceptual dementia.
     - Mael's defining conflict is institutional honesty under memory-gravity pressure, not heroic command or technical repair.
     - Mael told his mother, Linnet, that he was not afraid. He let her tell her neighbors that she had made it up, and he let Hedda Brannic file it that way.
-    - He grew up at Eleven in the south corridor of Deck Three. The rooms there are gone.
+    - He grew up at Eleven in the south corridor of Deck Three. The sleeping rooms along it are gone.
     - He knew that his mother's room was on the list of failing walls, and he told Brannic that there was nothing else on Deck Three.
     - The skin of one palm is damaged from the wall of her sleeping room.
   watchlist:

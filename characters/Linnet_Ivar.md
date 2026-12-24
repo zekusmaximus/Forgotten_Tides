@@ -62,6 +62,6 @@ too late for it to do any good, she gives them a lie that will.
 
 ## Post-Story Status
 
-Her corridor is gone. She is on the concourse with a marked route card and a space on
-either side of her in the queue. The Deck Three clerk is the one person there, apart from
-her son, who knows what she did.
+The sleeping rooms along her corridor are gone. She is on the concourse with a marked route
+card and a space on either side of her in the queue. The Deck Three clerk is the one person
+there, apart from her son, who knows what she did.
