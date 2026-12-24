@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:21:35.871Z",
+  "generated": "2026-12-24T01:43:54.755Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -2577,8 +2577,7 @@
       "to": "fact-0002",
       "type": "factions",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
       ]
     },
     {
@@ -7435,8 +7434,7 @@
       "to": "char-0034",
       "type": "characters",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
       ]
     },
     {
@@ -7444,8 +7442,7 @@
       "to": "char-0035",
       "type": "characters",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
       ]
     },
     {
@@ -7453,8 +7450,7 @@
       "to": "fact-0002",
       "type": "factions",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
       ]
     },
     {

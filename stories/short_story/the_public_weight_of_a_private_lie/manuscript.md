@@ -27,13 +27,10 @@ cross_refs:
 references:
   characters:
     - char-0018
-    - char-0034
-    - char-0035
   locations:
     - loc-0001
   factions:
     - fact-0007
-    - fact-0002
   mechanics:
     - mech-0001
   stories:
@@ -138,7 +135,7 @@ themes:
   - sacrifice
 continuity_notes:
   - The Heliodrome's conceptual dementia is not cured, reversed, or solved. In the story the station loses the east market and forty rooms on Deck Three.
-  - Every steadying has a cost on the page. The elders' recitation holds up the decks around them while their own rooms fail, and what they recite on the way out is gone afterward. This follows section 7.7 of bible/ARCHIVISTS_WAKE_STORY_BIBLE.md.
+  - The large steadyings have their costs on the page. The elders' recitation holds up the decks around them while their own rooms fail, and what they recite on the way out is gone afterward. This follows section 7.7 of bible/ARCHIVISTS_WAKE_STORY_BIBLE.md.
   - The story is set eleven days after the rescue in story-0001, and eight days after the ship left. No character from story-0001 appears, and the story does not say what was burned.
   - Public sentences act as civic memory under mechanics/MEMORY_PHYSICS.md, section 1.1. This is not a new law or a technical system, and no device in the story tests what anyone feels or whether anything is true.
   - The narration says that Mael lied to his mother and that she took the blame for it. The Deck Three clerk knows it too. Hedda Brannic knows what he told his mother and files the other account.
@@ -150,7 +147,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#1-canonical-timeline-of-events
 metadata:
   status: draft
-  word_count: 5269
+  word_count: 5320
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
@@ -219,7 +216,7 @@ Brannic read it through. She had scheduled freight for twenty years before this,
 most things to see what was resting on them.
 
 "You can have your walls," she said. "I want this." Under his line she wrote one of her own.
-*Residents should remain in their quarters.*
+*Residents should remain in their quarters when they are not at work.*
 
 "Why?"
 
@@ -232,7 +229,7 @@ they took their chairs out into the corridors and said the station over to one a
 deck, as they remembered it.
 
 "I've plotted it every night since I got this job," said Brannic. "Wherever they recite,
-whatever's above them stays where it is. The east market is sitting right on top of them. If they
+whatever's around them stays where it is. The east market is sitting right on top of them. If they
 miss an evening, I lose a stair. If they take fright and scatter, I lose the market, and then I
 lose what's leaning on the market. I need them in their chairs."
 
@@ -242,7 +239,8 @@ Mael had already found the last table. *Deck Three, south corridor, inner side. 
 sleeping rooms, nine doors of forty.* The doors were given by number.
 
 "I know what it's costing them," said Brannic. "I'll move them when I've got somewhere to put
-them, and something else to hold the market up with. I need a week."
+them, and something else to hold the market up with. Every cleric we have is on the arrays. I need
+a week."
 
 Nobody answered her, because the chairs had turned around. None of the three had felt it happen,
 but they were all now sitting with their backs to the table. They got up, turned the chairs, and
@@ -289,11 +287,11 @@ watch."
 
 He waited for Brannic to cut the channel. She let it run.
 
-From the office window he could see the queue at the water office. They had stopped whispering
-over one another. A clerk began the route recitation, name, deck, destination, return route, and
-the whole line answered, and the floor under Mael's shoes settled by a degree. It was the best
-thing he had felt in eleven days. He had put the truth on the public panes, or most of it, and the
-station was standing on it.
+Afterward, from the office window, he could see the queue at the water office. They had stopped
+whispering over one another. A clerk began the route recitation, name, deck, destination, return
+route, and the whole line answered, and the floor under Mael's shoes settled by a degree. It was
+the best thing he had felt in eleven days. He had put the truth on the public panes, or most of
+it, and the station was standing on it.
 
 By third watch a child in the water queue was reciting *held means work is present* while an adult
 corrected his deck number. A clinic had lettered *being held by active work* on a card and hung it
@@ -418,7 +416,7 @@ Deck Three had been sending up more soft walls than any other deck on the statio
 them between the broadcast and fourth watch. After fourth watch it did not send any. Mael noticed
 that at about fifth watch, and took it for good news.
 
-A little later the Deck Three clerk came up to his office, by the stair. She had chalk on her
+Toward sixth watch the Deck Three clerk came up to his office, by the stair. She had chalk on her
 sleeves and a route card tucked behind one ear, and she did not sit down.
 
 "I wanted a look at you," she said.
@@ -599,13 +597,14 @@ head.
 
 "He never said it."
 
-His mother had a voice for calling children in to supper, and she had not used it in thirty years.
-She had to say it twice. These were people who had known her for forty, and they stopped where
-they were, holding on to the coats.
+His mother had a voice for calling children in to supper, and she had not used it in twenty-five
+years. She had to say it twice. These were people who had known her for forty, and they stopped
+where they were, holding on to the coats.
 
 "I made it up," she said. "I asked him whether he was afraid, and he told me yes. He said that we
 were to go up with the clerk, every one of us, tonight. I did not want to go. I have been in those
-rooms since I was married. So I came out here, and I told you the other thing."
+rooms since I was married. So I came out here, and I told you the other thing. He did not say so
+when he came in, because he did not like to say it of me."
 
 The man from Twelve had his hand spread over the back of the boy's head.
 
@@ -642,14 +641,15 @@ They came in after her, a few and then most of them.
 "The stair is at the east end," said Mael when they had finished. "It's thirty doors from here.
 It's where it always was."
 
-It was. There was the arrow, and there was the door.
+It was. There was the arrow, and there was the door. The sentence over the coats had not changed,
+and nobody was reading it.
 
 He went in front, with his good hand on the wall. He called the number of each door as he came to
 it, and whoever had known that stretch of the corridor longest told him what was there: the bench,
 the caps, the place where the paint had been touched up in the wrong green. The floor held under
-each thing while it was being said, for about as long as it took to reach the next. It was costing
-them. Once they were past a door, nobody had anything more to say about it. Two men carried the
-sister between them in her chair.
+each thing while it was being said, for about as long as it took to reach the next. Once they were
+past a door, nobody had anything more to say about it. Two men carried the sister between them in
+her chair.
 
 The man from Twelve had kept close behind him, and when they came to the stair he held the door.
 He had the boy on his other arm, and he held it for every one of them, and told each of them to
@@ -666,9 +666,9 @@ will be late for your bulletin."
 
 He was twenty minutes late. Brannic had not read it for him, and she had not gone away.
 
-"The market went at the same time as the chairs," she said. "It took a quarter of an hour, and we
-got them out, all but one. There was a man in the storage bay who wouldn't come. He told my people
-you'd said there was no evacuation."
+"You'll have heard the market," she said. "It went at the same time as the chairs. It took a
+quarter of an hour, and we got them out, all but one. There was a man in the storage bay who
+wouldn't come. He told my people you'd said there was no evacuation."
 
 "He cuts keys."
 
@@ -707,8 +707,8 @@ She had the key-cutter by the sleeve. He looked very well.
 
 "Name," she said to him.
 
-He was glad to be asked. He gave her his deck, and the number of his stall in the east market. For his
-destination he held up a key.
+He was glad to be asked. He gave her his deck, and the number of his stall in the east market. For
+his destination he held up a key.
 
 "Name," said the clerk again.
 
@@ -716,11 +716,12 @@ Mael had been told it, over a handshake, the day before. He stood there and trie
 and the key-cutter, who could see that somebody was in difficulties, smiled at him to help him
 along.
 
-On the far wall the station had been at work in the night, and had got his sentence down to five
-words. *THE HELIODROME IS BEING HELD.* Under it somebody had chalked *Report what changes*,
-crookedly, and in a hurry. The queue for the water office went past both of them, twice as long as
-yesterday's, and a good many of the people in it had blankets around their shoulders. The sister
-from Fourteen was in it, in her chair, with her leg out in front of her on a plank.
+On the far wall the station had been at work on his sentence in the night, and had got the
+critical systems out of it altogether. *THE HELIODROME IS BEING HELD.* Under it somebody had
+chalked *Report what changes*, crookedly, and in a hurry. The queue for the water office went past
+both of them, twice as long as yesterday's, and a good many of the people in it had blankets
+around their shoulders. The sister from Fourteen was in it, in her chair, with her leg out in
+front of her on a plank.
 
 "You came down yourself," said the man from Twelve. He had left his place in the queue to say it.
 The boy was asleep against his neck. "I've been telling everybody. You didn't have to do that."

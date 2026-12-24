@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-24T01:21:35.871Z
+Generated: 2026-12-24T01:43:54.755Z
 
 ## Entities (181)
 
@@ -293,7 +293,7 @@ Generated: 2026-12-24T01:21:35.871Z
 - `char-0017` → `story-0022` (stories; cross_refs, references)
 - `char-0018` → `char-0034` (characters; cross_refs, references)
 - `char-0018` → `char-0035` (characters; cross_refs, references)
-- `char-0018` → `fact-0002` (factions; cross_refs, references)
+- `char-0018` → `fact-0002` (factions; cross_refs)
 - `char-0018` → `fact-0007` (factions; cross_refs, references)
 - `char-0018` → `loc-0001` (locations; cross_refs, references)
 - `char-0018` → `mech-0001` (mechanics; cross_refs, references)
@@ -855,9 +855,9 @@ Generated: 2026-12-24T01:21:35.871Z
 - `story-0013` → `mech-0003` (mechanics; cross_refs, references)
 - `story-0013` → `story-0001` (stories; cross_refs, references)
 - `story-0014` → `char-0018` (characters; cross_refs, references)
-- `story-0014` → `char-0034` (characters; cross_refs, references)
-- `story-0014` → `char-0035` (characters; cross_refs, references)
-- `story-0014` → `fact-0002` (factions; cross_refs, references)
+- `story-0014` → `char-0034` (characters; cross_refs)
+- `story-0014` → `char-0035` (characters; cross_refs)
+- `story-0014` → `fact-0002` (factions; cross_refs)
 - `story-0014` → `fact-0007` (factions; cross_refs, references)
 - `story-0014` → `loc-0001` (locations; cross_refs, references)
 - `story-0014` → `mech-0001` (mechanics; cross_refs, references)

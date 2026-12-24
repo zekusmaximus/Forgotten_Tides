@@ -33,7 +33,6 @@ references:
     - loc-0001
   factions:
     - fact-0007
-    - fact-0002
   mechanics:
     - mech-0001
   stories:
@@ -80,8 +79,8 @@ tells that day is to his mother, on a private line. By evening it is written on 
 wall, and the people there have unpacked. He undoes it in person, too late, and it is his
 mother who puts things right, by saying that she was the liar.
 
-He does not contradict her. It is the cause of everything he can still do for the station, and
-nobody but the Deck Three clerk and the acting director knows it.
+He does not contradict her. It is the cause of everything he can still do for the station. Apart
+from the two of them, only the Deck Three clerk and the acting director know it.
 
 ## Post-Story Status
 
