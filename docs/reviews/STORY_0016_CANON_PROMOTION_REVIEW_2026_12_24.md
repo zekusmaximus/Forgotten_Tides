@@ -20,6 +20,7 @@ story's `manuscript.md`.
 
 **Update, later the same day:** the author approved the rebuild, and it is recorded in section 10.
 The scores and line numbers in sections 1 to 9 belong to the text at commit `6ed6c9d`.
+A new reader then scored the rebuilt text at **59/70, Promote after fixes** (section 11).
 
 ## 1. Scope and baseline
 
@@ -376,3 +377,113 @@ it, so that line is out of date. The profile is canonical, and I have not edited
 - **Pike is hard on herself in a way that may ask for sympathy.** A new reader should say whether she
   seems to be confessing or being let off.
 - **I wrote both this review and the rebuild,** so this section is not an independent opinion.
+
+## 11. Rescore of story-0016 after the rebuild
+
+Text scored: commit `872a253`, 4,344 words. In this section `0016:n` means a line in that version. The
+author asked for the rescore: **"have a new reader rescore story 0016."** The scorer was a new AI
+reader, because I wrote both the review and the rebuild.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 3 | 4 | 12 | Failure runs in the canonical order: the hall is unsaid, then it cannot be found (0016:195), then it folds. Deduction: the elders' recitation stops the loop from falling (0016:439), and nobody tries that earlier. |
+| B Bible compliance | 4 | 5 | 15 | Nothing is cured, a hall and a man are lost, and the right sections are cited. |
+| C Tonal fidelity | 3 | 4 | 8 | The climax is restrained. Deduction: dry asides cluster in section II, and 0016:161 tells the sister something she knows. |
+| D Craft and structure | 3 | 4 | 8 | See below. |
+| E Cross-canon coherence | 2 | 4 | 8 | No contradiction. Deduction: in 0014 a sentence said aloud changes a corridor, and here the hall's name does nothing (0016:248-251). The time each takes can explain it (0014:447-448). |
+| F Repository hygiene | 3 | 4 | 4 | Deduction: two profiles misstate the prose. |
+| G Canon value | 2 | 4 | 4 | The profiles and the open question can carry later stories. Deduction: it works the same ground as 0014. |
+| **Total** | **42** | **59 / 70** | | |
+
+Hard gates: PASS. No new law. One person steadying a small thing with a memory follows
+`mechanics/MEMORY_PHYSICS.md`, section 1.1, and attention as a binding force follows the bible, section 3.1.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes.** The total is one point below the Promote band. Every fix is
+wording or metadata.
+
+**Why D is 4.** Every beat in the longest section changes the situation, and the ending is the strongest
+thing in the story. **Why not 5.** Three ledger rows fail (below), and one passage near the end explains
+a doubt that the scenes had already shown (0016:488-501). **Why not 3.** No scene is slack, the ending is
+not soft, and the explaining is one passage and not a habit.
+
+**What the reader understood unaided.** On a first reading: the sister taps three without knowing it,
+leaves the wait as her brother did, and the story stops before *cut*. That is the intended ending. The
+reader also saw something that I had not planned: she shows that anybody who lived with him carries the
+signal, so the tapping proves nothing.
+
+**My own scores,** fixed before I opened the report, were the same on every criterion. Mine are the weaker
+evidence. I gave D the same 4 without finding any of the three failing rows.
+
+### Ledger rows that fail
+
+- **The recitation.** Iral has the elders say only the hall, which they have never seen. They do know the
+  loop, and saying it is what stops the fall at the end. A reader will ask why nobody thought of it while
+  Danby could still have been spared.
+- **The count.** Fifty of a hundred and forty are moved in one watch, and then Iral asks for one watch to
+  move the ninety slowest (0016:306).
+- **The clerk.** Pike rules out everybody else who could take the frame. She does not mention the clerk,
+  who has nothing the matter with her (0016:288, 353-355).
+
+The reader calls the first two the strongest reason not to promote the story as it stands: Danby could
+seem to be lost to an oversight of the author's and not of Pike's. It is not a reason for Hold, because
+the fixes move no scene and change no outcome.
+
+### The weak points from section 10
+
+- **The last lines** were understood on a first reading.
+- **One long voice.** It holds throughout. The cost is that the sister almost disappears as a listener
+  between 0016:206 and 0016:428.
+- **The paragraph of explanations** cost the story its 5 under D. See V9.
+- **The second section** was skimmed only where Pike explains what the frame carries (0016:252-255).
+- **Pike's confession** reads as one. The reader found that the story does not excuse her.
+
+### Nearest stories
+
+No primary story matches four of the five points.
+
+- **0014** is nearest in setting, and in the official who asks for one more watch.
+- **0022** is nearest in the act at the center. Hael names his memories aloud to hold a structure until he
+  is lost (0022:755-815). That also makes it a primary precedent for one person holding something alone,
+  which section 10 lists as a new fact on this station.
+- **0012** has knocks from behind a cabinet, and later a wall cut open.
+- **0010** ends inside a silent count.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| V1 | 0016:255 | After "with all of them lying on it." | Add: "She had them saying the loop by then, which they did know, and the floor was better for it, I could feel that through my boots. But it was the post that was going, and nobody says a post." | Closes the first failing row. The reader's version had the floor firm up under everybody, which raises a new question: why hold the frame at all? This wording is mine. |
+| V2 | 0016:438-439 | "and there was screaming, and then a few of them started saying it over, and it held." | "and there was screaming, and they'd all stopped saying it, and then a few of them started up again, and it held." | Goes with V1. The wording is mine. |
+| V3 | 0016:306, 355; `characters/Nessa_Iral.md:44` | "ninety" | "fifty" | Closes the second row. The first ninety are the ones who can walk. |
+| V4 | 0016:353 | "The floor men were no good to anybody." | "The floor men were no good to anybody. The clerk would have asked me why." | Closes the third row, and it leads into "the one who wouldn't say no". |
+| V5 | `characters/Nessa_Iral.md:45` | "She asks Pike not to put Rafe Danby under the frame. When Pike does it anyway, she takes hold of his sleeve" | "When Rafe Danby is under the frame, she asks Pike not to cut. When she sees that Pike will, she takes hold of his sleeve" | He is already under it when she says "Please don't" (0016:384). My mistake. |
+| V6 | `characters/Agda_Pike.md:43` | "Nessa Iral asks her not to give the frame to Danby. She chooses him because he is the one who will not say no, and she knows that when she does it." | "She chooses Danby because he is the one who will not say no, and she knows that when she does it. Nessa Iral asks her not to go on, and she cuts." | The same mistake. |
+| V7 | `characters/Nessa_Iral.md:44` | "She says that there is not enough time to save the man behind the second door as well." | "She agrees with Pike that there is not enough time to save the man behind the second door as well." | Pike says it, and Iral answers that she knows (0016:308-310). |
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| V8 | 0016:399 | "when you say a thing over. It gets used." becomes "when you say a thing over with a weight on it. It gets used." | Apply. The elders recite every evening and do not lose the words. |
+| V9 | 0016:500-501 | Cut "The one who could settle any of it is Tolliver, and he would if he could. He doesn't know there's anything to settle." | Apply. The scene by the wall has shown it. |
+| V10 | 0016:346 | Cut "She didn't say it to be hard." | Apply. It echoes 0014:484, and the next sentence says it better. |
+| V11 | 0016:161 | "You know they brought all of Deck Three up" becomes "They brought all of Deck Three up" | Apply. |
+| V12 | 0016:421 | "She was pulling him the whole time, I'll say that for her." becomes "She pulled him, I'll say that for her." | Apply. As it stands, she could be pulling him out while he is still holding the frame. This one is mine. |
+| V13 | 0016:257-258 | "in the gray robe, with a decent pair of boots on underneath" becomes "in the gray robe, with a dull little stone in one hand and a decent pair of boots on underneath" | Apply. Primary 0014 says that this is the same witness, stone included (0014:143, 180), so 0016 should match it. The wording is mine. |
+| V14 | `characters/Agda_Pike.md:61`; `characters/Nessa_Iral.md:62` | "she would know his tapping anywhere" becomes "she was sure that she would know his tapping anywhere". "she has been drawing them every day" becomes "she has hardly been to bed" | Apply. The story turns on the first, and does not say the second. |
+
+### Before promotion
+
+- **59 is one point short, and landing the fixes does not raise the score by itself.** V1 to V4 answer the
+  main deductions under A and D, so the text should be scored again after they are in.
+- **The author would be locking four things:** that a wall may give back a tap (never confirmed), that one
+  person can hold a frame by describing it, that a tap crosses a fold and a voice does not, and that some of
+  the elders now sleep on Deck Six.
+- The four profiles stay `speculative` until their claims are reviewed separately.
+- `characters/Mael_Ivar.md:58` is still out of date (section 10).
+
+**Independence of this reader.** It reported opening none of the barred files and no git history. It could
+see from two other files that the story had been rebuilt, but no score or opinion of it. It read seven
+primary stories in full, and searched or read only the endings of the rest, so its search for repeated
+images is weaker there. It did not run `npm run validate:ci`. I had run every step of it on this text
+before the commit, with no failures. I checked the lines it cites against the files.
