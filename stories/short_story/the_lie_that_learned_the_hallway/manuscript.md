@@ -117,7 +117,7 @@ continuity_notes:
   - The hall fails in the order given in section 8.3 of the story bible. It is left out of the recitation, then it cannot be found, and then it folds.
   - A frame is held up by somebody saying what it is, and what is said is used up. Pike loses what a door frame is, and Danby loses his sister's door.
   - The Heliodrome's conceptual dementia is not cured, reversed, or solved. The loop settles, a hall and a man are lost, and the elders go back to the same floor.
-  - The unnamed Archivist matches the witness in story-0014 (gray robe, maintenance boots). The Archivist Orders gain no new doctrine, hierarchy, or named group.
+  - The unnamed Archivist matches the witness in story-0014 (gray robe, maintenance boots, dull stone). The Archivist Orders gain no new doctrine, hierarchy, or named group.
   - Danby's sister is not named, and what she decides is not shown.
 bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#33-conceptual-dementia-structures
@@ -125,7 +125,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#83-drift-logic-test
 metadata:
   status: draft
-  word_count: 4344
+  word_count: 4372
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
@@ -158,13 +158,12 @@ worst of them I'll stop when I've said it.
 
 So. The job was rooms.
 
-You know they brought all of Deck Three up, the old people, when the market went. They had them on
-the floor of the school until the school wanted its floor back, and then they put a hundred and
-forty of them round the west loop on Six, on mattresses, with their bags for pillows. You have to
-step over them. They say good morning to you. There's a hall that opens off the corner of the loop,
-the east hall, with sixteen rooms on it, and the order was to go and see how many of those would
-take a bed. It was a proper order. It had me at the top, A. Pike and crew, and Brannic's name at the
-bottom.
+They brought all of Deck Three up, the old people, when the market went. They had them on the floor
+of the school until the school wanted its floor back, and then they put a hundred and forty of them
+round the west loop on Six, on mattresses, with their bags for pillows. You have to step over them.
+They say good morning to you. There's a hall that opens off the corner of the loop, the east hall,
+with sixteen rooms on it, and the order was to go and see how many of those would take a bed. It was
+a proper order. It had me at the top, A. Pike and crew, and Brannic's name at the bottom.
 
 There were six of us, counting your brother. Me, and Wim Tolliver, who I've worked with for nineteen
 years. Two floor men, who go in front and jump on it. A clerk with a list. And Rafe, who'd been with
@@ -252,12 +251,15 @@ that a minute ago. They said it beautifully, and it went on folding.
 Then she got her plan down on the floor and showed me the rest of it. The frame of that hall door is
 the corner of the loop as well. It's all one piece. Whoever built the deck had wanted to save
 themselves a post. So if the frame went in after the hall, the loop would go in after the frame,
-with all of them lying on it.
+with all of them lying on it. She had them saying the loop by then, which they did know, and the
+floor was better for it, I could feel that through my boots. But it was the post that was going, and
+nobody says a post.
 
 I put two jacks under the head and turned round to get my set. When I turned back, the jacks were
 standing there holding up nothing, and the frame was a hand farther in. There was an Archivist with
-us by then, in the gray robe, with a decent pair of boots on underneath. They said it would have to
-be a person, somebody who could keep their mind on it. A jack doesn't know what it's got.
+us by then, in the gray robe, with a dull little stone in one hand and a decent pair of boots on
+underneath. They said it would have to be a person, somebody who could keep their mind on it. A jack
+doesn't know what it's got.
 
 I got under it. I've hung more of those than I could count. I put my shoulder up into the corner,
 and I said over to myself what it was. I've got it here on the docket, if you want it. Pressed
@@ -303,7 +305,7 @@ until I've got the rest of them off? Then you can come out, and we'll let it clo
 
 "How long do you want?"
 
-"A watch. I've ninety left, and they're the slow ones."
+"A watch. I've fifty left, and they're the slow ones."
 
 "There isn't a watch left in that door."
 
@@ -343,19 +345,19 @@ I laughed out loud. I said, "That's him! He's never let a wrong one go by in his
 
 "Or it only knows the one," said Nessa Iral.
 
-She didn't say it to be hard. I think she'd have been glad if I'd had an answer.
+I think she'd have been glad if I'd had an answer.
 
 ## III. Cut
 
 It's two hands, a door like that, and you have to go in on your knees. Somebody else was going to
 have to take the frame.
 
-The floor men were no good to anybody. The Archivist was seventy if they were a day. Nessa Iral was
-strong enough, she'd been getting old women up stairs since second watch. But she'd have said no.
-She'd have stood there and said no to me, and there were ninety of them round that corner with their
-shoes off. I looked at her, and then I looked at your brother, and he was already taking off his
-gloves. So I picked the one who wouldn't say no. I knew that was why I was doing it. It took me
-about as long as it's taken to tell you.
+The floor men were no good to anybody. The clerk would have asked me why. The Archivist was seventy
+if they were a day. Nessa Iral was strong enough, she'd been getting old women up stairs since
+second watch. But she'd have said no. She'd have stood there and said no to me, and there were fifty
+of them round that corner with their shoes off. I looked at her, and then I looked at your brother,
+and he was already taking off his gloves. So I picked the one who wouldn't say no. I knew that was
+why I was doing it. It took me about as long as it's taken to tell you.
 
 "Come and get under this," I said.
 
@@ -396,10 +398,10 @@ and I thought, well, he's frightened.
 I had your brother over my head, going round and round your door. The blue, and the seven, and the
 handle, and the dent.
 
-You know how it is when you say a thing over. It gets used. The second or third time round, he
-didn't say the seven. Then it was only the blue and the dent. I could hear it getting shorter, and I
-knew what that was, and I had about a hand and a half to go. By the end, blue was all he'd got. He
-just kept on telling it that it was blue.
+You know how it is when you say a thing over with a weight on it. It gets used. The second or third
+time round, he didn't say the seven. Then it was only the blue and the dent. I could hear it getting
+shorter, and I knew what that was, and I had about a hand and a half to go. By the end, blue was all
+he'd got. He just kept on telling it that it was blue.
 
 I kept cutting.
 
@@ -418,10 +420,9 @@ said, "Is that him?"
 And it shut.
 
 All the others had folded. This one shut, like a door does when somebody's opened another one down
-the passage. She was pulling him the whole time, I'll say that for her. I heard the stitches go.
-Then he was on the inside of it, and she was sitting in the loop next to me with his cuff in her
-hands. There was a lot of smoke, and I wouldn't swear to this for a clerk, but what I was looking at
-was blue.
+the passage. She pulled him, I'll say that for her. I heard the stitches go. Then he was on the
+inside of it, and she was sitting in the loop next to me with his cuff in her hands. There was a lot
+of smoke, and I wouldn't swear to this for a clerk, but what I was looking at was blue.
 
 Then he said what I told you he said. He wasn't calling out. He might have been just through there,
 in your kitchen, and somebody had asked him something silly. "Tell my sister I'm not lost." You
@@ -435,9 +436,9 @@ she moved her feet for me.
 ## IV. Here
 
 The loop came down by about that much, and stopped. There's a step up out of it now, at the corner,
-and somebody's painted the edge. One old man broke his wrist, and there was screaming, and then a
-few of them started saying it over, and it held. She'd told me it would come down. She's never
-mentioned it.
+and somebody's painted the edge. One old man broke his wrist, and there was screaming, and they'd
+all stopped saying it, and then a few of them started up again, and it held. She'd told me it would
+come down. She's never mentioned it.
 
 There's a sheet for the hall. It says four in, and four out, and everyone accounted for. That's
 quite right. He never went in. He's on another sheet, with the bottle.
@@ -496,9 +497,6 @@ And she had another one, that I hadn't thought of. She said it might be them. Th
 you see. They'd had him on the stairs all that morning, with that going on the banister, and now
 they were all of them saying him over. It might only be what they'd got of him. She'd put his name
 on there herself. She'd thought somebody ought to be saying it.
-
-The one who could settle any of it is Tolliver, and he would if he could. He doesn't know there's
-anything to settle.
 
 I'd got my hand up to answer it. I'd done it without thinking, and I stopped. If it's the wall, I'd
 only be teaching it again. And if it isn't, then he's told me he's here, and he's waited while I got

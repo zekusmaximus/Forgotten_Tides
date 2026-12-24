@@ -40,7 +40,7 @@ continuity:
     - She was not in the hall because she had drawn an empty gas bottle without lifting it to check, and went back for a full one. She took Rafe Danby to help carry it.
     - She holds the front frame for two watches by going over what it is made of. Two days later she stands in front of a rack of door frames and has to ask Tolliver what they are.
     - Danby offers that morning to hold the frame, and she refuses. She tells him that whoever comes out from under it has to have one foot outside already. When she gives it to him later, she sees that both his feet are inside, and she does not tell him again.
-    - Nessa Iral asks her not to give the frame to Danby. She chooses him because he is the one who will not say no, and she knows that when she does it.
+    - She chooses Danby because he is the one who will not say no, and she knows that when she does it. Nessa Iral asks her not to go on, and she cuts.
     - Danby takes his mind off the frame because she shouts that she has got Tolliver.
     - She tells his sister that it was quick and that his cuff was caught in the frame. The next day she comes back and says what she left out.
   watchlist:
@@ -58,7 +58,7 @@ metadata:
 # Agda Pike
 
 Agda Pike cuts and hangs doors on the Heliodrome. She has done it with the same partner for
-nineteen years, and she would know his tapping anywhere.
+nineteen years, and she was sure that she would know his tapping anywhere.
 
 In *The Lie That Learned the Hallway*, a hall on Deck Six folds up with him inside it. She can
 hold the frame that keeps the people outside alive, or she can cut toward the tapping. She does
