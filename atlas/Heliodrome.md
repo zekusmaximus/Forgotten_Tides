@@ -26,6 +26,7 @@ cross_refs:
     - mech-0003
   stories:
     - story-0001
+    - story-0014
 references:
   characters:
     - char-0001
@@ -46,9 +47,20 @@ coordinates:
 metadata:
   status: canonical
   created: '2025-12-12T00:00:00.000Z'
-  modified: '2025-12-12T00:00:00.000Z'
+  modified: '2026-12-24T00:00:00.000Z'
 ---
 
 # Heliodrome
 
 The Heliodrome is a station whose structure is failing in slow, uneven steps: corridors forget their purpose, decks lose their alignment, and the station’s song goes off key. It remains habitable only through constant reinforcement by archivists and Canticle support crews, making it both a refuge and a warning of what forgetting does to architecture.
+
+## After the Rescue
+
+Eleven days after the rescue in *The Archivist's Wake*, the station is held and not healed.
+*The Public Weight of a Private Lie* records what it loses next. The east market is gone. So
+are the forty sleeping rooms on the inner side of Deck Three's south corridor, and all of Deck
+Three, which housed about four hundred elders, has been emptied.
+
+The walls have begun to take up sentences. A notice that enough residents read aloud to one
+another can appear on a corridor wall where nobody posted it, and the corridor behaves
+accordingly. This is civic memory at work, and nobody controls it.

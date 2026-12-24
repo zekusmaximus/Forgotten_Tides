@@ -8,8 +8,8 @@ tags:
   - heliodrome-authority
   - acting-director
   - civic-memory
-summary_50: Acting director of the Heliodrome Authority, a former freight scheduler who needs Deck Three's elders to keep reciting.
-summary_200: "Hedda Brannic is acting director of the Heliodrome Authority in the weeks after the rescue. She scheduled freight for twenty years, and she looks at most things to see what is resting on them. In story-0014 she has worked out that the evening recitation of Deck Three's elders is holding up the east market, and she wants them kept in their chairs until she has something to replace them. She knows that Mael Ivar's mother is one of them, gives him a chance to say so, and waits. When he admits his fear to the corridor, she loses the market, as she had told him she would. She files the account that blames his mother, because she needs people to believe his voice."
+summary_50: Acting director of the Heliodrome Authority, a former freight scheduler who keeps Deck Three's elders reciting because they hold up the east market.
+summary_200: "Hedda Brannic is acting director of the Heliodrome Authority in the weeks after the rescue. She scheduled freight for twenty years, and she looks at most things to see what is resting on them. In story-0014 she has worked out that the evening recitation of Deck Three's elders is holding up the east market, and she wants them kept in their chairs until she has something to replace it. She knows that Mael Ivar's mother is one of them, gives him a chance to say so, and signs the bulletin when he does not. When he admits his fear to the corridor the market falls, as she had warned. She files the account that blames his mother, although she knows what he had told her, and she uses his voice to bring up the rest of the deck."
 cross_refs:
   characters:
     - char-0018
@@ -21,10 +21,12 @@ cross_refs:
   mechanics:
     - mech-0001
   stories:
+    - story-0001
     - story-0014
 references:
   characters:
     - char-0018
+    - char-0035
   locations:
     - loc-0001
   factions:
@@ -32,38 +34,44 @@ references:
   mechanics:
     - mech-0001
   stories:
+    - story-0001
     - story-0014
 continuity:
   invariants:
-    - Brannic is acting director. The man she stands in for was found after the rescue in the right office, asking whose it was. He is not named.
+    - Brannic is acting director. The man she stands in for was found on the morning after the rescue in the right office, asking whose it was. He is not named.
     - She scheduled freight for twenty years before this.
-    - She plots the elders' recitation every night and knows what each corridor is holding up.
-    - She adds the line that residents should remain in their quarters, in exchange for soft walls and changed stairwells.
-    - She knew from the list that Mael's mother was at Eleven. She asked him whether there was anything else on Deck Three, and he said no.
-    - She files Linnet Ivar's account as true, marks her route card, and bars her from recitation. She knows what Mael had said to his mother.
+    - She has plotted the elders' recitation every night since she got the job. She finds that whatever is around the reciters stays where it is, and she knows that their own walls pay for it.
+    - She adds the line that residents should remain in their quarters when they are not at work, in exchange for soft walls, duplicated doors, and changed stairwells.
+    - She had the list of failing rooms in front of her and knew that Mael's mother was at Eleven. She asked him whether there was anything else on Deck Three, and he said no.
+    - She puts "I am not afraid" at the top of his sixth-watch bulletin, over his name. He refuses to read it, and it is gone from the pane when he comes back from Deck Three.
+    - Her people clear the east market in about a quarter of an hour, all but a key-cutter who will not leave the storage bay. He walks out later without his name.
+    - She files Linnet Ivar's account as true, has a line put on her route card, and bars her from recitation. She knows what Mael had said to his mother.
   watchlist:
-    - She is right about a good deal. Telling the corridor the truth nearly kills people there, and the market is lost when the recitation stops.
-    - She is also wrong. She meant to move the people behind twenty-three doors, and all forty rooms went before morning.
-    - She would have moved Mael's mother quietly if he had asked. Do not write her as cruel to him.
-    - Draft story-0016 mentions a director without naming one. Whether that is Brannic is for that story to settle.
+    - Her warning holds up. When the corridor takes fright the recitation stops, and the market falls at the same time.
+    - Her plan is never tested. She meant to walk the people behind twenty-three doors up at seventh watch. At eighth watch all forty sleeping rooms went, with nobody left there to recite. The story does not say whether they would have lasted under her plan.
+    - She tells Mael that she could have had his mother up by second watch if he had said so. She does not say it unkindly. Do not write her as cruel to him.
+    - Before she files the account against Linnet, she gives Mael a second chance to speak. She does not say why she accepts his answer. She needs his voice to bring up the other three hundred and forty residents of Deck Three.
+    - How she came to be chosen, whether the old director recovers, and what the losses cost her are open.
+    - If another story mentions a director, that story has to establish who it is.
 metadata:
-  status: speculative
+  status: canonical
   created: '2026-12-24T00:00:00.000Z'
   modified: '2026-12-24T00:00:00.000Z'
 ---
 
 # Hedda Brannic
 
-Hedda Brannic runs the Heliodrome Authority because the man who should be doing it can no
-longer say what his office is for. She came up through freight scheduling, and she thinks
-about the station as a set of loads.
+Hedda Brannic runs the Heliodrome Authority because the man who should be running it no longer
+knows that the office is his. She scheduled freight for twenty years, and she thinks about
+the station as a set of loads.
 
-In *The Public Weight of a Private Lie*, she needs four hundred old people to go on sitting
-in their corridors every evening, because the east market stays up while they do. She knows
-that it is wearing out the walls they sleep behind. She wants a week, and then one more
-watch, and she does not get either.
+In *The Public Weight of a Private Lie*, she needs four hundred old people to go on sitting in
+their corridors in the evenings, because the east market stays up while they do. She knows
+that it is wearing out the walls they sleep behind. She asks for a week, and by evening for
+one more watch, and she gets neither.
 
 ## Post-Story Status
 
-The market is gone, and Deck Three has been brought up on Mael Ivar's voice. She is still
-acting director. A line on Linnet Ivar's route card is there on her order.
+The market is gone, and Deck Three has been emptied. She is last seen at the announcement
+booth, about to put out the bulletin that brings up the rest of the deck. The line on Linnet
+Ivar's route card is there on her order.

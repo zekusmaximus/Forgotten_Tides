@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:54:13.902Z",
+  "generated": "2026-12-24T02:24:43.825Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -159,9 +159,9 @@
       "type": "character",
       "name": "Mael Ivar",
       "path": "characters/Mael_Ivar.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0019",
@@ -303,18 +303,18 @@
       "type": "character",
       "name": "Hedda Brannic",
       "path": "characters/Hedda_Brannic.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0035",
       "type": "character",
       "name": "Linnet Ivar",
       "path": "characters/Linnet_Ivar.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "event-0001",
@@ -2574,14 +2574,6 @@
     },
     {
       "from": "char-0018",
-      "to": "fact-0002",
-      "type": "factions",
-      "fields": [
-        "cross_refs"
-      ]
-    },
-    {
-      "from": "char-0018",
       "to": "fact-0007",
       "type": "factions",
       "fields": [
@@ -3762,7 +3754,8 @@
       "to": "char-0035",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -3794,6 +3787,15 @@
     },
     {
       "from": "char-0034",
+      "to": "story-0001",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0034",
       "to": "story-0014",
       "type": "stories",
       "fields": [
@@ -3814,6 +3816,15 @@
       "from": "char-0035",
       "to": "char-0034",
       "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0035",
+      "to": "fact-0007",
+      "type": "factions",
       "fields": [
         "cross_refs"
       ]
@@ -5462,6 +5473,14 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "loc-0001",
+      "to": "story-0014",
+      "type": "stories",
+      "fields": [
+        "cross_refs"
       ]
     },
     {

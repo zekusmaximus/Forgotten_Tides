@@ -11,7 +11,6 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
-| `story-0014` (*The Public Weight of a Private Lie*), primary canon | `char-0018` Mael Ivar; `char-0034` Hedda Brannic; `char-0035` Linnet Ivar | Source approved December 24, 2026; the full profiles remain speculative pending separate claim review. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft
@@ -75,3 +74,15 @@ now canonical within the limits stated there:
 | --- | --- |
 | Sera Dask, `char-0014` | Her work in Garrow's office, the ledger entry, the promise, and naming him to the crew. The review, her desk, and her apprenticeship are open. |
 | Emmet Garrow, `char-0033` | The readings, the unsigned report, the order, and the account he gives once named. The east stair rests on his word. What the Consortium does to him is open. |
+
+After `story-0014` was promoted, the author approved all four choices in the
+[claim review](../reviews/STORY_0014_PROFILE_CLAIM_REVIEW_2026_12_24.md). The three profiles are
+now canonical within the limits stated there. The fourth choice added a section to the
+Heliodrome's file, which was already canonical:
+
+| Entry | Approved and implemented scope |
+| --- | --- |
+| Mael Ivar, `char-0018` | His bulletins, the three false answers, his admission in the corridor, and the account he leaves uncorrected. His voice is not a power. His exact age, his father, and his career are open, and draft `story-0016` is not covered. |
+| Hedda Brannic, `char-0034` | The recitation she plots, her trade with Mael, the market, and the account she files knowing better. Whether her plan would have worked, how she was chosen, and the old director are open. |
+| Linnet Ivar, `char-0035` | Her forty years at Eleven, the answer she passed on, the blame she takes, and the ban. Where she lives now, and whether her neighbors learn the truth, are open. |
+| Heliodrome, `loc-0001` | An added section on the lost east market, the forty lost sleeping rooms, the emptied Deck Three, and walls that take up sentences. Nothing earlier in the file changed. |
