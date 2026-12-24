@@ -355,11 +355,10 @@ from this list; a flag here is a reason to look, not a score.
   story-0014 (primary) → story-0016 (primary); story-0007 (primary) → story-0018.
   Stories 0003, 0010, 0011, 0019, and 0020 declare no story prerequisite.
   Verify these edges against current `references` before scoring.
-- story-0018 uses a witness stone that dims at an insincere answer and
-  brightens at a sincere one (`manuscript.md:500-647`). The same device failed
-  criterion A for story-0007 and was removed (its review, F1). Weigh that
-  precedent. Line 189 also uses "three pulls ago" as a duration, against
-  `term-0033`.
+- story-0018 (`The Navigator Who Forgot Enough`) was rebuilt on December 24,
+  2026. Its earlier flags, the witness stone and "three pulls ago," no longer
+  apply. The rebuild has not been scored. Compare it with primary story-0016,
+  which also brings one person back from a failing edge and loses another.
 - Primary story-0016 (`The Lie That Learned the Hallway`) was rebuilt before
   promotion, and its earlier flags no longer apply. It is told aloud by one
   character to another, so nothing in it is confirmed by a second witness.
@@ -380,10 +379,9 @@ from this list; a flag here is a reason to look, not a score.
   tool.
 - The author retired stories 0002, 0005, and 0006 on December 24, 2026. Their
   `canon_tier` is `deprecated`. Do not score them or build on them.
-- story-0018 (`The Navigator Who Forgot Enough`) uses the `COSMIC_REGIONS.md`
-  line that amnesiacs can navigate the Void freely and complicates it. Check
-  that the complication is framed as the story's finding and not as a revision
-  of the lore line.
+- story-0018 takes the `COSMIC_REGIONS.md` line that amnesiacs can navigate the
+  Void freely as literally true. The danger is that the patient does not want to
+  come back. Check that nothing in it narrows or revises that line.
 - Entity status is decided claim by claim after story approval, never by the
   story's promotion alone. See `docs/governance/source_first_approvals.md`.
 - `events` are required by the playbook when `timeline.chronology` has three

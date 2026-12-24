@@ -16,8 +16,11 @@ it 32, with D = 2, and failed it at the same gate. Wording fixes alone would lea
 - **Nim is worth keeping.** They are funny, exact, and unlike anyone else in the anthology. Section 7
   proposes a revision built on them.
 
-No manuscript, profile, or canon file was changed. Citations such as `0018:312` give a line in that
-story's `manuscript.md`. Bare line numbers mean 0018.
+**Sections 1 to 9 are about the old text,** at commit `ea92a38`, and their line numbers point there. The
+author then chose the rebuild. [Section 10](#10-rebuild-of-story-0018) describes it, and it has not been
+scored.
+
+Citations such as `0018:312` give a line in that story's `manuscript.md`. Bare line numbers mean 0018.
 
 ## 1. Scope and baseline
 
@@ -296,3 +299,116 @@ Asking for the rebuild counts as a yes to the first answer unless you say otherw
 - **Limit on independence:** the review instructions already named the stone and "three pulls ago" as problems, so
   neither of us found those two unprompted.
 - The quotations and line numbers were checked against the files.
+
+## 10. Rebuild of story-0018
+
+On December 24, 2026, I asked the author, "Should I rebuild 0018 around Nim refusing to come back in?" The
+answer was **"Yes."** That settles decision 1 as option A. For decision 2, section 8 had said that asking for
+the rebuild would count as a yes to the lore being literally true unless they said otherwise. They did not.
+The answer did not cover a new score or promotion, and the story is still `draft`.
+
+### What changed
+
+The text is new. It is 4,790 words, up from 4,603. Nim, the cup, the garden, and the "No" are kept
+from the old draft.
+
+| Beat in section 7 | Where it is now |
+|-------------------|-----------------|
+| 1, a person | Gil Keast, who looks after six warning lamps on a boom at Solace. He took off his own clip to ask what it was for. |
+| 2, a named officer | Judith Stroud, master of the lamp tender. |
+| 3, Nim wants to go | "But I can do that." |
+| 4, Lira does not | She refuses for them, and Nim asks for themself. "I'd miss you." |
+| 5, the condition | Section II. "So you'll have to be the card." |
+| 6, the lore is true | Section III. Past the last lamp Nim speaks without stopping for a word. |
+| 7, the climax | Lira breaks Stroud's little finger to get at the winch. |
+| 8, after | Nim does not know Lira, or whose card that is. |
+| 9, the last image | The button goes into the cup, and Nim offers Lira one. |
+
+### Where the rebuild goes beyond the outline
+
+- **Keast is Stroud's husband, and not a young crewman.** An older hand who sends a young one to his death is
+  story-0016. Stroud says who he is only when she hears him breathing.
+- **Telling things what they are for is work.** Nim steadies a cup or a boot by telling it its purpose, and
+  the house finds this charming. In the Void nothing needs it, and Nim finds out how tired they have been.
+- **Lira tells Nim that Keast said yes.** He did not. She does it to save him.
+- **Nim pushes Keast away.** They have said no, and Lira has hauled them in anyway, so they stop believing that
+  he agreed to come. They set him loose as a kindness. He is lost because Lira kept her promise and because
+  she lied.
+- **Nobody can know whether she hauled too soon.** There are two strips of white tape on Nim's collar. One is a
+  name label and one covers the helmet catch, and Nim is picking at one of them. Stroud says it is the label.
+  She has the glass, and she has every reason to say so.
+- **Lira tells Stroud that the light has gone.** She can still see it.
+- **Lira stops overruling Nim.** Afterward she asks them to come in from the garden, and when they say no she
+  sits down beside them.
+- **"I choose to try. I do not choose to be spent" is gone,** though section 7 said that it would stay. It
+  belonged to a Nim who explains themself, and this one doesn't.
+
+### Design gate
+
+- **Want:** to keep Nim, who is her friend.
+- **Opponents:** Stroud, who wants one more minute, and Nim, who wants to stay. Either could be right.
+- **Climactic act:** she breaks a woman's finger and hauls in somebody who is telling her no.
+- **Price:** Keast, Stroud's marriage, and the Nim who asked for the promise.
+- **Turn:** the reader expects the Void to hurt Nim. It suits them, and it is the hospice that has been hard.
+- **Difference from recent stories:** a promise kept, a happy voice at the worst moment, and no clerk, record,
+  or ledger.
+
+### What a cold reader changed
+
+A separate AI reader, which had not seen this review, read the first full draft. It was not asked for a
+score. These points forced a change:
+
+- **Nobody told Nim to let go of the clip while that would still have saved Keast.** Lira now says it before the
+  haul, and Nim says, "In a minute."
+- **Hauling did not answer the danger.** Lira now has a reason: people who are jerked off their feet grab at
+  something with both hands. It takes Nim's hand off the tape, and it also keeps the clip open.
+- **Lira let Stroud hide the risk.** She now tells Nim plainly that opening the catch would kill them, and Nim
+  asks for it to be covered up.
+- **It was not clear why the tender could not go in,** or that there was no more cable. Both are now stated.
+- **Stroud never tried to speak to her husband.** She does now, and he does not answer.
+- **The cup rang when the button went in,** as if waiting had mended it. That would have been a new law and a
+  comfort. It now makes "a small flat sound."
+- **The end sounded like story-0016.** "I've got him," a breathing rhythm spelled out beat by beat, and a wait
+  measured for the reader all repeated that story, and they are gone. So are most of the long sentences joined with "and."
+- **Distances were in meters,** which no mechanics or lore file uses. They are now marks on the cable.
+
+I also gave Stroud a shorter way of speaking, cut several lines that explained a joke or a gesture, and said
+what became of the Drift Clade crew and the end lamp. No second reader has seen the result.
+
+### New facts for the author to accept or change
+
+- **Judith Stroud** (`char-0039`) and **Gil Keast** (`char-0040`) have `speculative` profiles.
+- **Nim Orra is now Nim Wherry** (`char-0023`). The ID is the same, the file is renamed, and the profile is
+  rewritten. It is still `speculative`. I changed the surname because Orra is close to Sael Orro
+  (`char-0011`).
+- **Solace has a lamp boom, a lock with a winch, a garden, and a linen room.** I have not added them to the
+  Hospice's canonical file.
+- **A patient's own Remembrancer can refuse on their behalf at Solace** and answer for it afterward.
+- **Lira always asks three times.** Story-0007 shows her asking for repeated assent, but not a fixed number. The
+  text calls it her own habit.
+- **Things go soft beside Nim and firm up when they are told what they are for.** The first half is
+  `lore/SPECIES_OVERVIEW.md`, section 4. The second applies what stories 0014 and 0016 do with recitation. In
+  those stories the words are used up. Here the cost is that Nim is tired.
+- **In the Void nothing needs telling.** This is the largest addition, and it is Nim's account and not the
+  narrator's. `atlas/Void_Regions.md:43` says that matter, energy, and physics carry on there. No file says
+  that things are steadier there than in a hospice.
+- **Writing that has been in the Void keeps its ink and stops meaning anything.**
+- **The edge may have moved, or it was measured wrong.** The story does not say which.
+
+### Left alone
+
+`atlas/Solace_Hospice.md` is canonical, and I have not added the boom, the lock, or the garden to it. Lira Voss's
+canonical profile does not mention these events. If the story is promoted, both would need their own review.
+
+### Weak points to test in a new score
+
+- **The climax asks the reader to hold three things at once:** the clip rule, the two tapes, and the promise. Each
+  is now set up and repeated, but it is still a lot.
+- **It shares a shape with story-0016.** One person comes back from a failing edge, one is lost, and nobody can
+  settle whether the choice was right. The voice, the stakes, and the guilt are different. A new reader should
+  say whether that is enough.
+- **Nim's sweetness may do too much of the work.** The story turns it into a charge against Lira, but a reader
+  may only find it sweet.
+- **The Holt appeal** in section I assumes a little knowledge of story-0007.
+- **Section III is over 40 percent of the story.**
+- **I wrote both this review and the rebuild,** so this section is not an independent opinion.

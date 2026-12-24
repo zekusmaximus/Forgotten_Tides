@@ -67,7 +67,7 @@ Primary *The Quiet Census* (story-0011) is set here: a field researcher finds an
 ## Underexplored Factions
 
 ### The Remembrancers of Solace
-Lira Voss (char-0008) appears in primary *The Hospice Knot* (story-0007) and draft *The Navigator Who Forgot Enough* (story-0018), both at Solace Hospice. Her full profile remains speculative pending separate claim approval. Still open:
+Lira Voss (char-0008) appears in primary *The Hospice Knot* (story-0007) and draft *The Navigator Who Forgot Enough* (story-0018), both at Solace Hospice. Her profile is canonical for story-0007 only. Still open:
 - Hael (char-0029) after story-0022: a man with no knots whom rooms forget. Who consents for him, and what does Solace do with a patient it cannot hold in attention?
 - A Remembrancer called to mediate between the Archivist Orders and the Consortium
 - The order's own doctrine and training; story-0007 and story-0018 show one practitioner's ethics, never the institution's

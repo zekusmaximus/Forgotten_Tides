@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T22:10:30.123Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T23:46:10.323Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -25,7 +25,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0020` — Nessa Iral (`characters/Nessa_Iral.md`)
 - `char-0021` — Corin Tave (`characters/Corin_Tave.md`)
 - `char-0022` — Lysa Korr (`characters/Lysa_Korr.md`)
-- `char-0023` — Nim Orra (`characters/Nim_Orra.md`)
+- `char-0023` — Nim Wherry (`characters/Nim_Wherry.md`)
 - `char-0024` — Yaret Ivo-Senn (`characters/Yaret_Ivo-Senn.md`)
 - `char-0025` — Toma Vey (`characters/Toma_Vey.md`)
 - `char-0026` — Yenu Skather-Ait (`characters/Yenu_Skather-Ait.md`)
@@ -41,6 +41,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0036` — Agda Pike (`characters/Agda_Pike.md`)
 - `char-0037` — Wim Tolliver (`characters/Wim_Tolliver.md`)
 - `char-0038` — Rafe Danby (`characters/Rafe_Danby.md`)
+- `char-0039` — Judith Stroud (`characters/Judith_Stroud.md`)
+- `char-0040` — Gil Keast (`characters/Gil_Keast.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -379,7 +381,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
+- `char-0023` - Nim Wherry (character, speculative, weight 60, `characters/Nim_Wherry.md`)
+- `char-0039` - Judith Stroud (character, speculative, weight 60, `characters/Judith_Stroud.md`)
+- `char-0040` - Gil Keast (character, speculative, weight 60, `characters/Gil_Keast.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)

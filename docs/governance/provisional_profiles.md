@@ -9,7 +9,7 @@ available to draft workflows without treating its claims as primary canon.
 
 | Source story | Provisional profiles | Review before approval |
 | --- | --- | --- |
-| `story-0018` (*The Navigator Who Forgot Enough*), draft | `char-0023` Nim Orra | The story comes first. Every claim in the profile depends on how it ends. |
+| `story-0018` (*The Navigator Who Forgot Enough*), draft | `char-0023` Nim Wherry (was Nim Orra); `char-0039` Judith Stroud; `char-0040` Gil Keast | The story comes first. It was rebuilt on December 24, 2026, and the rebuild has not been scored. |
 | `story-0009` (*The Doctrine of Empty Stars*), draft novella | `char-0011` Sael Orro; `char-0012` Ives Mar; `char-0013` Veyr Anik; `loc-0012` Narthex of Low Mercy | How novellas become canon is still an open author decision. |
 
 ## Profiles whose source story is retired
