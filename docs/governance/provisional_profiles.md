@@ -11,7 +11,6 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
-| `story-0016` (*The Lie That Learned the Hallway*), primary canon | `char-0020` Nessa Iral; `char-0036` Agda Pike; `char-0037` Wim Tolliver; `char-0038` Rafe Danby | Source approved December 24, 2026; the full profiles remain speculative pending separate claim review. Keep the source of the tapping open. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft
@@ -87,3 +86,16 @@ Heliodrome's file, which was already canonical:
 | Hedda Brannic, `char-0034` | The recitation she plots, her trade with Mael, the market, and the account she files knowing better. Whether her plan would have worked, how she was chosen, and the old director are open. |
 | Linnet Ivar, `char-0035` | Her forty years at Eleven, the answer she passed on, the blame she takes, and the ban. Where she lives now, and whether her neighbors learn the truth, are open. |
 | Heliodrome, `loc-0001` | An added section on the lost east market, the forty lost sleeping rooms, the emptied Deck Three, and walls that take up sentences. Nothing earlier in the file changed. |
+
+After `story-0016` was promoted, the author approved all five choices in the
+[claim review](../reviews/STORY_0016_PROFILE_CLAIM_REVIEW_2026_12_24.md). The four profiles are
+now canonical within the limits stated there. The fifth choice added two paragraphs to the
+Heliodrome's file:
+
+| Entry | Approved and implemented scope |
+| --- | --- |
+| Nessa Iral, `char-0020` | The hall she left off the cards, her attempts to hold it, what she asks of Pike, the cuff, and the new cards. Her age, how she came to the route office, and what the saying has cost her are open. |
+| Agda Pike, `char-0036` | The frame, why she chose Danby, the shout, what she first told his sister, and what she has lost. She does not know what is tapping. What is done about the corner is open. |
+| Wim Tolliver, `char-0037` | The signal he made up and no longer knows. Whether he ever tapped it in the hall, and whether he has lost anything else, are open. |
+| Rafe Danby, `char-0038` | How he came to hold the frame, the door he said, and his last words. He is lost and not known to be dead. Whether he is what taps in the wall is open. |
+| Heliodrome, `loc-0001` | Where Deck Three's people were moved, the lost hall on Deck Six, and how a crew holds a failing frame. Nothing earlier in the file changed. |

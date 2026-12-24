@@ -1,8 +1,10 @@
 # Claim review: Nessa Iral, Agda Pike, Wim Tolliver, and Rafe Danby
 
-**December 24, 2026. Awaiting the author's decision.** This review changes no profile.
+**December 24, 2026. The author approved all five choices, and they are applied.** Section 9 is
+the record. Sections 1 to 8 are the review as it stood before the decision, so quoted profile
+text and line numbers there mean the earlier files.
 
-| Choice | Entry | Status | Recommendation |
+| Choice | Entry | Status at review | Recommendation |
 |--------|-------|--------|----------------|
 | A | `char-0020` Nessa Iral | speculative | Approve with the text in section 2 |
 | B | `char-0036` Agda Pike | speculative | Approve with the text in section 3 |
@@ -50,7 +52,6 @@ wrong, too broad, or at odds with one another. All six were mine, and all are co
 below. It also named three facts that no profile recorded: where the cuff went, that Danby is on
 another sheet, and the count of a hundred and thirty-nine. Those are now in. The corrected sentences
 have not been through a second reader.
-
 
 ## 2. Choice A: Nessa Iral
 
@@ -431,3 +432,25 @@ For the test, the proposed text was applied to scratch copies of the repository.
 
 Approval makes a profile primary canon within its stated limits. It would also update the
 provisional register and the editorial plan, and rebuild the generated files.
+
+## 9. Approval and implementation
+
+On December 24, 2026, asked whether to apply all four corrected profiles, mark them canonical, and
+add both Heliodrome paragraphs, the author answered: **"Approve all five"**.
+
+| Choice | Applied |
+|--------|---------|
+| A | Section 2 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| B | Section 3 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| C | Section 4 summaries, `continuity` block, and body; `metadata.status: canonical` |
+| D | Section 5 summaries, `continuity` block, and body; `metadata.status: canonical` |
+| E | Both paragraphs in section 6, and `story-0016` in `cross_refs` |
+
+- The text is as proposed, and the five files are identical to the tested copies. IDs, names, tags,
+  and creation dates did not change.
+- `docs/governance/provisional_profiles.md` and `docs/EDITORIAL_REVISION_PLAN.md` now record the
+  approvals.
+- No manuscript, event, mechanics, lore, lexicon, faction, or map file changed.
+
+Approval covers the stated limits only. The open points listed at the end of sections 2 to 5 are
+still open. What is tapping in the wall is one of them.
