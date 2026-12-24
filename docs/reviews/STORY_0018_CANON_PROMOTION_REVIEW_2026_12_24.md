@@ -2,8 +2,8 @@
 
 This review scores draft story-0018, *The Navigator Who Forgot Enough*, against locked canon.
 
-**Result: 32/70 with D = 3, and it fails a hard gate, so it is a Hold.** An independent reader also
-scored it 32, with D = 2, and failed it at the same gate. Wording fixes alone would leave it on Hold.
+**Result: 34/70 with D = 3, and it fails a hard gate, so it is a Hold.** An independent reader scored
+it 32, with D = 2, and failed it at the same gate. Wording fixes alone would leave it on Hold.
 
 - **A stone certifies Nim's consent.** This is the device that failed story-0007 at its first review and
   was cut from it.
@@ -30,7 +30,7 @@ story's `manuscript.md`. Bare line numbers mean 0018.
 
 | ID | Title | Total | Hard gates | Craft (D) | Final recommendation | Fixes | Depends on |
 |----|-------|-------|------------|-----------|----------------------|-------|------------|
-| story-0018 | The Navigator Who Forgot Enough | 32 / 70 | **FAIL** (new law, criterion A at 0) | 3 | **Hold, consider sandbox or deprecate** | 1 revision, 9 fixes | primary canon only |
+| story-0018 | The Navigator Who Forgot Enough | 34 / 70 | **FAIL** (new law, criterion A at 0) | 3 | **Hold, consider sandbox or deprecate** | 1 revision, 9 fixes | primary canon only |
 
 The band's name is harsher than my advice. The text is not on a path to canon, but its lead is.
 
@@ -115,10 +115,10 @@ no longer knows Lira, Solace, or their own taste for bitter tea. Lira loses seve
 | B Bible compliance | 4 | 3 | 12 | No red line is touched, and nothing is restored. Deduction: a sensorium ring works as a listening device with "No corridor" (676), and bible section 5.2 gives it only a corridor use. |
 | C Tonal fidelity | 3 | 2 | 6 | Grave throughout, but both sides trade maxims: "Facts are not free because they are last" (208). It closes on a sermon (1054-1074). |
 | D Craft and structure | 3 | 2 | 6 | See below. |
-| E Cross-canon coherence | 2 | 2 | 4 | The stone contradicts two canonical files, and the Void contradicts locked lore. See section 5. |
+| E Cross-canon coherence | 3 | 2 | 6 | The stone contradicts two canonical files, and the Void contradicts locked lore. See section 5. The reader gives this a 2 for the stone, which is fair. |
 | F Repository hygiene | 2 | 1 | 2 | The witness stone has no lexicon entry. `metadata.status` is missing (109-111). `references` copies `cross_refs` exactly (13-46). Story-0001 is listed and never used (28, 45). |
 | G Canon value | 2 | 1 | 2 | Nim, and the idea that lightness is not a loophole. The rest would have to be reworked before anyone could build on it. |
-| **Total** | | | **32 / 70** | |
+| **Total** | | | **34 / 70** | |
 
 **Recommendation: Hold, consider sandbox or deprecate.** I advise revising it (section 7).
 
@@ -286,8 +286,11 @@ Asking for the rebuild counts as a yes to the first answer unless you say otherw
 - I read story-0018, primary story-0007, and the files for Lira, Nim, Solace Hospice, the Void Regions, and the
   Remembrancers in full for this review, with the memory, corridor, and anchor mechanics, the Void and species lore, and the bible sections on metaphysics, technology,
   and red lines.
-- I fixed my scores before opening the independent reader's report and did not change them.
-- **We differ on three scores and agree on the total.** The reader gave B 5, D 2, and G 1. I gave B 4, D 3, and G 2.
+- I fixed my scores before the independent reader's report arrived. This card shows those scores.
+- **We differ on four scores and by two points overall.** The reader gave B 5, D 2, E 2, and G 1, for 32. I gave
+  B 4, D 3, E 3, and G 2, for 34. The gate failure, the band, and the recommendation are the same.
+- **Correction:** the first committed version of this review gave my E score as 2 and my total as 32, and said that
+  the two totals agreed. That was wrong. I had written down the reader's E score in place of my own.
 - The reader found the broken promise, the report left on the path, the two places where the name is kept, the
   "protest," and the Drift Clade question. I checked each against the text.
 - **Limit on independence:** the review instructions already named the stone and "three pulls ago" as problems, so
