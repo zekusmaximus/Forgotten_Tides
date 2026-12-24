@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-23T20:21:13.505Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T01:21:35.871Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -36,6 +36,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0031` — Aurel Ket (`characters/Aurel_Ket.md`)
 - `char-0032` — Ansa Ruddock (`characters/Ansa_Ruddock.md`)
 - `char-0033` — Emmet Garrow (`characters/Emmet_Garrow.md`)
+- `char-0034` — Hedda Brannic (`characters/Hedda_Brannic.md`)
+- `char-0035` — Linnet Ivar (`characters/Linnet_Ivar.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -373,6 +375,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0018` - Mael Ivar (character, speculative, weight 60, `characters/Mael_Ivar.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
+- `char-0034` - Hedda Brannic (character, speculative, weight 60, `characters/Hedda_Brannic.md`)
+- `char-0035` - Linnet Ivar (character, speculative, weight 60, `characters/Linnet_Ivar.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)

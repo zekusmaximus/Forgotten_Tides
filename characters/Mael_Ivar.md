@@ -9,10 +9,12 @@ tags:
   - heliodrome-authority
   - communications
   - civic-memory
-summary_50: Heliodrome Authority communications officer who shapes public bulletins during the station's conceptual dementia crisis.
-summary_200: Mael Ivar is a Heliodrome Authority communications officer responsible for civic-facing bulletins during the station's post-intervention instability. He understands that public language can acquire civic memory weight, and his defining burden is choosing controlled reassurance over fuller disclosure while preserving a sealed corrective record for future accountability.
+summary_50: Heliodrome Authority communications officer whose private lie to his mother is taken up by the station.
+summary_200: "Mael Ivar writes the Heliodrome Authority's public bulletins, and reads them aloud, in the weeks after the rescue. He knows that a sentence repeated by enough people acquires civic memory weight. In story-0014 he gets an honest bulletin past his director and then tells his mother that he is not afraid. The people in her corridor trust that more than they trust their own walls. He goes down and tells them the truth, and it nearly kills them. When his mother says that the lie was hers, he lets her say it, and leads them out. He is still the station's voice, and he has not corrected it."
 cross_refs:
-  characters: []
+  characters:
+    - char-0034
+    - char-0035
   locations:
     - loc-0001
   factions:
@@ -24,7 +26,9 @@ cross_refs:
     - story-0001
     - story-0014
 references:
-  characters: []
+  characters:
+    - char-0034
+    - char-0035
   locations:
     - loc-0001
   factions:
@@ -40,16 +44,22 @@ continuity:
     - Mael is a Heliodrome Authority communications officer, not a pilot, reliquarist, or corridor specialist.
     - Mael's public bulletins can influence civic memory but cannot cure, reverse, or solve Heliodrome's conceptual dementia.
     - Mael's defining conflict is institutional honesty under memory-gravity pressure, not heroic command or technical repair.
-    - Mael preserves a private corrective record after understating public risk; future use should remember both his care and his complicity.
+    - Mael told his mother, Linnet, that he was not afraid. He let her tell her neighbors that she had made it up, and he let Hedda Brannic file it that way.
+    - He grew up at Eleven in the south corridor of Deck Three. The rooms there are gone.
+    - He knew that his mother's room was on the list of failing walls, and he told Brannic that there was nothing else on Deck Three.
+    - The skin of one palm is damaged from the wall of her sleeping room.
   watchlist:
     - Do not use Mael's broadcasts as magical fixes or stabilization without visible cost.
     - Maintain the distinction between actionable public calm and false claims of recovery or stability.
     - Avoid placing Mael in direct control of locked story-0001 characters or events.
-    - Track any future consequences of his sealed corrective record and his public role in Heliodrome messaging.
+    - He has had three chances to clear his mother's name and has taken none of them. The reason was a good one on the stair. It was not a good one in the queue at dawn.
+    - The Deck Three clerk knows what he did, and so does Brannic. Either could say so.
+    - He cannot remember the key-cutter's name, because he did not listen when he was told it.
+    - The sealed corrective record in the earlier draft of story-0014 was removed on the author's decision of December 24, 2026. No such record exists.
 metadata:
   status: speculative
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-24T00:00:00.000Z'
 ---
 
 # Mael Ivar
@@ -64,19 +74,25 @@ language has memory weight. A false reassurance repeated by enough people can be
 station's self-description; a full diagnosis repeated by enough frightened people can give fear
 the same kind of mass.
 
-Mael's first known major act is the bulletin recorded in
-`stories/short_story/the_public_weight_of_a_private_lie/manuscript.md`: he refuses the cleanest
-version of the Authority's lie, issues a controlled reassurance, adds actionable route and
-reporting instructions, and later seals a private corrective record with an Archivist witness.
+In *The Public Weight of a Private Lie*, he refuses the word *stable*, gets soft walls and
+changed stairwells into the bulletin, and is pleased with himself. The one plain lie that he
+tells that day is to his mother, on a private line. By evening it is written on her corridor
+wall, and the people there have unpacked. He undoes it in person, too late, and it is his
+mother who puts things right, by saying that she was the liar.
 
-He is neither vindicated nor condemned by the act. The story leaves him in the morally narrow
-space where institutional communication becomes a form of memory work: useful, compromising, and
-never weightless.
+He does not contradict her. It is the cause of everything he can still do for the station, and
+nobody but the Deck Three clerk and the acting director knows it.
+
+## Post-Story Status
+
+He is on the air again at first watch. His mother's old neighbors believe that he told them the
+truth all along, and one of them has thanked him for it. His mother has asked somebody else
+whether the bulletin is true.
 
 ## Continuity Notes
 
 - Mael should remain a civilian-administrative pressure point for Heliodrome stories.
 - His language can shape civic behavior and institutional memory, but it cannot substitute for
   reliquary work, corridor stabilization, or structural repair.
-- Future stories may use his sealed corrective record as evidence of Authority knowledge, but
-  should preserve the reason it was sealed rather than publicized immediately.
+- When his voice steadies something, people are paying for it. In story-0014, the residents spend
+  what they remember of their own corridor, and his mother spends her name.

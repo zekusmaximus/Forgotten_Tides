@@ -16,6 +16,10 @@ question: does it need a revision or a new premise?
 No manuscript, profile, or canon file was changed. Citations such as `0014:628` give a line in
 that story's `manuscript.md`.
 
+**Update, later the same day:** the author approved the revision, and it is recorded in
+section 10. The scores and line numbers in sections 1 to 9 belong to the text at commit
+`e424e8c`. The revised story has not been scored.
+
 ## 1. Scope and baseline
 
 - **Story:** story-0014, `draft` / `draft` / metadata.status `draft`.
@@ -267,3 +271,106 @@ relapse at one day after Rell burns his last memory.
   proposed a similar repair. It also found the transit board row. The step in which his mother
   takes the blame is mine.
 - Every quotation was checked against the file.
+
+## 10. Revision of story-0014
+
+On December 24, 2026, the author was asked whether to revise story-0014 along the outline in
+section 7, set at least a week after the rescue and without the sealed confession. The answer
+was: **"Revise 0014 that way."** That settles all three decisions in section 8. It did not cover
+a new score or promotion, and the story is still `draft`.
+
+### What changed
+
+| Item | Result |
+|------|--------|
+| R1, the private lie | Done. Linnet tells her corridor what Mael said, the neighbors unpack, and the wall writes *HE IS NOT AFRAID* (509). |
+| R2, the director | Done. Hedda Brannic gets her line into the bulletin, gets one good evening out of Mael's lie, and is right that people will run. |
+| R3, the climax | Done. Mael says yes in front of sixty people (569), and his mother takes the blame. |
+| R4, the ending | Done. It ends in the queue, with his mother checking his bulletin with somebody else. |
+| Timing | Eleven days after the rescue, eight days after the ship left. |
+| The sealed confession | Gone, along with the permit archive scene. Mael's profile now says that no such record exists. |
+| F1 to F9 | Done, or cut with their passages. |
+| The free stone correction | Gone. When the chairs turn around, the three of them get up and turn them back. |
+| Tics | Negation fragments and closing aphorisms are down to none that I can find. Paragraphs of eight words or fewer, outside dialogue, fell from 79 to 14. |
+
+The story is 5,269 words, up from 4,480. Of 210 paragraphs, 29 are unchanged word for word, mostly
+in the call.
+
+### Where the revision goes beyond the outline
+
+- **The station drops one word.** When Mael says yes, the wall does not go blank. It keeps its
+  habit of shortening things and loses the NOT, so the corridor reads *HE IS AFRAID* (574). This
+  is the thing Brannic warned about: fear that has been given public weight.
+- **He says no three times.** The first is to Brannic, who asks whether there is anything else on
+  Deck Three (257). The second is to his mother (396). The third is to Brannic again, who asks the
+  same question about the report that blames her (696).
+- **Brannic knew.** She had seen his mother's door on the list, and she would have moved her if he
+  had asked. He was proud of not asking.
+- **Somebody pays whom the reader has met.** A key-cutter stays in a storage bay because Mael said
+  there was no evacuation. He tells Mael his name, and Mael does not catch it. He comes out of the
+  market without it, and Mael cannot help him.
+- **His mother loses more than her neighbors.** Brannic marks her route card and bars her from
+  recitation, because this is a station where a false sentence can end up in a wall.
+- **The clerk knows.** She is the one person his mother can ask, and the last scene depends on it.
+- **He has one more chance.** At dawn everyone is out, the reason for keeping quiet is gone, and
+  the man from Twelve hopes that somebody has spoken to her. Mael says he hopes the boy is warm
+  enough (738).
+
+### Design gate
+
+- **Want:** to get through the day as the honest man in the building.
+- **Opponent:** Hedda Brannic. She needs the elders in their chairs because the east market is
+  standing on their recitation, and the market is lost when they stop.
+- **Climactic act:** he tells the truth, it fails, and he lets his mother take the blame for the
+  lie so that people will follow him.
+- **Price paid by others:** his mother's name, the key-cutter's, one woman's leg, the market, and
+  whatever the residents recite on the way out.
+- **Turn:** the bulletin was never the lie with weight.
+- **Against the most repeated shape** (`docs/STYLE.md`, section 16): the superior is named and wants
+  something concrete, nothing is written down as an act of conscience, and the last image is two
+  people going through his words without him.
+
+### Ledger rows that forced a change
+
+- **The doors.** The stair was twenty doors away in one line, and the numbers did not allow it. It
+  is now thirty from Eleven in both places, at the high end of forty.
+- **The cot.** A reader would ask why it was not simply moved to the kitchen. The clerk now says
+  that she tried (441).
+- **The market.** "Nearly all of them" implied deaths that nobody mentioned. It is now everyone but
+  the key-cutter.
+- **Deck numbers.** The elder blocks are on Deck Three. Deck Six belongs to story-0016, and "Deck
+  four is residential" is a refrain in story-0005.
+
+### New facts for the author to accept or change
+
+- **Hedda Brannic** (`char-0034`) and **Linnet Ivar** (`char-0035`) have `speculative` profiles.
+  Mael's has been rewritten to match, and is still `speculative`.
+- **The director before Brannic** was found after the rescue in his own office, asking whose it was.
+- **Deck Three** has about four hundred elder residents, whose evening recitation holds up what is
+  above them. By the end the south corridor's forty sleeping rooms and the east market are gone.
+- **The west lifts** lost their doors because everybody said that they were closed.
+- **A voice can bring back a stair.** The corridor fails when people stop believing what Mael has
+  said, and it recovers when they believe him again. I read this as civic memory acting on a
+  structure (`mechanics/MEMORY_PHYSICS.md`, section 1.1), paid for by the residents' recitation. It
+  is the strongest use of that rule so far, so it is worth a deliberate yes.
+- **Eighty thousand residents** is still in the text (204), and no canon source gives a number.
+
+### Effect on story-0016
+
+It still works. Mael is in post, and the booth, the sentence on the wall, the chalk, Stairwell
+Nine, and the witness are all where 0016 needs them. The two shared lines about undocked ships and
+the queue that does not look up are now only in 0016. The director there has no name, and I have
+not decided that she is Brannic.
+
+### Weak points to test in a new score
+
+- **Length.** It is over 5,000 words, and the Deck Three scene is about 1,580 of them.
+- **Story-0010 is still near.** Both stories clear people out of a failing place, and in both
+  somebody holds a door for them (0010:734-735, and the stair door here). The acts at the center
+  are opposites, but a new reader should say whether the scenes feel alike.
+- **The narrator** may sound too much like the narrators of 0010 and 0020, which I also revised.
+- **His mother's lie works quickly.** The scene depends on the reader accepting that sixty people
+  would rather blame her than doubt him.
+- **Brannic's error is only implied.** She meant to move people from behind twenty-three doors, and
+  forty went. Nobody in the story says so.
+- **I wrote both this review and the revision,** so this section is not an independent opinion.

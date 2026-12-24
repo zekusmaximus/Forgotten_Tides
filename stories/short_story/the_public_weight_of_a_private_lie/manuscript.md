@@ -8,11 +8,13 @@ story_type: short-story
 status: draft
 canon_tier: draft
 retrieval_role: active_draft
-summary_50: A Heliodrome communications officer chooses what public lie the station can survive.
-summary_200: "After the intervention that kept the Heliodrome from unraveling, Authority communications officer Mael Ivar reads private reports proving the station's conceptual dementia is worse than any public bulletin admits. A full truth could panic residents and weaken civic coherence; an official lie could become civic memory and teach the station to ignore its wounds. Mael crafts a controlled reassurance, seals the fuller truth with an Archivist witness, and accepts that the lie will hold weight without healing anything."
+summary_50: A Heliodrome bulletin writer tells his mother he is not afraid, and the station starts to stand on it.
+summary_200: "Eleven days after the rescue, Mael Ivar gets an honest bulletin past acting director Hedda Brannic, who needs the elders of Deck Three to stay in quarters because their recitation holds up the east market. Mael does not tell her that his mother, Linnet, lives there. When Linnet asks if he is afraid, he says no. She tells her corridor, the neighbors unpack beside freezing walls, and the station writes the sentence up. Mael goes down and admits that he is afraid. The corridor starts to come apart until Linnet says she invented his first answer. He lets her take the blame, leads everyone out on his restored word, and lets the lie stand."
 cross_refs:
   characters:
     - char-0018
+    - char-0034
+    - char-0035
   locations:
     - loc-0001
   factions:
@@ -25,6 +27,8 @@ cross_refs:
 references:
   characters:
     - char-0018
+    - char-0034
+    - char-0035
   locations:
     - loc-0001
   factions:
@@ -35,39 +39,41 @@ references:
   stories:
     - story-0001
 timeline:
-  setting: Heliodrome public communications office during the station's post-intervention aftermath
-  duration: One station day, from first bulletin review to the following dawn queue
+  setting: The Heliodrome, in the Authority's review room and announcement booth, a residential corridor on Deck Three, and the public concourse
+  duration: One station day and the following dawn, eleven days after the rescue in story-0001
   chronology:
-    - event: Mael receives private drift reports showing the station's conceptual dementia is widening
+    - event: Mael and Hedda Brannic settle the wording of a bulletin, and Mael does not tell her that his mother lives on Deck Three.
       timestamp: T0
-    - event: Authority leadership demands a calming public bulletin
-      timestamp: T0+1h
-    - event: An Archivist witness warns that public truth and public falsehood both acquire civic weight
-      timestamp: T0+2h
-    - event: Mael issues a controlled reassurance that steadies the public but hides the scale of the crisis
-      timestamp: T0+3h
-    - event: The bulletin's phrasing begins to harden into station records and public behavior
-      timestamp: T0+7h
-    - event: Mael seals a private corrective record, knowing it weighs less than the public message
-      timestamp: T0+11h
-    - event: Mael enters the next dawn cycle still bound to the compromised public line
-      timestamp: T0+22h
+    - event: Mael reads the bulletin aloud, and the station begins to shorten it.
+      timestamp: T0+second watch
+    - event: Linnet Ivar asks her son whether he is afraid, and he says no.
+      timestamp: T0+fourth watch
+    - event: Linnet's neighbors unpack, and HE IS NOT AFRAID appears on their corridor wall.
+      timestamp: T0+fifth watch
+    - event: Mael admits in front of the corridor that he is afraid. Linnet says that she made up his first answer, and he leads the residents out.
+      timestamp: T0+sixth watch
+    - event: The east market is lost, and Mael tells Brannic that he has nothing to add to the report that blames his mother.
+      timestamp: T0+sixth watch, after the evacuation
+    - event: The inner side of the south corridor goes, with nobody in it.
+      timestamp: T0+eighth watch
+    - event: In the water queue, Linnet asks the Deck Three clerk whether her son's bulletin is true.
+      timestamp: T0+next first watch
 events:
   - id: event-story-0014-001
     timestamp: T0
-    summary: "Mael Ivar receives restricted Heliodrome drift reports showing wider conceptual dementia than public messaging admits."
+    summary: "Mael Ivar gets soft walls and changed stairwells into a public bulletin. Hedda Brannic adds that residents should remain in their quarters. Asked whether there is anything else on Deck Three, Mael says no."
     canon_tier: draft
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
       - char-0018
+      - char-0034
       - loc-0001
       - fact-0007
-      - mech-0001
-    causal_note: "Establishes the story's private knowledge burden without curing or reversing Heliodrome's condition."
+    causal_note: "Brannic would have moved his mother if he had told her. She already knew."
   - id: event-story-0014-002
-    timestamp: T0+3h
-    summary: "Mael broadcasts a controlled reassurance that gains civic memory weight and helps avoid immediate panic."
+    timestamp: T0+second watch
+    summary: "Mael reads the first voiced bulletin since the rescue. The station and its residents shorten it until the specific warnings drop out."
     canon_tier: draft
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
@@ -75,44 +81,79 @@ events:
       - char-0018
       - loc-0001
       - fact-0007
-      - fact-0002
       - mech-0001
-    causal_note: "Shows public information functioning as institutional and civic memory under existing memory physics."
+    causal_note: "Makes his voice the thing that residents trust, and gives the key-cutter his reason to stay in the storage bay."
   - id: event-story-0014-003
-    timestamp: T0+11h
-    summary: "Mael seals a private corrective record with an Archivist witness, preserving truth without making it public."
+    timestamp: T0+fourth watch
+    summary: "Linnet Ivar asks Mael whether he is afraid, and he says no. She tells her corridor. Neighbors who had packed unpack, and the wall takes up the sentence."
     canon_tier: draft
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
       - char-0018
+      - char-0035
+      - loc-0001
+      - mech-0001
+    causal_note: "The residents recite longer and the east market steadies, while the rooms they sleep in go on failing."
+  - id: event-story-0014-004
+    timestamp: T0+sixth watch
+    summary: "Mael tells the corridor that he is afraid, and it starts to come apart. Linnet says that he never denied it and that she lied. He does not correct her. The residents follow his voice to the stair, and what they recite on the way is spent."
+    canon_tier: draft
+    source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
+    involved_entities:
+      - story-0014
+      - char-0018
+      - char-0035
+      - loc-0001
+      - mech-0001
+    causal_note: "Restores his word at the cost of her name among the people she lives with."
+  - id: event-story-0014-005
+    timestamp: T0+sixth watch, after the evacuation
+    summary: "With nobody reciting below it, the east market is lost. A key-cutter who stayed because of the bulletin comes out without his name. Brannic bars Linnet from recitation, and Mael lets the report stand."
+    canon_tier: draft
+    source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
+    involved_entities:
+      - story-0014
+      - char-0018
+      - char-0034
+      - char-0035
       - loc-0001
       - fact-0007
-      - fact-0002
-      - mech-0001
-    causal_note: "Keeps the truth available as weak institutional memory while leaving the heavier public lie in place."
+    causal_note: "Brannic needs his voice to bring up the other three hundred and forty residents of Deck Three."
+  - id: event-story-0014-006
+    timestamp: T0+next first watch
+    summary: "The south corridor's inner side has gone in the night with nobody in it. Mael has the chance to clear his mother's name and does not take it. She asks the Deck Three clerk, and not him, whether the bulletin is true."
+    canon_tier: draft
+    source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
+    involved_entities:
+      - story-0014
+      - char-0018
+      - char-0035
+      - loc-0001
+    causal_note: "Mael is still the Authority's voice, and his mother no longer takes his word."
 themes:
   - memory-as-cost
   - conceptual-fragility
   - institutional-burden
-  - ethical-forgetting
-  - memory-preservation
+  - sacrifice
 continuity_notes:
-  - Heliodrome's conceptual dementia is not cured, reversed, or solved; the station remains held by ongoing work and public memory pressure.
-  - Preserves all relevant red lines from bible/ARCHIVISTS_WAKE_STORY_BIBLE.md, especially the Heliodrome rule that any stabilization requires cost or memory-density injection.
-  - No named locked characters from story-0001 appear directly; this story depends only on the public aftermath of that Heliodrome intervention.
-  - Public messaging is treated as institutional and civic memory under MEMORY_PHYSICS.md, not as a new metaphysical law or reusable technical system.
-  - The Archivist Orders appear only as an existing continuity witness and do not gain new doctrine, hierarchy, or named subfaction.
+  - The Heliodrome's conceptual dementia is not cured, reversed, or solved. In the story the station loses the east market and forty rooms on Deck Three.
+  - Every steadying has a cost on the page. The elders' recitation holds up the decks around them while their own rooms fail, and what they recite on the way out is gone afterward. This follows section 7.7 of bible/ARCHIVISTS_WAKE_STORY_BIBLE.md.
+  - The story is set eleven days after the rescue in story-0001, and eight days after the ship left. No character from story-0001 appears, and the story does not say what was burned.
+  - Public sentences act as civic memory under mechanics/MEMORY_PHYSICS.md, section 1.1. This is not a new law or a technical system, and no device in the story tests what anyone feels or whether anything is true.
+  - The narration says that Mael lied to his mother and that she took the blame for it. The Deck Three clerk knows it too. Hedda Brannic knows what he told his mother and files the other account.
+  - The key-cutter's name and the Deck Three clerk's name are left out on purpose. Mael was told the first and did not catch it.
+  - The unnamed Archivist witness matches the one in draft story-0016 (gray robe, maintenance boots, dull stone). The Archivist Orders gain no new doctrine, hierarchy, or named group.
 bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#33-conceptual-dementia-structures
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#77-heliodrome-rules
-  - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#canonical-timeline-of-events
+  - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#1-canonical-timeline-of-events
 metadata:
   status: draft
-  word_count: 4480
+  word_count: 5269
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-24T00:00:00.000Z'
 tags:
   - heliodrome
   - heliodrome-authority
@@ -123,461 +164,190 @@ tags:
 
 # The Public Weight of a Private Lie
 
-## I. Restricted Copy
+## I. Message Review
 
-The first report arrived with the word *stable* already removed.
+The Authority wanted the word *stable*, and Mael Ivar had taken it out twice. When he sat down to
+message review, it was back in the second line.
 
-Mael Ivar noticed because he was paid to notice omissions. The Heliodrome Authority called his
-office public communications. In practice it was an engine for changing nouns into survivable
-shapes.
+*Critical systems remain stable.*
 
-The report sat on his desk in a sealed amber pane, stamped restricted by the Authority and
-witnessed by a Continuity Cleric. Its title had been revised three times before reaching him. The
-top line now read:
+"That's inaccurate," he said.
 
-*Post-intervention coherence review, civic-facing summary pending.*
+"It's calming," said Hedda Brannic.
 
-Beneath it, in the body no resident would see, the language was less kind.
+The room had been a visitor briefing suite, and according to one of its two labels it still was.
+The other label said LINEN EXCHANGE. There were three of them at the table. Mael wrote the
+Heliodrome's public bulletins. Brannic was the acting director; the man she was acting for had
+been found, on the morning after the rescue, sitting in the right office and asking politely whose
+it was. The third was an Archivist witness in a gray robe and maintenance boots, who had set a
+small dull stone on the table and had not spoken yet.
 
-Deck Six had lost orientation twice during the night cycle. Four stairwells were no longer
-returning to the levels painted beside their doors. The eastern market had duplicated its north
-exit, then forgotten the original long enough for six vendors to carry their stalls into a storage
-bay and insist, with increasing fear, that they had always rented there. A nursery wall had gone
-soft around a mural of the old solar mirrors. No children had been injured. The report mentioned
-that twice, as if repetition could make the mercy heavier.
+It was eleven days since a ship had come in through the corridor and burned whatever it is that
+such ships burn, and the station had remembered itself. The ship was eight days gone. The
+restricted report gave the position since. Deck Six had lost its orientation twice in the night.
+Four stairwells no longer went to the levels painted beside their doors. The east market had grown
+a second north exit and forgotten the first, for long enough that six vendors had carried their
+stalls into a storage bay, and they were insisting, with increasing fear, that they had always
+rented there. A nursery wall had gone soft around a mural of the old mirrors. No children had been
+injured. The report said so twice. At the bottom somebody had written that the Heliodrome was held
+and was not healed, and somebody else had stamped the whole thing RESTRICTED.
 
-At the bottom was the line Mael kept reading.
+"If we say stable," said Mael, "the station may take us literally."
 
-*Conceptual dementia remains progressive. Public acknowledgement of progression may introduce
-civic destabilization through fear-reinforced memory.*
+Nobody at the table found that strange. The walls had been picking up sentences. A notice would go
+out on the public panes, and if enough people read it aloud to one another, it would turn up a few
+days later in some corridor where nobody had posted it, in the station's own pale lettering, and
+the corridor would behave accordingly. For one morning last week the west lifts had been *closed
+for cleaning*. By now everybody on that side had told everybody else that they were closed, and
+they no longer had doors.
 
-There were nine attached tables. Each showed the same thing with different numbers. The
-Heliodrome had been held. It had not been healed.
+"If we say progressive conceptual dementia," said Brannic, "eighty thousand residents will take us
+literally."
 
-The communications office trembled around him. Not physically. Physical tremors had become almost
-reassuring; they belonged to machinery. This was the softer kind, a hesitation in meaning. His desk
-waited half a breath too long before agreeing to be horizontal. The wall behind the message bank
-showed yesterday's public bulletin in pale letters:
+He had no answer to that which would fit in a bulletin. He struck out the line and wrote another.
 
-*Transit remains managed. Essential services continue. Follow posted routes.*
+*Critical systems are being held by active work.*
 
-The letters were not displayed on a screen. They had migrated there sometime after third watch,
-copied from the civic channel into the wall's own uncertain memory. Public sentences did that now.
-Enough mouths repeated them, enough eyes accepted them, and the station took the phrasing as
-instruction.
+"It's true," he said, "and it's short. And I want the soft walls in, and the duplicated doors, and
+the stairwells. People have seen them. At the moment they think we haven't."
 
-Mael touched the pane. It warmed to his print.
+"That's more than we agreed."
 
-"Open civic draft," he said.
+"It's something they can do. They can tell us where."
 
-The desk offered the prepared text.
+Brannic read it through. She had scheduled freight for twenty years before this, and she looked at
+most things to see what was resting on them.
 
-*The Heliodrome Authority confirms continued recovery following yesterday's corridor-adjacent
-disturbance. Critical systems remain stable. Residents are advised to avoid rumor, maintain normal
-local routines, and observe posted guidance.*
+"You can have your walls," she said. "I want this." Under his line she wrote one of her own.
+*Residents should remain in their quarters.*
 
-He read it once. Twice.
+"Why?"
 
-The sentence *critical systems remain stable* had weight. That was the problem. It was short,
-repeatable, suitable for banners and queue-lines and the mouths of frightened people. By noon it
-would be in the elevators. By evening the walls would know it. By tomorrow, some softened corridor
-would hear the word *stable* and mistake obedience for repair.
+"Deck Three."
 
-He replaced it with:
+Deck Three was the elder blocks. They had not been built for elders. People had moved in young,
+and raised children there, and the children had gone, and now there were four hundred of them, and
+every one had known the Heliodrome before there was anything the matter with it. In the evenings
+they took their chairs out into the corridors and said the station over to one another, deck by
+deck, as they remembered it.
 
-*Critical systems remain under active continuity work.*
+"I've plotted it every night since I got this job," said Brannic. "Wherever they recite,
+whatever's above them stays where it is. The east market is sitting right on top of them. If they
+miss an evening, I lose a stair. If they take fright and scatter, I lose the market, and then I
+lose what's leaning on the market. I need them in their chairs."
 
-The desk paused before accepting the revision.
+"They are holding everybody's walls but their own," the witness said. "It is in the last table."
 
-He smiled without humor. Even the furniture preferred the lie.
+Mael had already found the last table. *Deck Three, south corridor, inner side. Softening in the
+sleeping rooms, nine doors of forty.* The doors were given by number.
 
-His channel chimed. Authority priority. He took the call standing because the chair had begun to
-tilt in a way the chair itself did not seem to understand.
+"I know what it's costing them," said Brannic. "I'll move them when I've got somewhere to put
+them, and something else to hold the market up with. I need a week."
 
-The acting director's image resolved above the desk, narrow-faced, sleepless, and composed with
-the violence of someone holding a cracked bowl together by hand.
+Nobody answered her, because the chairs had turned around. None of the three had felt it happen,
+but they were all now sitting with their backs to the table. They got up, turned the chairs, and
+sat down again. It was the third time that morning.
 
-"You have the review," she said.
+Brannic picked up the stylus. "Is there anything else on Three?" she asked Mael. "Anything you
+want to tell me before I put this out?"
 
-"I have the restricted copy."
+The list lay between them, right way up for her. One of the numbers was Eleven. His bed had been
+against that wall until he was nineteen, and his mother still slept in the room.
 
-"Good. Public bulletin in twenty minutes."
+"No," said Mael.
 
-"The draft says stable."
+She went on looking at him for a moment, and then she signed it.
 
-"Yes."
+"Second watch," she said. "And I want you to read it out. We've been putting up text, and they
+don't keep text. They keep what they hear."
 
-"That is inaccurate."
+"There must be somebody with a better voice."
 
-The director's face did not change. "It is calming."
+"There was," said Brannic. "He can't find the booth."
 
-"Calming is not the same as true."
+## II. Broadcast
 
-"Today it may have to be close enough."
+The announcement booth was older than any of the Authority's channels, and it had come through
+every drift event since the rescue. Its felt walls were stained by generations of breath. The
+brass mouth-ring had been polished thin by nervous officers, who had touched it before they read
+out evacuation schedules, birth notices, and apologies.
 
-Behind her image, the director's office fluttered. A row of legal seals on the wall rearranged
-their order, then returned ashamed. Mael saw her glance away and pretend she had not.
+The first take failed because the word *local* came out as *loyal*. Mael drank some water. He put
+one hand on the wall and waited until the booth remembered which side was inside.
 
-"If we say stable," he said, "the station may take us literally."
+"This is Mael Ivar for the Heliodrome Authority," he said. "Essential services remain under
+continuity management. There is no station-wide evacuation order. Residents should remain in their
+quarters when they are not at work, and should keep their movements local. Maintain household
+recitations. Report soft walls, duplicated doors, and changed stairwells to your sector clerk.
+Critical systems are being held by active work."
 
-"If we say progressive conceptual dementia, eighty thousand residents will take us literally."
+That was the end of the approved text. He kept his hand on the ring.
 
-There was no answer to that. Not one that fit into a bulletin.
+"Held does not mean unattended," he said. "Held means work is present. If a route sign contradicts
+a live clerk, trust the live clerk. Report what changes. The next bulletin will follow at sixth
+watch."
 
-The director lowered her voice. "We are not hiding collapse. There is no station-wide evacuation
-order. The trade lanes are paused but intact. The clerics have the public mirrors answering again.
-The rescue intervention bought us time."
+He waited for Brannic to cut the channel. She let it run.
 
-"Time is not stability."
+From the office window he could see the queue at the water office. They had stopped whispering
+over one another. A clerk began the route recitation, name, deck, destination, return route, and
+the whole line answered, and the floor under Mael's shoes settled by a degree. It was the best
+thing he had felt in eleven days. He had put the truth on the public panes, or most of it, and the
+station was standing on it.
 
-"No," she said. "But time can be spent as if it were."
+By third watch a child in the water queue was reciting *held means work is present* while an adult
+corrected his deck number. A clinic had lettered *being held by active work* on a card and hung it
+on the door. The station had it too by then, and the station liked things short.
 
-The call ended.
+Mael went down to the east transit board to see for himself. In the morning it had been carrying
+three warnings. STAIRWELL NINE SOFT. SOUTH MIRROR CLOSED. MARKET NORTH EXIT UNRELIABLE. Now there
+was a single line across the top of them, CRITICAL SYSTEMS ARE BEING HELD, and he stood with two
+transit clerks and watched the warnings go pale underneath it.
 
-Mael stood in the office with the two sentences before him: one false enough to hold the public,
-one true enough to frighten it loose.
-
-Outside the inner window, a queue had formed at the water office. People stood close but not
-touching, eyes on the route signs, lips moving in the low private murmur of civic recitation.
-Sector. Deck. Name. Destination. The little facts that kept a station from becoming only metal
-around fear.
-
-Mael looked down at the draft.
-
-He did not restore *stable*.
-
-Not yet.
-
-## II. Message Review
-
-The Authority did not call it censorship. It called it message review.
-
-Three people attended: Mael, the acting director, and the Archivist witness assigned to public
-continuity after the intervention. The witness wore a plain gray robe over maintenance boots. The
-hem was scorched. Everyone on the Heliodrome now had some mark from what had almost happened.
-
-They met in a room that had once been a visitor briefing suite and was now, according to two
-different wall labels, also a linen exchange.
-
-The director placed Mael's revision on the table.
-
-"Under active continuity work," she read. "Too weak."
-
-"It is precise."
-
-"It invites questions."
-
-"Questions are not panic."
-
-"On a station with dementia, questions become architecture." She tapped the text with one finger.
-"A frightened population does not simply think a question. It repeats it. It leans on it. It gives
-the question mass."
-
-The Archivist witness had been silent since entering. Now they set a small dull stone on the
-table, not as a device, Mael thought, but as a habit. Archivists liked the presence of things that
-remembered their purpose.
-
-"The director is not wrong," the witness said.
-
-Mael looked at them. "I know."
-
-"You are also not wrong."
-
-"Less helpful."
-
-The witness almost smiled. Almost. "Public language has civic weight here. More than it did before
-the drift widened. A sentence spoken by one official is a notice. A sentence repeated by eighty
-thousand residents becomes part of the station's self-description."
-
-"Which is why the word *stable* is dangerous."
-
-"Yes."
-
-The director's hands tightened. "And the word *dementia*?"
-
-The witness looked at the table. "Also dangerous."
-
-The room shifted. For one moment the visitor chairs all faced the wrong wall. The witness placed a
-palm on the dull stone. The chairs corrected themselves with a soft scrape.
-
-Mael felt the correction in his teeth.
-
-"You are asking me to write a lie that cannot be called a lie by enough people to make it true,"
-he said.
-
-"No," the witness said. "We are asking you to choose a sentence that can bear public weight without
-pretending to be repair."
-
-The director slid the draft back toward him. "Then choose quickly."
-
-Mael read the bulletin again. Every word had acquired a thickness it had not possessed when he
-wrote it alone.
-
-The public did not need a diagnosis. The public needed actionable shape. That was what the
-Authority would say. It was not entirely wrong. People could not shelter under abstraction. They
-could shelter under route discipline, water schedules, curfew, recitation, handrails, local
-instructions.
-
-But the Authority also needed the public not to know how bad the station was, because knowledge
-would become weight, and fear was a poor engineer.
-
-"No recovery," Mael said.
-
-The director frowned.
-
-"We do not use the word *recovery*. It implies a direction we cannot promise."
-
-The witness nodded once.
-
-"No stable," Mael said. "Not alone. If the word appears, it has to attach to work, not condition."
-
-"Residents need confidence," the director said.
-
-"Then give them tasks."
-
-He took the stylus and began to cut.
-
-*The Heliodrome Authority confirms that essential services remain under continuity management.
-There is no station-wide evacuation order. Residents are instructed to keep movement local,
-follow live route guidance, maintain household recitations, and report soft walls, duplicated
-doors, or changed stairwell destinations to their sector clerks. Critical systems are being held
-by active work.*
-
-He stopped before the last sentence.
-
-*Held*, not *stable*.
-
-The word had enough truth in it to hurt.
-
-The director read it. "This admits more than we agreed."
-
-"It admits what people can use."
-
-"It mentions soft walls."
-
-"Residents already know about soft walls. Naming them tells people we know too."
-
-The witness touched the dull stone again. "Acknowledged fear weighs differently than abandoned
-fear."
-
-The director gave them a look. "Is that doctrine?"
-
-"No," the witness said. "Experience."
-
-The room label nearest the door changed from LINEN EXCHANGE to VISITOR BRIEFING and held there.
-
-The director saw it. Mael saw her see it.
-
-"Issue it," she said at last. "But remove *dementia* from every secondary channel."
-
-"It is not in the bulletin."
-
-"Remove it from staff answers too. Use drift. Use continuity stress. Use misalignment. Not the
-diagnosis."
-
-Mael set down the stylus. "The diagnosis is true."
-
-"And for the next twelve hours," the director said, "truth is a restricted material."
-
-The Archivist witness closed their eyes briefly.
-
-Mael wished they had objected. He wished anyone in the room had the luxury of being clean.
-
-## III. Broadcast
-
-He recorded the bulletin in the old announcement booth.
-
-The Authority had more modern channels, but the booth had survived every drift event of the last
-week. Its felt walls were stained by generations of breath. The brass mouth-ring had been polished
-thin where nervous officers had touched it before saying things that would later be carved into
-minutes, court orders, birth notices, evacuation schedules, apologies.
-
-Mael stood inside and read from the approved pane.
-
-The first take failed because the word *local* split in his mouth and came out as *loyal*.
-
-He stopped. He drank water. He placed one hand on the wall and waited until the booth remembered
-which side was inside.
-
-On the second take, his voice held.
-
-"This is Mael Ivar for the Heliodrome Authority. Essential services remain under continuity
-management. There is no station-wide evacuation order. Keep movement local. Follow live route
-guidance. Maintain household recitations. Report soft walls, duplicated doors, or changed stairwell
-destinations to your sector clerks. Critical systems are being held by active work."
-
-He let the last sentence rest.
-
-"Held does not mean unattended. Held means work is present. Assist the work by keeping your
-routes small and your facts accurate."
-
-That line was not in the approved pane.
-
-He waited for the director to cut the channel. She did not.
-
-"Repeat after your sector clerks as needed: name, deck, destination, return route. Do not crowd
-mirrors. Do not test closed doors. If a route sign contradicts a live clerk, trust the live clerk."
-
-He paused.
-
-"The next bulletin will follow at sixth watch."
-
-The booth released him.
-
-Outside, the message bank carried his words into the station.
-
-He watched the first wave hit. Not visually, not exactly. The Heliodrome received public language
-the way a body receives medicine: with suspicion, with hunger, with uneven distribution. In the
-water queue below, heads lifted. People stopped whispering over one another. A sector clerk began
-the route recitation, and the queue answered.
-
-Name. Deck. Destination. Return route.
-
-The floor under Mael's shoes settled by a degree.
-
-His throat tightened. It would have been easier if lies did nothing useful.
-
-Within minutes, the bulletin appeared on public panes. Within an hour, the phrase *being held by
-active work* showed up on a hand-lettered sign outside a clinic. By fourth watch, a child in the
-water queue recited *held means work is present* with solemn precision while an adult corrected
-his deck number.
-
-The station listened.
-
-It also simplified.
-
-At fifth watch, the east transit board replaced three specific warnings with one public line:
-
-*CRITICAL SYSTEMS ARE BEING HELD.*
-
-The missing details were small. Stairwell Nine soft. South mirror closed. Market north exit
-unreliable. The board had not erased them maliciously. Malice required intention. It had heard the
-heavier sentence and let lighter particulars fall away.
-
-Mael stood in front of the board with two transit clerks and watched the warnings fade to a paler
-gray.
-
-"Can you restore them?" he asked.
+"Can you bring them back?"
 
 The older clerk's hands moved over the maintenance keys. The board blinked, considered, and
 returned the public line in larger letters.
 
 "It likes your sentence," the clerk said.
 
-Mael could not tell whether the words were accusation or fatigue.
-
-"Block the stairwell physically."
+"Then block the stairwell. Physically."
 
 "We did."
 
 "Again."
 
-The clerk went.
+She looked at him. "A woman went down it at first watch," she said, "and she came out ten minutes
+short. She says she can spare them." She went to see about the barrier.
 
-Mael stayed until the board accepted one narrow correction: *Stairwell Nine closed by live clerk
-order.* It held only while he watched it. When he looked away, the letters trembled.
+He came back by way of the storage bay. Five of the vendors had been talked out of it. The sixth
+was a key-cutter, who had hung his blanks along the wall on hooks meant for cargo netting, and was
+sweeping.
 
-Public memory was macrogravity. It pulled.
+"This is a storage bay," said Mael.
 
-Private facts had to grip harder.
+"I've always rented here."
 
-## IV. Secondary Channels
+"The market's through there. I can have somebody carry your things."
 
-By evening, the bulletin had become etiquette.
+"There's no evacuation," said the key-cutter. "It was on the pane. I heard it."
 
-People said *held by active work* when stepping around a soft place in the floor. They said it when
-the lamps dimmed. They said it when the old trade clock in the concourse counted the same minute
-three times and then skipped seven. The phrase let them continue. It kept panic from gathering
-into a single body.
+"That was me."
 
-It also made them obedient to harm.
+"Was it?" He was delighted. He put down the broom, and came around the counter to shake hands, and
+told Mael his name. Mael had his eye on the door behind him, which had just become slightly
+narrower, and did not catch it. "Well, then," the key-cutter said. "You'd know."
 
-Mael saw it in the secondary channels: a father reporting that his family had remained in their
-assigned quarters even after the ceiling began to show the sky from a station garden three decks
-below; a vendor refusing to leave the duplicated market stall because the Authority had said there
-was no evacuation; a clerk apologizing because she had not reported a door that opened onto the
-wrong corridor, since the bulletin had said to avoid rumor and she had not wanted to start one.
+Mael said that he would send someone. He did send someone, and the key-cutter told them what Mael
+had said on the pane.
 
-He opened a new staff answer template and typed:
+## III. Family Priority
 
-*Report what changes. Accurate fear is not rumor.*
+At fourth watch his private channel lit with an old family priority he had not seen in months. He
+almost let it pass.
 
-The desk resisted the phrase *fear*. He typed it again.
-
-The acting director called within four minutes.
-
-"You are altering the secondary language."
-
-"The first bulletin is being over-compressed."
-
-"By whom?"
-
-"The station. Residents. Our own boards. Everyone who wants a shorter sentence."
-
-"Short sentences are repeatable."
-
-"So are bad ones."
-
-The director exhaled. For one unguarded moment she looked as old as the station. "Mael."
-
-He waited.
-
-"A full truth surge will kill people."
-
-"I know."
-
-"Do you?"
-
-The question landed harder than accusation. He looked through the glass at the concourse below.
-The water queue had dispersed. In its place, three clerks knelt with chalk and wrote return routes
-on the floor by hand. The chalk lines looked fragile and human. They were doing more to save lives
-than half the Authority's polished channels.
-
-"Yes," he said. "I know."
-
-"Then stop trying to smuggle absolution into phrasing."
-
-He closed his eyes.
-
-That was what he had been doing. Not only information. Not only care. He had been trying to write
-a sentence that would let him remain the kind of person who did not lie to a station full of
-frightened people.
-
-The Heliodrome had no use for that kind of person tonight.
-
-"I am not asking to say collapse," he said. "I am asking to say report changes."
-
-"Approved."
-
-"And accurate fear is not rumor."
-
-The director was silent.
-
-In the silence, the call crackled. Not signal loss. The room briefly forgot which voice belonged
-to which end of the line. Mael heard his own breathing from the director's channel and, under it,
-the director's breath from his desk.
-
-Then the line corrected.
-
-"Approved," she said.
-
-He sent the secondary update.
-
-Across the station, the smaller sentence entered staff mouths.
-
-*Report what changes. Accurate fear is not rumor.*
-
-It did not weigh as much as the public bulletin. It would never reach as many walls. But it was a
-handhold, and handholds mattered most where floors had begun to doubt.
-
-At seventh watch, his private channel lit with an old family priority he had not seen in months.
-
-He almost let it pass.
-
-Then he accepted.
-
-His mother did not appear as an image. The elder residential blocks had switched to audio-only to
-save coherence. Her voice came through thin and careful.
+There was no image. The elder blocks had been switched to audio to save coherence, and his
+mother's voice came through thin and careful.
 
 "Mael?"
 
@@ -592,29 +362,27 @@ He sat down. "Is it?"
 "Are you away from it?"
 
 "Yes. I am in the kitchen. I have the route card. The clerk wrote it for me. Name, deck,
-destination, return route." A pause. "Your voice is on the kitchen pane."
+destination, return route." There was a pause. "Your voice is on the kitchen pane."
 
-He looked at the public text still glowing on his desk.
+He looked at the text, which was still glowing on his desk.
 
 "Do what it says."
 
 "Is it true?"
 
-He had answered versions of that question all day. To vendors, clerks, sector heads, frightened
-strangers. He had answered with approved language and actionable nouns.
-
-His mother did not ask like a resident. She asked like someone who had taught him, as a child, to
+He had been answering that all day. He had answered it for clerks, sector heads, and the man who
+brought his lunch, in approved language, and they had all gone away with something to do. But his
+mother did not ask like a resident. She asked like someone who had taught him, as a child, to
 match his words to what he had seen.
 
 "It is true that work is present," he said.
 
 "That is not what I asked."
 
-The office trembled. The sentence waiting in him was small, private, and heavier than the bulletin.
-If he told her the full truth, she would believe him. Her fear would become precise. It might save
-her. It might also teach her walls to fail faster around the shape of that fear.
-
-He closed his hand around the edge of the desk until the false horizon steadied.
+If he told her, she would believe him. She would put on her coat, and because she had lived in
+that corridor for forty years, she would go along it door by door and tell the rest of them why.
+He knew what was sitting on top of them. Brannic had a week in mind, and somewhere to put them, or
+she would have. It was nine doors out of forty, and his mother was in the kitchen.
 
 "You are not safe enough to ignore instructions," he said. "You are safe enough to follow them."
 
@@ -622,15 +390,12 @@ She breathed once, slowly.
 
 "Are you afraid?"
 
-He looked at the restricted report. At the public bulletin. At the transit board trying to forget
-Stairwell Nine because his sentence was easier.
+He still had the report on the desk. He had turned it over when the call came in, as if she might
+see it.
 
 "No," he said.
 
-The lie was clean. Almost merciful. It entered the line between them and took weight from both
-ends.
-
-His mother accepted it because she wanted to, and because he had given her something to stand on.
+He heard her let the breath go. It was easier to breathe at his own end, too.
 
 "I will keep the kitchen wall behind me," she said.
 
@@ -640,276 +405,367 @@ His mother accepted it because she wanted to, and because he had given her somet
 
 "I still do."
 
-That, at least, was true.
+That, at least, was true. When he was ten, he had stood up in front of the whole school to recite
+the decks, and the first line had gone out of his head. His mother was in the front row. She had
+looked up at him and nodded, gravely, as if the silence had been planned, and what came after it
+would be worth waiting for. The parents on either side of her had looked at her, and then they had
+folded their hands and settled down to wait. It was most of a minute before the line came. Nobody
+ever knew.
 
-After the call ended, he could not remember the exact color of the assembly hall where he had once
-stood at twelve years old and forgotten the first line of a school recitation. He remembered the
-humiliation. He remembered his mother in the front row, nodding as if the missing line had been
-planned. The floor. The lights. His own sweating hands.
+## IV. Sixth Watch
 
-But not the color.
+Deck Three had been sending up more soft walls than any other deck on the station, nineteen of
+them between the broadcast and fourth watch. After fourth watch it did not send any. Mael noticed
+that at about fifth watch, and took it for good news.
 
-He did not know whether the loss was fatigue, drift, or the small tax of giving fear nowhere honest
-to go.
+A little later the Deck Three clerk came up to his office, by the stair. She had chalk on her
+sleeves and a route card tucked behind one ear, and she did not sit down.
 
-He opened the restricted report and began the corrective record.
+"I wanted a look at you," she said.
 
-## V. Sealed Truth
+She had one.
 
-The Archivist witness met him in the old permit archive.
+"Right," she said. "I thought so. They're all telling me you're not afraid."
 
-No one used the room for permits anymore. The Authority had moved licensing to dynamic ledgers two
-decades earlier, then moved it back twice during the current crisis when the dynamic ledgers began
-approving ships that had never docked. Paper, it turned out, had a stubborn moral life. It could
-burn. It could be lost. But it did not update itself out of shame.
+"Who is?"
 
-The witness brought the dull stone from message review. Mael brought the restricted reports, the
-approved bulletin, the secondary templates, and a confession written in the plainest language he
-could bear.
+"Your mother's corridor. I had number Twelve packed. He's got his daughter's little boy with him
+this week, three years old, and I'd found them a room on Two. I had the trunk out in the corridor
+and the cot in pieces, and four more doors getting their coats on behind him. Then your mother
+came out and said she'd asked her son straight, and he wasn't." She wiped her forehead and left
+chalk on it. "So they've unpacked. There's frost on that wall. I took his hand and I put it on the
+frost. He says to me, 'He'd tell his own mother.'"
 
-The archive smelled of dust, ozone, and wet ink.
+"Where's the cot?"
 
-"This will not outweigh the bulletin," the witness said.
+"Where it was. I said to put it in the kitchen, then, and he said what for?"
 
-"I know."
+"You can order them out. I said so. Trust the live clerk."
 
-"A sealed record is not public memory."
-
-"I know that too."
-
-"Then why make it?"
-
-Mael placed the documents on the table. His hands were steady now. That worried him more than
-trembling would have.
-
-"Because tomorrow someone will ask when we knew. If the only surviving answer is the bulletin, the
-station will learn that we were calm because there was nothing to fear."
-
-"And if this survives?"
-
-"Then it learns we were calm because fear had work to do and we were afraid to waste it."
-
-The witness studied him for a long moment.
-
-"That is not a legal category."
-
-"It is not a public one either."
-
-They lowered the stone beside the papers. It brightened faintly as it heard the room commit to
-memory.
-
-Mael read the confession aloud.
-
-"I, Mael Ivar, communications officer of the Heliodrome Authority, reviewed restricted coherence
-reports on the day following the intervention. Those reports described progressive conceptual
-dementia beyond the scope admitted in public bulletins. I approved and voiced language intended to
-prevent panic and preserve civic coherence. I knew the language would understate risk. I knew its
-repetition could become public memory and obscure local failures. I did it because a fuller public
-truth carried immediate danger. I did not do it because the public had no right to know."
-
-His voice caught there.
-
-The stone waited.
-
-He continued.
-
-"The Heliodrome is held. It is not healed."
-
-The archive took the sentence badly.
-
-Shelves shivered. A drawer opened by itself and displayed licenses from a year that had never been
-used on the station calendar. The witness put both palms on the table and began a low recitation
-of deck names. Mael joined on the third line.
-
-They named the station in pieces until the room settled.
-
-When silence returned, the stone was brighter. Not bright enough for the public channel. Not bright
-enough to stand against eighty thousand repetitions. But bright enough to be found by someone
-looking for truth instead of comfort.
-
-The witness sealed it in a gray pouch and wrote the location in three ledgers: Authority,
-Archivist, and manual.
-
-"There," they said.
-
-Mael laughed once. It sounded wrong in the room.
-
-"There?"
-
-"There," the witness repeated. "Not enough. Not nothing."
-
-He thought of his mother in her kitchen, the wall behind her claiming to face vacuum. He thought
-of the clinic sign. He thought of the transit board reducing danger to reassurance because
-reassurance was easier to remember.
-
-"Do you think the public should know?" he asked.
-
-The witness tied the final cord on the pouch.
+"I've got a stick of chalk," said the clerk. "They've got you. Did you say it to her?"
 
 "Yes."
 
-The answer was so immediate that Mael looked up.
+"Well, it's up on the wall now. It took your bulletin till noon to get up on a wall. That took
+them about an hour." She was already at the door. "You'd better come."
 
-"Not tonight," the witness said. "But yes."
+The bulletin was due at sixth watch, and the booth was on the way to the stair. Brannic had got
+there before him. She had the new text up on the pane, and he had never seen her look so well.
 
-"That distinction is where we put all the bodies."
+"The north exit's come back," she said. "The real one. Three put their chairs out early, they
+haven't stopped since, and that market hasn't stood up so straight since I got this job. Do you
+know what did that?"
 
-"Sometimes," the witness said, "it is where we keep them from becoming bodies."
+"Yes."
 
-He wanted to resent them for that. He could not. The sentence was cruel because it was true.
+"So do I, now. Come and look."
 
-The witness lifted the pouch. "I will carry this to the lower archive myself."
+She had put it in at the top. *This is Mael Ivar for the Heliodrome Authority, and I am not
+afraid.*
 
-"Will it hold?"
+"I'm not reading that."
 
-"For a while."
+"It's the best sentence anyone's come up with since I got here. It's yours."
 
-"Everything is for a while."
+"It isn't for the pane. There's frost in the sleeping rooms."
 
-"Yes," they said. "That is why we write."
+"There were nine this morning," said Brannic. "There are twenty-three now. I've had the school
+hall opened. They'll finish at seventh watch, and I'll walk the twenty-three up there in their
+slippers, and by then the market will have had a whole evening to set. That's one more watch. I'm
+not asking you for a week now."
+
+He went over it, looking for what was wrong with it, and could not find very much.
+
+"There's a child asleep against it now," he said.
+
+"Your mother's at Eleven."
+
+Mael said nothing.
+
+"I had that list in front of me this morning, and I asked you. One old lady. I could have had her
+up here by second watch, and nobody would ever have known." She did not say it unkindly. "You only
+had to tell me."
+
+He had known that. He had sat there in the review and known it, and he had been rather proud of
+himself for not asking.
+
+"If you go down there with that face on, they'll see it," said Brannic. "And they'll run. I would.
+There are three hundred people in that market, Mael."
+
+She held the door of the booth open for him. Down the passage the clerk was waiting at the head of
+the stair, and he went after her.
+
+## V. Deck Three
+
+The south corridor ran the length of the block, with forty front doors down one side of it and a
+long blank wall down the other. The wall had not been blank for years. People had hung things on
+it: coats, a barometer, a row of children's school caps, somebody's painting of the mirrors. They
+had their chairs out along it now, sixty or so of them, and they were saying the stair by the
+clinic, the one with the brass rail. Nobody had seen that brass rail since Mael was a boy. He came
+off the landing onto the firmest floor he had stood on since the rescue.
+
+The sentence was above the coats, in letters as tall as his hand.
+
+*HE IS NOT AFRAID.*
+
+The clerk had chalked REPORT WHAT CHANGES on the same stretch of wall. You could still make it out
+if you knew what it said.
+
+They were pleased to see him. A woman gave him her chair. The man from Twelve got up, on a stiff
+knee, and shook his hand in both his own, and told the people near him that this was Linnet's boy,
+who had broken that window.
+
+"I'd like you all to go up to Two," said Mael. "The clerk will take you. Now, if you would."
+
+They looked at him kindly.
+
+"Residents should remain in their quarters when they are not at work," said one of the two sisters
+from Fourteen. She had it word for word. "And I don't believe any of us is at work."
+
+"If there was anything in it," the man from Twelve said comfortably, "you'd tell your own mother."
+
+She was in her kitchen, standing with her back against the wall, because she had said that she
+would. The route card was in her hand. Mael went past her into the sleeping room. On the other
+side of that wall was the Deck Three bakery, and when he was a boy he had slept against it all
+year round without a blanket. EXTERIOR, it said now, in small neat capitals, low down, where the
+number would be stamped on a hull plate. The frost had spread out from the word as far as the head
+of the bed. He laid his palm flat against it, and when he took his hand away, some of the skin
+stayed.
+
+"It was warm yesterday," said his mother from the doorway.
+
+"Get your coat."
+
+"You told me that I was safe enough."
+
+"Get your coat, and I'll take you up."
+
+"Only me?"
+
+He was too slow to answer.
+
+"They were going, Mael," she said. "He had the cot in pieces. They wanted to know what you
+thought, because it was you on the pane, and I told them that I had asked you. I held the screws
+for him while he put it up again."
+
+"I know. She told me."
+
+His mother looked at his hand, and then for some time at him. He had never once managed to lie to
+her face. He had known that about himself at fourth watch.
+
+"You had better come outside," she said.
+
+She took her coat from its hook, but she did not put it on. She went out and stood with it over
+her arm in front of her own door. They had reached the water office. She waited for the end of the
+line, as anybody would, and then she asked him, clearly enough for both ends of the corridor.
+
+"Are you afraid?"
+
+They had all turned around in their chairs to hear him say it. He could tell them that work was
+present. They would like that, and they would go on to the next deck, and at seventh watch
+somebody would come for them. He thought about three hundred people in the market, and about the
+cot.
+
+"Yes," said Mael.
+
+It was quiet enough to hear the wall. The sentence over the coats grew pale all along its length,
+and then the station, which liked things short, took one word out of it.
+
+*HE IS AFRAID.*
+
+It stood there in letters as tall as his hand, and sixty people read it.
+
+"He knew," a man said, not very loudly. "He knew it this morning."
+
+"He said there was no evacuation."
+
+"Is there a stair? He came down it. Is it still there?"
+
+At the east end of the corridor there was a public pane, with that morning's bulletin on it and an
+arrow pointing to the stair door. The bulletin went out a line at a time from the top. When it had
+gone, the arrow went, and then there was a wall at the east end with coats on it. The man from
+Twelve had come out of his door with the boy held against his chest, and he ran that way as fast
+as his knee would let him. He ran past the barometer. A little farther on, he ran past it again.
+
+The floor leaned. It did not lean far, but it leaned in toward the front doors, and the empty
+chairs began to go, one and then several, across the corridor and in over the sills toward the
+back rooms. One of the sisters was still sitting in hers. It took her in at the door of Fourteen
+and stopped hard against the frame, with her leg on the wrong side of it, and she screamed.
+
+"Stop running!" said Mael. "The stair is at the east end. It's thirty doors down."
+
+It was the same voice they had been quoting since the morning, and nobody so much as turned a
+head.
+
+"He never said it."
+
+His mother had a voice for calling children in to supper, and she had not used it in thirty years.
+She had to say it twice. These were people who had known her for forty, and they stopped where
+they were, holding on to the coats.
+
+"I made it up," she said. "I asked him whether he was afraid, and he told me yes. He said that we
+were to go up with the clerk, every one of us, tonight. I did not want to go. I have been in those
+rooms since I was married. So I came out here, and I told you the other thing."
+
+The man from Twelve had his hand spread over the back of the boy's head.
+
+"You held the screws," he said.
+
+"I did."
+
+"I asked you. I said, is he sure?"
+
+"I know you asked me."
+
+He stared at her. They could all see him going back over the evening, and what he had done in it,
+a piece at a time. Then he turned to Mael, and so did the others.
+
+"Is that right?" he said.
+
+If it was right, then everything that had been said on the pane that morning was so, and whatever
+Mael told them next would be so as well. The floor had stopped where it was. His mother stood with
+her coat held in front of her. She looked across at him and nodded, gravely, as if this were the
+place where he had been meant to stop, and the rest of it was coming.
+
+"Name," said Mael. "Deck. Destination. Return route."
+
+It came out in the voice from the booth. He had not known that he could do it without the ring.
+
+Nobody gave him anything back. The Deck Three clerk was standing beside the painting of the
+mirrors, and she was looking at him. She knew what he had told his mother at fourth watch, because
+he had told her that, too. He watched her think about it.
+
+"You heard him," said the clerk to the corridor, and she gave her own name, and her deck.
+
+They came in after her, a few and then most of them.
+
+"The stair is at the east end," said Mael when they had finished. "It's thirty doors from here.
+It's where it always was."
+
+It was. There was the arrow, and there was the door.
+
+He went in front, with his good hand on the wall. He called the number of each door as he came to
+it, and whoever had known that stretch of the corridor longest told him what was there: the bench,
+the caps, the place where the paint had been touched up in the wrong green. The floor held under
+each thing while it was being said, for about as long as it took to reach the next. It was costing
+them. Once they were past a door, nobody had anything more to say about it. Two men carried the
+sister between them in her chair.
+
+The man from Twelve had kept close behind him, and when they came to the stair he held the door.
+He had the boy on his other arm, and he held it for every one of them, and told each of them to
+mind the step. Mael's mother came last but for the clerk. When she reached the door, he let go of
+it. The clerk caught it with her foot.
+
+Mael was waiting on the landing. "I'll tell them," he said. "As soon as they're up."
+
+"They have two flights to go," said his mother, "on a stair that is there because you said so."
+She had stopped to put on her coat, and she did up all the buttons before she looked at him. "You
+will be late for your bulletin."
 
 ## VI. Dawn Queue
 
-By dawn, the public bulletin had worn smooth.
+He was twenty minutes late. Brannic had not read it for him, and she had not gone away.
 
-The first version, with its careful instructions, still existed in the official channel. The spoken
-version had become shorter, kinder, more dangerous.
+"The market went at the same time as the chairs," she said. "It took a quarter of an hour, and we
+got them out, all but one. There was a man in the storage bay who wouldn't come. He told my people
+you'd said there was no evacuation."
 
-*The Heliodrome is being held.*
+"He cuts keys."
 
-People said it with gratitude. Mael heard that in the concourse when he came down before first
-watch, too tired to stay in the office and too awake to go home. The phrase moved through the
-water queue from mouth to mouth. It had become greeting, blessing, apology.
+"Does he?" She rubbed her eyes. "Well, he walked out by himself afterward. He isn't hurt. They're
+trying to find out how much he's got left."
 
-The Heliodrome is being held.
+The top line was gone from the pane, and most of what had been under it. There was a new text. It
+began *Residents of Deck Three*, and it told them that they were to bring one bag, and to go up by
+the east stair.
 
-Above them, one of the old mirror struts groaned and steadied. The queue did not scatter. That was
-something. The queue also did not look up. That was something else.
+"There's nothing on top of them now, so I'm bringing up the rest," said Brannic. "That's three
+hundred and forty people. I'm told that the first lot came out like a school trip, because it was
+you in front." She turned the pane a little so that he could see it better. "I'm also told that
+your mother made the whole thing up. That's how I've got it down. There'll be a line about it on
+her route card, and she can't sit in on a recitation again, here or on Two or anywhere. I can't
+have somebody who'd say a thing like that to a wall."
 
-A sector clerk recognized Mael and straightened.
+She knew perfectly well what he had said at fourth watch. She had put it on this same pane, with
+his name in front of it.
 
-"Sir."
+"Is there anything you want to tell me," said Brannic, "before I put this out?"
 
-"Do not call me that."
+The palm of his hand had begun to bleed again. He shifted his hold on the mouth-ring.
 
-The clerk looked embarrassed, then relieved. "Mael, then. We blocked Stairwell Nine again."
+"No," said Mael.
 
-"Again?"
+* * *
 
-"It remembered being open at second watch."
+They were all up by the middle of the night, every one of them, and none of them had run. At
+eighth watch the inner side of the south corridor went, forty sleeping rooms and the frost with
+them, and there was nobody in it. The Deck Three clerk told him so at first watch, down in the
+concourse, when he came to find his mother. She said it as she might have told him that the water
+was back on.
 
-"Any injuries?"
+She had the key-cutter by the sleeve. He looked very well.
 
-"No. A woman lost ten minutes. She says she can spare them."
+"Name," she said to him.
 
-He nodded. The clerk had chalk on her sleeves and a route card tucked behind one ear.
+He was glad to be asked. He gave her his deck, and the number of his stall in the east market. For his
+destination he held up a key.
 
-"Your secondary line helped," she said.
+"Name," said the clerk again.
 
-"Which one?"
+Mael had been told it, over a handshake, the day before. He stood there and tried to get it back,
+and the key-cutter, who could see that somebody was in difficulties, smiled at him to help him
+along.
 
-"Accurate fear is not rumor."
+On the far wall the station had been at work in the night, and had got his sentence down to five
+words. *THE HELIODROME IS BEING HELD.* Under it somebody had chalked *Report what changes*,
+crookedly, and in a hurry. The queue for the water office went past both of them, twice as long as
+yesterday's, and a good many of the people in it had blankets around their shoulders. The sister
+from Fourteen was in it, in her chair, with her leg out in front of her on a plank.
 
-He looked at the queue. "Did it spread?"
+"You came down yourself," said the man from Twelve. He had left his place in the queue to say it.
+The boy was asleep against his neck. "I've been telling everybody. You didn't have to do that."
 
-"Among clerks. Some residents."
+"How's the knee?"
 
-"Good."
+"Oh, well." He moved the boy up a little. "It's a funny thing. They tell me there was a barometer.
+My wife's, they say. I must have said it going past." Then he lowered his voice. "I'd put him back
+in there, you know. I tucked him in. Forty years I've known that woman. I hope somebody's spoken
+to her."
 
-"The director won't like it."
+There was nobody left on any of the stairs, and no one in the whole of Deck Three. It would have
+taken him about a minute.
 
-"The director approved it."
+Mael said he hoped the boy was warm enough.
 
-The clerk gave him a look older than her face. "That isn't what I said."
+She was farther up, in her good coat, with the route card held in front of her. There was a space
+ahead of her in the queue and another behind her, and when the queue moved up, the spaces moved up
+with it. She had already seen him. She looked at him for as long as anyone looks at a person they
+are certain of, and then she faced the front.
 
-For the first time in two days, Mael almost smiled.
+The pane over the water office lit up.
 
-The concourse lights dimmed, brightened, then settled at a level that suggested morning without
-insisting on it. On the far wall, yesterday's bulletin had appeared again in the station's own
-hand:
+"This is Mael Ivar," it said, "for the Heliodrome Authority."
 
-*CRITICAL SYSTEMS ARE BEING HELD.*
+He watched it go down the line. People stopped shuffling, and their shoulders dropped under the
+blankets. The man from Twelve, back in his place, nodded along with the parts he knew. *Critical
+systems are being held by active work.* Mael felt the floor settle under his shoes, by a degree.
 
-Below it, someone had added in chalk:
+His mother heard it through to the end with her head a little on one side. The clerk had worked
+her way up the queue by then, with the key-cutter in tow, and was holding out her hand for the
+card. There was a line of Authority type across it that had not been there the day before. His
+mother kept hold of the other edge.
 
-*REPORT WHAT CHANGES.*
+"Is it true?" she asked.
 
-The chalk line was crooked. It had no official seal. A public pane would have rendered it more
-cleanly, but the wall might have absorbed it into something smoother and less useful. Chalk had
-the dignity of remaining itself until touched.
+The clerk looked back down the queue at Mael, and he saw her think about it. Then she took the
+card and turned it face down.
 
-Mael stood before the two sentences.
+"Some of it," she said.
 
-One was heavy.
+"Which?" said his mother.
 
-One was true.
-
-Neither was enough.
-
-His channel chimed. Authority priority.
-
-The acting director did not wait for greeting. "First watch bulletin. Same spine as yesterday.
-More confidence. Less mention of soft walls."
-
-He looked at the chalk.
-
-"No," he said.
-
-Silence.
-
-He expected anger. Instead the director sounded only tired.
-
-"Mael."
-
-"Same spine. Same instructions. More live-clerk authority. Keep soft walls."
-
-"Residents need to believe we have control."
-
-"Residents need to help us have it."
-
-The director said nothing. Somewhere on her end, a desk alarm began and cut itself off mid-note.
-
-"You will keep the phrase?" she asked.
-
-He looked up at the wall's large public sentence. It had steadied the queue. It had also swallowed
-warnings. It was doing harm and work at once, like most institutions.
-
-"Yes," he said. "But not alone."
-
-"Draft in ten."
-
-The call ended.
-
-Mael stayed in the concourse while the queue moved around him. An old man recited his destination
-to a clerk. A child corrected her parent's deck number. Two maintenance workers carried a physical
-barrier toward Stairwell Nine, cursing softly at its weight. The station hummed above them, held
-by memory, lies, chalk, fatigue, and the stubbornness of people who kept naming where they stood.
-
-His mother sent one line by text.
-
-*Kitchen wall still wrong. I am still here.*
-
-He wrote back:
-
-*Stay with the clerk route.*
-
-He did not write *safe*. He did not write *stable*. He did not write *I am not afraid*.
-
-Some lies could hold only once before they began asking to be architecture.
-
-Back in the communications office, the dawn draft waited on his desk. The first word had already
-appeared.
-
-*The...*
-
-Mael sat. He flexed his hands. He tried again to remember the color of the assembly hall from
-childhood and found only his mother's nod where the color should have been.
-
-Not gone, perhaps. Not yet. But lighter.
-
-He placed the restricted report to his left and the public pane to his right.
-
-Then he began to write the next sentence the Heliodrome would have to survive.
+They had got as far as the stairwells when his voice came to the end, and started again from the
+beginning.
 
 ---
 
