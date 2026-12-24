@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:21:13.505Z",
+  "generated": "2026-12-24T01:54:13.902Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -297,6 +297,24 @@
       "canon_tier": "primary_canon",
       "source_weight": 110,
       "retrieval_role": "authoritative"
+    },
+    {
+      "canonical_id": "char-0034",
+      "type": "character",
+      "name": "Hedda Brannic",
+      "path": "characters/Hedda_Brannic.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0035",
+      "type": "character",
+      "name": "Linnet Ivar",
+      "path": "characters/Linnet_Ivar.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
     },
     {
       "canonical_id": "event-0001",
@@ -1212,9 +1230,9 @@
       "type": "story",
       "name": "The Public Weight of a Private Lie",
       "path": "stories/short_story/the_public_weight_of_a_private_lie/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "story-0015",
@@ -2538,11 +2556,28 @@
     },
     {
       "from": "char-0018",
-      "to": "fact-0002",
-      "type": "factions",
+      "to": "char-0034",
+      "type": "characters",
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "char-0018",
+      "to": "char-0035",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0018",
+      "to": "fact-0002",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -3707,6 +3742,103 @@
     {
       "from": "char-0033",
       "to": "story-0010",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0034",
+      "to": "char-0018",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0034",
+      "to": "char-0035",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0034",
+      "to": "fact-0007",
+      "type": "factions",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0034",
+      "to": "loc-0001",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0034",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0034",
+      "to": "story-0014",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0035",
+      "to": "char-0018",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0035",
+      "to": "char-0034",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0035",
+      "to": "loc-0001",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0035",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0035",
+      "to": "story-0014",
       "type": "stories",
       "fields": [
         "cross_refs",
@@ -7299,11 +7431,26 @@
     },
     {
       "from": "story-0014",
+      "to": "char-0034",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0014",
+      "to": "char-0035",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0014",
       "to": "fact-0002",
       "type": "factions",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
       ]
     },
     {
