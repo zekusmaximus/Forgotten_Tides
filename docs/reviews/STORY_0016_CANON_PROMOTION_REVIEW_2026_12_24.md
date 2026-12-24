@@ -21,6 +21,8 @@ story's `manuscript.md`.
 **Update, later the same day:** the author approved the rebuild, and it is recorded in section 10.
 The scores and line numbers in sections 1 to 9 belong to the text at commit `6ed6c9d`.
 A new reader then scored the rebuilt text at **59/70, Promote after fixes** (section 11).
+After the fixes, another new reader scored it at **58/70, Promote after fixes** (section 12). It has not been
+promoted.
 
 ## 1. Scope and baseline
 
@@ -487,3 +489,92 @@ see from two other files that the story had been rebuilt, but no score or opinio
 primary stories in full, and searched or read only the endings of the rest, so its search for repeated
 images is weaker there. It did not run `npm run validate:ci`. I had run every step of it on this text
 before the commit, with no failures. I checked the lines it cites against the files.
+
+## 12. Second rescore of story-0016: not promoted
+
+**Authorization.** On December 24, 2026, the author wrote: **"apply the fixes, rescore story 0016, and
+promote it if it reaches Promote."** Promote means a total of at least 60, D of at least 4, and no
+hard-gate failure.
+
+**Result: 58/70 with D = 4, which is Promote after fixes.** The condition was not met, so the story is
+still `draft` and nothing was promoted.
+
+**Text scored:** commit `fb4a973`, 4,372 words, with V1 to V14 applied. In this section `0016:n` means a
+line in that version. The scorer was another new AI reader that had not seen this review.
+
+| Criterion | First review | After rebuild | After V1 to V14 | Points | Deduction in the latest score |
+|-----------|--------------|---------------|-----------------|--------|-------------------------------|
+| A Metaphysical fidelity | 3 | 4 | 4 | 12 | Pike states a physical rule that has no source: a tap gets through a fold and a voice does not (0016:323-324). |
+| B Bible compliance | 4 | 5 | 5 | 15 | None. |
+| C Tonal fidelity | 3 | 4 | 4 | 8 | More jokes than the style guide's "rare" (0016:214, 216-217, 341). |
+| D Craft and structure | 3 | 4 | 4 | 8 | Two obvious questions go unanswered just where the ambiguity depends on them (0016:457, 489-491). |
+| E Cross-canon coherence | 2 | 4 | 4 | 8 | Two tensions with primary stories that can be reconciled. See below. |
+| F Repository hygiene | 3 | 4 | 3 | 3 | The `setting` is wrong (0016:40), and `characters/Mael_Ivar.md:58` is out of date. |
+| G Canon value | 2 | 4 | 4 | 4 | One person holding a frame is recorded only in Pike's profile. |
+| **Total** | **42** | **59** | **58 / 70** | | |
+
+Hard gates: PASS. The reader ran `npm run validate:ci` in a separate copy, and it passed.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes**
+
+**How to read 58 after 59.** The two readers agree on every criterion except F. The new points under F were
+in the earlier text too, and the first reader did not raise them. The three rows that failed in section 11
+no longer do: the count and the clerk now reconcile, and the reader did not ask why nobody recited the
+loop. What is left is new.
+
+**My own score** was 60, fixed before I opened the report. It does not count toward the condition, because
+I wrote the text. I had again missed the main gap.
+
+### What still fails
+
+- **The ambiguity is not balanced.** If Tolliver never tapped, why has he lost the signal? Pike gives a
+  reason only for the version in which he did. A careful reader will therefore solve what the story means
+  to leave open. The reader calls this the strongest reason not to promote it.
+- **She never asks him what he did in there.** She works beside him for two days and only guesses.
+- **The elders could be moved again.** About ninety of them went up the stairs two days earlier, and now
+  "There isn't anywhere else to put them" (0016:507).
+- **The Archivist only advises.** In primary story-0022, "Every Archivist knew how to recite a room"
+  (0022:362-363).
+
+The people, days, watches, ages, objects, and positions all reconcile.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| W1 | 0016:457 | "Was what me, Agda?" | Add a new paragraph after it: I asked him what he'd been doing in there, then. "Waiting for you," he said. | She now asks, and the answer is true whether he tapped or not. |
+| W2 | 0016:490 | "like it was to the clerk. Then it was the wall," | "like it was to the clerk, and he came out short because people do. Then it was the wall," | Gives the other version a reason of its own. One of the floor men came out short without tapping (0016:287-289). |
+| W3 | 0016:323-324 | "and we'd got nothing. You can't get a voice through a fold. You can get a tap through anything, that's what it's for." | "and we'd got nothing back but that. That's what it's for, it's for when you can't hear each other." | Removes the rule that has no source. The author then has one thing fewer to lock. The wording is mine. |
+| W4 | 0016:40 | "at the door of a flat on an unnamed residential deck" | "inside a flat on an unnamed residential deck" | She asks to come in, and the sister is at a table. |
+| W5 | `characters/Mael_Ivar.md:58` | "Draft story-0016 adds later scenes for him, and this profile does not cover them. His exact age," | "He does not appear in story-0016. His exact age," | **This profile is canonical, so it needs the author's approval.** The approval table in `docs/governance/provisional_profiles.md:86` repeats the idea and would change with it. |
+| W6 | 0016:12; `characters/Agda_Pike.md:11` | "the youngest of the crew"; "her youngest hand's shoulder" | "the newest of the crew"; "her newest hand's shoulder" | No other age in the crew is given. |
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| W7 | 0016:507 | "There isn't anywhere else to put them." becomes "There isn't anywhere else to put them. You could sit them on the stairs while I did it, and if the corner went, that's where they'd be living." | Apply. It answers the question, and it says what cutting would cost. The reader's version said only that there was no room upstairs. The wording is mine. |
+| W8 | 0016:261 | Before "They said it would have to be a person," add: "They'd tried saying the hall themselves, and they'd never been down it either." | Apply. It uses the reason that the story has already given for the elders. The wording is mine. |
+| W9 | 0016:238-239 | "who'd ever heard of it" becomes "who knew it was there" | Apply. The elders say the whole station over "deck by deck" (0014:228-229), so "never heard of it" claims too much. The wording is mine. |
+| W10 | `characters/Rafe_Danby.md:12` | "after Pike has walked past it twice" becomes "after Pike has walked straight past it" | Apply. The prose does not say twice. |
+
+The reader also thought "she was sure that she would know his tapping anywhere" in Pike's profile slightly
+strong. I would keep it. She laughs and says "That's him!" (0016:344).
+
+### Nearest stories
+
+Story-0014 is nearest again, with two partial matches of five, below the threshold of four. The reader
+repeated two echoes from section 11: story-0010 ends inside a counted silence, and story-0012 has knocks
+and a wall cut open. It added two from story-0022: a voice that breaks somebody's attention, so that a step
+gives way (0022:447-451), and "Stones don't attend" (0022:755), beside "A jack doesn't know what it's got"
+(0016:261-262).
+
+### What happens next
+
+- Two readers have now put this text within two points of the line, at 58 and 59, with craft at 4 both
+  times. Neither found a reason for Hold.
+- W1 to W3 answer the deductions under D and A, and W4 and W5 answer the one under F. As before, landing the
+  fixes does not raise the score by itself.
+- The author can apply them and have the text scored again, or leave the story as a draft. The craft minimum
+  and the bands limit this review's recommendation and not the author's decision (section 6 of the
+  contract).
