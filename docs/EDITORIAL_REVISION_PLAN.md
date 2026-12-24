@@ -131,7 +131,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | Candidate | Dependency or unresolved input | Status |
 | --- | --- | --- |
 | 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their five profiles and two draft terms are listed in [the provisional register](governance/provisional_profiles.md). |
-| 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
+| 0018 | [Reviewed December 24, 2026](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): 32/70, and it fails the metaphysical-law gate. | Hold. The author's choice of route is open. |
 | Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's

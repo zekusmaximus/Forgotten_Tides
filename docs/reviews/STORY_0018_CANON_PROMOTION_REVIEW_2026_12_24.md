@@ -1,0 +1,295 @@
+# Canon Promotion Review: Story 0018
+
+This review scores draft story-0018, *The Navigator Who Forgot Enough*, against locked canon.
+
+**Result: 32/70 with D = 3, and it fails a hard gate, so it is a Hold.** An independent reader also
+scored it 32, with D = 2, and failed it at the same gate. Wording fixes alone would leave it on Hold.
+
+- **A stone certifies Nim's consent.** This is the device that failed story-0007 at its first review and
+  was cut from it.
+- **The Void takes Lira's memories down a voice line.** No mechanics document allows that, and the
+  climax depends on it.
+- **The rescue does not add up.** One name cannot identify seven bodies, and nobody asks whether the
+  person who sent it is still alive.
+- **Lira breaks a promise and the story does not notice.** She tells Nim that she will bring them back
+  when words fail. Words fail, and she does not.
+- **Nim is worth keeping.** They are funny, exact, and unlike anyone else in the anthology. Section 7
+  proposes a revision built on them.
+
+No manuscript, profile, or canon file was changed. Citations such as `0018:312` give a line in that
+story's `manuscript.md`. Bare line numbers mean 0018.
+
+## 1. Scope and baseline
+
+- **Story:** story-0018, `draft` / `draft`. `metadata.status` is missing.
+- **Commit:** `ea92a38`.
+- **Checks:** every step of `npm run validate:ci` passed, with 0 hard failures and 0 soft warnings.
+- **Compared against:** primary story-0007, which it follows, and primary story-0016.
+
+## 2. Summary table
+
+| ID | Title | Total | Hard gates | Craft (D) | Final recommendation | Fixes | Depends on |
+|----|-------|-------|------------|-----------|----------------------|-------|------------|
+| story-0018 | The Navigator Who Forgot Enough | 32 / 70 | **FAIL** (new law, criterion A at 0) | 3 | **Hold, consider sandbox or deprecate** | 1 revision, 9 fixes | primary canon only |
+
+The band's name is harsher than my advice. The text is not on a path to canon, but its lead is.
+
+## 3. Hard-gate failures
+
+**A new law is depended on with no mechanics source.** There are two.
+
+1. **The witness stone reads consent.** It warms at a right answer (500), brightens at honest reasons
+   (572-582), dims at a weak one (608), recovers (626), and flares at the choice (647). From Lira's belt it
+   later reports that "Consent had not ended" (776), and the last audit rests on "Consent valid" (1049).
+   `docs/STYLE.md` section 12 bars such a device. `atlas/Solace_Hospice.md:64-65` and
+   `characters/Lira_Voss.md:41`, both canonical, say that Solace has none.
+2. **The Void takes a bystander's memories through a relationship.** "Relationship was memory under
+   tension. The Void could use it." (849) Lira is inside the station and loses three memories of Nim
+   (808-847). `mechanics/` has nothing like it.
+
+Story-0007 failed this gate for the first reason alone. Line 500 here, "The witness stone warmed by a
+single degree," is word for word a sentence that was cut from 0007.
+
+## 4. Recommended order of work
+
+Story-0018 depends only on primary canon, and no story depends on it. Nim Orra's speculative profile
+depends on it entirely. It can be revised, left, or retired without holding anything else up.
+
+## 5. Cross-story register
+
+### Nearest story: 0007, *The Hospice Knot*
+
+| | 0018 (draft) | 0007 (primary) | Match |
+|---|---|---|---|
+| **Premise** | The Canticle wants a Solace patient for what their mind can do | The Canticle wants a Solace patient for what his mind holds | Yes |
+| **Opponent** | An unnamed, tired, reasonable Canticle assessor who speaks for bereaved families | The same | Yes |
+| **Climactic act** | Lira leads Nim through a litany while something is permanently lost | Lira leads Maren through the same litany while something is permanently lost | I say yes. The reader says no, because one is a crossing |
+| **Cost** | The patient's memory, and some of Lira's | The patient's memory | I say yes. The reader says no, because Lira pays too |
+| **Final image** | Beside the patient, with a cup | Closing the ledger | No, though 0018 also closes a ledger first (1087-1096) |
+
+I count four of five and the reader counts two. Either way it is a finding, because these lines and
+moves repeat:
+
+| Repeated | 0018 | 0007 |
+|----------|------|------|
+| "Name what remains." | 692, 729 | 436, 596 |
+| Eyes find *afford*, then *endure* | 643 | 598 |
+| Written "in her own hand," and the ink left to dry | 1087, 1096 | 612, 616 |
+| "Do you choose…" asked again and again, each answered "No" | 586-602 | 424-430 |
+| "Then you understand…" to open the argument | 180 | 320 |
+| "There it was." | 250 | 330 |
+| A palm flat on the floor | 929 | 248 |
+
+### Contradictions
+
+Primary canon is favored in every row, so the draft yields.
+
+| Item | Evidence | Finding |
+|------|----------|---------|
+| Amnesiacs in the Void | 158-163, 796-798; `lore/COSMIC_REGIONS.md:98`, `lore/SPECIES_OVERVIEW.md:105`, `atlas/Void_Regions.md:15` | Locked lore says that they move there "freely" and "unhindered." Here Nim is torn open a few meters out. The story calls the lore wrong where it could have made it true and frightening. |
+| Lira | 238-260, 1037; 0007:172, 354-368 | In 0007 she refuses to let a patient be used for evidence. Here she lets the Canticle use one, and never thinks of Maren. A change that large needs to be felt. |
+| "Consent precedent" | 54; `characters/Lira_Voss.md:35` | Her canonical profile calls 0007 "a local clinical judgment, not a universal consent test." |
+| Who could go | 215-223; `lore/SPECIES_OVERVIEW.md:80` | Drift Clade people are "ideal for void region exploration." Nobody says why one was not asked. |
+| "Three pulls ago" | 188-189; `term-0033` | A pull is not a measure of time. |
+
+**Name:** Nim *Orra* is one letter from Sael *Orro* (`char-0011`), the lead of draft novella story-0009.
+
+## 6. Card
+
+### story-0018 — The Navigator Who Forgot Enough
+
+Current tier: draft / draft / metadata.status missing
+Hard gates: FAIL (criterion A at 0; see section 3)
+Craft minimum: CAPPED at Promote after fixes (D = 3); the gate and the total are lower, so Hold applies
+Depends on: primary canon only (story-0007; story-0001 is listed but not used)
+Depended on by: none
+
+**What it establishes:** The Canticle asks Solace Hospice to send Nim Orra (char-0023), a patient with
+advanced amnesia, on a tether into the margin of a Void Region to recover part of a name from a distress
+packet. Lira Voss (char-0008) audits their consent and holds the line. Nim brings back the name and
+no longer knows Lira, Solace, or their own taste for bitter tea. Lira loses several memories of Nim.
+
+| Criterion | Score | Weight | Points | Evidence |
+|-----------|-------|--------|--------|----------|
+| A Metaphysical fidelity | 0 | 3 | 0 | Two undocumented laws carry the plot (section 3). How a name survives in a place with no memory is also unexplained (800-802). |
+| B Bible compliance | 4 | 3 | 12 | No red line is touched, and nothing is restored. Deduction: a sensorium ring works as a listening device with "No corridor" (676), and bible section 5.2 gives it only a corridor use. |
+| C Tonal fidelity | 3 | 2 | 6 | Grave throughout, but both sides trade maxims: "Facts are not free because they are last" (208). It closes on a sermon (1054-1074). |
+| D Craft and structure | 3 | 2 | 6 | See below. |
+| E Cross-canon coherence | 2 | 2 | 4 | The stone contradicts two canonical files, and the Void contradicts locked lore. See section 5. |
+| F Repository hygiene | 2 | 1 | 2 | The witness stone has no lexicon entry. `metadata.status` is missing (109-111). `references` copies `cross_refs` exactly (13-46). Story-0001 is listed and never used (28, 45). |
+| G Canon value | 2 | 1 | 2 | Nim, and the idea that lightness is not a loophole. The rest would have to be reworked before anyone could build on it. |
+| **Total** | | | **32 / 70** | |
+
+**Recommendation: Hold, consider sandbox or deprecate.** I advise revising it (section 7).
+
+#### Why craft is a 3 and not a 4
+
+1. **The decision is missing.** The audit ends (651), and four lines later Nim is at the hatch. Whether
+   Solace will allow this is the question that the summary promises (11), and nobody is shown answering it.
+2. **There is no opponent.** The assessor concedes every point (227, 379-391, 687, 1032). Nobody wants
+   anything that Lira has to beat.
+3. **At the climax Lira only talks.** She thinks of cutting the line (825) and does not. The memories are
+   taken from her and are not something she gives.
+4. **It ends four times:** the audit with the assessor (1004-1074), the replay (1076-1085), the ledger
+   (1087-1094), and the garden (1098-1137). Only the garden is needed.
+5. **It explains what it has just shown** (649, 849, 861-863, 982-984, 1000, 1052-1055, 1063-1074).
+
+**The case for a 2:** the reader gives it 2, for the missing decision, a plan that does not hold together,
+and a single reversal in about 4,600 words. I had missed the broken promise when I scored it. I have not
+changed my number, but I think that 2 is easier to defend.
+
+**The case for a 3:** the scenes are in a sound order, the loss is permanent, and it is shown again
+afterward (990-1000, 1101-1102).
+
+#### Tic counts
+
+| Tic | Limit | Count |
+|-----|-------|-------|
+| One-line verdicts | 2 per scene | About 25 in five scenes. Every scene but the first is over |
+| Closing aphorisms | 1 per story | About 14, such as "Freely was not safely." (162) |
+| Negated definitions | 1 per story | About 10, such as "It was not comfort." (671) |
+| Negation fragments | 1 per scene, never two in a row | Over in scenes IV and V. Two in a row at 507, 676, and 861 |
+
+#### Ledger rows that fail
+
+| Row | Lines | Problem |
+|-----|-------|---------|
+| Bodies and names | 188, 204-206, 977-980 | The skiff "vanished," yet seven bodies are back. Nobody says who fetched them. If families have come forward, their names are known. One name for seven bodies does not say which body it belongs to. |
+| The survivor | 205, 579-580, 853-863 | The packet may have come from somebody alive, and Nim says so. Nobody suggests looking for them. |
+| The earlier navigators | 217-219 | "Every trained navigator" sent to the margin came apart there. Nobody asks how many, or where they are now. |
+| The promise | 662-669, 768-831 | "Then we bring you back." "Then I watch for what your words cannot carry." Nim says "Too many edges gone," refuses to come in, and falls silent. Lira does not bring them back. She recalls "I do not choose to be spent," which is a reason to pull. |
+| How Nim knew | 343, 539-540 | Lira wonders how Nim has read the report. She put it on the path in front of them. |
+| Who hears the name | 674-676, 876-878, 1078 | A technician and two novices are in the room. Only Lira, the stone, and the assessor are said to hear it. |
+| Where the name is kept | 917, 946, 976-977, 1076-1081, 1137 | In the stone on Lira's belt, then in a "sealed playback" at the console. Lira still has the stone after the assessor leaves, but the name goes home. |
+| "The cost followed" | 882 | Lira has been paying since 808, and Nim since 701. |
+| "Granted under protest" | 1089 | There is no grant and no protest in the story. |
+| "Not memory, not yet" | 1128 | "Not yet" promises that memory will come back. The story's own note says that it does not (103). |
+| Length of the story | 55 | "One hospice shift." It runs from one morning until after the next dawn. |
+
+**Contradictions found:** see section 5.
+
+## 7. Fix list
+
+### The revision
+
+The present plot is 0007 again with a crossing added. What belongs to nobody else is Nim, and one
+exchange that the draft walks past: "Come back one meter." "No." (770-772)
+
+I would rebuild the story around that "No."
+
+1. **A person, not a name.** A Canticle crewman is drifting just inside the margin, alive, past
+   answering, and close enough to reach on a cable. The two navigators who went in after him came back
+   without their own names, and they are patients at Solace now. The nearest Drift Clade crew is days away.
+2. **A named officer.** The crewman is hers. She does not want evidence. She wants him back, and she is
+   not wrong.
+3. **Nim wants to go.** At Solace everybody slows down for Nim. They have heard that people like them can
+   walk in the Void freely, and they would like to be good at something.
+4. **Lira does not want them to go.** She gives the clinical reasons, and then the real one: she would
+   miss them. She once held a door shut against the Canticle so that a patient could choose. She cannot now
+   shut it against a patient who has chosen.
+5. **Nim's one condition.** "I will like it there. When you call me I will say no. Bring me in anyway."
+   Lira gives her word.
+6. **The lore is true.** The Void does not hurt Nim. It is the first place where nothing is missing. They
+   stop answering to their name, and they sound happy. They have one hand on the crewman's harness, and
+   the clip is still open.
+7. **The climax.** Lira calls Nim in. Nim says no, clearly and cheerfully. The officer asks for three more
+   breaths, and three might be enough. Lira pulls the officer's hand off the winch and hauls. The crewman is
+   lost.
+8. **After.** Nim does not know Lira, or tea, or that they made her promise. The only person who could
+   tell her that she kept her word is gone.
+9. **The last image.** Nim is in the garden, content, dropping buttons into the white cup. Lira has the
+   word ready, and does not say it.
+
+| Design gate | Answer |
+|-------------|--------|
+| Want | To keep Nim, who is her friend |
+| Opponent | The officer, who wants her crewman, and Nim, who wants to stay out there. Either could be right |
+| Climactic act | She takes the winch and hauls in somebody who has just told her not to |
+| Price | The crewman, his officer, and the Nim who asked for the promise |
+| Difference | No clerk, record, or ledger. A promise kept, at the cost of a life. A funny, happy voice at the worst moment |
+| Turn | The reader expects the Void to hurt Nim. It suits them, and that is the danger |
+
+**Why it fits canon.** Locked lore says that amnesiacs move freely in the Void. It also says that they
+"sometimes vanish into drift if anchors are unrecoverable" (`lore/SPECIES_OVERVIEW.md:106`), and Nim has none
+that answer reliably (449-450). What Nim loses is ordinary: names and relationships
+(`mechanics/ANCHOR_THEORY.md`, 3.2), in a place where "the self begins to lose its coherence"
+(`atlas/Void_Regions.md:45`). Nothing takes Lira's memory. She keeps all of it, and that is her burden.
+No device decides anything.
+
+**What it does to 0007.** There, Lira honors what a patient says in the room. Here she overrules it, because
+the same patient asked her to. Neither story settles who was right. By my count the overlap falls from four
+points of five to one: the Canticle still wants something that only a Solace patient can do.
+
+**What stays:** Nim, the cup, the tea, the garden, "I choose to try. I do not choose to be spent" (645),
+the tether, and the "No." **What goes:** the stone, the name, the assessor, the audit litany, the replay,
+and the ledger.
+
+**What it costs:** nearly all the text would be new. The officer and the crewman need names. Nim's
+speculative profile would need rewriting, and I would change the surname. Primary story-0016 also saves one
+person and loses another at a failing edge, so the two scenes must not be staged alike.
+
+This is a proposal and has not been scored. The living crewman, the promise, the officer at the winch, and the
+buttons came from the independent reader. Nim's cheerful refusal, the lore being true, and Lira having to
+overrule a patient are mine.
+
+### Fixes to the current text
+
+These would clear the gate, but they would not make the story promotable. I estimate 46 to 48. The
+revision would replace nearly all of them.
+
+| # | Line | Current | Proposed |
+|---|------|---------|----------|
+| F1 | 400-401 | "The witness stone at Lira's belt remained dark. There was no audit yet. Only a conversation." | "There was no audit yet, only a conversation." |
+| F1 | 459 | "The witness stone sat beside it." | "Lira's consent slate sat beside it." |
+| F1 | 469 | "Lira touched the witness stone. It woke to a dull gray, ready to hear." | "Lira took the slate on her knee and wrote Nim's name at the top." |
+| F1 | 500, 572, 577, 608, 647 | The stone warms, brightens, brightens again, dims, and flares | Delete all five |
+| F1 | 522-523 | "The stone brightened, not because the answer had come, but because the question had weight." | "Lira waited, with the stylus off the slate." |
+| F1 | 550-551 | "Lira looked at the witness stone. It would keep this. It would keep the question longer than Nim might." | "Lira wrote the question down. The slate would have it longer than Nim might." |
+| F1 | 582-584 | "The stone turned milk-white." and "Consent, then. Or something near enough to frighten her." | "It sounded like consent. It was near enough to frighten her." |
+| F1 | 626 | "The witness stone recovered its light." | "Lira wrote down both answers, the first one and this one." |
+| F1 | 774-776 | "The witness stone at Lira's belt went hot." and "Consent had not ended. Neither had danger." | "Lira did not know whether that was still a choice." |
+| F1 | 877 | "The witness stone heard them." | Delete |
+| F1 | 917-918 | "The name he had wanted was sealed in the witness stone now. He had not asked for it to be played back. Not yet." | "He had written the name down and turned the slate over. He had not said it aloud." |
+| F1 | 946-947 | "Lira reached for the witness stone at her belt. It was no longer hot. Its surface had gone clear as old ice." | "Lira had the slate under her arm. She did not look at it." |
+| F1 | 1049-1052 | "The witness stone sat clear and hard between them. Consent valid. Name recovered. Patient alive." and the next paragraph | "The slate lay between them. Consent assessed by Lira Voss. Name recovered. Patient alive." |
+| F2 | 806-819, 845-849 | The Void draws three memories out of Lira | Cut the mechanism. Let her keep every memory, and change 966-970 to match |
+| F3 | 188-189 | "three pulls ago" | "nine days ago" |
+| F4 | 204-206 | "The families have seven bodies and no names." to "the last coherent fact they made." | "It was carrying seven people from a wreck that nobody had listed. We have the seven bodies, and forty families asking whether one of them is theirs. One of the seven lived long enough to send the packet." |
+| F5 | 219 | After "the harder the field pulled." | Add: "Where are they now?" / "Two are in a Fleet ward," he said. "The third has not asked for her name yet." |
+| F6 | 1128 | "It was not memory, not yet." | "It was not memory." |
+| F7 | 649, 831, 861-863, 882, 982-984, 1000 | The narrator explains | Delete all six |
+| F8 | 1076-1096 | The replay and the ledger | Cut the scene |
+| F9 | 28, 45, 55, 109-111 | `story-0001` in both lists; "One hospice shift"; no `metadata.status` | Remove it from both; "One day and one night at the hospice"; add `status: draft` |
+
+F2 changes what the climax costs, so it goes beyond wording. That is one more reason to choose the revision.
+
+## 8. Author decisions
+
+**1. Which route for 0018?**
+
+| Option | What it costs |
+|--------|---------------|
+| **A. Rebuild it around Nim's "No" (recommended)** | In effect a new story under the same title and ID, with two new names, a rewritten profile, and a new score |
+| B. Apply the fixes only | Less work, but it stays a draft and stays close to 0007 |
+| C. Retire it | Nothing depends on it, but the anthology loses Nim |
+
+**2. Is it literally true that amnesiacs can move freely in the Void?** The rebuild needs an answer.
+
+- **Yes, and that is the danger (recommended).** No lore changes. The place does not hurt Nim, and it gives them no
+  reason to come back.
+- **No.** The draft's view. Three locked files would then need new wording and a Canon Note.
+
+Asking for the rebuild counts as a yes to the first answer unless you say otherwise.
+
+## 9. Method note
+
+- I read story-0018, primary story-0007, and the files for Lira, Nim, Solace Hospice, the Void Regions, and the
+  Remembrancers in full for this review, with the memory, corridor, and anchor mechanics, the Void and species lore, and the bible sections on metaphysics, technology,
+  and red lines.
+- I fixed my scores before opening the independent reader's report and did not change them.
+- **We differ on three scores and agree on the total.** The reader gave B 5, D 2, and G 1. I gave B 4, D 3, and G 2.
+- The reader found the broken promise, the report left on the path, the two places where the name is kept, the
+  "protest," and the Drift Clade question. I checked each against the text.
+- **Limit on independence:** the review instructions already named the stone and "three pulls ago" as problems, so
+  neither of us found those two unprompted.
+- The quotations and line numbers were checked against the files.
