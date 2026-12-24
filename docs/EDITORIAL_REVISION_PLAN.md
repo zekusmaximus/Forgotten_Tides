@@ -83,6 +83,11 @@ Later the same day, the author approved Sera Dask (`char-0014`) and Emmet Garrow
 (`char-0033`), within the limits in their
 [claim review](reviews/STORY_0010_PROFILE_CLAIM_REVIEW_2026_12_23.md).
 
+On December 24, 2026, the author approved Mael Ivar (`char-0018`), Hedda Brannic
+(`char-0034`), and Linnet Ivar (`char-0035`), within the limits in their
+[claim review](reviews/STORY_0014_PROFILE_CLAIM_REVIEW_2026_12_24.md), and an added section in
+the Heliodrome's file (`loc-0001`) on what the station loses in story-0014.
+
 ## Preserved editorial boundaries
 
 - Story-0007's signed consent assessment is Lira's local, disputed judgment.
@@ -124,7 +129,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
-| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims; Mael Ivar, Hedda Brannic, and Linnet Ivar profiles. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's

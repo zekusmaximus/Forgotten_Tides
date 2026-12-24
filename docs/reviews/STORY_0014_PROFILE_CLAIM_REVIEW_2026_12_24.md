@@ -1,8 +1,10 @@
 # Claim review: Mael Ivar, Hedda Brannic, and Linnet Ivar
 
-**December 24, 2026. Awaiting the author's decision.** This review changes no profile.
+**December 24, 2026. The author approved all four choices, and they are applied.** Section 8 is
+the record. Sections 1 to 7 are the review as it stood before the decision, so quoted profile
+text and line numbers there mean the earlier files.
 
-| Choice | Entry | Status | Recommendation |
+| Choice | Entry | Status at review | Recommendation |
 |--------|-------|--------|----------------|
 | A | `char-0018` Mael Ivar | speculative | Approve with the text in section 2 |
 | B | `char-0034` Hedda Brannic | speculative | Approve with the text in section 3 |
@@ -299,8 +301,8 @@ who Mael's father was.
 
 `atlas/Heliodrome.md` is canonical and stops at story-0001. It is what a writer would read first
 before setting a story there, and it does not say that a deck has been emptied. This choice adds a
-section at the end and `story-0014` to `cross_refs`. Apart from the modification date, nothing already in the file changes, including
-its `memory_density`.
+section at the end and `story-0014` to `cross_refs`. Apart from the modification date, nothing
+already in the file changes, including its `memory_density`.
 
 ```markdown
 ## After the Rescue
@@ -360,3 +362,24 @@ For the test, the proposed text was applied to scratch copies of the repository.
 
 Approval makes a profile primary canon within its stated limits. It would also update the
 provisional register and the editorial plan, and rebuild the generated files.
+
+## 8. Approval and implementation
+
+On December 24, 2026, asked whether to apply the corrected profiles, mark them canonical, and add
+the losses to the Heliodrome's file, the author answered: **"apply the corrected profiles, mark
+them canonical, and add the losses to the Heliodrome's file."**
+
+| Choice | Applied |
+|--------|---------|
+| A | Section 2 summaries, `continuity` block, body, and link change; `metadata.status: canonical` |
+| B | Section 3 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| C | Section 4 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| D | Section 5 text and `story-0014` in `cross_refs` |
+
+- The text is as proposed. IDs, names, tags, and creation dates did not change.
+- `docs/governance/provisional_profiles.md` and `docs/EDITORIAL_REVISION_PLAN.md` now record the
+  approvals.
+- No manuscript, event, mechanics, lore, lexicon, faction, or map file changed.
+
+Approval covers the stated limits only. The open points listed at the end of sections 2, 3, and 4
+are still open.

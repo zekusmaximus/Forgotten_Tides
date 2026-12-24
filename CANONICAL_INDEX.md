@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T01:54:13.902Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T02:24:43.825Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -213,6 +213,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0015` - Oren Vale (character, primary_canon, weight 110, `characters/Oren_Vale.md`)
 - `char-0016` - Nara Oss (character, primary_canon, weight 110, `characters/Nara_Oss.md`)
 - `char-0017` - Elior Ren (character, primary_canon, weight 110, `characters/Elior_Ren.md`)
+- `char-0018` - Mael Ivar (character, primary_canon, weight 110, `characters/Mael_Ivar.md`)
 - `char-0019` - Tess Vlin (character, primary_canon, weight 110, `characters/Tess_Vlin.md`)
 - `char-0021` - Corin Tave (character, primary_canon, weight 110, `characters/Corin_Tave.md`)
 - `char-0022` - Lysa Korr (character, primary_canon, weight 110, `characters/Lysa_Korr.md`)
@@ -226,6 +227,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0031` - Aurel Ket (character, primary_canon, weight 110, `characters/Aurel_Ket.md`)
 - `char-0032` - Ansa Ruddock (character, primary_canon, weight 110, `characters/Ansa_Ruddock.md`)
 - `char-0033` - Emmet Garrow (character, primary_canon, weight 110, `characters/Emmet_Garrow.md`)
+- `char-0034` - Hedda Brannic (character, primary_canon, weight 110, `characters/Hedda_Brannic.md`)
+- `char-0035` - Linnet Ivar (character, primary_canon, weight 110, `characters/Linnet_Ivar.md`)
 - `event-0001` - The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0002` - Corridor instability detected; Tari fades semi-permanent; Rell performs illegal zero-anchoring and burns one anchor to stabilize. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0003` - Galley aftermath; Sutira and Estavan confront Rell; Heliodrome telemetry shows conceptual dementia expanding. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
@@ -372,11 +375,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0018` - Mael Ivar (character, speculative, weight 60, `characters/Mael_Ivar.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
-- `char-0034` - Hedda Brannic (character, speculative, weight 60, `characters/Hedda_Brannic.md`)
-- `char-0035` - Linnet Ivar (character, speculative, weight 60, `characters/Linnet_Ivar.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
