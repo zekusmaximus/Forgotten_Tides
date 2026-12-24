@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T02:24:43.825Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T03:37:52.904Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -38,6 +38,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0033` — Emmet Garrow (`characters/Emmet_Garrow.md`)
 - `char-0034` — Hedda Brannic (`characters/Hedda_Brannic.md`)
 - `char-0035` — Linnet Ivar (`characters/Linnet_Ivar.md`)
+- `char-0036` — Agda Pike (`characters/Agda_Pike.md`)
+- `char-0037` — Wim Tolliver (`characters/Wim_Tolliver.md`)
+- `char-0038` — Rafe Danby (`characters/Rafe_Danby.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -377,6 +380,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
+- `char-0036` - Agda Pike (character, speculative, weight 60, `characters/Agda_Pike.md`)
+- `char-0037` - Wim Tolliver (character, speculative, weight 60, `characters/Wim_Tolliver.md`)
+- `char-0038` - Rafe Danby (character, speculative, weight 60, `characters/Rafe_Danby.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)

@@ -6,77 +6,68 @@ name: Nessa Iral
 aliases: []
 tags:
   - heliodrome
+  - heliodrome-authority
   - continuity-cartography
-  - authority-archivist-liaison
   - civic-memory
-summary_50: Junior Heliodrome continuity cartographer who preserves damaged routes against comforting civic memory.
-summary_200: Nessa Iral is a junior continuity cartographer and Heliodrome Authority-Archivist liaison during the station's post-intervention crisis. She tracks live routes where civic reassurance, route boards, and conceptual drift compete to define what counts as safe. Her first known major act is weighting a corrective damage map with a personal childhood route memory, preserving a local truth without healing the Heliodrome.
+summary_50: Young Heliodrome route cartographer who leaves an unsafe hall off the residents' cards and has to ask for it to be let go with a man inside.
+summary_200: "Nessa Iral draws the route cards for the Heliodrome Authority. In story-0016 she leaves a softening hall on Deck Six off the cards of a hundred and forty displaced elders, so that none of them will wander into it at night. They recite the cards, the hall goes unsaid, and it folds up with four workers inside. Its door frame is also the corner of the loop where the elders are sleeping. She starts getting them up the stairs, sees three of the workers brought out, and asks Agda Pike to hold the frame and let the rest close. Pike will not. When Rafe Danby is given the frame, Iral takes hold of his sleeve, and is left with the cuff. She puts the hall back on the cards, with his name, and the tapping in the wall starts again."
 cross_refs:
   characters:
-    - char-0018
+    - char-0036
+    - char-0038
   locations:
     - loc-0001
   factions:
     - fact-0007
-    - fact-0002
   mechanics:
     - mech-0001
-    - mech-0002
   stories:
     - story-0014
     - story-0016
 references:
-  characters:
-    - char-0018
+  characters: []
   locations:
     - loc-0001
   factions:
     - fact-0007
-    - fact-0002
   mechanics:
     - mech-0001
-    - mech-0002
   stories:
     - story-0014
     - story-0016
 continuity:
   invariants:
-    - Nessa is a junior continuity cartographer and Heliodrome Authority-Archivist liaison, not a pilot, reliquarist, or senior official.
-    - Nessa's route work can preserve local truth and guide residents, but it cannot cure or reverse Heliodrome's conceptual dementia.
-    - Nessa loses the personal memory of her childhood route home while weighting the corrective route map in story-0016; future references should preserve that cost.
-    - Nessa's loyalty is divided between public order and accurate maps, and neither institution fully owns her judgment.
+    - Iral works in the route office and draws the cards that residents find their way by. She is young, and she holds no senior post.
+    - She counted the east hall on Deck Six the day before it folded, and knocked at all sixteen doors. It was empty then. She left it off the new cards because its floor had begun to go soft.
+    - She did not know that a crew had been ordered into the hall for the next morning.
+    - She understands what the card has done before Agda Pike does, and she asks the residents at once to say the hall. They have never been down it, and it does not help.
+    - She asks Pike to hold the frame until the last ninety residents are out. She says that there is not enough time to save the man behind the second door as well.
+    - She asks Pike not to put Rafe Danby under the frame. When Pike does it anyway, she takes hold of his sleeve from outside the door and pulls when the frame shuts. She is left with the cuff.
+    - Two days later the hall is on the cards again, marked as shut, with Danby's name beside it, in her handwriting.
   watchlist:
-    - Do not make Nessa's maps magical repairs or station-wide stabilizers.
-    - Avoid turning continuity cartography into a new formal metaphysical system unless the lexicon and mechanics are explicitly updated later.
-    - Track the trust cost caused by her correction of Mael Ivar's reassurance.
-    - Keep her work procedural, local, and physically costly rather than heroic in a spectacle-driven way.
+    - She was right that the corner would come down if the frame went. She has not said so to Pike.
+    - She doubted the tapping on the day. When it starts again she asks Pike whether it is him. Do not write her as certain either way.
+    - Her new cards may be what started the tapping in the sealed wall. She says herself that it may only be what the residents have got of him. The story does not settle it.
+    - Her maps do not repair anything. What the residents say aloud acts on the station, and she cannot control it.
+    - An earlier draft of story-0016 had her give up the memory of her childhood route home. That scene no longer exists, and she has not lost that memory.
 metadata:
   status: speculative
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-24T00:00:00.000Z'
 ---
 
 # Nessa Iral
 
-Nessa Iral works inside the Heliodrome's route-continuity machinery during the station's
-post-intervention instability. Her formal role is junior continuity cartographer; in practice, she
-is one of the narrow bridges between Heliodrome Authority public systems and Archivist witness
-protocols.
+Nessa Iral works in the Heliodrome's route office. She draws the cards that people carry to find
+their way about, and since the losses on Deck Three she has been drawing them every day.
 
-She reads maps as moral documents. A clean route display can calm a crowd, but on the Heliodrome a
-clean route can also teach the station to ignore its wounds. Nessa's first known major act occurs
-in `stories/short_story/the_lie_that_learned_the_hallway/manuscript.md`, when she forces a damaged
-residential hallway back into live route memory after Mael Ivar's reassurance begins outweighing
-local clerk reports.
+In *The Lie That Learned the Hallway* she leaves something off a card to keep old people safe,
+and they are good at learning cards. By the next morning the hall that she left off is closing.
+She wants a hundred and forty people out from under its corner, and she has to ask for a man to
+be left behind to do it.
 
-The correction costs her a private memory: the childhood route by which her mother taught her to
-find home without public signs. That memory now weights a local route record. It does not repair
-the Heliodrome, but it prevents one damaged hallway from being smoothed out of operational truth.
+## Post-Story Status
 
-## Continuity Notes
-
-- Nessa should remain a local procedural pressure point rather than a broad command figure.
-- Her corrections can preserve damaged facts and help route discipline, but they should always
-  reveal or redistribute cost.
-- Future stories may build on her ugly map and her strained relationship with Authority messaging,
-  but should not restore the personal route memory she spent.
+She is at the sealed corner with a new set of cards, and the residents are sleeping on the loop
+again because there is nowhere else to put them. If anybody cuts into the corner, she will write
+down that she told them not to. She has not said that she would stop them.

@@ -154,7 +154,7 @@ A memory stone that contains something that shouldn't be there: a memory that pr
 A station at the point of complete conceptual dementia, in its final days rather than failing like the Heliodrome. *The Mercy Doctrine* (story-0012) shows a station being ritually forgotten by the Synod; the Archivist version, a crew sent to recover whatever can still be recovered, has not been written. What do you save when everything is dissolving?
 
 ### The Corridor That Remembers Wrong
-A memory corridor that has begun to misremember its own route, consistently, toward a destination that should not exist. *The Lie That Learned the Hallway* (story-0016) shows route charts learning wrong things; primary *Receipt for a Voice* (story-0021) follows H-37's suspended certification. The corridor itself misremembering is still open.
+A memory corridor that has begun to misremember its own route, consistently, toward a destination that should not exist. *The Lie That Learned the Hallway* (draft story-0016) shows a station losing a hall that was left off its residents' route cards; primary *Receipt for a Voice* (story-0021) follows H-37's suspended certification. The corridor itself misremembering is still open.
 
 ---
 

@@ -18,6 +18,9 @@ make it 40. Both are Hold, and wording fixes alone cannot reach 60.
 No manuscript, profile, or canon file was changed. Citations such as `0016:312` give a line in that
 story's `manuscript.md`.
 
+**Update, later the same day:** the author approved the rebuild, and it is recorded in section 10.
+The scores and line numbers in sections 1 to 9 belong to the text at commit `6ed6c9d`.
+
 ## 1. Scope and baseline
 
 - **Story:** story-0016, `draft` / `draft` / metadata.status `draft`.
@@ -267,3 +270,109 @@ longer spend her childhood route, and the profile calls that her first major act
   against 2, and agree on Hold. The reader also found that the live-clerk rule had already been
   broadcast, the repeated five and one, and the pouch. I checked each against the text.
 - Every quotation was checked against the file.
+
+## 10. Rebuild of story-0016
+
+On December 24, 2026, the author answered section 8 with: **"rebuild 0016 around the door, with the
+cutter as lead and Nessa as her opponent."** That settles decisions 1 and 3. For decision 2, the
+author had been told that asking for the rebuild would count as a yes to a tapping that might be the
+station's own and is never confirmed, unless they said otherwise. They did not. The answer did not
+cover a new score or promotion, and the story is still `draft`.
+
+### What changed
+
+The text is new. It is 4,344 words, down from 4,701. The door, the taps, the folded frames, the
+message to the sister, Nessa Iral, the witness, and the west loop are kept from the old draft.
+
+| Beat in section 7 | Where it is now |
+|-------------------|-----------------|
+| 1, the door | Section I. The cutter is Agda Pike, and her partner is Wim Tolliver. |
+| 2, the map | "It isn't on the card." Iral drew new route cards without the hall, and the residents recited them. |
+| 3, what Nessa wants | She asks Pike to hold the frame for one more watch, and then to let it close. |
+| 4, three come out | The clerk and one of the others say that they heard no tapping. The third cannot answer. |
+| 5, the cut | Pike gives the frame to Rafe Danby, who is nineteen, after refusing to let him have it that morning. |
+| 6, the partner | "Was what me, Agda?" |
+| 7, the sister | This became the frame of the whole story. See below. |
+| 8, the last image | Tolliver does not turn his head. It is no longer the last image. |
+
+### Where the rebuild goes beyond the outline
+
+- **Pike tells the whole story aloud to Danby's sister.** It is her second visit. The day before, she
+  brought the cuff and said that it was quick. This gives the story a voice that no other story has,
+  and it puts the person who paid in the room.
+- **Danby holds the frame with his sister's front door.** He does not know what a door frame is made
+  of, so Pike tells him to describe one that he does know. It holds better than it did for her, and it
+  wears away as he says it, until he has only the color.
+- **Pike is the reason he looks round.** She shouts "I've got him!" and he opens his eyes. Nobody else
+  knows this.
+- **She pays too.** Two days later she cannot recognize a door frame, and she reads the description to
+  the sister from a job docket.
+- **The tapping starts again after the residents recite Danby's name.** Three explanations are on the
+  page: he is in there, the wall is repeating what it heard, or it is something that the residents have
+  made by saying him. The evidence points in different directions on purpose.
+- **It ends before the decision.** Pike has her cutting set outside, and a hundred and thirty-nine
+  people are asleep along the corner that she would have to cut. The sister, who has heard the signal
+  for weeks, has tapped three on the table and stopped. Two more would mean *cut*.
+
+### Design gate
+
+- **Want:** her partner back.
+- **Opponent:** Nessa Iral, who needs the frame held because a hundred and forty people are asleep
+  along it. The corner does come down when the frame goes.
+- **Climactic act:** she puts the frame on somebody who will not refuse, and cuts.
+- **Price paid by others:** Danby, his sister, an old man's wrist, and part of what Tolliver knew.
+- **Turn:** the reader believes that the tapping proves somebody is there.
+- **Difference from recent stories:** a manual worker, a spoken confession to the person she has
+  harmed, and an ending with no record, desk, or queue.
+
+### What a cold reader changed
+
+A separate AI reader, which had not seen this review, read the first full draft. It was not asked for
+a score. Six of its points forced a change:
+
+- **Nobody asked the residents to say the hall.** Iral now asks them at once. None of them has ever
+  been down it, and it goes on folding.
+- **Danby stood idle for two watches while Pike cut with one hand.** He now offers to hold the frame,
+  and she refuses and tells him why it is dangerous. That makes the later scene worse for her.
+- **The two other workers could have held it.** They are now plainly unable to.
+- **It was not clear how the frame took him and not Iral.** Pike keeps one foot outside the sill and
+  tells him that anybody under it must. When he takes the frame, both his feet are inside, she sees it,
+  and she does not tell him again.
+- **The evidence about the tapping was loose.** Pike says that Tolliver would never tap over a lit
+  flame. Then he does, and she explains it away.
+- **Three things repeated story-0010:** an exchange ending "I know I did" (0010:537), two fitters and a
+  boy in danger at a wall (0010:601), and an ending inside a silent count (0010:770). The first two are
+  gone. The third is less alike now, because the sister's knuckles and the signal are plain, but both
+  stories still end on a wait.
+
+### New facts for the author to accept or change
+
+- **Agda Pike** (`char-0036`), **Wim Tolliver** (`char-0037`), and **Rafe Danby** (`char-0038`) have
+  `speculative` profiles.
+- **Nessa Iral** (`char-0020`) has a new profile, still `speculative`. The loss of her childhood route is
+  gone, and so is the title of liaison between the Authority and the Archivists.
+- **Where the elders are.** Primary story-0014 leaves them on their way to the school on Deck Two. Here a
+  hundred and forty of them have since been moved to the west loop on Deck Six.
+- **A frame can be held up by one person saying what it is,** and what they say is used up. Story-0014
+  does this with sixty people and a corridor. I read this as the same rule at a smaller scale, but I know of
+  no other story on this station where one person does it alone.
+- **What the elders leave out can fail.** Story-0014 shows only what their recitation holds up. This is
+  the other half of it.
+- **Tapping in a wall.** Story-0014 has the walls keep words. The Archivist here says "It's generally
+  words," so the text admits that a sound would be new, and nothing confirms it.
+
+### Left alone
+
+`characters/Mael_Ivar.md:58` says that draft story-0016 adds later scenes for him. He is no longer in
+it, so that line is out of date. The profile is canonical, and I have not edited it.
+
+### Weak points to test in a new score
+
+- **The last lines ask a lot.** A reader who has lost track of what two taps mean will miss the ending.
+- **One long voice.** There is no scene break inside the telling, and the sister never speaks on the page.
+  A reader who tires of Pike has nowhere to go.
+- **The paragraph of explanations** near the end is the one place where the story stops to reason.
+- **Length of the second section.** It is about a third of the story and carries nearly all of the setup.
+- **Pike is hard on herself in a way that may ask for sympathy.** A new reader should say whether she
+  seems to be confessing or being let off.
+- **I wrote both this review and the rebuild,** so this section is not an independent opinion.
