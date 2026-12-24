@@ -11,7 +11,7 @@ available to draft workflows without treating its claims as primary canon.
 | --- | --- | --- |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
-| `story-0016` (*The Lie That Learned the Hallway*) | `char-0020` Nessa Iral; `char-0036` Agda Pike; `char-0037` Wim Tolliver; `char-0038` Rafe Danby | Rebuilt December 24, 2026. Keep the source of the tapping open; confirm that one person can hold a frame by describing it; confirm that the elders were moved to Deck Six. |
+| `story-0016` (*The Lie That Learned the Hallway*), primary canon | `char-0020` Nessa Iral; `char-0036` Agda Pike; `char-0037` Wim Tolliver; `char-0038` Rafe Danby | Source approved December 24, 2026; the full profiles remain speculative pending separate claim review. Keep the source of the tapping open. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft

@@ -2,7 +2,7 @@
 
 A living document listing underexplored territory in *The Forgotten Tides* universe. Use this as a menu when deciding what to write next. Each entry describes a narrative gap, an open character arc, or thematic territory that is thin. Where a draft already touches an area, it is named so you can read it first and build on it rather than reinvent it.
 
-`story-0001`, `story-0004`, `story-0007`, `story-0008`, `story-0010`, `story-0011`, `story-0012`, `story-0013`, `story-0014`, `story-0015`, `story-0017`, `story-0019`, `story-0020`, `story-0021`, and `story-0022` are primary canon. Other stories cited below are drafts: prior claims to reconcile with, not locked canon. Check `CANONICAL_INDEX.md` before trusting any coverage statement here.
+`story-0001`, `story-0004`, `story-0007`, `story-0008`, `story-0010`, `story-0011`, `story-0012`, `story-0013`, `story-0014`, `story-0015`, `story-0016`, `story-0017`, `story-0019`, `story-0020`, `story-0021`, and `story-0022` are primary canon. Other stories cited below are drafts: prior claims to reconcile with, not locked canon. Check `CANONICAL_INDEX.md` before trusting any coverage statement here.
 
 Canon status checked: December 24, 2026. Opportunity inventory and theme counts last reviewed: October 20, 2026.
 
@@ -154,7 +154,7 @@ A memory stone that contains something that shouldn't be there: a memory that pr
 A station at the point of complete conceptual dementia, in its final days rather than failing like the Heliodrome. *The Mercy Doctrine* (story-0012) shows a station being ritually forgotten by the Synod; the Archivist version, a crew sent to recover whatever can still be recovered, has not been written. What do you save when everything is dissolving?
 
 ### The Corridor That Remembers Wrong
-A memory corridor that has begun to misremember its own route, consistently, toward a destination that should not exist. *The Lie That Learned the Hallway* (draft story-0016) shows a station losing a hall that was left off its residents' route cards; primary *Receipt for a Voice* (story-0021) follows H-37's suspended certification. The corridor itself misremembering is still open.
+A memory corridor that has begun to misremember its own route, consistently, toward a destination that should not exist. *The Lie That Learned the Hallway* (primary story-0016) shows a station losing a hall that was left off its residents' route cards; primary *Receipt for a Voice* (story-0021) follows H-37's suspended certification. The corridor itself misremembering is still open.
 
 ---
 

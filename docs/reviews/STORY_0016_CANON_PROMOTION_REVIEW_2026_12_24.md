@@ -22,8 +22,8 @@ story's `manuscript.md`.
 The scores and line numbers in sections 1 to 9 belong to the text at commit `6ed6c9d`.
 A new reader then scored the rebuilt text at **59/70, Promote after fixes** (section 11).
 After the fixes, another new reader scored it at **58/70, Promote after fixes** (section 12). After a second
-round of fixes, a third new reader scored it at **59/70, Promote after fixes** (section 13). It has not been
-promoted.
+round of fixes, a third new reader scored it at **59/70, Promote after fixes** (section 13). The author then
+approved the last nine fixes and **promotion at 59**. It is now `primary_canon` (section 14).
 
 ## 1. Scope and baseline
 
@@ -677,3 +677,78 @@ reaches the threshold of four matches of five.
 
 I should have set out the first option after the first rescore. I recommend it now. I also wrote the
 story, so that is worth less than the readers' agreement.
+
+## 14. Promotion of story-0016 at 59/70
+
+**Authorization.** Section 13 set out three options. On December 24, 2026, the author chose the first:
+**"Apply & promote at 59"**. That replaces the earlier condition of 60.
+
+**Basis.** Section 6 of the review contract describes 50 to 59 as "Ready once the listed fixes land", if they
+are only hygiene or wording. X1 to X9 are, and all nine are in. Craft is 4, which meets the minimum, and the
+hard gates pass.
+
+**What the score covers.** The 59/70 belongs to the text at commit `35d09ff`. The promoted text has X1 to X9
+in it and has not been scored. No higher score is claimed. This is the first promotion with a recorded score
+below 60.
+
+### What changed after the last score
+
+| # | Where | Applied |
+|---|-------|---------|
+| X1 | Two places in the prose, two in `characters/Agda_Pike.md` | One watch under the frame, not two |
+| X2 | After "it went on folding." | Nessa says the hall with the elders, and she had only been down it once |
+| X3 | After "it was third watch before I was through." | Pike went on saying the frame under everything else she said |
+| X4 | The paragraph about the elders | "It never did a thing for their own walls.", and the sentence after it. "You'll have heard about" is gone. |
+| X5 | Continuity note on section 8.3 of the bible | The order now matches what the story shows |
+| X6 | `characters/Nessa_Iral.md` | Her rank is no longer claimed |
+| X7 | `characters/Agda_Pike.md` | "she says that he never let a wrong signal go by" |
+| X8 | The shout | "had that whole corner standing on one word" |
+| X9 | After "Waiting for you," he said. | "I didn't ask him again." |
+
+X10 was left alone, as section 13 advised. One clause was added to Nessa's profile so that it records X2.
+
+### What the promotion changed
+
+- **Prose:** nothing. The text is identical to commit `8a40e9f`, 4,488 words. SHA-256 of everything after the
+  frontmatter:
+
+```text
+5918c902c329575fdd3485d1a50905c25de9a882eba614a0cf92d417d8507e2d
+```
+
+- **Manuscript frontmatter:** the tier and status fields, `retrieval_role`, and the tier of its four events.
+  The original formatting was kept after confirming that its parsed values match the promotion tool's output,
+  apart from the modification time.
+- **Events:** the four stay local. None was added to `data/timeline/events.yaml`.
+- **Lists:** `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`, `docs/EDITORIAL_REVISION_PLAN.md`, and
+  `docs/governance/provisional_profiles.md` now treat the story as primary canon.
+- **Review contract:** its notes on stories 0014 and 0016 now call both primary.
+
+### What this locks
+
+- About a hundred and forty elders from Deck Three were moved to the west loop on Deck Six.
+- The east hall on Deck Six is gone, and Rafe Danby with it. Its corner is sealed.
+- Wim Tolliver no longer knows the signal that he invented.
+- One untrained person can hold a frame by saying what a door is, and what they say is used up.
+- It does **not** lock what is tapping. The story leaves three explanations open, and a later story that
+  settles it needs the author's decision.
+
+### What it did not change
+
+- `char-0020` Nessa Iral, `char-0036` Agda Pike, `char-0037` Wim Tolliver, and `char-0038` Rafe Danby stay
+  `speculative`. Each needs separate approval.
+- `atlas/Heliodrome.md` does not record the lost hall on Deck Six. It records story-0014's losses, which the
+  author approved separately.
+- The Heliodrome plate shows primary canon only (`design/map/CARTOGRAPHIC_BRIEF.md`, Q29). That entry still
+  calls the deck details of stories 0014 and 0016 drafts. Both are now eligible to be drawn, and whether to
+  draw them is the author's choice.
+
+### Weak rows left in the text
+
+- **The tapping while she cuts.** Pike says that the tapping kept quiet when she had the flame on, and then it
+  taps over the flame. She notices and explains it as fear. It is evidence and not an error, but it leans
+  toward a person.
+- **The stairs.** X3 explains how she could talk under the frame. It does not explain how she could cut the
+  first door left-handed at the same time, except that it took her a whole watch.
+- **Two explaining paragraphs** still sit close together before she gets under the frame. This was the
+  latest reader's reason that craft is not a 5.

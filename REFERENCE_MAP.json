@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T03:37:52.904Z",
+  "generated": "2026-12-24T12:29:03.143Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -1275,9 +1275,9 @@
       "type": "story",
       "name": "The Lie That Learned the Hallway",
       "path": "stories/short_story/the_lie_that_learned_the_hallway/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "story-0017",

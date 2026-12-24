@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Lie That Learned the Hallway
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 summary_50: A Heliodrome cutter tells a young man's sister how she put a failing door frame on his shoulder so that she could cut her partner out.
 summary_200: "Agda Pike's crew goes into a hall on Deck Six to look for beds. The hall has been left off the residents' route cards to keep them safe, and it folds up behind its door with four people inside. Its frame is also the corner of a loop where a hundred and forty displaced elders are sleeping. Pike holds the frame, refuses to let the newest of the crew take a turn, and gets three people out. Something is still tapping her crew's signal behind the second door, and it may be her partner or only the wall. Nessa Iral asks her to keep holding. Pike puts the frame on the boy after all, Rafe Danby, who is nineteen, and cuts. She gets her partner out and Danby is lost in the wall. Her partner no longer knows the signal. Two days later it is coming from the wall again, and she goes back to Danby's sister to tell her everything."
 cross_refs:
@@ -56,7 +56,7 @@ events:
   - id: event-story-0016-001
     timestamp: T0-1 day
     summary: "Nessa Iral leaves an unsafe hall on Deck Six off the residents' route cards. A hundred and forty displaced elders recite the cards, and the hall is not said."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
@@ -68,7 +68,7 @@ events:
   - id: event-story-0016-002
     timestamp: T0+first watch
     summary: "The hall folds up behind its door with four people inside. A crew signal is heard from behind it."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
@@ -80,7 +80,7 @@ events:
   - id: event-story-0016-003
     timestamp: T0+third watch
     summary: "Three people are brought out. Agda Pike gives the frame to Rafe Danby and cuts Wim Tolliver out. Danby looks round when she shouts, and he is lost in the wall."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
@@ -95,7 +95,7 @@ events:
   - id: event-story-0016-004
     timestamp: T0+2 days
     summary: "The signal is heard in the sealed corner after the elders recite Danby's name there. Pike tells his sister how he came to be holding the frame. What will be done is not decided."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
@@ -124,7 +124,7 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#77-heliodrome-rules
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#83-drift-logic-test
 metadata:
-  status: draft
+  status: canonical
   word_count: 4488
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
