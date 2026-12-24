@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:56:39.687Z",
+  "generated": "2026-12-24T22:10:30.123Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -1140,9 +1140,9 @@
       "type": "story",
       "name": "Memoir of a Nobody",
       "path": "stories/short_story/memoir_of_a_nobody/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0003",
@@ -1176,18 +1176,18 @@
       "type": "story",
       "name": "The Liturgy of Rust",
       "path": "stories/short_story/the_liturgy_of_rust/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0006",
       "type": "story",
       "name": "The Anchorless Tide",
       "path": "stories/short_story/the_anchorless_tide/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0007",

@@ -5,7 +5,9 @@ contract_version: v1.0.0
 type: story
 title: Memoir of a Nobody
 story_type: short-story
-status: draft
+status: deprecated
+canon_tier: deprecated
+retrieval_role: deprecated
 tags:
   - dark-comedy
   - sci-fi
@@ -53,11 +55,11 @@ continuity_notes:
   - Unique case—not replicable, freak accident only
   - Canon-safe expansion of eddy mechanics
 metadata:
-  status: draft
+  status: deprecated
   word_count: 3930
   author: AI Generated (Claude)
   created: '2025-12-30T00:00:00Z'
-  modified: '2025-12-30T00:00:00Z'
+  modified: '2026-12-24T22:30:00.000Z'
 ---
 
 # Memoir of a Nobody

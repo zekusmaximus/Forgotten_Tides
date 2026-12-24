@@ -9,8 +9,21 @@ available to draft workflows without treating its claims as primary canon.
 
 | Source story | Provisional profiles | Review before approval |
 | --- | --- | --- |
-| `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael | Reconcile Kaelen's zero-anchoring and resulting anchor losses with governing mechanics; verify Ostra-Vael's `memory_density: 0.30` separately from the story's 30% conceptual integrity. |
-| `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Resolve Kael's anchor accounting; decide what happened to Ebbhaven and whether `location_type: region` describes it correctly; decide whether "the Tides" names anything physical (atlas map decision Q13). |
+| `story-0018` (*The Navigator Who Forgot Enough*), draft | `char-0023` Nim Orra | The story comes first. Every claim in the profile depends on how it ends. |
+| `story-0009` (*The Doctrine of Empty Stars*), draft novella | `char-0011` Sael Orro; `char-0012` Ives Mar; `char-0013` Veyr Anik; `loc-0012` Narthex of Low Mercy | How novellas become canon is still an open author decision. |
+
+## Profiles whose source story is retired
+
+On December 24, 2026, the author retired `story-0002`, `story-0005`, and `story-0006`. The
+profiles below have no other source, so no story can now support them. They are still
+`speculative`, and what happens to them is an open author decision. Do not treat their claims as
+canon or cite the retired stories for them.
+
+| Retired story | Entries left without a source | What to settle first |
+| --- | --- | --- |
+| `story-0002` (*Memoir of a Nobody*) | None | Nothing |
+| `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael; draft terms `term-0022` Continuity Cleric and `term-0023` Liturgy of the Hull | Ostra-Vael is drawn on the map (`design/map/CARTOGRAPHIC_BRIEF.md`, T20). The premise is open again in [Story Opportunities](../STORY_OPPORTUNITIES.md), so a new story could give these entries a source. |
+| `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Ebbhaven is drawn on the map (T26). Map questions Q13 and Q17 were left to a review of this story, which will not now happen. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Draft

@@ -17,9 +17,9 @@ fidelity" and gives no rubric for that review. This is the rubric.
 Use this as the opening message of a fresh session:
 
 > Read `agents/canon_promotion_review_agent.md` and execute it in full. Scope:
-> every manuscript under `stories/short_story/` whose `canon_tier` is not
-> `primary_canon`, plus the novella `story-0009` (score only; the promotion
-> tool does not handle novellas). Write the report to
+> every manuscript under `stories/short_story/` whose `canon_tier` is neither
+> `primary_canon` nor `deprecated`, plus the novella `story-0009` (score only;
+> the promotion tool does not handle novellas). Write the report to
 > `docs/reviews/CANON_PROMOTION_REVIEW_<YYYY-MM-DD>.md`. Do not modify any
 > manuscript or entity file. Do not promote anything. Report back with the
 > summary table, the hard-gate failures, any story capped by the craft minimum,
@@ -353,8 +353,8 @@ from this list; a flag here is a reason to look, not a score.
 
 - Dependency chains in the current drafts (checked December 22, 2026):
   story-0014 (primary) → story-0016 (primary); story-0007 (primary) → story-0018.
-  Stories 0002, 0003, 0005, 0006, 0010, 0011, 0019, and 0020 declare no story
-  prerequisite. Verify these edges against current `references` before scoring.
+  Stories 0003, 0010, 0011, 0019, and 0020 declare no story prerequisite.
+  Verify these edges against current `references` before scoring.
 - story-0018 uses a witness stone that dims at an insincere answer and
   brightens at a sincere one (`manuscript.md:500-647`). The same device failed
   criterion A for story-0007 and was removed (its review, F1). Weigh that
@@ -378,18 +378,8 @@ from this list; a flag here is a reason to look, not a score.
 - story-0009 is a novella under `stories/novella/`; `promote_story.js` scans
   only `stories/short_story/`. Score it; do not attempt to promote it with the
   tool.
-- story-0002 (`Memoir of a Nobody`) carries the tag `dark-comedy` and uses
-  `[YEARS LATER]`, a publishing epilogue, and an invented eddy-host condition
-  its own notes call "not replicable." Weigh criterion C and criterion A on the
-  prose, not on the tag.
-- story-0006 (`The Anchorless Tide`) has thin frontmatter (no `mechanics`
-  refs, no `timeline`, no `continuity_notes`), refers to "the Forgotten Tides"
-  as a navigable place that appears in no atlas entry, and mentions "anchor
-  drives" and "neural dampers" that appear in no mechanics document.
-- story-0005 (`The Liturgy of Rust`) has a zero-anchor produce "a coherence
-  wave" that shatters an eddy. Check that against `CORRIDOR_MECHANICS.md`
-  section 5.1 and the bible's section 3.5 on what eddies are and how they are
-  avoided rather than destroyed.
+- The author retired stories 0002, 0005, and 0006 on December 24, 2026. Their
+  `canon_tier` is `deprecated`. Do not score them or build on them.
 - story-0018 (`The Navigator Who Forgot Enough`) uses the `COSMIC_REGIONS.md`
   line that amnesiacs can navigate the Void freely and complicates it. Check
   that the complication is framed as the story's finding and not as a revision

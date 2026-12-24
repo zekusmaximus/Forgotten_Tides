@@ -76,7 +76,7 @@ const BREAKS = [
   ['a bound silo drawn as holding', c => { element(c, 'tessarine-vault', 'housings').after_states[2] = 'holds'; }, `housing 2 is drawn "holds" after the breach, but Sleeve 2's silo is held and bound`],
   ['housings drawn off their plate', c => { element(c, 'tessarine-vault', 'housings').r = 2000; }, 'lies off its plate'],
   ['a draft element on a plate at a canon site', c => { element(c, 'tessarine-vault', 'storeroom').tier = 'draft'; }, 'is a draft element on a plate at a canon site'],
-  ['an element on a canon plate citing a draft story', c => { element(c, 'tessarine-vault', 'storeroom').sources.push('stories/short_story/the_anchorless_tide/manuscript.md:1'); }, 'which is draft; a plate at a canon site cites canon only'],
+  ['an element on a canon plate citing a draft story', c => { element(c, 'tessarine-vault', 'storeroom').sources.push('stories/short_story/the_tuner_of_last_lights/manuscript.md:1'); }, 'which is draft; a plate at a canon site cites canon only'],
   ['an element tier the schema does not allow', c => { element(c, 'tessarine-vault', 'storeroom').tier = 'cartographic'; }, 'must be equal to one of the allowed values'],
   ['a drawing approval with no drawing-approved claim', c => { element(c, 'tessarine-vault', 'hall-stair').claims = ['T31']; }, 'cites no claim the brief marks drawing approved'],
   ['a canon element citing only a design file', c => { element(c, 'tessarine-vault', 'storeroom').sources = ['design/map/CARTOGRAPHIC_BRIEF.md']; }, 'cites no primary- or working-canon source'],
@@ -134,9 +134,9 @@ const BREAKS = [
       const eventsPath = path.join(scratch, 'data', 'timeline', 'events.yaml');
       const original = fs.readFileSync(eventsPath, 'utf8');
       try {
-        fs.writeFileSync(eventsPath, `${original.trimEnd()}\n  - id: event-9001\n    timestamp: "T0+9h"\n    summary: "A draft event at the Vault."\n    canon_tier: draft\n    source: stories/short_story/the_anchorless_tide/manuscript.md\n    involved_entities:\n      - loc-0011\n`);
+        fs.writeFileSync(eventsPath, `${original.trimEnd()}\n  - id: event-9001\n    timestamp: "T0+9h"\n    summary: "A draft event at the Vault."\n    canon_tier: draft\n    source: stories/short_story/the_tuner_of_last_lights/manuscript.md\n    involved_entities:\n      - loc-0011\n`);
         const c = JSON.parse(JSON.stringify(placements));
-        const pin = { event: 'event-9001', inset: 'tessarine-vault', anchor: 'audit-hall', sources: ['stories/short_story/the_anchorless_tide/manuscript.md:1'] };
+        const pin = { event: 'event-9001', inset: 'tessarine-vault', anchor: 'audit-hall', sources: ['stories/short_story/the_tuner_of_last_lights/manuscript.md:1'] };
         c.event_pins.push(pin);
         writePlacements(scratch, c);
         const errors = errorsOf(lintCartography({ root: scratch }));

@@ -10,18 +10,20 @@ The tables below are hand-maintained for orientation. They must agree with each
 manuscript's `canon_tier` and `status` frontmatter; when they disagree, the
 frontmatter and the index win. Only `primary_canon` stories are locked canon that
 later work must not contradict. Drafts are reference material for agents and
-candidates for promotion (see `docs/PLAYBOOK_NEW_STORY.md`, Step 6b).
+candidates for promotion (see `docs/PLAYBOOK_NEW_STORY.md`, Step 6b). `deprecated`
+stories have been retired by the author. They are kept for the record, their IDs stay
+taken, and nothing in them should be built on.
 
 ## Short Stories
 
 | ID | Title | Tier | Status | Manuscript |
 |----|-------|------|--------|------------|
 | `story-0001` | The Archivist's Wake | primary_canon | canonical | [manuscript](./short_story/the_archivists_wake/manuscript.md) |
-| `story-0002` | Memoir of a Nobody | draft | draft | [manuscript](./short_story/memoir_of_a_nobody/manuscript.md) |
+| `story-0002` | Memoir of a Nobody | deprecated | deprecated | [manuscript](./short_story/memoir_of_a_nobody/manuscript.md) |
 | `story-0003` | The Tuner of Last Lights | draft | draft | [manuscript](./short_story/the_tuner_of_last_lights/manuscript.md) |
 | `story-0004` | The Light Inheritance | primary_canon | canonical | [manuscript](./short_story/the_light_inheritance/manuscript.md), [outline](./short_story/the_light_inheritance/outline.md) |
-| `story-0005` | The Liturgy of Rust | draft | draft | [manuscript](./short_story/the_liturgy_of_rust/manuscript.md) |
-| `story-0006` | The Anchorless Tide | draft | draft | [manuscript](./short_story/the_anchorless_tide/manuscript.md) |
+| `story-0005` | The Liturgy of Rust | deprecated | deprecated | [manuscript](./short_story/the_liturgy_of_rust/manuscript.md) |
+| `story-0006` | The Anchorless Tide | deprecated | deprecated | [manuscript](./short_story/the_anchorless_tide/manuscript.md) |
 | `story-0007` | The Hospice Knot | primary_canon | canonical | [manuscript](./short_story/the_hospice_knot/manuscript.md) |
 | `story-0008` | The Reliquarist's Doubt | primary_canon | canonical | [manuscript](./short_story/the_reliquarists_doubt/manuscript.md) |
 | `story-0010` | The Error That Remembered Itself | primary_canon | canonical | [manuscript](./short_story/the_error_that_remembered_itself/manuscript.md) |

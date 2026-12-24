@@ -130,8 +130,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 
 | Candidate | Dependency or unresolved input | Status |
 | --- | --- | --- |
-| 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
-| 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
+| 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their five profiles and two draft terms are listed in [the provisional register](governance/provisional_profiles.md). |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
 | Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 

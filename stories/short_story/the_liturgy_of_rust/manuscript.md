@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Liturgy of Rust
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: deprecated
+canon_tier: deprecated
+retrieval_role: deprecated
 summary_50: A Continuity Cleric questions the worth of the station he recites into existence, risking structural collapse.
 summary_200: "On the aging mining station of Ostra-Vael, Continuity Cleric Kaelen recites the daily liturgies that keep the station's architecture from succumbing to conceptual drift. But as the station's purpose dwindles and its inhabitants leave or die, Kaelen begins to doubt the value of preserving a place that no longer serves a function. His crisis of faith manifests physically—corridors soften, airlocks forget their seals. When a Canticle Fleet courier arrives seeking shelter from an eddy, Kaelen must decide whether to let the station die a natural death or spend his own anchors to hold it together for one more night. The story explores the Archivist Orders' Continuity Clerics and the heavy burden of institutional memory."
 cross_refs:
@@ -56,11 +56,11 @@ continuity_notes:
   - Demonstrates institutional memory stabilizing macrostructures as per MEMORY_PHYSICS.md §1.1
   - Shows how doubt and loss of purpose accelerate conceptual decay
 metadata:
-  status: draft
+  status: deprecated
   word_count: 2574
   author: AI Generated (Manus)
   created: '2026-05-23T00:00:00Z'
-  modified: '2026-05-23T00:00:00Z'
+  modified: '2026-12-24T22:30:00.000Z'
 tags:
   - archivist-orders
   - continuity-cleric

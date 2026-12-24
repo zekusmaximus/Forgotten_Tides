@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-24T17:56:39.687Z
+Generated: 2026-12-24T22:10:30.123Z
 
 ## Entities (184)
 
@@ -130,12 +130,12 @@ Generated: 2026-12-24T17:56:39.687Z
 - `scene_the_doctrine_empty_stars_012` (story, draft, weight 55)
 - `screenplay_sample` (story, test, weight 10)
 - `story-0001` (story, primary_canon, weight 110)
-- `story-0002` (story, draft, weight 65)
+- `story-0002` (story, deprecated, weight 10)
 - `story-0003` (story, draft, weight 65)
 - `story-0004` (story, primary_canon, weight 110)
 - `story-0004-outline` (story, draft, weight 55)
-- `story-0005` (story, draft, weight 65)
-- `story-0006` (story, draft, weight 65)
+- `story-0005` (story, deprecated, weight 10)
+- `story-0006` (story, deprecated, weight 10)
 - `story-0007` (story, primary_canon, weight 110)
 - `story-0008` (story, primary_canon, weight 110)
 - `story-0009` (story, draft, weight 65)
@@ -1084,5 +1084,5 @@ _none_
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
 - **Primary / Working Canon**: 132
-- **Draft Entities**: 35
-- **Test / Sandbox / Deprecated Entities**: 7
+- **Draft Entities**: 32
+- **Test / Sandbox / Deprecated Entities**: 10

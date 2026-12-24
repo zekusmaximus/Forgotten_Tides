@@ -257,7 +257,8 @@ been stretched "two seasons." Changing "decades" to "years" settles it. See sect
    some citizens keep knots, with a Canon Note.* The promoted stories already depend on it.
 5. **Story-0012's consent slate.** *Recommendation: make the two wording changes in section 6.*
 6. **The map lesson.** *Recommendation: 0011 keeps it. In 0016, Nessa pays with something only she would have.*
-7. **Retiring 0002, 0005, and 0006.** *Recommendation: yes, keeping 0005's premise.*
+7. **Retiring 0002, 0005, and 0006.** *Approved and applied December 24, 2026.* Their tier is `deprecated`, and 0005's
+   premise is now listed in [Story Opportunities](STORY_OPPORTUNITIES.md).
 8. **Still open from the [process review](PROCESS_REVIEW_STORY_DRAFTING_2026_10_20.md#7-open-author-decisions):** the
    commit type for new fiction, and whether short stories may depend on novella or novel drafts. The second one blocks
    0020.
