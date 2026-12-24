@@ -21,7 +21,8 @@ story's `manuscript.md`.
 **Update, later the same day:** the author approved the rebuild, and it is recorded in section 10.
 The scores and line numbers in sections 1 to 9 belong to the text at commit `6ed6c9d`.
 A new reader then scored the rebuilt text at **59/70, Promote after fixes** (section 11).
-After the fixes, another new reader scored it at **58/70, Promote after fixes** (section 12). It has not been
+After the fixes, another new reader scored it at **58/70, Promote after fixes** (section 12). After a second
+round of fixes, a third new reader scored it at **59/70, Promote after fixes** (section 13). It has not been
 promoted.
 
 ## 1. Scope and baseline
@@ -578,3 +579,101 @@ gives way (0022:447-451), and "Stones don't attend" (0022:755), beside "A jack d
 - The author can apply them and have the text scored again, or leave the story as a draft. The craft minimum
   and the bands limit this review's recommendation and not the author's decision (section 6 of the
   contract).
+
+## 13. Third rescore of story-0016: not promoted
+
+**Authorization.** On December 24, 2026, the author wrote: **"apply these ten fixes, including Mael Ivar's
+profile line, rescore, and promote at 60 or more"**.
+
+**Result: 59/70 with D = 4, which is Promote after fixes.** The condition was not met, so the story is still
+`draft` and nothing was promoted.
+
+**Text scored:** commit `35d09ff`, 4,425 words, with W1 to W10 applied. In this section `0016:n` means a line
+in that version. A line was also added to Wim Tolliver's profile to record W1.
+
+| Criterion | After rebuild | After V1 to V14 | After W1 to W10 | Points | Deduction in the latest score |
+|-----------|---------------|-----------------|-----------------|--------|-------------------------------|
+| A Metaphysical fidelity | 4 | 4 | 4 | 12 | A frame stays up only while its holder keeps their mind on it (0016:274), yet Pike cuts, argues, and laughs out loud under it (0016:344) with no effect. One look costs Rafe everything. |
+| B Bible compliance | 5 | 5 | 5 | 15 | None. |
+| C Tonal fidelity | 4 | 4 | 4 | 8 | "You'll have heard about" and "You know how it is" (0016:232, 401) explain things that the listener knows. Jokes cluster at 0016:214-217. |
+| D Craft and structure | 4 | 4 | 4 | 8 | Two explaining paragraphs sit close together before Pike gets under the frame (0016:232-238, 250-255). |
+| E Cross-canon coherence | 4 | 4 | 4 | 8 | In story-0014, whatever is around the reciters "stays where it is" (0014:231-232). Here a hall beside them folds, and the story does not say why. |
+| F Repository hygiene | 4 | 3 | 4 | 4 | Pike's profile says "two watches". The story's own times give one. |
+| G Canon value | 4 | 4 | 4 | 4 | One untrained person holding a structure by describing something is recorded only in this story's files. |
+| **Total** | **59** | **58** | **59 / 70** | | |
+
+Hard gates: PASS. The reader ran `npm run validate:ci` in a separate copy, and it passed.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes**
+
+**Independence.** The reader had not seen this review. It could tell from its instructions that ten fixes had
+been applied and that promotion followed at 60, and it said so. It fixed D before adding up, then rechecked C
+and E when the total came to 59, and kept both.
+
+**My own score** was 60, fixed before I opened the report. It does not count, because I wrote the text.
+
+### What the last round did
+
+The ambiguity now holds. The reader found evidence on both sides of the tapping and says that the text settles
+nothing. Its strongest reason not to promote is that canon would then hold a question that no later story may
+answer, and it says that this is not enough to stop promotion. One gap from section 12 is only partly closed:
+Pike now asks Tolliver, gets an answer that settles nothing, and drops it (X9). The rows below are new.
+
+### What still fails
+
+- **The watches.** Pike has been under the frame "since second watch" (0016:382-383), and it is third watch
+  when she gets through the first door (0016:284). That is one watch, and she twice says two (0016:379, 463).
+  Story-0014 counts sixth to seventh as "one more watch" (0014:471-473).
+- **Nobody asks why Nessa cannot hold the hall.** She knocked at all sixteen doors the day before (0016:224).
+  The trouble is then said to be that none of the elders had ever been down it (0016:246-248).
+- **Attention.** See criterion A.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| X1 | 0016:379, 462-463; `characters/Agda_Pike.md:12, 41` | "I'd had it for two watches"; "for two watches, saying it over"; the profile's "for two watches", twice | "I'd had it for a whole watch"; "for a whole watch, saying it over"; "for a whole watch", twice | Matches the story's own times. |
+| X2 | 0016:248 | "They said it beautifully, and it went on folding." | Add: "She said it with them, door by door, and she'd only been down it the once." | She tries, and once is not enough. |
+| X3 | 0016:284-285 | "it was third watch before I was through." | Add: "I never stopped saying it. Whatever else I tell you I said that morning, I was saying that underneath." | Explains how she could talk and laugh. It also makes "Is that him?" the moment when Rafe stops. |
+| X4 | 0016:232-235 | "But you'll have heard about the old ones off Three. They sit up of an evening" | "But the old ones off Three sit up of an evening". After "put them on the loop.", add: "It never did a thing for their own walls. Their bedrooms went soft behind them, down on Three, the whole time they were holding up the market." | Shows the limit that story-0014 gives: "They are holding everybody's walls but their own" (0014:236). |
+
+X4 is my wording. The reader's version also said "It doesn't do it for anything they leave out." That would lock
+a rule about recitation, and story-0014 states only the fact.
+
+### Records and optional wording
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| X5 | 0016:117 (continuity note) | "then it cannot be found, and then it folds" becomes "then Pike walks straight past it, and when it is found it has folded" | Apply. Nobody sees it in that order. |
+| X6 | `characters/Nessa_Iral.md:40` | "She is young, and she holds no senior post." becomes "She is young." | Apply. The story never gives her rank. |
+| X7 | `characters/Agda_Pike.md:61` | "and she was sure that she would know his tapping anywhere" becomes "and she says that he never let a wrong signal go by" | Apply. Two readers have now called the line too strong, and I was wrong to keep it in section 12. |
+| X8 | 0016:413 | "had that frame in his head, all of it, and" becomes "had that whole corner standing on one word, and" | Apply. He had only "blue" left (0016:403-404). |
+| X9 | 0016:459 | After "Waiting for you," he said. add: I didn't ask him again. | Apply. The question she drops becomes hers. |
+| X10 | 0016:401 | "You know how it is when you say a thing over with a weight on it. It gets used." | Leave. The reader would trim it to one flat rule. She is talking to someone, and it sounds like it. |
+
+### Nearest stories
+
+Story-0014 is nearest by setting and story-0022 by mechanism. In story-0022 Hael also spends spoken memories to
+hold a structure until he is lost, and his name is then said to the room (0022:775-803, 949-951). Neither
+reaches the threshold of four matches of five.
+
+### What three scores show
+
+- Three new readers have scored three versions at 59, 58, and 59. They agree on every criterion except F. All
+  three give craft a 4, all three find no hard-gate failure and no contradiction, and none recommends Hold.
+- Each round closed most of the last list, and the next reader found a different set of small faults. A fourth
+  score is as likely to turn on one new slip as on the quality of the story.
+- Scoring again and again until one reader reaches 60 would make the bar mean less. If the story is scored a
+  fourth time, that result should stand.
+
+### The author's options
+
+1. **Apply X1 to X9 and promote without another score.** Section 6 of the review contract describes 50 to 59
+   as "Ready once the listed fixes land", provided that the fixes are only hygiene or wording. These are. The
+   contract asks for a new score only when D is 3, and here it is 4. The record would say 59 and not 60. No
+   earlier promotion with a recorded score was below 60, so this would be the first.
+2. **Apply X1 to X9 and score once more**, on the condition of 60, and accept the result either way.
+3. **Leave the story as a draft.**
+
+I should have set out the first option after the first rescore. I recommend it now. I also wrote the
+story, so that is worth less than the readers' agreement.
