@@ -352,7 +352,7 @@ written. Verify each against the current files. Do not inherit a conclusion
 from this list; a flag here is a reason to look, not a score.
 
 - Dependency chains in the current drafts (checked December 22, 2026):
-  story-0014 (primary) → story-0016; story-0007 (primary) → story-0018.
+  story-0014 (primary) → story-0016 (primary); story-0007 (primary) → story-0018.
   Stories 0002, 0003, 0005, 0006, 0010, 0011, 0019, and 0020 declare no story
   prerequisite. Verify these edges against current `references` before scoring.
 - story-0018 uses a witness stone that dims at an insincere answer and
@@ -360,20 +360,19 @@ from this list; a flag here is a reason to look, not a score.
   criterion A for story-0007 and was removed (its review, F1). Weigh that
   precedent. Line 189 also uses "three pulls ago" as a duration, against
   `term-0033`.
-- story-0016 loses two clerks between lines 312 and 809, and places Nessa at the
-  route table (line 550) while she is still on Deck Six.
+- Primary story-0016 (`The Lie That Learned the Hallway`) was rebuilt before
+  promotion, and its earlier flags no longer apply. It is told aloud by one
+  character to another, so nothing in it is confirmed by a second witness.
+  Whether anyone was tapping is left open on purpose. A later story that settles
+  it needs the author's decision.
 - Primary story-0010 (`The Error That Remembered Itself`) was revised before
   promotion, and its earlier flags no longer apply. Its senior auditor argues
   that telling people about a fault can bring a building down.
 - Primary story-0014 (`The Public Weight of a Private Lie`) was revised before
   promotion, and its earlier flags no longer apply. It gives that same argument to
   its acting director and tests it: the truth, told late, does bring the corridor
-  down. Draft story-0016 depends on it, never mentions the east market or the
-  Deck Three rooms lost there, and repeats a line from its phone call
-  (story-0016, `manuscript.md:919`). Story-0016 yields.
-- story-0016 renders away a mother's childhood lesson about maps being promises
-  (`manuscript.md:542-545`). That lesson is now locked in primary story-0011, so
-  story-0016 needs a different memory there before it can be promoted.
+  down. Primary story-0016 depends on it for the displaced elders, their
+  recitation, and walls that keep what they hear.
 - Primary story-0020 (`The Inventory of Absence`) was revised to remove the
   unpublished novel's plot, and it leaves its cargo's sender and purpose unknown.
 - story-0009 is a novella under `stories/novella/`; `promote_story.js` scans

@@ -27,8 +27,8 @@ change or new story selection.
 | PR #62 | Story-0007 promoted to primary canon at `d9ec94d`. Approved prose unchanged; all six events primary and local. No profile status changes. |
 
 Current primary stories: **0001, 0004, 0007, 0008, 0010, 0011, 0012, 0013, 0014,
-0015, 0017, 0019, 0020, 0021, 0022** (0011, 0019, and 0020 added December 22, 2026; 0010 added
-December 23, 2026; 0014 added December 24, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
+0015, 0016, 0017, 0019, 0020, 0021, 0022** (0011, 0019, and 0020 added December 22, 2026; 0010 added
+December 23, 2026; 0014 and 0016 added December 24, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
 this dated list does not override later source changes.
 
 PR #62 passed final-head local CI parity and all eleven GitHub checks,
@@ -125,11 +125,10 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 
 | Candidate | Dependency or unresolved input | Status |
 | --- | --- | --- |
-| 0016 | Depends on 0014, now primary, and must account for the east market and the Deck Three rooms lost there. Locked Heliodrome constraints govern it. | Dependency cleared; unselected. |
 | 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
 | 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
 | 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
-| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims; Nessa Iral, Agda Pike, Wim Tolliver, and Rafe Danby profiles. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's

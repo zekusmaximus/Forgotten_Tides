@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T02:24:43.825Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T12:29:03.143Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -38,6 +38,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0033` — Emmet Garrow (`characters/Emmet_Garrow.md`)
 - `char-0034` — Hedda Brannic (`characters/Hedda_Brannic.md`)
 - `char-0035` — Linnet Ivar (`characters/Linnet_Ivar.md`)
+- `char-0036` — Agda Pike (`characters/Agda_Pike.md`)
+- `char-0037` — Wim Tolliver (`characters/Wim_Tolliver.md`)
+- `char-0038` — Rafe Danby (`characters/Rafe_Danby.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -292,6 +295,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0013` - The Smallest Burn (story, primary_canon, weight 110, `stories/short_story/the_smallest_burn/manuscript.md`)
 - `story-0014` - The Public Weight of a Private Lie (story, primary_canon, weight 110, `stories/short_story/the_public_weight_of_a_private_lie/manuscript.md`)
 - `story-0015` - The Halix Aftermarket (story, primary_canon, weight 110, `stories/short_story/the_halix_aftermarket/manuscript.md`)
+- `story-0016` - The Lie That Learned the Hallway (story, primary_canon, weight 110, `stories/short_story/the_lie_that_learned_the_hallway/manuscript.md`)
 - `story-0017` - The Loss Ledger (story, primary_canon, weight 110, `stories/short_story/the_loss_ledger/manuscript.md`)
 - `story-0019` - The Miniaturist's Name (story, primary_canon, weight 110, `stories/short_story/the_miniaturists_name/manuscript.md`)
 - `story-0020` - The Inventory of Absence (story, primary_canon, weight 110, `stories/short_story/the_inventory_of_absence/manuscript.md`)
@@ -361,7 +365,6 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0005` - The Liturgy of Rust (story, draft, weight 65, `stories/short_story/the_liturgy_of_rust/manuscript.md`)
 - `story-0006` - The Anchorless Tide (story, draft, weight 65, `stories/short_story/the_anchorless_tide/manuscript.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
-- `story-0016` - The Lie That Learned the Hallway (story, draft, weight 65, `stories/short_story/the_lie_that_learned_the_hallway/manuscript.md`)
 - `story-0018` - The Navigator Who Forgot Enough (story, draft, weight 65, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
 - `term-0022` - Continuity Cleric (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0023` - Liturgy of the Hull (term, draft, weight 65, `data/lexicon/terms.yaml`)
@@ -377,6 +380,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
 - `char-0020` - Nessa Iral (character, speculative, weight 60, `characters/Nessa_Iral.md`)
 - `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
+- `char-0036` - Agda Pike (character, speculative, weight 60, `characters/Agda_Pike.md`)
+- `char-0037` - Wim Tolliver (character, speculative, weight 60, `characters/Wim_Tolliver.md`)
+- `char-0038` - Rafe Danby (character, speculative, weight 60, `characters/Rafe_Danby.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)

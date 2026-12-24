@@ -5,15 +5,18 @@ contract_version: v1.0.0
 type: story
 title: The Lie That Learned the Hallway
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
-summary_50: Nessa Iral finds Mael's reassurance teaching Heliodrome route maps to ignore real damage.
-summary_200: "After Mael Ivar's public reassurance steadies the Heliodrome, junior continuity cartographer Nessa Iral notices the station's route maps simplifying danger into safe routes. To make the maps remember a damaged hallway without triggering station-wide panic, she weights a corrective route with a personal memory and accepts the loss of trust that follows. The Heliodrome remains held, not healed."
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
+summary_50: A Heliodrome cutter tells a young man's sister how she put a failing door frame on his shoulder so that she could cut her partner out.
+summary_200: "Agda Pike's crew goes into a hall on Deck Six to look for beds. The hall has been left off the residents' route cards to keep them safe, and it folds up behind its door with four people inside. Its frame is also the corner of a loop where a hundred and forty displaced elders are sleeping. Pike holds the frame, refuses to let the newest of the crew take a turn, and gets three people out. Something is still tapping her crew's signal behind the second door, and it may be her partner or only the wall. Nessa Iral asks her to keep holding. Pike puts the frame on the boy after all, Rafe Danby, who is nineteen, and cuts. She gets her partner out and Danby is lost in the wall. Her partner no longer knows the signal. Two days later it is coming from the wall again, and she goes back to Danby's sister to tell her everything."
 cross_refs:
   characters:
     - char-0020
-    - char-0018
+    - char-0034
+    - char-0036
+    - char-0037
+    - char-0038
   locations:
     - loc-0001
   factions:
@@ -21,944 +24,511 @@ cross_refs:
     - fact-0002
   mechanics:
     - mech-0001
-    - mech-0002
   stories:
-    - story-0001
     - story-0014
 references:
-  characters:
-    - char-0020
-    - char-0018
+  characters: []
   locations:
     - loc-0001
   factions:
     - fact-0007
-    - fact-0002
   mechanics:
     - mech-0001
-    - mech-0002
   stories:
-    - story-0001
     - story-0014
 timeline:
-  setting: Heliodrome route office and damaged residential corridors after Mael Ivar's first public reassurance
-  duration: One station day, from the first route anomaly to the corrective night bulletin
+  setting: The Heliodrome, inside a flat on an unnamed residential deck. The events that are told take place at the corner of the west loop on Deck Six
+  duration: One visit, two days after the hall is lost. The account covers those two days and the evening before them
   chronology:
-    - event: Nessa Iral detects safe-route maps replacing local damage warnings with Mael's reassurance
-      timestamp: T0
-    - event: She verifies that a damaged hallway is being routed around and removed from operational memory
-      timestamp: T0+2h
-    - event: Nessa asks Mael and an Archivist witness to approve a narrower corrective truth
-      timestamp: T0+4h
-    - event: A personal memory is sealed into a corrective route record to outweigh the public shorthand locally
-      timestamp: T0+6h
-    - event: The revised map exposes a damaged corridor and rescues stranded residents while weakening public trust
-      timestamp: T0+8h
-    - event: Nessa remains on duty with a damaged map and a missing private way home
-      timestamp: T0+14h
+    - event: Nessa Iral leaves the east hall off the new route cards. The displaced elders on the west loop recite the cards that night, and the hall goes unsaid.
+      timestamp: T0-1 day
+    - event: Four people go into the hall. Agda Pike and Rafe Danby come back from stores and find that it has folded up behind its door.
+      timestamp: T0+first watch
+    - event: Pike takes the front frame on her shoulder, and Iral starts moving the elders off the loop.
+      timestamp: T0+second watch
+    - event: Two floor men and a clerk are brought out. Pike puts the frame on Danby and cuts through the second door. Wim Tolliver comes out, and Danby is lost.
+      timestamp: T0+third watch
+    - event: Pike takes Danby's sister his cuff and his last words, and tells her that it was quick. That night the elders recite new cards with the hall and Danby's name on them.
+      timestamp: T0+1 day
+    - event: The signal is heard in the sealed wall, and Tolliver does not notice it. Pike goes back to Danby's sister and tells her what she left out.
+      timestamp: T0+2 days
 events:
   - id: event-story-0016-001
-    timestamp: T0
-    summary: "Nessa Iral detects Heliodrome safe-route maps simplifying real damage into Mael Ivar's public reassurance."
-    canon_tier: draft
+    timestamp: T0-1 day
+    summary: "Nessa Iral leaves an unsafe hall on Deck Six off the residents' route cards. A hundred and forty displaced elders recite the cards, and the hall is not said."
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
       - char-0020
-      - char-0018
       - loc-0001
       - fact-0007
       - mech-0001
-    causal_note: "Extends story-0014 by showing civic memory pressure altering operational route records without healing the station."
+    causal_note: "Extends the elders' recitation in story-0014. What they say is held up, and what they leave out is not."
   - id: event-story-0016-002
-    timestamp: T0+6h
-    summary: "Nessa weights a corrective Heliodrome route record with a personal memory so the damaged hallway remains visible to live clerks."
-    canon_tier: draft
+    timestamp: T0+first watch
+    summary: "The hall folds up behind its door with four people inside. A crew signal is heard from behind it."
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
-      - char-0020
+      - char-0036
+      - char-0037
+      - char-0038
       - loc-0001
-      - fact-0002
-      - mech-0001
-      - mech-0002
-    causal_note: "Uses existing memory-stone and civic-memory principles at local scale; the correction costs memory and does not repair the damage."
+    causal_note: "Its frame is also the corner of the loop where the elders are sleeping, so it has to be held while they are moved."
   - id: event-story-0016-003
-    timestamp: T0+8h
-    summary: "The corrective route saves stranded residents but erodes public trust in Heliodrome Authority signs."
-    canon_tier: draft
+    timestamp: T0+third watch
+    summary: "Three people are brought out. Agda Pike gives the frame to Rafe Danby and cuts Wim Tolliver out. Danby looks round when she shouts, and he is lost in the wall."
+    canon_tier: primary_canon
     source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
     involved_entities:
       - story-0016
       - char-0020
+      - char-0036
+      - char-0037
+      - char-0038
       - loc-0001
-      - fact-0007
       - fact-0002
       - mech-0001
-    causal_note: "Keeps Heliodrome in ongoing crisis; truth has civic cost rather than functioning as a cure."
+    causal_note: "Danby holds the frame with his memory of his sister's door, which is used up as he says it. Tolliver comes out without the signal that he invented."
+  - id: event-story-0016-004
+    timestamp: T0+2 days
+    summary: "The signal is heard in the sealed corner after the elders recite Danby's name there. Pike tells his sister how he came to be holding the frame. What will be done is not decided."
+    canon_tier: primary_canon
+    source: stories/short_story/the_lie_that_learned_the_hallway/manuscript.md
+    involved_entities:
+      - story-0016
+      - char-0020
+      - char-0036
+      - char-0037
+      - char-0038
+      - loc-0001
+    causal_note: "The tapping may be a person, the wall giving back what it heard, or something the elders have made by saying his name. The story does not say which."
 themes:
+  - sacrifice
   - conceptual-fragility
-  - institutional-burden
-  - memory-preservation
-  - quiet-heroism
   - memory-as-cost
+  - identity-erosion
 continuity_notes:
-  - Follows story-0014 directly; Mael Ivar's public reassurance remains useful and dangerous, not a magical stabilization.
-  - Heliodrome's conceptual dementia is neither cured nor reversed; Nessa's work preserves a local warning at personal and institutional cost.
-  - The damaged hallway behavior relies on established memory physics and corridor attention principles, not on a new metaphysical system.
-  - The Archivist Orders and Heliodrome Authority remain existing institutions under pressure; no new faction, doctrine, or hierarchy is introduced.
-  - Nessa Iral's personal memory loss should remain consequential if referenced later.
+  - Follows primary story-0014. The displaced elders, their recitation, the lost east market, the key-cutter without a name, and walls that keep what they hear all come from there.
+  - The whole story is told aloud by Agda Pike to Rafe Danby's sister. Nothing in it is confirmed by anybody else.
+  - Whether a person was ever tapping is left open on purpose, both before and after Tolliver is brought out. The characters offer three explanations, and no rule about walls giving back sounds is established here.
+  - The hall fails in the order given in section 8.3 of the story bible. It is left out of the recitation, then Pike walks straight past it, and when it is found it has folded.
+  - A frame is held up by somebody saying what it is, and what is said is used up. Pike loses what a door frame is, and Danby loses his sister's door.
+  - The Heliodrome's conceptual dementia is not cured, reversed, or solved. The loop settles, a hall and a man are lost, and the elders go back to the same floor.
+  - The unnamed Archivist matches the witness in story-0014 (gray robe, maintenance boots, dull stone). The Archivist Orders gain no new doctrine, hierarchy, or named group.
+  - Danby's sister is not named, and what she decides is not shown.
 bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#33-conceptual-dementia-structures
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#77-heliodrome-rules
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#83-drift-logic-test
 metadata:
-  status: draft
-  word_count: 4701
+  status: canonical
+  word_count: 4488
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-07-07T00:00:00.000Z'
+  modified: '2026-12-24T00:00:00.000Z'
 tags:
   - heliodrome
   - civic-memory
-  - route-mapping
+  - deck-six
+  - maintenance-crew
   - conceptual-drift
-  - authority-archivist-liaison
 ---
 
 # The Lie That Learned the Hallway
 
-## I. Live Route
+## I. Here
 
-Nessa Iral noticed the first omission because the map became beautiful.
+You asked me yesterday whether it was quick, and I said it was. You never asked me how he came to be
+holding the frame. I noticed you didn't. I gave you the cuff off his jacket, and I told you what
+he'd said, and then I went home. It was a day late as it was.
 
-Beauty was always suspect in a station with dementia. True Heliodrome maps looked tired. They
-held grease-pencil corrections, live-clerk seals, route cards tucked under magnets, and little
-black strokes where a corridor had forgotten its destination twice in one watch. A true map limped.
-It admitted damage.
+Can I come in? I'll leave that out there. It's only my cutting set, and nobody's going to walk off
+with it, it weighs half what I do. I came straight up from work.
 
-The public route display in the Authority office had stopped limping at third watch.
+I won't sit, thank you. It's the shoulder. If I sit down it sets.
 
-Deck Six appeared as a clean amber loop around the residential core. The eastern stairwells were
-aligned. The service hall behind the water office had lost its hatch marks. Stairwell Nine, which
-had remembered being open twice after being barred, now sat outside the route net entirely, as if
-the station had solved it by forgetting it was a route.
+I knew your door. I meant to tell you that yesterday. I'd never been on this deck in my life, and I
+was coming along it reading the numbers, and then I didn't need the numbers, because there it was
+and I knew it. I stood out there I don't know how long before I knocked. I'll get to why. I'm going
+to tell you this in order, because there's more than one thing I left out, and if I start with the
+worst of them I'll stop when I've said it.
 
-Above the display, Mael Ivar's bulletin ran in civic script:
+So. The job was rooms.
 
-*Critical systems are being held by active work.*
+They brought all of Deck Three up, the old people, when the market went. They had them on the floor
+of the school until the school wanted its floor back, and then they put a hundred and forty of them
+round the west loop on Six, on mattresses, with their bags for pillows. You have to step over them.
+They say good morning to you. There's a hall that opens off the corner of the loop, the east hall,
+with sixteen rooms on it, and the order was to go and see how many of those would take a bed. It was
+a proper order. It had me at the top, A. Pike and crew, and Brannic's name at the bottom.
+
+There were six of us, counting your brother. Me, and Wim Tolliver, who I've worked with for nineteen
+years. Two floor men, who go in front and jump on it. A clerk with a list. And Rafe, who'd been with
+us five weeks, and was carrying.
+
+We got to the hall door at first watch, and I picked up the spare bottle, and it was light. I'd
+drawn an empty. I'd signed for it and never lifted it to see. I told Tolliver to go on in with the
+others and make a start, and I went back to stores for a full one, and I took your brother with me,
+because it's two to carry, and because he'd never have found the stores by himself. He'd been lost
+twice that week. Both times he told me he hadn't been lost, he'd gone a different way.
+
+That's the only reason he wasn't in there with the rest of them.
+
+He did the tap the whole way there and the whole way back. He did it on the bottle, and the rail,
+and on people's doors. He'd done it on the hall door that morning, while we were waiting for the
+clerk to find her pencil. You said he'd been driving you up the wall with it. I don't know if he
+ever told you what it was for.
+
+It's for when there's two of you with a plate in between, and you can't hear each other. You tap
+three, and that means here. Then you leave a wait, and the wait is so the other one can get their
+hands out of the way. Then you tap two, and that means cut. Here, hands, cut. Tolliver made it up.
+We had a tank between us, our first year, and I'd very nearly had his thumb. Anybody who comes on
+the crew gets taught it, and it takes them about a minute, and after that you can't get them to
+stop. It's the same age as Rafe is. I worked that out last night.
+
+We came back round the loop with the full bottle slung between us, and there wasn't a door.
+
+I went past it. I'd been standing there half an hour before, and I walked straight past, and I was
+stepping over the same old man's feet for the second time before I knew I'd done it. It was your
+brother who stopped. He said, "It was here."
+
+I said we'd overshot.
+
+"I'm not lost," he said. "He had his feet like that, and there was a door there." He put down his
+end of the bottle, and went and stood right up against the wall with his cheek on it, and shut one
+eye. "There," he said.
+
+You've seen a paper fan. It had folded up like one. There was the front frame, standing where it
+always had, and the door in it, and in behind the door there was another frame, and then the door
+again, each of them a bit smaller than the last and a bit farther in. The whole lot went back about
+as far as my elbow. There were meant to be sixteen rooms behind it.
+
+I got down and put my ear to it, and I heard three, and the wait, and two.
+
+## II. Wait
+
+I sent your brother to fetch somebody from the route office, and he found it first time, and he was
+back with her inside ten minutes. I'd have lost money on that.
+
+Her name's Nessa Iral. She does the maps. If you saw her you'd want to know who'd let her out of
+school. She had a roll of plan under one arm and numbers inked all the way up the other, and I don't
+believe she'd been to bed since they cleared Three.
 
-The sentence had been shortened by repetition. Public panes liked shorter truths. So did frightened
-mouths. On the route board, it had become a header, then a footer, then a pale watermark behind
-the deck plan, present even when Nessa cleared the display.
+"There's nobody in there," she said.
 
-She set her palm against the table to feel its plane. "Show live damage reports."
+I told her there were four people in there.
 
-The board brightened. No change.
+"I counted it yesterday. I knocked at all sixteen doors." And then she said, "It isn't on the card."
 
-"Show clerk reports."
+She had one of the cards on her, the ones they give people to find their way about with, and she
+showed me. There was the loop, going round like the rim of a plate, and there wasn't any hall. She'd
+taken it off. The floor had started to go soft down at the far end, and nobody was living on it, so
+she'd left it off, so none of them would go wandering in there in the night looking for the toilet.
+She'd done new cards that afternoon and put one on every mattress.
 
-Three thin red lines appeared, trembled, and paled into amber.
+It wasn't stupid. It's what I'd have done. But the old ones off Three sit up of an evening and say
+the place over to each other, every door, and wherever they're sitting the walls stand up straighter
+for it. I expect that's why somebody put them on the loop. It never did a thing for their own walls.
+Their bedrooms went soft behind them, down on Three, the whole time they were holding up the market.
+The night before, they'd had their nice new cards, all hundred and forty of them, and they'd gone
+round that loop out loud from one end to the other, twice. And when they came to the corner they'd
+gone straight on, because that was what it said. That hall had been going all night. Then our lot
+went in and shut the door after them, and there was nobody left out there on the loop who knew it
+was there.
 
-Nessa leaned closer. "No. Keep them red."
+I was still looking at the card. She'd got there before me, and I saw her do it. She put her hand on
+the wall, quite gently, as if it might be hot.
 
-The board heard her voice. It also heard the rest of the station. Amber returned.
+"How long have they been in?" she said.
 
-Beside her, the Authority clerk on night detail made the private noise of someone choosing not to
-swear in an office that kept records. "It did that for Sector Two."
+She went straight round the corner, and I heard her asking them to say it. The east hall on Six,
+sixteen rooms, would they please say it now, as loud as they liked. They were very willing. But
+there wasn't one of them who'd ever been down it. All they had was the name, and she'd given them
+that a minute ago. They said it beautifully, and it went on folding. She said it with them, door by
+door, and she'd only been down it the once.
 
-"When?"
+Then she got her plan down on the floor and showed me the rest of it. The frame of that hall door is
+the corner of the loop as well. It's all one piece. Whoever built the deck had wanted to save
+themselves a post. So if the frame went in after the hall, the loop would go in after the frame,
+with all of them lying on it. She had them saying the loop by then, which they did know, and the
+floor was better for it, I could feel that through my boots. But it was the post that was going, and
+nobody says a post.
 
-"After the second bulletin cycle. Residents kept asking for safe routes. The board gave them
-safe routes."
+I put two jacks under the head and turned round to get my set. When I turned back, the jacks were
+standing there holding up nothing, and the frame was a hand farther in. There was an Archivist with
+us by then, in the gray robe, with a dull little stone in one hand and a decent pair of boots on
+underneath. They'd tried saying the hall themselves, and they'd never been down it either. They said
+it would have to be a person, somebody who could keep their mind on it. A jack doesn't know what
+it's got.
 
-"This is not safety." Nessa tapped the display where a corridor had been simplified into a
-straight line. "This is cosmetic."
+I got under it. I've hung more of those than I could count. I put my shoulder up into the corner,
+and I said over to myself what it was. I've got it here on the docket, if you want it. Pressed
+steel, three mil, two bolts at the head and two at the foot, lipped on the inside for the seal. And
+it stopped moving. You can feel it when it takes. It comes down on you like somebody who's dropped
+off to sleep on your shoulder.
 
-The clerk rubbed both eyes. "If the public sees red everywhere, they stop moving."
+I asked for another crew. They said there wasn't one. They were all under something.
 
-"If the map sees no red anywhere, repair teams stop finding holes."
+Your brother wanted to hold it. He said it would go quicker if I had two hands, and he was right,
+I'd have been through that first door in no time. I said he'd been with us five weeks. I told him
+what the trouble with it was, too. It stays up for as long as you've got your mind on it, and sooner
+or later you have to come out from under, and there's a second when you do that you haven't. You
+want one foot out already. You want to be going before you've gone. I've known good people get it
+wrong. I said I wasn't putting a boy under that, and if he wanted to be useful he could go and help
+her with the stairs.
 
-The office wall gave a soft click. A label that had read ROUTE CONTINUITY changed to RESIDENTIAL
-LINEN and back again. The clerk looked away from it. Everyone did that now. Give a small failure
-attention, and sometimes it grew pleased with itself.
+He did, too. She'd started getting the old people off as soon as the frame took, and he must have
+had half of them up there on his arm. You could hear him the whole way, three and two, on the
+banister.
 
-Nessa opened the restricted layer with her liaison key. She was junior enough that the key still
-felt borrowed. The Heliodrome Authority had given it to her because the Archivists no longer
-trusted Authority route ledgers alone, and the Authority no longer trusted Archivist witnesses to
-speak in phrases residents could obey. A liaison was a narrow bridge. Narrow bridges learned every
-footfall.
+I took the first door out left-handed, with the frame on my right, and it was third watch before I
+was through. I never stopped saying it. Whatever else I tell you I said that morning, I was saying
+that underneath. And there they were, three of them, standing up one behind the other in about this
+much room, like coats. The clerk still had her pencil. Your brother came back down and handed them
+out under my arm, one at a time, minding their heads for them, and walked them round to a mattress,
+and somebody found them some tea. One of the floor men kept putting his hand out for a wall that was
+on his other side. The other one sat where he was put, and I don't think he knew he'd been anywhere.
+There was nothing the matter with the clerk. She thought they'd been in there ten minutes, and she
+was short with me about the door.
 
-The restricted layer resisted, then surfaced the original reports.
+"Where's Tolliver?" I said.
 
-Deck Six, east residential spine: wall softening at child-height near old mural. Southward floor
-angle uncertain. Two doors duplicated. Six residents unaccounted for during route transfer.
+"He was behind us. He sent us on."
 
-The public layer showed the same place as:
+"Was," said Nessa Iral.
 
-*LOCAL MOVEMENT MANAGED.*
+Behind where they'd been standing there was the second frame, and the second door in it, shut. First
+thing that morning, when I looked along the fold, that one would have come up to here on me. Now it
+was down to about my belt. And there he was on the other side of it, three, and the wait, and two.
 
-Nessa felt the wrongness in her molars. "Who cleared this?"
+"You've got everyone you can reach," she said to me. "Would you please stay there and hold that,
+until I've got the rest of them off? Then you can come out, and we'll let it close."
 
-"The board generated it from the bulletin spine."
+"How long do you want?"
 
-"The board is not an officer."
+"A watch. I've fifty left, and they're the slow ones."
 
-"No," the clerk said. "But it is being believed by more people than any officer."
+"There isn't a watch left in that door."
 
-Nessa looked through the inner window. The concourse below had formed its dawn line around the
-water station. People stood close enough to share warmth but not quite touch. A sector clerk walked
-the queue, asking each resident to recite name, deck, destination, return route. The responses rose
-softly, one by one, small weights laid on the station's shaking floor.
+"I know there isn't," she said.
 
-Name. Deck. Destination. Return route.
+She'd been listening to it. She'd been going by me all morning with somebody on her arm, and she'd
+noticed it only went when I went. I'd tap, and it would tap. When I had the flame on, and no hand
+free to do it with, it kept quiet as well.
 
-Above them, on the far wall, Mael's shorter sentence had appeared without anyone authorizing it.
+I said that was manners. You don't tap over somebody who's got a flame on. They get taught that the
+same day.
 
-*THE HELIODROME IS BEING HELD.*
+"Has he said anything?"
 
-The queue did not scatter when a mirror strut groaned overhead. Good. The queue also did not look
-up. Not good.
+I'd shouted through it, and so had your brother, and we'd got nothing back but that. That's what
+it's for, it's for when you can't hear each other.
 
-Nessa took the old paper overlay from the drawer beneath the route table. Paper had become policy
-again. It did not correct itself. It only lied when a hand made it lie.
+The Archivist said that they do pick things up, the walls. "It's generally words," they said. They
+weren't taking her side. They thought somebody ought to mention it.
 
-"I am going to Deck Six," she said.
+I said it had been going before I ever touched it. The first thing I'd done was put my ear to it,
+and there he was.
 
-The clerk glanced at the route board. "Safe route says west loop."
+She looked at your brother. He was standing there with his knuckles up against the wall. He took
+them away and put them in his pocket.
 
-Nessa folded the paper until the damaged hall sat at its center.
+Then the clerk called out from round the corner. She said, "What tapping?"
 
-"Then I am taking the unsafe one."
+She hadn't heard any tapping. She'd been standing right up against that door. The floor man who
+could talk said the same, and he'd been taught it like everyone else, he'd have known what it was.
 
-## II. The Omitted Hall
+I tried something. I did it wrong. I rapped it on the frame with my ring, two, and the wait, and
+three, which doesn't mean anything, it's somebody dropping spoons. There was nothing for a bit. Then
+it came back right.
 
-The west loop was crowded and calm.
+I laughed out loud. I said, "That's him! He's never let a wrong one go by in his life."
 
-That was what frightened her.
+"Or it only knows the one," said Nessa Iral.
 
-Residents moved through it with route cards held in both hands, eyes lowered to the arrows painted
-by live clerks. A woman carried a kettle. A child pressed one palm to each wall as he walked, as if
-teaching the corridor touch by touch that walls belonged on either side of him. When the lamps
-dimmed, no one cried out. Several people murmured, "Held by active work," and the floor settled
-under the phrase.
+I think she'd have been glad if I'd had an answer.
 
-Nessa did not despise the sentence. That would have been easier. The sentence worked. It gave fear
-a handle and told bodies not to become a crowd.
+## III. Cut
 
-It also taught the Heliodrome which injuries could be ignored.
+It's two hands, a door like that, and you have to go in on your knees. Somebody else was going to
+have to take the frame.
 
-The old mural began where the map said the hallway ended. Children had painted it years before
-Nessa's first posting: sun mirrors, trade ships, a bright ring around a station that remembered
-itself without effort. Now the ring bent inward. The painted station had become a mouth.
+The floor men were no good to anybody. The clerk would have asked me why. The Archivist was seventy
+if they were a day. Nessa Iral was strong enough, she'd been getting old women up stairs since
+second watch. But she'd have said no. She'd have stood there and said no to me, and there were fifty
+of them round that corner with their shoes off. I looked at her, and then I looked at your brother,
+and he was already taking off his gloves. So I picked the one who wouldn't say no. I knew that was
+why I was doing it. It took me about as long as it's taken to tell you.
 
-An Archivist witness waited beneath it in a gray robe and maintenance boots. They held a dull
-memory stone in a cloth pouch, not active, only present. Nessa had seen Archivists do this in
-rooms that needed help remembering they were rooms.
+"Come and get under this," I said.
 
-"You came without escort," the witness said.
+He never said a word about what I'd told him that morning. I saw him think of it. "What do I do?" he
+said.
 
-"Escorts follow safe routes."
+"Put your shoulder where mine is, and say what it is, and don't stop."
 
-"Sensible of them."
+"I don't know what it is."
 
-The wall behind the mural breathed. Not in and out. Toward and away. A slow uncertainty.
+Well, he didn't. He was still calling the head the top. I said, "Then say one you do know."
 
-Nessa opened her paper overlay. "The route board says this hall is outside current movement."
+And he shut his eyes, and he said your door.
 
-"People passed here all morning."
+He said it was blue, and you'd let him pick the blue. He said the seven had lost its top screw and
+swung round, so it said forty-L, and neither of you could ever find a screw to fit it. He said you
+had to lift the handle before you turned it. He said there was a dent down at the bottom, where he'd
+kicked it when he was eleven, and it just took the toe of his boot. And that frame went up off my
+shoulder a good half inch. I'd had it for a whole watch, and I never once got it as straight as
+that. The Archivist said, "Oh, well done," and he went red. He still had his eyes shut.
 
-"How many?"
+I looked down, and he had both his feet inside the sill. I'd had one of mine out in the loop since
+second watch. I'd told him about that once. I didn't tell him again, because he'd have had to stop
+and listen to me.
 
-"Enough that the wall learned not to be noticed."
+"Please don't," said Nessa Iral. She said it to me. She didn't say it to him.
 
-The witness pointed to the floor. Chalk marks had been written there and half-erased by traffic.
-Nessa knelt. The words resolved when she shaded them with her body.
+I pulled down my goggles. When she saw I was going to do it anyway, she came up behind him, out in
+the loop, and took hold of his sleeve in both hands. She couldn't help him hold it. She didn't know
+your door. I told you that cuff was caught in the frame. It wasn't caught. She had hold of it.
 
-*Report what changes.*
+It's five minutes, if you don't care what it looks like afterward. I was kneeling in the loop with
+my head and my arms in past his knees, so I couldn't see either of them. I was telling Tolliver I
+was cutting, I was cutting, keep your hands out of it. And he was tapping. Three, and the wait, and
+two, right over the top of the flame. I'd only just got done telling her he never would. I heard it,
+and I thought, well, he's frightened.
 
-Below that, in a different hand:
+I had your brother over my head, going round and round your door. The blue, and the seven, and the
+handle, and the dent.
 
-*No change. Held.*
+You know how it is when you say a thing over with a weight on it. It gets used. The second or third
+time round, he didn't say the seven. Then it was only the blue and the dent. I could hear it getting
+shorter, and I knew what that was, and I had about a hand and a half to go. By the end, blue was all
+he'd got. He just kept on telling it that it was blue.
 
-She touched the second line. Chalk dust clung to her fingertip and came away amber.
+I kept cutting.
 
-"The public phrase is overwriting clerk warnings," she said.
+Then the plate dropped out, and there was a hand. I got hold of it and pulled, and I went over
+backward, and Tolliver came out into the loop on top of me, the whole of him, with the good lamp
+still lit on his belt.
 
-"Not intentionally."
+And I shouted. Nobody's going to tell you this but me, because I don't think it's crossed anyone
+else's mind. Your brother had that whole corner standing on one word, and the one thing he had to do
+was not think about anything else. And I sat up on that floor with Tolliver by the arm, and I
+shouted, "I've got him!"
 
-"Intentional harm is a luxury. Most damage is procedural."
+So he looked. Of course he did. He opened his eyes, and he was grinning all over his face, and he
+said, "Is that him?"
 
-The witness considered her. "That sounds like Authority training."
+And it shut.
 
-"It sounds like watching Authority work."
+All the others had folded. This one shut, like a door does when somebody's opened another one down
+the passage. She pulled him, I'll say that for her. I heard the stitches go. Then he was on the
+inside of it, and she was sitting in the loop next to me with his cuff in her hands. There was a lot
+of smoke, and I wouldn't swear to this for a clerk, but what I was looking at was blue.
 
-The hall flexed. A door on the left opened into itself: hinge, jamb, hinge, jamb, a narrowing
-sequence of almost-rooms. From somewhere beyond it came a soft metallic knock.
+Then he said what I told you he said. He wasn't calling out. He might have been just through there,
+in your kitchen, and somebody had asked him something silly. "Tell my sister I'm not lost." You
+laughed, when I told you that. I was glad you did.
 
-Nessa stood very still.
+I got the set lit again as soon as my hands would do it, and by then it wasn't blue. It was
+bulkhead. I cut until the bottle ran out. I went in as far as my elbow, and I came out in the loop,
+round the other side of the corner, next to a mattress. There was an old woman sitting up on it, and
+she moved her feet for me.
 
-The witness lifted one hand. "Again."
+## IV. Here
 
-The knock came. Three taps. A pause. Two taps.
+The loop came down by about that much, and stopped. There's a step up out of it now, at the corner,
+and somebody's painted the edge. One old man broke his wrist, and there was screaming, and they'd
+all stopped saying it, and then a few of them started up again, and it held. She'd told me it would
+come down. She's never mentioned it.
 
-"Residents?" Nessa asked.
+There's a sheet for the hall. It says four in, and four out, and everyone accounted for. That's
+quite right. He never went in. He's on another sheet, with the bottle.
 
-"Maintenance went in after first watch. The board rerouted the public away before they reported
-out."
+They'd put Tolliver up against the wall with a blanket round him. He's all right. He knew me, and he
+knew what deck he was on. He wanted to know what we were all waiting for, and then he had a look
+round and said, "Where's Rafe?" and I had to tell him.
 
-"How many?"
+I sat with him after that. I couldn't think of a way to say it, so I did it on the floor, by his
+hand. Three. And I left the wait. And two.
 
-"Four workers. Two residential clerks. They were checking the unaccounted rooms."
+He looked at my hand, and then he looked at me, to see what I wanted.
 
-Nessa looked at the door. The live route board had not merely routed around the damage. It had
-made the damaged place operationally quiet. If a corridor did not appear in the route net, fewer
-people named it. If fewer people named it, it became lighter. If it became lighter, the station
-had less reason to keep it attached to the rest of itself.
+"Was it you?" I said.
 
-The lie had not learned to say there was no wound.
+"Was what me, Agda?"
 
-It had learned to walk around the wound until the body forgot to hurt.
+I asked him what he'd been doing in there, then. "Waiting for you," he said. I didn't ask him again.
 
-She took the field stylus from her sleeve and marked the paper overlay: east residential spine,
-soft wall, duplicated door, voices behind left access.
+People do come out short. There's that man at the water office who cuts keys and can't tell you his
+name. And I've done it. You saw me read you that frame off the docket. I had it on my shoulder for a
+whole watch, saying it over, and this morning I was in stores, in front of a whole rack of them, and
+I had to ask Tolliver what they were. He had to show me which way up it went. So I thought, well,
+he's been tapping in there since first watch, and it's gone the same way. He's used it. I was sorry,
+because it was his, and he was proud of it. But I thought we'd manage. He could do the frames and
+I'd do the tapping.
 
-The ink held for three seconds. Then the paper fibers blurred. The mark tried to become amber.
+We were in stores because we had a door to hang, on the loop, and you have to go by that corner. She
+was there. Nessa Iral. She was sitting on the floor with her back against it, and I don't think
+she'd been to bed again. She's put the hall back on. She did all the cards over, by hand, and it's
+on there, *east hall, shut, R. Danby*. It's the only thing I've seen that says where he is. Last
+night they had their new cards, so they said the loop, and when they got to the corner they said the
+hall, and they said him.
 
-"No," Nessa said.
+"It started after that," she said.
 
-She wrote it again. This time she spoke each word.
+I could hear it before she spoke. Nobody had touched that wall. It was in the bulkhead, where I'd
+been, where there's as much as from there to my elbow and then somebody's mattress. Three, and the
+wait, and two.
 
-"Damaged hall. Door uncertain. People inside."
+Tolliver was right beside me with the new frame on his shoulder. He was looking along the loop for
+somewhere to put it down. He never turned his head.
 
-The wall shuddered.
+"Is it him?" she said. She was asking me. The day before yesterday she'd known all about it.
 
-From the other side of the self-opening door, someone knocked faster.
+"Have you called him?"
 
-The witness's face tightened. "Careful."
+"All night," she said.
 
-"They heard us."
+I've had this every way up, coming here. Say Tolliver never touched it. Say he was only standing in
+there in the dark, and it was ten minutes to him, like it was to the clerk, and he came out short
+because people do. Then it was the wall, and it had it off your brother, off that door, and this is
+the wall again, and it'll just go on doing it, and there's nobody there. Or say it was Tolliver, and
+he tapped until there wasn't any left in him. Then I've never heard a wall do it in my life. And
+he's out. He was standing next to me. So who's that?
 
-"So did the hall."
+And she had another one, that I hadn't thought of. She said it might be them. They'd all met him,
+you see. They'd had him on the stairs all that morning, with that going on the banister, and now
+they were all of them saying him over. It might only be what they'd got of him. She'd put his name
+on there herself. She'd thought somebody ought to be saying it.
 
-The floor tilted. Not enough to throw her. Enough to tell her that truth, spoken too broadly into
-a frightened structure, could become another stress.
+I'd got my hand up to answer it. I'd done it without thinking, and I stopped. If it's the wall, I'd
+only be teaching it again. And if it isn't, then he's told me he's here, and he's waited while I got
+my hands out of the way, and he's told me to cut. And I stood there with my set on my back and
+looked at it.
 
-Nessa closed the overlay against her chest.
+They're all back on that loop. It's a hundred and thirty-nine, she'd just counted, the wrist's still
+in the infirmary. There isn't anywhere else to put them. You could sit them on the stairs while I
+did it, and if the corner went, that's where they'd be living. And there's nothing left there you
+could get a shoulder under, I'd be cutting the corner itself. She said if I did it she'd have to
+write down that she'd told me not to. She didn't say she'd stop me.
 
-"Can you hold the door?"
+There's one more thing, and then that's all of it. If it's him, I don't think he'd know your door.
+He'd got down to the blue.
 
-"For minutes."
+I sent Tolliver to get his tea, and I came up here.
 
-"How many?"
+I'm not asking you to say. I don't see how you could ask anybody that. But Nessa Iral knows about
+it, and I do, and you didn't.
 
-The witness did not answer.
+You needn't say anything.
 
-That was also an answer.
+You're doing it now, look. With your knuckle, on the table. That's three.
 
-## III. Message Weight
+That's right. That's how long he leaves it.
 
-Mael Ivar took Nessa's call on the third attempt.
+---
 
-His image arrived in fragments. Forehead, mouth, hands, then the tired whole of him, standing in
-the announcement booth where his first bulletin had been recorded. The brass mouth-ring behind
-him made the image look devotional. Nessa knew better. The booth was not an altar. It was a place
-where sentences went to become infrastructure.
-
-"Nessa," he said. "If this is about the route board, I am already being blamed for it."
-
-"You should be."
-
-His mouth moved as if a smile had once lived there and been rationed away. "Good. Direct."
-
-"Your reassurance is being compressed into route logic. The board is marking damaged corridors as
-managed and dropping local reports. Six people are behind an uncertain door on Deck Six."
-
-Mael looked down, probably at a private pane. "The restricted report says two workers."
-
-"Then the restricted report is also behind."
-
-For a moment the booth around him lost its felt walls and showed raw hull. Mael placed one hand
-against the brass ring. The booth remembered itself.
-
-"What do you need?" he asked.
-
-"Permission to put damage back into public routes."
-
-"How public?"
-
-"Local display, live-clerk network, maintenance channels."
-
-"That is not public. That is operational."
-
-"The station does not respect our categories anymore."
-
-He closed his eyes.
-
-Nessa heard, through the connection, the muted echo of the concourse repeating his sentence. The
-sound had become so ordinary that people no longer knew they were making it.
-
-"If we announce that safe routes are false," Mael said, "the west loop loses confidence. The
-water queue scatters. The floors will hear it."
-
-"If we do not, the east spine drops out of the map."
-
-"I know."
-
-"Do you?"
-
-He looked at her then, without defensiveness. That was worse than anger.
-
-"Yes," he said. "I know what my sentence is doing."
-
-The witness beside Nessa had both palms against the uncertain door. Their lips moved, naming
-materials: hinge alloy, pressure seal, residential-grade frame, manual latch. The knocks behind
-the door continued, but softer now, as if distance were learning them.
-
-Nessa lowered her voice. "The board needs a heavier local truth. Something it can believe more
-than the public shorthand, but not enough to tell the whole station it is dying."
-
-"The whole station is not dying."
-
-The wall breathed toward them.
-
-Mael corrected himself. "Not today."
-
-"Can Communications authorize a route correction?"
-
-"Authority can authorize anything it can later deny."
-
-"I am serious."
-
-"So am I." He looked aside, reading. "There is a standing provision for local hazard override by
-live clerk and Archivist witness."
-
-"The board is ignoring live clerks."
-
-"Then attach a memory."
-
-The witness went still.
-
-Nessa said, "Say that again."
-
-Mael's eyes flicked back to her. "Attach a memory. The first bulletin held because people believed
-it together. A route correction by two clerks will not outweigh that. A witnessed memory might.
-Not a civic one. Too hot. Something smaller. Exact. Local if you have it."
-
-Nessa looked down the damaged hall. She had never lived on Deck Six. She had passed through it in
-training, marked it in ledgers, argued over its stairwell names. Nothing personal enough.
-
-The witness said quietly, "A personal memory does not have to be of this hall. It has to teach
-the map what a true hallway costs."
-
-Nessa almost laughed. It came out as breath.
-
-"That is not doctrine," she said.
-
-"No."
-
-"Good. I am tired of doctrine."
-
-Mael did not ask what memory she had. Perhaps he had learned that asking made the taking worse.
-
-"If you do this," he said, "the correction will undermine the reassurance."
-
-"It is already undermining itself."
-
-"People will say we lied."
-
-Nessa looked at the amber chalk and the door folding into its own frame.
-
-"We did."
-
-Mael accepted that without flinching. "Send me the wording before you release it."
-
-"No."
-
-His eyebrows lifted.
-
-"If I send it to Communications, it becomes a bulletin. If it becomes a bulletin, the station
-will either swallow it or choke. This has to stay ugly."
-
-Behind him, the booth's brass mouth-ring dimmed.
-
-"Ugly does not travel well," Mael said.
-
-"That is why it might survive."
-
-She ended the call before he could approve or forbid her.
-
-The witness opened the cloth pouch. The memory stone inside was small and uncolored, the kind used
-for short witness records and minor repairs. It had no story in it yet. Empty things had a hunger
-that made Nessa's skin tighten.
-
-"You know what this takes?" the witness asked.
-
-"A memory."
-
-"Not a copy."
-
-"I know."
-
-"Not an anchor. You are not a pilot. But personal memory still has weight. You will be lighter
-where it leaves."
-
-Nessa folded her paper map with careful hands. "I have one."
-
-She had known since Mael said attach a memory.
-
-## IV. The First Hallway
-
-Before the Heliodrome forgot how to be a station, Nessa's mother had taught her how to find home
-without signs.
-
-She had been six, too proud to hold a sleeve, too small to see over market crates. Her mother had
-crouched beside her at the mouth of the residential spine and said: count the pressure doors, not
-the advertisements. Advertisements change. Doors keep you alive. Two doors to the laundry smell.
-One more to the warm pipe. Left hand on the rail where the paint chips. If you reach the mural of
-the old mirrors, you have gone too far.
-
-Home was not a number. Home was a sequence of proofs.
-
-Nessa had carried that lesson into every map she later made. She trusted live features over public
-names. Warm pipe. Chipped rail. Draft under a bad seal. The small stubborn facts by which bodies
-survived institutions.
-
-The witness placed the empty stone on the paper overlay.
-
-"Hold the hall in mind," they said. "Not the idea of it. The particulars."
-
-Nessa closed her eyes.
-
-Pressure door. Laundry smell. Warm pipe. Her mother's hand hovering near her shoulder but not
-touching because Nessa had demanded independence. Chipped green paint under her left palm. The
-pride of arriving before being guided. The old mirror mural at the end of the wrong turn, bright
-and scolding.
-
-The stone warmed.
-
-Nessa kept going because the first warmth was only attention. Not transfer.
-
-She remembered the day the pipe went cold and her mother showed her the alternate route. She
-remembered being told that maps were promises made by people who might not be there when the
-promise failed. She remembered asking why anyone trusted maps, and her mother saying, because we
-keep correcting them.
-
-The stone grew heavier.
-
-The memory resisted at the end. It clung to her with the private animal strength of a thing that
-had never expected to become useful. Nessa gripped the edge of the route table until the damaged
-hall steadied around her.
-
-"Again," the witness said, not unkindly.
-
-Nessa gave the memory its last exactness: her mother's voice saying, if you reach the mural, you
-have gone too far.
-
-The stone took it.
-
-Not like theft. Theft had drama. This was administrative. A line moved from one ledger to another.
-
-Nessa opened her eyes.
-
-For a moment she knew something was missing only because the shape of the missing thing remained.
-Pressure door. Laundry. Warm pipe. The words were there. Their order was not. She could define
-them as one defines a place in a report. She could not walk them home.
-
-The witness looked older. "Can you stand?"
-
-"Yes."
-
-"Can you name yourself?"
-
-"Nessa Iral."
-
-"Role?"
-
-"Junior continuity cartographer. Authority-Archivist liaison."
-
-"Where are you?"
-
-She looked at the mural. Its bright painted station bent inward around the uncertain door. The
-answer took one breath too long.
-
-"Deck Six," she said. "East residential spine. Damaged hall."
-
-The witness nodded. "Good."
-
-Nessa took the stone. It pulled at her hand with a small, homely gravity.
-
-"Now we tell the map what it does not want to know."
-
-They returned to the route office by the unsafe way. Nessa carried the stone. The witness carried
-the paper overlay. Neither trusted the public route board to keep them.
-
-When they entered, the night clerk looked from their faces to the cloth pouch and stopped asking
-questions.
-
-Nessa set the stone in the route table's witness socket. The socket had not been used in years;
-Authority systems preferred dynamic ledgers, until dynamic ledgers began approving ships that had
-never docked and corridors that no longer led to their own doors.
-
-The table recognized the stone with a soft chime.
-
-The public watermark rose at once:
-
-*THE HELIODROME IS BEING HELD.*
-
-Nessa placed both hands on the map. "Display local correction. Deck Six east residential spine.
-Damaged hall. Door uncertain. Six people inside."
-
-Amber swallowed red.
-
-The stone brightened.
-
-Chipped green paint. Warm pipe. A voice teaching that doors mattered more than advertisements.
-
-The red returned.
-
-The map trembled. The public sentence pressed against it. Nessa felt the pressure as a weight on
-her sternum. Not metaphor. Weight. Civic memory leaning on a smaller truth and asking it to become
-polite.
-
-"Do not make it polite," she said.
-
-The night clerk whispered, "Who are you talking to?"
-
-"Everyone."
-
-She wrote the correction by hand across the public layer:
-
-*HELD DOES NOT MEAN WHOLE. DECK SIX EAST HALL DAMAGED. LIVE CLERK ROUTES OVERRIDE SAFE CORRIDOR
-DISPLAY.*
-
-The words were too long to become a blessing. Good.
-
-The board tried to shorten them.
-
-*HELD.*
-
-The stone flared.
-
-For one terrible second Nessa smelled laundry and warm pipe, and then the smell vanished so
-completely that she could not remember whether it had been pleasant.
-
-The board corrected itself.
-
-Red lines opened across Deck Six. Not everywhere. Not enough. But where the damaged hall had been
-removed, the map now showed a jagged break and six small resident marks behind it.
-
-The night clerk made a sound like grief.
-
-"Send to live clerks," Nessa said.
-
-"This will scare them."
-
-"Yes."
-
-"The director will revoke your key."
-
-"Send it."
-
-The clerk sent it.
-
-Across the concourse, every local pane on Deck Six flickered. The large wall still said the
-Heliodrome was being held. Beneath it, in smaller uglier text, Nessa's correction appeared with
-all its inconvenient nouns.
-
-People looked up.
-
-That was the first cost.
-
-## V. Unclean Truth
-
-Fear moved faster than route discipline.
-
-It passed through the water queue in a visible shiver. Heads lifted. Cards dropped. A woman pulled
-her child away from a wall as if the wall had touched them first. Someone shouted that the
-Authority had hidden the damage. Someone else shouted that the Archivists had known. A man near
-the lift tried to force the doors open because safe route no longer meant safe and therefore no
-sign could be trusted.
-
-The floor dipped.
-
-Nessa felt the Heliodrome hear the crowd and consider becoming what they feared.
-
-Mael's voice entered the concourse from the public channel before panic joined into one body.
-
-"This is Mael Ivar for the Heliodrome Authority. Local route correction is active for Deck Six
-east. Follow live clerks. Do not generalize local damage. Repeat: do not generalize local damage.
-Held does not mean whole. Whole does not mean unattended. Follow live clerks."
-
-Nessa gripped the table.
-
-He had used her sentence.
-
-He had also caged it.
-
-Below, the sector clerks moved like people holding a net in high wind. Name. Deck. Destination.
-Return route. They added one more line now: live clerk over board. Live clerk over board.
-
-The floor stopped dipping. It did not settle fully.
-
-In the map, the east hall blinked red.
-
-"Maintenance at the door," the night clerk said. "They have your correction."
-
-Nessa opened the live audio.
-
-Static first. Then a maintenance worker's breath, loud inside a mask. "Door is folded. Witness?"
-
-The Archivist beside Nessa leaned over the channel. "Present."
-
-"We hear knocking."
-
-"Name the frame," the witness said.
-
-The worker began: "Residential-grade pressure door. Manual latch. East spine utility access.
-Hinge on station-left."
-
-The Heliodrome disliked station-left. The map twisted.
-
-Nessa slapped her palm over the route table's red mark. "Hinge on station-left," she repeated.
-
-The stone answered with a pulse of lost hallway. Not the memory itself. Only the cavity it had
-left.
-
-On the map, the door held one shape.
-
-"Cutting," the worker said.
-
-The audio filled with tool whine. Then a scream, short and furious. Nessa could not tell whether
-it was pain or relief.
-
-"First resident out," the worker said. "Second. Third."
-
-The crowd in the concourse had quieted enough to listen. That, too, was dangerous. Attention drew
-pressure. But this attention had names attached.
-
-Fourth. Fifth.
-
-A pause.
-
-The map showed one mark still inside.
-
-"Sixth is behind the duplicated frame," the worker said.
-
-The witness closed their eyes. "Do not chase the duplicate."
-
-"They're answering from there."
-
-"Of course they are. That is what duplicates do."
-
-Nessa looked at the mark. It had begun to pale.
-
-The board suggested, helpfully:
-
-*AREA MANAGED.*
-
-"No," Nessa said.
-
-She reached for the stone.
-
-The witness caught her wrist. "You already paid."
-
-"Not enough."
-
-"Enough for the map. Not enough for rescue."
-
-The distinction was brutal and clean. Nessa wanted to hate it. She did not have time.
-
-The maintenance worker spoke again, voice thinner. "We can hold the first frame or cut toward the
-voice. Not both."
-
-The live channel waited.
-
-All institutional speech failed Nessa at once. Authority had procedures. Archivists had doctrine.
-Neither could choose without becoming guilty.
-
-She looked at the map. Five resident marks had crossed into the safe loop. One remained behind
-the duplicate. If the worker abandoned the first frame, the hall might fold again and take
-everyone still in the threshold. If they held it, the sixth mark might thin out of the route.
-
-"Hold the first frame," Nessa said.
-
-The witness lowered their head.
-
-On the audio, the worker did not argue. "Holding."
-
-The sixth mark flickered.
-
-A voice came through then, faint but human. "Tell my sister I was not lost."
-
-No one in the route office moved.
-
-Nessa said, "Name?"
-
-Static.
-
-"Name," she repeated.
-
-The voice gave one. The map caught it as a small black point, not a route, not a rescue, only a
-record.
-
-Then the duplicate door closed around the sound.
-
-The first frame held.
-
-Five residents and four workers exited into the west loop. One person did not. The map no longer
-pretended otherwise.
-
-The concourse below understood in pieces. Relief first. Then anger. Then the quieter, heavier
-realization that the corrected route had saved people and still left someone behind.
-
-Trust did not break like glass. It lost density.
-
-Nessa felt it happen to the Authority channel. The public sentence remained on the wall, but
-people no longer leaned on it with their whole weight. Some looked to live clerks first. Some
-looked at walls with suspicion. A few refused to move until a human hand marked the floor.
-
-The Heliodrome trembled under the redistributed burden.
-
-Not collapse.
-
-Not stability.
-
-Work.
-
-Mael's private text arrived on her pane.
-
-*Director wants your key.*
-
-Nessa stared at it until the letters stopped shifting.
-
-Another line followed.
-
-*I told her the map still needs someone it has not learned how to flatter.*
-
-She did not answer. She was afraid gratitude would make him easier to forgive than he should be.
-
-## VI. The Ugly Map
-
-By night cycle, the route office had two maps.
-
-The public one remained amber, because people still needed corridors they could walk without
-stopping every three meters to decide whether obedience was betrayal. It showed live-clerk routes,
-water queues, clinic access, and the safer loops that remained safer only while named.
-
-Beside it, pinned under old magnets, Nessa kept the ugly map.
-
-Paper. Ink. Red for damage. Black for lost. Gray for uncertain. No amber.
-
-The night clerk disliked looking at it. Everyone disliked looking at it. That was part of its
-usefulness.
-
-Deck Six had a black point now where the duplicated door had closed. Nessa wrote the resident's
-name beside it in the smallest steady script she could manage. She did not know the sister. She
-did not know whether the message would reach her. But the map would not say area managed.
-
-The Archivist witness sealed the memory stone in a gray pouch.
-
-"It should go to the lower archive," they said.
-
-"No."
-
-The witness looked at her.
-
-"The route table still needs it."
-
-"It is your memory."
-
-Nessa tried to summon the hallway: pressure doors, laundry smell, warm pipe. The items came as a
-list without gravity. If she had to find that childhood door now, she would need a clerk.
-
-"Was," she said.
-
-The witness accepted the correction.
-
-On the public wall, Mael's revised night bulletin appeared:
-
-*The Heliodrome is being held by active work. Held does not mean whole. Follow live clerks. Report
-what changes.*
-
-It was better than the first sentence. It was also weaker. People repeated it with less comfort.
-The station received it unevenly. Some corridors steadied. Others flexed, irritated by the loss
-of simplicity.
-
-Truth was not kinder than lies. It only failed differently.
-
-Nessa's personal channel chimed. Residential origin. Her mother.
-
-She let it ring twice before answering.
-
-"Nessa?"
-
-"I'm here."
-
-"The route board says your old block is under live-clerk movement only." Her mother tried to keep
-her voice plain. She had taught Nessa that plainness could be a handrail. "Are you coming home?"
-
-Home.
-
-The word opened onto reports.
-
-Residential block. Pressure doors. Laundry. Warm pipe. Data without path.
-
-Nessa looked at the ugly map. She could find the old block from here if she traced the public
-layers, checked the clerk posts, asked three living people to confirm the way. She could not feel
-the route inside herself.
-
-"Not tonight," she said.
-
-"Are you safe?"
-
-No one on the Heliodrome was safe enough for the word.
-
-"I have a live route," Nessa said.
-
-Her mother was silent for a moment. Then, softly, "That is not what I asked."
-
-"I know."
-
-The line carried breath and the faint vibration of a wall deciding whether to be kind.
-
-"Count the pressure doors," her mother said.
-
-Nessa closed her eyes.
-
-There should have been a warmth then, a private answer rising from childhood: two doors to the
-laundry smell, one more to the pipe, left hand on the rail. Instead there was only the knowledge
-that she had once known it.
-
-"I will," Nessa said.
-
-She did not tell her mother what the correction had cost. Not yet. Some truths were not withheld
-because they were lies. Some were held until there was enough floor beneath them.
-
-After the call, Nessa wrote one more line at the bottom of the ugly map:
-
-*A safe route is not the same as an unwounded station.*
-
-She stared at the sentence. Too clean.
-
-She crossed out *safe* and wrote *walkable*.
-
-Then she crossed out *unwounded* and wrote *whole*.
-
-The final line was uglier. Better.
-
-*A walkable route is not the same as a whole station.*
-
-The paper accepted it. The wall did not copy it. The public panes did not smooth it into comfort.
-For now, it remained where a tired hand had put it, fragile and exact.
-
-The Heliodrome hummed around her, held by memory, correction, anger, recitation, and one missing
-hallway from a woman's private life. Somewhere in Deck Six, a damaged door had become a black
-point that would not be erased. Somewhere else, a crowd trusted the Authority less and the live
-clerks more. Somewhere beneath all of it, the station continued to fail.
-
-Nessa sharpened her pencil.
-
-The next route update was due in twelve minutes.
-
-She kept the ugly map open.
+**END**
