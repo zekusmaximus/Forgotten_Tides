@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: The Public Weight of a Private Lie
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 summary_50: A Heliodrome bulletin writer tells his mother he is not afraid, and the station starts to stand on it.
 summary_200: "Eleven days after the rescue, Mael Ivar gets an honest bulletin past acting director Hedda Brannic, who needs the elders of Deck Three to stay in quarters because their recitation holds up the east market. Mael does not tell her that his mother, Linnet, lives there. When Linnet asks if he is afraid, he says no. She tells her corridor, the neighbors unpack beside freezing walls, and the station writes the sentence up. Mael goes down and admits that he is afraid. The corridor starts to come apart until Linnet says she invented his first answer. He lets her take the blame, leads everyone out on his restored word, and lets the lie stand."
 cross_refs:
@@ -59,7 +59,7 @@ events:
   - id: event-story-0014-001
     timestamp: T0
     summary: "Mael Ivar gets soft walls and changed stairwells into a public bulletin. Hedda Brannic adds that residents should remain in their quarters. Asked whether there is anything else on Deck Three, Mael says no."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
@@ -71,7 +71,7 @@ events:
   - id: event-story-0014-002
     timestamp: T0+second watch
     summary: "Mael reads the first voiced bulletin since the rescue. The station and its residents shorten it until the specific warnings drop out."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
@@ -83,7 +83,7 @@ events:
   - id: event-story-0014-003
     timestamp: T0+fourth watch
     summary: "Linnet Ivar asks Mael whether he is afraid, and he says no. She tells her corridor. Neighbors who had packed unpack, and the wall takes up the sentence."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
@@ -95,7 +95,7 @@ events:
   - id: event-story-0014-004
     timestamp: T0+sixth watch
     summary: "Mael tells the corridor that he is afraid, and it starts to come apart. Linnet says that he never denied it and that she lied. He does not correct her. The residents follow his voice to the stair, and what they recite on the way is spent."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
@@ -107,7 +107,7 @@ events:
   - id: event-story-0014-005
     timestamp: T0+sixth watch, after the evacuation
     summary: "With nobody reciting below it, the east market is lost. A key-cutter who stayed because of the bulletin comes out without his name. Brannic bars Linnet from recitation, and Mael lets the report stand."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
@@ -120,7 +120,7 @@ events:
   - id: event-story-0014-006
     timestamp: T0+next first watch
     summary: "The south corridor's inner side has gone in the night with nobody in it. Mael has the chance to clear his mother's name and does not take it. She asks the Deck Three clerk, and not him, whether the bulletin is true."
-    canon_tier: draft
+    canon_tier: primary_canon
     source: stories/short_story/the_public_weight_of_a_private_lie/manuscript.md
     involved_entities:
       - story-0014
@@ -140,13 +140,13 @@ continuity_notes:
   - Public sentences act as civic memory under mechanics/MEMORY_PHYSICS.md, section 1.1. This is not a new law or a technical system, and no device in the story tests what anyone feels or whether anything is true.
   - The narration says that Mael lied to his mother and that she took the blame for it. The Deck Three clerk knows it too. Hedda Brannic knows what he told his mother and files the other account.
   - The key-cutter's name and the Deck Three clerk's name are left out on purpose. Mael was told the first and did not catch it.
-  - The unnamed Archivist witness matches the one in draft story-0016 (gray robe, maintenance boots, dull stone). The Archivist Orders gain no new doctrine, hierarchy, or named group.
+  - The unnamed Archivist witness matches the one in story-0016 (gray robe, maintenance boots, dull stone). The Archivist Orders gain no new doctrine, hierarchy, or named group.
 bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#33-conceptual-dementia-structures
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#77-heliodrome-rules
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#1-canonical-timeline-of-events
 metadata:
-  status: draft
+  status: canonical
   word_count: 5318
   author: AI Generated (Codex)
   created: '2026-07-07T00:00:00.000Z'

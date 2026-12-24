@@ -19,6 +19,8 @@ that story's `manuscript.md`.
 **Update, later the same day:** the author approved the revision, and it is recorded in
 section 10. The scores and line numbers in sections 1 to 9 belong to the text at commit
 `e424e8c`. The revised story is scored in section 11: **59/70 with D = 4, Promote after fixes.**
+After those fixes a second new reader scored it at 61/70, and it is now `primary_canon`
+(section 12).
 
 ## 1. Scope and baseline
 
@@ -470,3 +472,118 @@ It could see that the story had been revised and scored before, but not the scor
 opinion of it. It read eight stories in full and only the summaries and endings of eleven others,
 so its search for repeated images is weaker there. I checked every line cited in this section
 against the file.
+
+## 12. Second rescore and promotion of story-0014
+
+**Authorization.** The author approved applying the fixes in section 11, a rescore by a new
+reader, and promotion if the story reached Promote: a total of at least 60, D of at least 4, and
+no hard-gate failure.
+
+**Text scored:** commit `99b1838`, 5,320 words. In this section `0014:n` means a line in that
+version. The promoted file has the same line numbers.
+
+**What was applied before scoring:** U1 to U13. U14 was not, so the mother's "That is not what I
+asked" stays.
+
+| Criterion | First review | After revision | After U1 to U13 | Points | Evidence for the final score |
+|-----------|--------------|----------------|-----------------|--------|------------------------------|
+| A Metaphysical fidelity | 3 | 4 | 4 | 12 | Text fails first, then the stair and direction, then the rooms (0014:582-586, 700-702). Deduction: recitation in the evenings costs the reciters their walls (0014:236), while recitation on the way out costs them memories (0014:649-651), and the difference is not explained. |
+| B Bible compliance | 4 | 5 | 5 | 15 | The station is not cured, and each large steadying is paid for. |
+| C Tonal fidelity | 3 | 4 | 4 | 8 | Deduction: about eight dry jokes, where the style guide asks for few. |
+| D Craft and structure | 2 | 4 | 4 | 8 | See below. |
+| E Cross-canon coherence | 3 | 4 | 5 | 10 | No contradiction found. The first reader's reason for a 4, the missing clerics, was fixed. |
+| F Repository hygiene | 3 | 4 | 4 | 4 | Deduction: no place, faction, or lore file records the new facts about the station. |
+| G Canon value | 2 | 4 | 4 | 4 | Brannic, Linnet, and the clerk can carry later stories. |
+| **Total** | **42** | **59** | **61 / 70** | | |
+
+Hard gates: PASS
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**
+
+**Why D is 4.** Every scene changes something that cannot be undone. The climax turns twice, and
+each turn has a cause on the page. **Why not 5.** Scene II makes one point four times, and the
+largest loss, the market, happens out of sight. **Why not 3.** No scene is slack, the ending is
+not soft, and three explaining sentences are not a habit.
+
+**How firm this is.** The margin is one point. A drop of one in A, B, C, D, or E would put the
+total at 58 or 59. The two readers of the revised story agreed on every criterion except E. The
+second reader named C as the least certain score, where a 5 would make 63, and A as the main risk,
+where a 3 would make 58. This reader could also see that promotion was hoped for, and said it set
+that aside.
+
+**Nearest stories.** Story-0010: two full matches of five and two partial. Story-0020: three
+partial. The threshold is four.
+
+**Where the readers differ.** The first found this narrator clearly distinct from story-0020's.
+The second says that he notices different things but sounds the same, and that stories 0010, 0014,
+and 0020 read in a row sound like one narrator. That is not a fault in this story. It is a reason
+to give the next one a different voice.
+
+### Two corrections made after scoring
+
+The reader found two failing ledger rows, so both were fixed before the text locked. The promoted
+prose therefore differs from the scored prose in these two sentences, and in nothing else.
+
+| Line | Scored | Promoted | Reason |
+|------|--------|----------|--------|
+| 700 | "They were all up by the middle of the night" | "The rest were all up by the middle of the night" | The sentence goes on to say that none of them had run. In the first group, the man from Twelve did (0014:585-586). |
+| 754 | "His mother heard it through to the end with her head a little on one side." | "His mother listened to it with her head a little on one side." | The bulletin ended here and then ended again in the last sentence (0014:768). |
+
+### What the promotion changed
+
+- **Prose:** only the two sentences above. SHA-256 of the text after the frontmatter:
+
+```text
+d6e9b6b565405ae1abff35e5dd31f70dbbfe4eda330c311fcd4a33f7ef1ff2ff
+```
+
+- **Manuscript frontmatter:** the tier and status fields, `retrieval_role`, and the tier of its
+  six events. The original formatting was kept after confirming that its parsed values match the
+  promotion tool's output, apart from the modification time. One note no longer calls
+  story-0016 a draft, so that it cannot go stale.
+- **Two profile lines:** Linnet's and Mael's profiles said that the whole corridor was gone. Only
+  the sleeping rooms are.
+- **Events:** the six stay local. None was added to `data/timeline/events.yaml`.
+- **Lists:** `stories/README.md`, `docs/STORY_OPPORTUNITIES.md`, and
+  `docs/EDITORIAL_REVISION_PLAN.md` now count the story as primary canon.
+- **Review contract:** its notes on story-0014 were out of date and have been replaced.
+
+### What it did not change
+
+- `char-0018` Mael Ivar, `char-0034` Hedda Brannic, and `char-0035` Linnet Ivar stay
+  `speculative`. Each needs separate approval, and all three are now listed in
+  `docs/governance/provisional_profiles.md`.
+- `atlas/Heliodrome.md` still records neither the lost market nor the lost rooms.
+- The Heliodrome plate follows a rule of showing primary canon only
+  (`design/map/CARTOGRAPHIC_BRIEF.md`, Q29), and that entry still calls this story's deck details
+  a draft. They are now eligible to be drawn. Whether to draw them is the author's choice.
+
+### What this locks for draft story-0016
+
+- The east market and forty sleeping rooms on Deck Three are gone, and about four hundred people
+  have been moved. Story-0016 mentions none of this.
+- It has to give up "That is not what I asked" (0016:919).
+
+### Weak rows left in the text
+
+- **The market.** "You'll have heard the market" (0014:669) refers to a sound that the corridor
+  scene never records. This came from my own fix, U6.
+- **Asking twice.** If his mother had been lying about his answer, why did she ask him again in
+  front of everybody (0014:558-560)? Nobody wonders.
+- **The last sentence.** Both readers had to work out who "They" are (0014:768).
+- **The count of twenty-three.** Deck Three had stopped reporting, and the text does not say how
+  Brannic knows (0014:416, 470).
+
+### Optional wording, not applied
+
+None is required. The first three are worth making, and it is easiest to do so before the
+promotion is merged.
+
+| Line | Current | Proposed | View |
+|------|---------|----------|------|
+| 588 | "The floor leaned." | "Overhead something heavy went over, and then a great many things went after it. The floor leaned." | Apply. It gives line 669 its sound, and puts the loss of the market in the scene. |
+| 607 | "because he did not like to say it of me." | "because he did not like to say it of me. So I asked him again out here, where you could all hear him." | Apply. It closes the gap in her story. The wording is mine. |
+| 768 | "They had got as far as the stairwells" | "The two of them had got as far as the stairwells" | Apply. Both readers stumbled here. |
+| 526-527 | "On the other side of that wall" | "On the other side of the far wall" | Optional. |
+| 689-690 | "She knew perfectly well what he had said at fourth watch. She had put it on this same pane" | "She had put the other answer on this same pane" | Leave. The reader needs to be sure that Brannic knows. |
+| 670 | "It took a quarter of an hour, and we got them out" | "It took a quarter of an hour, and the clinic stair after it, and we got them out" | Leave. It adds a second loss that nothing later uses. |

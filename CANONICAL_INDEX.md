@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T01:21:35.871Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T01:54:13.902Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -287,6 +287,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0011` - The Quiet Census (story, primary_canon, weight 110, `stories/short_story/the_quiet_census/manuscript.md`)
 - `story-0012` - The Mercy Doctrine (story, primary_canon, weight 110, `stories/short_story/the_mercy_doctrine/manuscript.md`)
 - `story-0013` - The Smallest Burn (story, primary_canon, weight 110, `stories/short_story/the_smallest_burn/manuscript.md`)
+- `story-0014` - The Public Weight of a Private Lie (story, primary_canon, weight 110, `stories/short_story/the_public_weight_of_a_private_lie/manuscript.md`)
 - `story-0015` - The Halix Aftermarket (story, primary_canon, weight 110, `stories/short_story/the_halix_aftermarket/manuscript.md`)
 - `story-0017` - The Loss Ledger (story, primary_canon, weight 110, `stories/short_story/the_loss_ledger/manuscript.md`)
 - `story-0019` - The Miniaturist's Name (story, primary_canon, weight 110, `stories/short_story/the_miniaturists_name/manuscript.md`)
@@ -357,7 +358,6 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0005` - The Liturgy of Rust (story, draft, weight 65, `stories/short_story/the_liturgy_of_rust/manuscript.md`)
 - `story-0006` - The Anchorless Tide (story, draft, weight 65, `stories/short_story/the_anchorless_tide/manuscript.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
-- `story-0014` - The Public Weight of a Private Lie (story, draft, weight 65, `stories/short_story/the_public_weight_of_a_private_lie/manuscript.md`)
 - `story-0016` - The Lie That Learned the Hallway (story, draft, weight 65, `stories/short_story/the_lie_that_learned_the_hallway/manuscript.md`)
 - `story-0018` - The Navigator Who Forgot Enough (story, draft, weight 65, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
 - `term-0022` - Continuity Cleric (term, draft, weight 65, `data/lexicon/terms.yaml`)
