@@ -357,7 +357,7 @@ from this list; a flag here is a reason to look, not a score.
   Verify these edges against current `references` before scoring.
 - story-0018 (`The Navigator Who Forgot Enough`) was rebuilt on December 24,
   2026. Its earlier flags, the witness stone and "three pulls ago," no longer
-  apply. The rebuild has not been scored. Compare it with primary story-0016,
+  apply. The rebuild is still a draft. Compare it with primary story-0016,
   which also brings one person back from a failing edge and loses another.
 - Primary story-0016 (`The Lie That Learned the Hallway`) was rebuilt before
   promotion, and its earlier flags no longer apply. It is told aloud by one

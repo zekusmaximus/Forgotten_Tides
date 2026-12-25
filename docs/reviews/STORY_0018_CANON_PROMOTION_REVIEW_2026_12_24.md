@@ -17,8 +17,9 @@ it 32, with D = 2, and failed it at the same gate. Wording fixes alone would lea
   proposes a revision built on them.
 
 **Sections 1 to 9 are about the old text,** at commit `ea92a38`, and their line numbers point there. The
-author then chose the rebuild. [Section 10](#10-rebuild-of-story-0018) describes it, and it has not been
-scored.
+author then chose the rebuild. [Section 10](#10-rebuild-of-story-0018) describes it, and
+[section 11](#11-rescore-of-story-0018-after-the-rebuild) scores it: **59/70, craft 4, no hard-gate failure,
+Promote after fixes.** The story is still `draft`.
 
 Citations such as `0018:312` give a line in that story's `manuscript.md`. Bare line numbers mean 0018.
 
@@ -412,3 +413,108 @@ canonical profile does not mention these events. If the story is promoted, both 
 - **The Holt appeal** in section I assumes a little knowledge of story-0007.
 - **Section III is over 40 percent of the story.**
 - **I wrote both this review and the rebuild,** so this section is not an independent opinion.
+
+## 11. Rescore of story-0018 after the rebuild
+
+Text scored: commit `45cdf9d`, 4,790 words. In this section `0018:n` means a line in that version. The author
+asked for it on December 24, 2026: **"have a new reader rescore story 0018."** The scorer was a new AI reader,
+because I wrote both the review and the rebuild.
+
+| Criterion | Before | Rescore | Points | Evidence for the rescore |
+|-----------|--------|---------|--------|--------------------------|
+| A Metaphysical fidelity | 0 | 4 | 12 | No new law. Deduction: cups and floors sag beside Nim indoors, but a clip and a suit work in the Void. "It all just goes on by itself" (0018:443) reports this and does not explain it. |
+| B Bible compliance | 4 | 5 | 15 | No locked character or place appears, and nothing that was lost returns. |
+| C Tonal fidelity | 3 | 4 | 8 | The humor holds under pressure. Deduction: sections II and IV have no physical sign of coherence or decay, and the jokes come thickly before the launch. |
+| D Craft and structure | 3 | 4 | 8 | See below. |
+| E Cross-canon coherence | 3 | 4 | 8 | No hard contradiction. Deduction: two tensions, with 0007 and with the atlas. See below. |
+| F Repository hygiene | 2 | 4 | 4 | Deduction: the summary and one profile each make a claim that the prose does not support. |
+| G Canon value | 2 | 4 | 4 | Deduction: the lamp boom, the lock room, and the telling of things appear in no other file. |
+| **Total** | **34** | **59 / 70** | | |
+
+Hard gates: PASS. Things softening beside Nim is `lore/SPECIES_OVERVIEW.md:94-95`. Telling a thing its purpose has
+primary precedent in story-0022, where a recited rail "remembers it is for holding" (0022:371).
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes.** The total is one point below the Promote band. Every required fix is
+wording or metadata.
+
+**Why D is 4.** Every section costs something that cannot be undone, and the ending is not soft. **Why not 5.** The
+climactic act is blurred by a sentence about habit in the same tense (0018:547-550), and Lira never tries the one
+authority that Nim obeys, the card. **Why not 3.** The explaining is confined to single lines.
+
+**What the reader understood unaided.** The crisis came through on a first reading: who holds the lever, the clip,
+and the tape, why Lira hauls, and why Nim pushes Keast away. There was one stumble. "She went for the little finger"
+(0018:548) read as the act itself, and then the act happened again at 0018:552. The reader took the ending to mean
+that Lira will not restart the work that wore Nim out, and that this time she is the one who is asked. That is the
+intended ending.
+
+**My own scores,** fixed before I opened the report, were the same on every criterion. That is weak support. I wrote
+the text, both scorers are AI readers, and I missed the blurred act, the card, and the two claims under F.
+
+### The two tensions under E
+
+- **"She asked three times, always" (0018:311).** In primary 0007 the deciding question is asked once (0007:458).
+  X1 removes the conflict.
+- **The atlas calls the Void an "absolute risk for all but amnesiacs"** (`atlas/Void_Regions.md:14`). Nim moves
+  freely there, as it says, and still loses Lira, the card, and the promise. `lore/SPECIES_OVERVIEW.md:106` says that
+  amnesiacs "sometimes vanish into drift," so the two can stand together.
+
+### The weak points from section 10
+
+- **The climax asks for three things at once.** The reader followed it, apart from the stumble above.
+- **The shape it shares with 0016.** Three of the five points match: premise, climactic act, and cost. The threshold
+  for a finding is four. The opponent and the last image differ.
+- **Nim's sweetness.** The story leans on it a little in section II, where the reader called the spelling question
+  the sweetest beat. Otherwise the feeling is earned, because the charm turns out to be exhausting work.
+- **The Holt appeal and the length of section III.** The reader skimmed nothing and raised neither.
+
+### Other echoes
+
+None of these needs a change, but the next story should stay away from them.
+
+- Three and a wait: 0016:185-187 and 0018:311-312.
+- "The dock clamps are asking what they're for" (0022:713), and Nim's "What's this for?"
+- Watching something until it is too small to see: 0004:566, in *The Light Inheritance*, and
+  0018:653.
+- The plain, dry narration is close to 0010, 0014, and 0016.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| X1 | 0018:311 | "She asked three times, always, and left a space after each one" | "She asked three times, and left a space after each one" | Clears the tension with 0007. The next sentence still calls it her own habit. |
+| X2 | 0018:12 | "Out there Nim is not hurt. For the first time nothing needs telling, and they want to stay." | "Out there, for the first time, nothing needs telling, and they want to stay." | The same summary lists what Nim loses. |
+| X3 | `characters/Judith_Stroud.md:70-71` | "She thinks that Keast's light went out while she was watching it." | "She thinks that Keast's light had gone out of sight by the time she left the window." | She knows that he has air until night. My mistake. |
+| X4 | 0018:63 | "T0+2 hours" | "Later the same day" | The prose gives no such time. The reader passed this row, and I found it. My mistake. |
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| X5 | 0018:548-549 | "She went for the little finger. She bent it back, and kept talking, and the rest of the hand came after it." becomes "The thing to do was to bend back the little finger and keep talking, and the rest of the hand came after it." | Apply. It leaves one live act. The reader's version used "you," which is how story-0016 explains its trade, so this wording is mine. |
+| X6 | 0018:543 | "Come in now, Nim," said Lira. becomes "It's on the card, Nim," said Lira. "Come in anyway." | Apply. It is the best suggestion in the report. Nim's answer then shows that the card does not reach them out there. |
+| X7 | 0018:271 | "They sat down on the bed." becomes "They told the bed what it was for, and sat down on it." | Apply. It puts a physical sign in section II, and it shows the work before Nim complains of it. The wording is mine. |
+| X8 | After 0018:662 | Add: "Lira wrote down what she had done, and what she had told Nim, and sent it to the Fleet over her own name. She left out the window. Nobody had come about it yet." | The author's choice. The reader asked who holds Lira to account when the lay brother saw it all. This answers it and leaves the outcome open, but it adds a fact. I lean toward it. The wording is mine. |
+
+### Where I disagree with the reader
+
+The reader's fourth required fix adds a sentence to canonical `atlas/Void_Regions.md`: "An amnesiac can still lose what
+they have left." It says that if the author declines, the tension should be recorded instead. I would decline. The
+author has already settled that the lore is literally true and needs no new wording (section 8, decision 2), and
+`lore/SPECIES_OVERVIEW.md:106` already allows for loss. The tension is recorded above.
+
+### Before promotion
+
+- **59 is one point short, and landing the fixes does not raise the score by itself.** X1 to X4 answer the deduction
+  under F and half of the one under E, so the text should be scored again after they are in.
+- **The author would be locking five things:** that the Void can take what an amnesiac has left, that they may speak
+  more easily there, that a person can steady an object by telling it its purpose and is tired by it, that the Fleet
+  keeps lamps at Solace, and that a patient's Remembrancer can refuse for them.
+- **The strongest reason not to promote it,** in the reader's view, is that later stories will want to reuse it by
+  sending in somebody who has forgotten enough. It judged that this is not enough to hold the story back, because
+  the story shows the price and Nim's profile already warns against it.
+- The three profiles stay `speculative` until their claims are reviewed separately.
+
+**Independence of this reader.** It reported opening nothing on the barred list. The review instructions told it that
+the story had been rebuilt, and both they and my brief named 0016 as a comparison, so that finding was prompted. It
+did not run `npm run validate:ci`. I had run every step of it on this text before the commit, with no failures. I
+checked the lines it cites against the files.
