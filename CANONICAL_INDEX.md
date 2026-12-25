@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T22:40:11.606Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T23:17:57.852Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -243,6 +243,10 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0036` - Agda Pike (character, primary_canon, weight 110, `characters/Agda_Pike.md`)
 - `char-0037` - Wim Tolliver (character, primary_canon, weight 110, `characters/Wim_Tolliver.md`)
 - `char-0038` - Rafe Danby (character, primary_canon, weight 110, `characters/Rafe_Danby.md`)
+- `char-0041` - Indre Lowry (character, primary_canon, weight 110, `characters/Indre_Lowry.md`)
+- `char-0042` - Mira Calvent (character, primary_canon, weight 110, `characters/Mira_Calvent.md`)
+- `char-0043` - Dorit Calvent (character, primary_canon, weight 110, `characters/Dorit_Calvent.md`)
+- `char-0044` - Nell Tamm-Harrin (character, primary_canon, weight 110, `characters/Nell_Tamm-Harrin.md`)
 - `event-0001` - The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0002` - Corridor instability detected; Tari fades semi-permanent; Rell performs illegal zero-anchoring and burns one anchor to stabilize. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0003` - Galley aftermath; Sutira and Estavan confront Rell; Heliodrome telemetry shows conceptual dementia expanding. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
@@ -347,6 +351,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0032` - Synod Lamp (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0035` - Lineage Registration (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0036` - Reliquary Chip (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
+- `term-0037` - Cut Note (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 
 ### Active Drafts
 - `lore-doctrine-empty-stars-continuity-brief` - The Doctrine of Empty Stars - Continuity Brief (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/continuity_brief.md`)
@@ -377,16 +382,11 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
-- `term-0037` - Cut Note (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0041` - Indre Lowry (character, speculative, weight 60, `characters/Indre_Lowry.md`)
-- `char-0042` - Mira Calvent (character, speculative, weight 60, `characters/Mira_Calvent.md`)
-- `char-0043` - Dorit Calvent (character, speculative, weight 60, `characters/Dorit_Calvent.md`)
-- `char-0044` - Nell Tamm-Harrin (character, speculative, weight 60, `characters/Nell_Tamm-Harrin.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
 

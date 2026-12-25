@@ -13,6 +13,7 @@ cross_refs:
   characters:
     - char-0008
     - char-0009
+    - char-0041
   locations:
     - loc-0010
   factions:
@@ -20,6 +21,7 @@ cross_refs:
   mechanics:
     - mech-0003
   stories:
+    - story-0003
     - story-0007
 references:
   characters: []
@@ -36,3 +38,5 @@ metadata:
 ---
 
 The order's general hospice mandate, pilot counseling, mediation and transformation doctrine follow `lore/POLITIES_AND_FACTIONS.md` section 6. Story-0007 is primary canon and establishes Lira and Maren's local, contested release episode at Solace Hospice. Approval of that story does not independently approve the full profiles of those people and place or turn the local consent assessment into a universal procedure.
+
+*The Tuner of Last Lights* (story-0003) is set in another house of the order, which the story does not name. It is not Solace Hospice. In that house the tuner decides whether a memory stone is used, and cannot be overruled or asked for reasons before the morning. Indre Lowry, who tunes there, got the house to agree to that. Nothing shows that the order does the same anywhere else.

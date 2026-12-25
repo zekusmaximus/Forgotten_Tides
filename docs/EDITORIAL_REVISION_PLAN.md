@@ -93,6 +93,12 @@ Wim Tolliver (`char-0037`), and Rafe Danby (`char-0038`), within the limits in t
 [claim review](reviews/STORY_0016_PROFILE_CLAIM_REVIEW_2026_12_24.md), and two paragraphs in the
 Heliodrome's file on the lost hall and how a crew holds a failing frame.
 
+On December 25, 2026, the author approved Indre Lowry (`char-0041`), Mira Calvent
+(`char-0042`), Dorit Calvent (`char-0043`), Nell Tamm-Harrin (`char-0044`), and Cut Note
+(`term-0037`), within the limits in their
+[claim review](reviews/STORY_0003_PROFILE_AND_TERM_CLAIM_REVIEW_2026_12_25.md), and one paragraph
+in the Remembrancers' file (`fact-0006`) on the unnamed hospice in story-0003.
+
 ## Preserved editorial boundaries
 
 - Story-0007's signed consent assessment is Lira's local, disputed judgment.
@@ -133,7 +139,7 @@ rebuilt and no longer mentions Halix.
 | --- | --- | --- |
 | 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their profiles and terms were [reviewed and settled](reviews/RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md) on December 25, 2026. Only Ostra-Vael is still speculative. |
 | 0018 | [Reviewed, rebuilt, and scored](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): two independent readers gave the rebuild 59/70. The author retired it on December 25, 2026. | Retired (`deprecated`), and its three profiles with it. |
-| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims; the four story-0003 profiles and the draft Cut Note term. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's

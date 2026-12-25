@@ -1,8 +1,10 @@
 # Claim review: Indre Lowry, Mira Calvent, Dorit Calvent, Nell Tamm-Harrin, and Cut Note
 
-**December 25, 2026. Nothing here is applied. Every choice waits for the author.**
+**December 25, 2026. The author approved all six choices, and they are applied.** Section 10 is
+the record. Sections 1 to 9 are the review as it stood before the decision, so quoted profile
+text and line numbers there mean the earlier files.
 
-| Choice | Entry | Status | Recommendation |
+| Choice | Entry | Status at review | Recommendation |
 |--------|-------|--------|----------------|
 | A | `char-0041` Indre Lowry | speculative | Approve with the text in section 2 |
 | B | `char-0042` Mira Calvent | speculative | Approve with the text in section 3 |
@@ -423,5 +425,27 @@ For the test, the proposed text was applied to scratch copies of the repository.
 | F | Section 7 paragraph added to a canonical file | The order's file does not mention the second house |
 
 Approval makes an entry primary canon within its stated limits. It would also update the provisional
-register and the editorial plan, and rebuild the generated files. This review changes no profile, term,
-status, or faction file.
+register and the editorial plan, and rebuild the generated files.
+
+## 10. Approval and implementation
+
+On December 25, 2026, asked whether to keep story-0003 and approve this review or to retire the story,
+the author answered: **"keep 0003 and approve all six"**.
+
+| Choice | Applied |
+|--------|---------|
+| A | Section 2 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| B | Section 3 summaries, `continuity` block, body, and link change; `metadata.status: canonical` |
+| C | Section 4 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| D | Section 5 summaries, `continuity` block, body, and link changes; `metadata.status: canonical` |
+| E | Section 6 definition, `canonical_source`, and source comments; `status: canonical` |
+| F | The paragraph in section 7, and `char-0041` and `story-0003` in `cross_refs` |
+
+- The text is as proposed, and the six files are identical to the tested copies. IDs, names, tags,
+  and creation dates did not change.
+- `docs/governance/provisional_profiles.md` and `docs/EDITORIAL_REVISION_PLAN.md` now record the
+  approvals.
+- No manuscript, event, mechanics, lore, atlas, or map file changed.
+
+Approval covers the stated limits only. The open points listed at the end of sections 2 to 6 are
+still open. Why the note stopped in Mira's hand is one of them.

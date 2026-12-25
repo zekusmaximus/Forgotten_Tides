@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T22:40:11.606Z",
+  "generated": "2026-12-25T23:17:57.852Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -366,36 +366,36 @@
       "type": "character",
       "name": "Indre Lowry",
       "path": "characters/Indre_Lowry.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0042",
       "type": "character",
       "name": "Mira Calvent",
       "path": "characters/Mira_Calvent.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0043",
       "type": "character",
       "name": "Dorit Calvent",
       "path": "characters/Dorit_Calvent.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0044",
       "type": "character",
       "name": "Nell Tamm-Harrin",
       "path": "characters/Nell_Tamm-Harrin.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "event-0001",
@@ -1716,9 +1716,9 @@
       "type": "term",
       "name": "Cut Note",
       "path": "data/lexicon/terms.yaml",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     }
   ],
   "edges": [
@@ -4259,7 +4259,8 @@
       "to": "char-0043",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -4267,7 +4268,8 @@
       "to": "char-0044",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -4311,7 +4313,8 @@
       "to": "char-0043",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -4354,7 +4357,8 @@
       "to": "char-0041",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -4371,7 +4375,8 @@
       "to": "char-0044",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -4397,7 +4402,8 @@
       "to": "char-0041",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -4414,7 +4420,8 @@
       "to": "char-0043",
       "type": "characters",
       "fields": [
-        "cross_refs"
+        "cross_refs",
+        "references"
       ]
     },
     {
@@ -5877,6 +5884,14 @@
     },
     {
       "from": "fact-0006",
+      "to": "char-0041",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "fact-0006",
       "to": "fact-0001",
       "type": "factions",
       "fields": [
@@ -5899,6 +5914,14 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "fact-0006",
+      "to": "story-0003",
+      "type": "stories",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
