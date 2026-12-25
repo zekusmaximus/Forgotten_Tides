@@ -38,7 +38,7 @@ references:
 continuity:
   invariants:
     - Keast has done the lamps for thirty years. He is married to Judith Stroud, who says that he broke his nose in the year of their wedding.
-    - He undoes his own clip. Nothing breaks, and nobody pushes him.
+    - He undoes his own clip and lets go of the lamp. Nothing breaks. Nim pushes him only later, away from the haul.
     - When he finishes the end lamp he says, "That's the lot, Jude." He had not said it that morning.
     - His breathing is heard in the lock room through Nim's helmet. It does not change when Stroud speaks to him by name.
     - There is a green telltale on the back of his pack. It is still green when Lira last sees it.

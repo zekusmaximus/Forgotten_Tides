@@ -9,7 +9,7 @@ status: draft
 canon_tier: draft
 retrieval_role: active_draft
 summary_50: "A Solace patient with almost no memory goes into the Void after a drifting lampman, and makes Lira Voss promise to bring them back when they refuse."
-summary_200: "A Canticle lampman has come loose at the edge of the Void beside Solace Hospice. He is alive, and he no longer knows what a clip is for. Anybody sent after him forgets too. Nim Wherry, a patient who keeps things in order by telling them what they are for, asks to go, and makes Lira Voss promise to bring them in when they say no. Out there, for the first time, nothing needs telling, and they want to stay. Judith Stroud, who is master of the lamp tender and the man's wife, asks for one more minute. Lira tells Nim a lie to save him, and then breaks Stroud's finger to reach the winch. Nim decides that someone who will not take no for an answer cannot be trusted about the lampman either, and pushes him back. Nim comes home without the promise, without knowing Lira, and without the work of telling things. Lira still has all of it."
+summary_200: "A Canticle lampman has come loose at the edge of the Void beside Solace Hospice. He is alive, and he no longer knows what a clip is for. Anybody sent after him forgets too. Nim Wherry, a patient who keeps things in order by telling them what they are for, asks to go, and makes Lira Voss promise to bring them in when they say no. Out there, for the first time, nothing needs telling, and they want to stay. Lira tells Nim a lie to save him. Judith Stroud, who is master of the lamp tender and the man's wife, asks for one more minute, and Lira breaks her finger to reach the winch. Nim decides that someone who will not take no for an answer cannot be trusted about the lampman either, and pushes him back. Nim comes home without the promise, without knowing Lira, and without the work of telling things. Lira still has all of it."
 cross_refs:
   characters:
     - char-0008
@@ -107,7 +107,7 @@ events:
     causal_note: "Lira has told Nim that Keast said yes. When she overrides Nim's own no, Nim stops believing it."
 continuity_notes:
   - "Follows primary story-0007. Stroud quotes Lira's release of Maren Holt's route anchor against her. The inquiry in that story is not settled here."
-  - "The lore that amnesiacs can navigate Void Regions freely (lore/COSMIC_REGIONS.md, section 5) is literally true in this story. The danger is that Nim has no reason to come back."
+  - "The lore that amnesiacs can navigate Void Regions freely (lore/COSMIC_REGIONS.md, section 5) is literally true in this story. The danger is that Nim has no reason to come back, and they come back with less."
   - "Nobody in the story detects or certifies consent. Lira says that Keast answered yes, and he did not."
   - "Whether Nim was picking at the name tape or at the tape over the helmet catch is left open on purpose. Stroud destroys the evidence without meaning to."
   - "Keast is alive and drifting, with hours of air, when he is last seen. A Drift Clade crew searches for two days and does not find him."
@@ -120,9 +120,9 @@ bible_refs:
   - "bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#7-continuity-guardrails-red-lines"
 metadata:
   status: draft
-  word_count: 4843
+  word_count: 4863
   created: "2026-07-07T00:00:00.000Z"
-  modified: "2026-12-24T00:00:00.000Z"
+  modified: "2026-12-25T00:00:00.000Z"
 tags:
   - solace
   - void-regions
@@ -446,7 +446,8 @@ eyes are open. He's looking at my light."
 
 "If you want him to hear you, touch helmets," said Stroud, and Lira passed it on.
 
-There was a knock, and then somebody else was breathing in the lock room.
+Out there the two lights had begun to turn together. There was a knock, and then somebody else was
+breathing in the lock room.
 
 It was slow, and it caught at the top of every breath, as if there were a step there that he had
 forgotten about. Stroud took the glass away from her eye.
@@ -530,10 +531,10 @@ Stroud made a sound. "It's his name," she said. "It's only the name, they've got
 it, I can see it. They've got the clip in the other hand. It's through the ring. They've only got to
 let go of it!"
 
-"Leave the tape alone, Nim," said Lira. "Let go of the clip. That's all you have to do. Let go of
-the clip, and it'll shut."
+"Leave the tape alone, Nim," said Lira. "It might be your air. Let go of the clip. That's all you
+have to do. Let go of the clip, and it'll shut."
 
-"In a minute," said Nim. "What's it for?"
+"In a minute," said Nim. "It's nearly off."
 
 "There!" said Stroud. "They said a minute. Give them the minute!"
 
@@ -659,8 +660,8 @@ Nim slept for two days, and by the time they woke up the linen room had put in t
 washers.
 
 The Drift Clade crew came when they had said they would. They looked for him for two days, and
-Stroud went with them, and then she took her navigators home. A survey party moved the end lamp in
-by five marks. They didn't say which it had been.
+Stroud went as far as the edge with them, and then she took her navigators home. A survey party
+moved the end lamp in by five marks. They didn't say which it had been.
 
 Lira wrote down what she had done, and what she had told Nim, and sent it to the Fleet over her own
 name. She left out the window. Nobody had come about it yet.

@@ -48,8 +48,8 @@ continuity:
   watchlist:
     - She says that she could see the name tape in Nim's hand. She had the glass, and she also had every reason to say so. The story does not settle it.
     - Lira tells her that the light has gone when it has not. She is not shown to find out.
-    - She pulls both strips of tape off with the helmet and throws them away. She does not do it to hide anything.
-    - She searches with the Drift Clade crew for two days, and then takes her navigators home.
+    - She pulls both strips of tape off with the helmet and scrapes them off against the wall. She does not do it to hide anything.
+    - She goes as far as the edge with the Drift Clade crew, who search for two days, and then takes her navigators home.
     - Whether she makes a complaint, and what the Fleet decides about any of it, is open. So is her age.
 metadata:
   status: speculative

@@ -55,7 +55,7 @@ continuity:
     - Telling things what they are for is work, and not a power. It steadies what is near them for a while.
     - Which strip of tape they were picking at is not known. One was the name on the collar and the other covered the helmet catch.
     - They are content afterward. Do not write that as a cure. Treat what they lost as permanent, and do not bring the old Nim back through reminders.
-    - They do not remember Keast, the promise, or saying no.
+    - They have lost the promise, and nothing shows that they remember Keast or saying no.
     - Lira has not told them any of it, and she has not taught them to tell things again.
     - An earlier draft called them Nim Orra and had them bring a name out of the Void. None of that happened.
 metadata:
