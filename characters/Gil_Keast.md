@@ -48,12 +48,14 @@ continuity:
     - Whether anything of him was left to ask is open. Do not settle it without the author.
     - His age, his looks, and what he thought of his marriage are open.
 metadata:
-  status: speculative
+  status: deprecated
   created: "2026-12-24T00:00:00.000Z"
-  modified: "2026-12-24T00:00:00.000Z"
+  modified: "2026-12-25T20:40:00.000Z"
 ---
 
 # Gil Keast
+
+Retired on December 25, 2026. This describes a character in a retired story, and nothing here is canon.
 
 Gil Keast goes out along the boom twice a year and sees to six lamps. He and his wife talk on the line
 while he does it, and hardly anywhere else.

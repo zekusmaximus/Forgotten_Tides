@@ -28,9 +28,11 @@ continuity:
     - Relationship to salvaged memories
     - Shifts in his release-vs-preserve philosophy
 metadata:
-  status: speculative
+  status: deprecated
   created: "2026-05-23T10:13:00.000Z"
-  modified: "2026-10-28T01:54:53.000Z"
+  modified: "2026-12-25T20:40:00.000Z"
 ---
+
+Retired on December 25, 2026. This describes a character in a retired story, and nothing here is canon.
 
 Kael Voss drifts alone aboard the *Quiet Drift*. A pragmatic freelancer, he salvages decaying memory buoys but refuses to let them consume his own identity. His philosophy: some memories are better released than anchored forever.

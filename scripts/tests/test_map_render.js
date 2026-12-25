@@ -47,6 +47,7 @@ async function pixelAt(dir, size, xy) {
   const first = fs.mkdtempSync(path.join(os.tmpdir(), 'map-render-a-'));
   const second = fs.mkdtempSync(path.join(os.tmpdir(), 'map-render-b-'));
   const third = fs.mkdtempSync(path.join(os.tmpdir(), 'map-render-public-'));
+  const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'map-render-fixture-'));
   try {
     await test('the pyramid has one level per halving and the right tile counts', () => {
       const levels = pyramid(1000, 256);
@@ -88,12 +89,20 @@ async function pixelAt(dir, size, xy) {
       assert(Math.max(...empty) < 20, `a Void center should be near black, got ${empty}`);
     });
     await test('the public build carries no speculative density', async () => {
-      await renderTiles({ build: 'public', size: 1024, tile: 256, out: third, workers: 2 });
+      // No speculative boundary site carries a density, so a scratch copy
+      // gives one to the first it finds.
+      const root = path.join(fixture, 'root');
+      for (const dir of ['atlas', 'stories', 'data', 'bible', 'mechanics', 'characters', 'lore', 'manuals', 'factions', 'design/map']) fs.cpSync(path.join(layout.DEFAULT_ROOT, dir), path.join(root, dir), { recursive: true });
       const { cartography, atlas } = layout.loadMapContext();
-      const speculative = cartography.sites.find(site => atlas.get(site.id).tier === 'speculative' && atlas.get(site.id).memory_density !== null && site.relation === 'boundary');
-      const point = toXY(speculative.at.r, speculative.at.theta);
-      assert.notDeepEqual(await pixelAt(first, 1024, point), await pixelAt(third, 1024, point), `${speculative.id} shapes only the author image`);
-      assert.deepEqual(await pixelAt(first, 1024, [0, 0]), await pixelAt(third, 1024, [0, 0]), 'canon areas render the same in both builds');
+      const site = cartography.sites.find(entry => atlas.get(entry.id).tier === 'speculative' && entry.relation === 'boundary');
+      const file = path.join(root, atlas.get(site.id).path);
+      fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace(/^coordinates:(\r?\n)/m, 'coordinates:$1  memory_density: 0.30$1'));
+      const author = path.join(fixture, 'author');
+      await renderTiles({ root, size: 1024, tile: 256, out: author, workers: 2 });
+      await renderTiles({ root, build: 'public', size: 1024, tile: 256, out: third, workers: 2 });
+      const point = toXY(site.at.r, site.at.theta);
+      assert.notDeepEqual(await pixelAt(author, 1024, point), await pixelAt(third, 1024, point), `${site.id} shapes only the author image`);
+      assert.deepEqual(await pixelAt(author, 1024, [0, 0]), await pixelAt(third, 1024, [0, 0]), 'canon areas render the same in both builds');
     });
 
     await test('bad settings fail before anything on disk changes', async () => {
@@ -103,7 +112,7 @@ async function pixelAt(dir, size, xy) {
       assert(fs.existsSync(path.join(first, 'galaxy_files', '10', '0_0.webp')), 'the earlier render is untouched');
     });
   } finally {
-    for (const dir of [first, second, third]) removeDir(dir);
+    for (const dir of [first, second, third, fixture]) removeDir(dir);
   }
   if (process.exitCode) console.error('\nMap render tests: failures above');
   else console.log('\nMap render tests: all passed');

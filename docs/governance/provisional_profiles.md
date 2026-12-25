@@ -13,17 +13,22 @@ available to draft workflows without treating its claims as primary canon.
 
 ## Profiles whose source story is retired
 
-On December 24, 2026, the author retired `story-0002`, `story-0005`, and `story-0006`. The
-profiles below have no other source, so no story can now support them. They are still
-`speculative`, and what happens to them is an open author decision. Do not treat their claims as
-canon or cite the retired stories for them.
+The author retired `story-0002`, `story-0005`, and `story-0006` on December 24, 2026, and
+`story-0018` on December 25, 2026. Eight profiles and two draft terms had no other source.
+[The review of all ten](../reviews/RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md) was approved
+and applied on December 25, 2026. One entry is still provisional:
 
-| Retired story | Entries left without a source | What to settle first |
+| Entry | Status | What it may be used for |
 | --- | --- | --- |
-| `story-0002` (*Memoir of a Nobody*) | None | Nothing |
-| `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael; draft terms `term-0022` Continuity Cleric and `term-0023` Liturgy of the Hull | Ostra-Vael is drawn on the map (`design/map/CARTOGRAPHIC_BRIEF.md`, T20). The premise is open again in [Story Opportunities](../STORY_OPPORTUNITIES.md), so a new story could give these entries a source. |
-| `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Ebbhaven is drawn on the map (T26). Map questions Q13 and Q17 were left to a review of this story, which will not now happen. |
-| `story-0018` (*The Navigator Who Forgot Enough*), retired December 25, 2026 | `char-0023` Nim Wherry; `char-0039` Judith Stroud; `char-0040` Gil Keast | Nothing else depends on them. [The story's review](../reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md) records the rebuild and its scores. |
+| `loc-0002` Ostra-Vael | `speculative` | A station on a boundary of the Remnant Seas (`design/map/CARTOGRAPHIC_BRIEF.md`, T20). Nothing else about it is established. A new story may use it. |
+
+The other nine are settled:
+
+| Entries | Outcome |
+| --- | --- |
+| `char-0005` Kaelen; `char-0006` Vane; `char-0007` Kael Voss; `char-0023` Nim Wherry; `char-0039` Judith Stroud; `char-0040` Gil Keast; `loc-0009` Ebbhaven | Retired (`deprecated`). Do not cite them or build on them. |
+| `term-0022` Continuity Cleric | Canonical, with a narrowed definition. |
+| `term-0023` Liturgy of the Hull | Working canon, with a narrowed definition. |
 
 Promoting a source story starts a separate review of its linked profiles. It
 does not automatically approve every claim in those profiles. Retired

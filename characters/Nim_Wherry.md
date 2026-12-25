@@ -59,12 +59,14 @@ continuity:
     - Lira has not told them any of it, and she has not taught them to tell things again.
     - An earlier draft called them Nim Orra and had them bring a name out of the Void. None of that happened.
 metadata:
-  status: speculative
+  status: deprecated
   created: "2026-07-07T00:00:00.000Z"
-  modified: "2026-12-24T00:00:00.000Z"
+  modified: "2026-12-25T20:40:00.000Z"
 ---
 
 # Nim Wherry
+
+Retired on December 25, 2026. This describes a character in a retired story, and nothing here is canon.
 
 Nim Wherry lives at Solace Hospice, in a room with a card on the door, a white cup, and a tin of
 buttons that they keep having to sort. They have very little left to remember with. They are polite,

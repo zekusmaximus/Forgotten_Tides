@@ -761,8 +761,8 @@ On December 25, 2026, after section 13, the author wrote: **"Let's drop it and r
   are its three local events. The file stays in place so that its ID and links hold. Context retrieval skips it.
 - **Text.** No prose changed. Z1 to Z7 were not applied.
 - **Profiles.** Nim Wherry (`char-0023`), Judith Stroud (`char-0039`), and Gil Keast (`char-0040`) have no other
-  source. They stay `speculative`, and what happens to them is an open author decision. They are listed in
-  [the provisional register](../governance/provisional_profiles.md).
+  source. They stayed `speculative` at the retirement. The author retired them later the same day, after
+  [a separate review](RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md).
 - **Dependents.** Nothing in primary canon depended on the story, and no other draft did.
 
 ### Left alone at the retirement

@@ -38,12 +38,15 @@ continuity:
     - Station survival decisions
     - Relationship with Kaelen
 metadata:
-  status: speculative
+  status: deprecated
   created: '2026-05-23T00:00:00Z'
-  modified: '2026-10-28T01:54:53.000Z'
+  modified: '2026-12-25T20:40:00.000Z'
 ---
 
 # Vane
+
+Retired on December 25, 2026. This describes a character in a retired story, and nothing here is canon.
+
 Station Master, Ostra-Vael  
 
 Vane is the practical counterpart to Kaelen's metaphysical role. Where Kaelen keeps the station conceptually coherent, Vane keeps it operationally functional—managing dwindling supplies, maintaining morale among three hundred souls, and making the hard calls about resource allocation. She understands that Kaelen's liturgies cost him something, but not precisely what.

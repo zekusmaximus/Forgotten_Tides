@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-25T18:58:00.396Z
+Generated: 2026-12-25T20:38:12.115Z
 
 ## Entities (186)
 
@@ -8,9 +8,9 @@ Generated: 2026-12-25T18:58:00.396Z
 - `char-0002` (character, primary_canon, weight 110)
 - `char-0003` (character, primary_canon, weight 110)
 - `char-0004` (character, primary_canon, weight 110)
-- `char-0005` (character, speculative, weight 60)
-- `char-0006` (character, speculative, weight 60)
-- `char-0007` (character, speculative, weight 60)
+- `char-0005` (character, deprecated, weight 15)
+- `char-0006` (character, deprecated, weight 15)
+- `char-0007` (character, deprecated, weight 15)
 - `char-0008` (character, primary_canon, weight 110)
 - `char-0009` (character, primary_canon, weight 110)
 - `char-0010` (character, primary_canon, weight 110)
@@ -26,7 +26,7 @@ Generated: 2026-12-25T18:58:00.396Z
 - `char-0020` (character, primary_canon, weight 110)
 - `char-0021` (character, primary_canon, weight 110)
 - `char-0022` (character, primary_canon, weight 110)
-- `char-0023` (character, speculative, weight 60)
+- `char-0023` (character, deprecated, weight 15)
 - `char-0024` (character, primary_canon, weight 110)
 - `char-0025` (character, primary_canon, weight 110)
 - `char-0026` (character, primary_canon, weight 110)
@@ -42,8 +42,8 @@ Generated: 2026-12-25T18:58:00.396Z
 - `char-0036` (character, primary_canon, weight 110)
 - `char-0037` (character, primary_canon, weight 110)
 - `char-0038` (character, primary_canon, weight 110)
-- `char-0039` (character, speculative, weight 60)
-- `char-0040` (character, speculative, weight 60)
+- `char-0039` (character, deprecated, weight 15)
+- `char-0040` (character, deprecated, weight 15)
 - `event-0001` (event, primary_canon, weight 105)
 - `event-0002` (event, primary_canon, weight 105)
 - `event-0003` (event, primary_canon, weight 105)
@@ -85,7 +85,7 @@ Generated: 2026-12-25T18:58:00.396Z
 - `loc-0006` (location, primary_canon, weight 110)
 - `loc-0007` (location, primary_canon, weight 110)
 - `loc-0008` (location, primary_canon, weight 110)
-- `loc-0009` (location, speculative, weight 60)
+- `loc-0009` (location, deprecated, weight 15)
 - `loc-0010` (location, primary_canon, weight 110)
 - `loc-0011` (location, primary_canon, weight 110)
 - `loc-0012` (location, speculative, weight 60)
@@ -175,8 +175,8 @@ Generated: 2026-12-25T18:58:00.396Z
 - `term-0019` (term, primary_canon, weight 110)
 - `term-0020` (term, primary_canon, weight 110)
 - `term-0021` (term, primary_canon, weight 110)
-- `term-0022` (term, draft, weight 65)
-- `term-0023` (term, draft, weight 65)
+- `term-0022` (term, primary_canon, weight 110)
+- `term-0023` (term, working_canon, weight 95)
 - `term-0024` (term, primary_canon, weight 110)
 - `term-0025` (term, primary_canon, weight 110)
 - `term-0026` (term, primary_canon, weight 110)
@@ -191,7 +191,7 @@ Generated: 2026-12-25T18:58:00.396Z
 - `term-0035` (term, primary_canon, weight 110)
 - `term-0036` (term, primary_canon, weight 110)
 
-## Relationships (899)
+## Relationships (896)
 
 - `char-0001` → `char-0002` (characters; cross_refs, references)
 - `char-0001` → `char-0003` (characters; cross_refs, references)
@@ -675,11 +675,7 @@ Generated: 2026-12-25T18:58:00.396Z
 - `loc-0001` → `story-0001` (stories; cross_refs, references)
 - `loc-0001` → `story-0014` (stories; cross_refs)
 - `loc-0001` → `story-0016` (stories; cross_refs)
-- `loc-0002` → `char-0005` (characters; cross_refs, references)
-- `loc-0002` → `char-0006` (characters; cross_refs, references)
-- `loc-0002` → `fact-0001` (factions; cross_refs, references)
-- `loc-0002` → `mech-0001` (mechanics; cross_refs, references)
-- `loc-0002` → `story-0005` (stories; cross_refs, references)
+- `loc-0002` → `loc-0004` (locations; cross_refs, references)
 - `loc-0003` → `char-0001` (characters; cross_refs, references)
 - `loc-0003` → `char-0002` (characters; cross_refs, references)
 - `loc-0003` → `char-0003` (characters; cross_refs, references)
@@ -1055,6 +1051,7 @@ Generated: 2026-12-25T18:58:00.396Z
 - `term-0022` → `term-0006` (related_terms; related_terms)
 - `term-0023` → `term-0005` (related_terms; related_terms)
 - `term-0023` → `term-0006` (related_terms; related_terms)
+- `term-0023` → `term-0022` (related_terms; related_terms)
 - `term-0024` → `term-0005` (related_terms; related_terms)
 - `term-0024` → `term-0006` (related_terms; related_terms)
 - `term-0024` → `term-0019` (related_terms; related_terms)
@@ -1100,9 +1097,9 @@ _none_
 ## Statistics
 
 - **Total Entities**: 186
-- **Total Relationships**: 899
+- **Total Relationships**: 896
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
-- **Primary / Working Canon**: 132
-- **Draft Entities**: 31
-- **Test / Sandbox / Deprecated Entities**: 11
+- **Primary / Working Canon**: 134
+- **Draft Entities**: 29
+- **Test / Sandbox / Deprecated Entities**: 18

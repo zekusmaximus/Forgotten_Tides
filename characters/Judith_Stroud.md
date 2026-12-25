@@ -52,12 +52,14 @@ continuity:
     - She goes as far as the edge with the Drift Clade crew, who search for two days, and then takes her navigators home.
     - Whether she makes a complaint, and what the Fleet decides about any of it, is open. So is her age.
 metadata:
-  status: speculative
+  status: deprecated
   created: "2026-12-24T00:00:00.000Z"
-  modified: "2026-12-24T00:00:00.000Z"
+  modified: "2026-12-25T20:40:00.000Z"
 ---
 
 # Judith Stroud
+
+Retired on December 25, 2026. This describes a character in a retired story, and nothing here is canon.
 
 Judith Stroud runs a small ship that keeps lamps lit at the edges of places where ships should not go.
 She says a thing once, and then she puts it in your hands.

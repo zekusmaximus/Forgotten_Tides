@@ -257,26 +257,30 @@ terms:
 
   - id: term-0022
     term: Continuity Cleric
-    definition: A specialist of the Archivist Orders trained to maintain the conceptual coherence of stations and structures through daily recitation liturgies. Continuity Clerics use focused institutional memory — projected outward through acoustic baffling and trained concentration — to remind a structure of its own architecture, preventing conceptual drift and structural softening.
+    definition: A member of the Archivist Orders' sect that maintains memory liturgies for entire stations. Recitation is not theirs alone, because every Archivist knows how to recite a room.
     category: Factions
     related_terms:
       - term-0005  # Coherence
       - term-0006  # Conceptual Drift
       - term-0004  # Civic Memory
-    first_appearance: The Liturgy of Rust
-    canonical_source: stories/short_story/the_liturgy_of_rust/manuscript.md
-    status: draft
+    first_appearance: Spend What You Can Afford
+    # The sect and its work: factions/Archivist_Orders.md:72.
+    # The name, and the limit: stories/short_story/spend_what_you_can_afford/manuscript.md:362-363.
+    canonical_source: factions/Archivist_Orders.md
+    status: canonical
 
   - id: term-0023
     term: Liturgy of the Hull
-    definition: The daily recitation performed by a Continuity Cleric to maintain a station's structural coherence. The liturgy names the station's physical properties — hull composition, deck functions, airlock seals — projecting institutional memory outward to counteract conceptual drift. A cleric's doubt or loss of conviction during the liturgy can accelerate the very decay it is meant to prevent.
+    definition: The daily recitation of the Continuity Clerics. It names a station's hull, decks, and seals to hold the station against conceptual drift.
     category: Mechanics
     related_terms:
+      - term-0022  # Continuity Cleric
       - term-0005  # Coherence
       - term-0006  # Conceptual Drift
-    first_appearance: The Liturgy of Rust
-    canonical_source: stories/short_story/the_liturgy_of_rust/manuscript.md
-    status: draft
+    first_appearance: lore/POLITIES_AND_FACTIONS.md
+    canonical_source: lore/POLITIES_AND_FACTIONS.md
+    canon_tier: working_canon
+    status: canonical
 
   - id: term-0024
     term: Structural Softening
@@ -286,7 +290,7 @@ terms:
       - term-0006  # Conceptual Drift
       - term-0019  # Thinning
       - term-0005  # Coherence
-    first_appearance: The Liturgy of Rust
+    first_appearance: The Light Inheritance
     canonical_source: stories/short_story/spend_what_you_can_afford/manuscript.md
     status: canonical
 

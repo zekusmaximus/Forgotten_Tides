@@ -20,9 +20,11 @@ references:
   mechanics: []
   stories: ["story-0006"]
 metadata:
-  status: speculative
+  status: deprecated
   created: "2026-05-23T10:13:00.000Z"
-  modified: "2026-10-28T01:54:53.000Z"
+  modified: "2026-12-25T20:40:00.000Z"
 ---
+
+Retired on December 25, 2026. This describes a place in a retired story, and nothing here is canon.
 
 Ebbhaven no longer exists as a physical place. It survives only as echoes in a single rogue memory buoy encountered by salvager Kael Voss.

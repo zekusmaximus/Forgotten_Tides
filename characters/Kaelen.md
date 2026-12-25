@@ -43,12 +43,15 @@ continuity:
     - Psychological state and faith in his vocation
     - Relationship to Ostra-Vael station
 metadata:
-  status: speculative
+  status: deprecated
   created: '2026-05-23T00:00:00Z'
-  modified: '2026-10-28T01:54:53.000Z'
+  modified: '2026-12-25T20:40:00.000Z'
 ---
 
 # Kaelen
+
+Retired on December 25, 2026. This describes a character in a retired story, and nothing here is canon.
+
 Continuity Cleric, Archivist Orders  
 Station Assignment: Ostra-Vael  
 
