@@ -16,7 +16,9 @@ available to draft workflows without treating its claims as primary canon.
 On December 24, 2026, the author retired `story-0002`, `story-0005`, and `story-0006`. The
 profiles below have no other source, so no story can now support them. They are still
 `speculative`, and what happens to them is an open author decision. Do not treat their claims as
-canon or cite the retired stories for them.
+canon or cite the retired stories for them. [A review of all ten
+entries](../reviews/RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md) recommends what to do with
+each, and awaits the author.
 
 | Retired story | Entries left without a source | What to settle first |
 | --- | --- | --- |
