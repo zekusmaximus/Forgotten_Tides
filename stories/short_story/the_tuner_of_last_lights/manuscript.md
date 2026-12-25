@@ -8,392 +8,509 @@ story_type: short-story
 status: draft
 canon_tier: draft
 retrieval_role: active_draft
-summary_50: "A hospice reliquarist discovers her latest memory stone was coercively cut from a living mind, and must decide what to do before the patient it was made to comfort dies."
-summary_200: "At a Remembrancer hospice on the outer rim of the Helios Drift, Indre Vael tunes memory stones for the dying — small, kind reliquaries meant to ease the final raveling of mind. When a stone arrives off-channel for a patient who has only one night left, Indre recognizes the fingerprint of coercive extraction — a memory cut, not given. To honor the patient she must betray the donor; to honor the donor she must let the patient die in fear. The story enriches the Remembrancers of Solace, the craft of reliquary tuning, and the moral economy of memory at the edge of oblivion."
+summary_50: "A hospice tuner refuses a dying woman a stolen memory stone, takes it out of her hand, and finds out in the morning whose memory it was."
+summary_200: "Indre Lowry tunes memory stones for the dying at a Remembrancer hospice. A stone arrives for Mira Calvent, who has one night left and is very frightened. Mira's daughter, Dorit, has paid for it with her own memory of her mother telling her a story. Indre hears that it was cut from somebody by force, and she stops listening after five of its forty seconds. She will not use it. Mira's great-niece, Nell, puts it in Mira's hand, and Indre takes it out again. Nell asks for it once more, and Indre says no. Mira dies frightened, calling for her dead sister, Joan. In the morning Nell knows the memory from Indre's description. It was Mira's own: she was four, and lost in tall grass, and Joan came through and found her. Whoever cut it out took the finding and left her lost. Nell tells Dorit on the line that she will know it at once, and Dorit asks how it goes."
 cross_refs:
-  characters: []
+  characters:
+    - char-0041
+    - char-0042
+    - char-0043
+    - char-0044
   locations: []
-  factions: []
+  factions:
+    - fact-0004
+    - fact-0006
   mechanics:
     - mech-0001
   stories: []
 references:
   characters: []
   locations: []
-  factions: []
+  factions:
+    - fact-0006
   mechanics:
     - mech-0001
   stories: []
 timeline:
-  setting: An outer Remembrancer hospice in the Helios Drift
-  duration: One night, from second watch to dawn
+  setting: An unnamed Remembrancer hospice
+  duration: One night, from lights-down until shortly after lights-up
   chronology:
-    - event: Off-channel reliquary arrives for patient Mira Calvent
+    - event: A stone arrives for Mira Calvent. Indre Lowry hears the cut in it and stops listening.
       timestamp: T0
-    - event: Indre tunes the stone and detects the coercion harmonic
-      timestamp: T0+1h
-    - event: Indre confronts the courier
-      timestamp: T0+3h
-    - event: Indre makes her choice at the patient's bedside
-      timestamp: T0+6h
-    - event: Dawn audit; consequences begin
-      timestamp: T0+9h
+    - event: Indre refuses the stone to Dorit Calvent on the line.
+      timestamp: T0+same night, first opening of the line
+    - event: Indre sits with Mira. Nell Tamm-Harrin puts the stone in Mira's hand, and Indre takes it back.
+      timestamp: T0+same night, second opening of the line
+    - event: Mira dies.
+      timestamp: T0+just before lights-up
+    - event: Nell recognizes the memory, and Indre hears the stone through. Dorit does not know the story.
+      timestamp: T0+after lights-up
+events:
+  - id: event-story-0003-001
+    timestamp: T0+same night, second opening of the line
+    summary: "Mira Calvent holds a stone that was cut from her own mind, and nobody in the room knows it. The tuner Indre Lowry takes it out of her hand, and later refuses to give it back."
+    canon_tier: draft
+    source: stories/short_story/the_tuner_of_last_lights/manuscript.md
+    involved_entities:
+      - story-0003
+      - char-0041
+      - char-0042
+      - char-0044
+      - fact-0006
+      - mech-0001
+    causal_note: "Indre has heard five seconds of forty. When the note of the cut stops in Mira's hand, she takes it for the quiet of a stone about to fail. The second refusal is on principle."
+  - id: event-story-0003-002
+    timestamp: T0+just before lights-up
+    summary: "Mira Calvent dies, frightened, in a room that has drawn out to nineteen steps."
+    canon_tier: draft
+    source: stories/short_story/the_tuner_of_last_lights/manuscript.md
+    involved_entities:
+      - story-0003
+      - char-0041
+      - char-0042
+      - char-0044
+      - mech-0001
+    causal_note: "She has the memory of being lost and no longer has the memory of being found."
+  - id: event-story-0003-003
+    timestamp: T0+after lights-up
+    summary: "Nell Tamm-Harrin recognizes the memory as Mira's, and Indre hears all of it. Dorit Calvent, who sold her memory of the story to buy the stone, asks how it goes."
+    canon_tier: draft
+    source: stories/short_story/the_tuner_of_last_lights/manuscript.md
+    involved_entities:
+      - story-0003
+      - char-0041
+      - char-0042
+      - char-0043
+      - char-0044
+    causal_note: "Dorit asked for a stone with her mother's name in it, and there was only the one."
 themes:
   - memory-as-cost
-  - sacrifice
   - identity-erosion
   - conceptual-fragility
 continuity_notes:
-  - Establishes Remembrancers of Solace working practice (hospice, tuning bench, dawn audit) without contradicting POLITIES_AND_FACTIONS.md
-  - Demonstrates coercive extraction signature ("the cut harmonic") as a perceptible feature of an unstable stone, consistent with MEMORY_ECONOMY.md §2
-  - Reinforces that memory stones carry traceable provenance to their donor
-  - Reinforces canonical doctrine "Spend only what you can afford. Preserve what must endure." and the Remembrancer mantra of ethical forgetting
-  - Introduces no new metaphysics; all effects derive from existing memory-physics rules
-  - Adds no new factions or species; the Obsidian Synod is referenced only as a known black-market sink
+  - Rebuilt on December 25, 2026 at the author's request. The earlier draft, its night sister Olenne, and its claims about the Obsidian Synod and Halix Exchange are gone.
+  - The hospice is not Solace Hospice (loc-0010) and has no name.
+  - The note of a cut memory follows primary stories 0011 and 0015 and lore/MEMORY_ECONOMY.md section 2, which also calls such stones unstable.
+  - A personal memory keeps its donor's viewpoint, as in primary stories 0008 and 0011. Nobody notices it here, because Indre does not hear enough of the stone.
+  - Nothing that was taken or sold is given back. Mira holds the stone for a moment and does not keep it, and Dorit does not recover the story.
+  - The note stops while Mira is holding the stone. Indre has one explanation at the time and the reader may have another by the end. Neither is offered as a rule about stones.
+  - Rooms at the hospice draw out when a patient is frightened. This one is still nineteen steps long in the morning.
+  - Who cut the memory from Mira, and what Dorit is told, are open.
 metadata:
   status: draft
-  word_count: 3662
+  word_count: 3914
   author: AI Generated (Claude)
   created: '2026-05-23T00:00:00Z'
-  modified: '2026-10-29T00:00:00Z'
+  modified: '2026-12-25T00:00:00Z'
 tags:
   - remembrancers-of-solace
   - memory-stone
-  - reliquary
   - hospice
-  - ethical-forgetting
   - coercive-extraction
 ---
 
 # The Tuner of Last Lights
 
-## I. Second Watch
+## I. Five Seconds
 
-The stone came in at second watch, wrapped in unbleached linen and bedded in a courier-case that hummed two notes off true.
+Indre Lowry's ears were going, in the ordinary way, and people on the ward had got used to telling
+her things twice. Nobody had ever had to give her a stone twice. You didn't hear a stone with your
+ears. You lowered the ring over it and it came up through your jaw and the bones of your face, and
+only after that, for want of anywhere else to go, did it turn into sound. In twenty-two years of
+tuning stones for the dying she had never needed a second hearing to know what she had. She was vain
+about it.
 
-Indre Vael heard it before she touched it.
+The stone for room twelve came up from the dock after lights-down, in a courier's box with too much
+felt in it. The lid said M. CALVENT. Folded into the felt was a slip of paper that said *Girl
+calling child. Outdoors. 40 sec.* In the space for the donor somebody had written *Papers to
+follow.*
 
-She kept a quiet bench at the back of the hospice — three rooms cut into the inner shell of the station, sealed with old felt and older silence. Tuning required quiet the way surgery required light. On the wall, the hospice's only ornament: a single line of script, half-lost under decades of incense smoke.
+She had been expecting it for two days. Mira Calvent was eighty-three. She had been found on some
+stairs the winter before, after a fall, and according to her card she had gone to pieces from there,
+as people often do. She had been in twelve for six weeks now. The night sister gave her until
+morning. The daughter had sent word that she had bought something with her mother's name in it, and
+that they were please not to wait for her, because the lane was shut and she wouldn't be coming.
+Indre had been glad to hear it. A stone didn't mend anybody. But when everything else in a person's
+mind had come loose and was going past them in the dark, you could give them one good thing that
+held still. They would take hold of it, and usually they stopped being afraid. Mira Calvent was very
+much afraid.
 
-*Spend only what you can afford. Preserve what must endure.*
+Indre took the stone out with the tongs and set it in the enamel tray. It was a nice little thing,
+the color of weak tea. She unhooked the ring from her belt and lowered it.
 
-She had read it so often the letters had stopped meaning anything and started meaning everything.
+*Mira!*
 
-The courier was new. Drift Clade by the look — thin frame, that loose-jointed walk people developed when their home gravity had been honest about its weakness. He set the case on her bench with the careful slowness of someone who had been told the contents were fragile, but had not been told why.
+It was a girl's voice, a good way off, out in the sun. Dry grass came up on every side, hot, any
+amount of it, with the smell that Indre knew only from other people's stones, because she had never
+lived anywhere that had a ground. *Mira!* said the voice, nearer. The grass shook. A hand came down
+through it and took hold of hers.
 
-"For Calvent," he said. "Room twelve. Tonight."
+And under that, as thin as a wire, was the other note.
 
-"Tonight," Indre repeated.
+She had the ring off before she had thought about it. She sat with it in her lap and waited for her
+teeth to stop.
 
-"They said you'd understand."
+There was nothing in the memory itself that would have told you. It was at the edge, where the
+memory left off. When somebody gave you a thing it came away clean, and whatever had been round it
+closed up as well as it could. When it was taken from them it tore. The stone went on ringing with
+the tear for as long as there was a stone, however nicely it had been polished. The trade called
+that the cut. Indre had heard it three times before this.
 
-She did. Mira Calvent was in her last raveling — perhaps a day, perhaps less. The mind comes apart at the end the way an old rope does: strand by strand, until you can no longer pretend the whole was ever a single thing. The Remembrancers had a word for this final hour, but Indre did not like to use it in front of the dying. *Unmaking.* It was honest, and the dying did not always need honesty.
+You were supposed to hear a stone through. It was the first thing she told the novices, and she was
+fierce about it, because people come into their own memories late, and you could be well past the
+middle before you knew what you had been listening to. This one was forty seconds long. She had
+heard five. The other thirty-five would have been lovely, and that was what stopped her. Somebody
+had been held down for them. She was not going to sit in a warm room and help herself.
 
-What they needed was a stone. The right stone. A clean, well-tuned reliquary held near the temple while the breath slowed — not to preserve memory, which was already past saving, but to give the failing mind something kind to rest its weight against on the way down.
+Somewhere there was a woman who had once gone out to call a child in from a field. She didn't have
+it any more. She wouldn't even know what it was that she didn't have.
 
-Indre took the case. The two off-notes prickled against her teeth.
+When Indre went to put the stone back in its box, the tray had gone soft under it. The enamel had
+slumped, and for about the width of a thumb the blue rim was simply not there. That was the other
+thing about cut stones. They weren't steady, and they weren't good for whatever was next to them.
+There were thirty-one others on the shelf above the bench, each with a name on it. She couldn't
+leave this one among them all night. She shut it in its box and put the box in her apron pocket,
+where she could still feel it, very faintly, in her back teeth. Then she went to find out when the
+line was open.
 
-"Who sent it?"
+## II. The Line
 
-The courier's eyes did the thing eyes do when a person has been instructed not to know. "Private donor. Through Halix Exchange."
+The line to Dorit Calvent ran through the same bad lane that had stopped her ship. It opened two or
+three times in a night, for ten minutes or so, while the lane remembered where it went. The night
+sister got it up for Indre, told her that she would have to shout, and returned to her sheet.
 
-"Halix is on the outer ring."
+"Has it come?" said Dorit Calvent. "Has it got her name in?"
 
-"Yes."
+"It's got her name in it," said Indre. "I can't use it. I'm sorry. It was cut out of somebody."
 
-"Halix doesn't move hospice stock."
+It always took a while for an answer to get back.
 
-He shrugged with both shoulders, a Drift Clade gesture that meant *I am too light to carry that question*. "Said you'd understand."
+"He told me short papers," said Dorit. "I asked him why it wasn't more, and he said, short papers."
+She had a flat, tired, sensible voice. According to the card she ran the canteen in a breaker's
+yard, four hundred dinners a day. "It was still a lot. I'd like you to give it to her anyway."
 
-She let him go. There was no point in pressing a courier; couriers, like memory drives, only carried what they were fed.
+"I can't."
 
-When the felt door swung shut behind him, Indre sat for a long moment with her palms flat on either side of the case, the way she always sat before opening a new piece. The bench's tuning ring lay quiet above her head, a thin halo of brass and inductive copper. She had not yet lowered it. She wanted, for one more breath, to be a woman receiving a gift and not a reliquarist receiving evidence.
+"You mean you won't."
 
-Then she opened the case.
+"They aren't safe," said Indre. "In the house where I trained, somebody put one to a man who was
+dying. They go quiet, and then they let go. We had to wall up the room. You can walk down that
+corridor now and count the doors, and you won't get the same number coming back."
 
-The stone was small. Smaller than most. About the size and shape of a river pebble worn long by water, though no river had ever touched it. The surface had the faint nacre that good tuning produced — a milky shimmer where light caught the inner lattice. To an untrained eye, it would have read as a fine personal-memory reliquary, the kind families commissioned for a beloved relative's final hour. A wedding morning, perhaps. A son's first laugh. The smell of bread in a particular kitchen on a particular afternoon.
+This was true. It was also twenty-five years ago, and that stone had been the size of an egg. If it
+had been the only thing wrong with this one, she would have risked it.
 
-To Indre, who had spent twenty-two years with her hands on such stones, it read as wrong.
+"Is that why?" said Dorit.
 
-The shimmer was too even. Tuned stones held their light unevenly, the way memory itself was uneven — bright at the edges of significance, dim in the connective tissue. This one was polished smooth across its whole face, as though the irregularities had been *filed off*.
+Indre would have liked to say that it was. "It's one of the reasons," she said.
 
-She lowered the tuning ring.
+"What's the other one?"
 
-It settled over the stone, and the room thickened.
+"Somebody was hurt for it."
 
-## II. The Cut Harmonic
+"I know. You said. And I'm sorry for them, whoever they are." The line hissed. "But it's been done,
+hasn't it? You can't put it back in. You don't even know who to ask. So it'll go in a drawer."
 
-A well-made reliquary, when probed, sang.
+"If we use them, he'll go on selling them."
 
-It was not a sound exactly. It was a sensation that the ear interpreted afterward as sound, the way a struck bell is first a pressure and only later a note. Personal memories sang in narrow registers: a single voice, a small chord. Civic memories roared — the reason they were dangerous to burn in a corridor, the reason no responsible reliquarist tuned them for hospice use. They did not comfort. They commanded.
+"He's sold it," said Dorit. "I've paid him."
 
-This stone sang in a register Indre recognized, and did not want to recognize.
+It was not a thing that a tuner asked. "What did you give for it?" said Indre.
 
-It began with the expected note: a woman's voice, mid-range, calling a name. *Mira.* So far, so consistent — this was meant for Mira Calvent; the donor had clearly been someone close to her, someone whose voice the dying mind would lean toward. Then, beneath the voice, the second harmonic: the smell of sun on dry grass, a hand around hers, a sense of being seen and unhurried.
+"He wanted one of mine. He said it would have to be a good one, so I gave him my mother telling me a
+story. In bed, when I was small. He said it'd only be the one night. But she's only ever had the one
+story, and she told it the same to everybody, so when it came up it brought all the rest along with
+it." There was a pause that was longer than the line needed. "I've still got the lamp. I can see her
+mouth going. I couldn't tell you a word of it."
 
-A good memory. A small, generous, ordinary memory.
+The night sister had stopped writing.
 
-And under that, very faint, a third tone Indre had only heard four times in her career, and each time had refused to forget.
+"I'd asked him for one with her name in, you see," said Dorit. "I thought, if there was somebody in
+it, saying it nicely. He had to ask all round, and there was only the one. I thought that was
+lucky."
 
-A scrape. A reluctance. The tonal signature of a memory that had been *removed* from a mind that had not consented to its removal.
+"I'll be with her," said Indre. "I'll be there the whole time. I'm good at it."
 
-Reliquarists called it the cut harmonic.
+"Does she know who you are?"
 
-When an archivist rendered a memory from a willing donor, the memory came away clean — like fruit lifted from a stem ripened to release. The donor's other memories closed around the absence the way water closes around a thrown stone. The reliquary, when later played, carried no shadow.
+"Some days."
 
-When a memory was taken by force, the surrounding mind tore. The render did not lift; it *severed*. Even after polishing — even after the most careful cosmetic work — the stone retained the faintest harmonic of that severance: a high, off-true note like a string that had been cut rather than untied.
+"I rang her last week, and she asked me if I'd found her yet. I said, you're there, I'm talking to
+you. And she cried. I'd never heard her do that." Then she said something else, which either the
+line or Indre's ears let go by.
 
-Indre lifted the ring. The room thinned again. Her hands were cold.
+"I'm sorry," said Indre. "Can you say that again?"
 
-She looked at the stone for a long time.
+"I said, she's going to be frightened all night," said Dorit, loudly enough for the whole desk to
+hear it, "and in the morning you'll be able to say you never touched it."
 
-It was, she judged, a memory of perhaps forty seconds. A woman, probably a mother or older sister, in some warm afternoon, calling Mira's name. Someone had been made to give that up. Someone, somewhere, no longer remembered that afternoon, that grass, that hand. Whoever they were, they had walked out of the extraction room lighter, and not by choice.
+There was about a minute left. Dorit asked for the girl. Indre said that she was asleep. Dorit said
+to wake her up, then, and after that there was only the lane, forgetting itself, with a noise like
+something frying.
 
-And the patient down the corridor — Mira Calvent, eighty-three, two daughters, six grandchildren, a small career as a station horticulturist that no one outside her family had ever found interesting — was going to die tonight, and a stranger had paid for her last hour to be eased by a stolen mouthful of someone else's love.
+"You will not use it," said the night sister. She had come to the language late and spoke it with
+great care. "Last night this room was nine steps. On the plan it is six. There is a man behind the
+wall, and his bed does not stay where I put it."
 
-Indre Vael had been a Remembrancer for twenty-two years. She had buried more patients than she had birthdays. She knew her doctrines by the marrow.
+"I'll sit with her."
 
-*Spend only what you can afford. Preserve what must endure.*
+"Yes. Then count, please, when you go in. I must put a number."
 
-The doctrine did not say whose afford. It did not say whose endure. That, she had been taught in her novitiate, was the entire weight of the work.
+In that house it was the tuner who decided. She couldn't be overruled, or asked for her reasons
+before the morning. It had been Indre who got them to agree to that.
 
-She closed the case.
+## III. Room Twelve
 
-She went to find the night sister.
+It was ten.
 
-## III. The Night Sister
+It was a small, square, ugly room, and for her first month Mira Calvent had done nothing to it. Then
+she had begun to be frightened at night. When she was frightened the room got away from her. The
+walls drew off. There was one lamp over the door and another over the bed, and between them tonight
+was a stretch of floor with not much light on it at all.
 
-Sister Olenne was in the dispensary, counting blister-vials of the soft sedative they gave to patients whose raveling had become frightening to themselves. She did not look up when Indre came in. Olenne had a face like a carefully folded letter, and a gift for not being surprised.
+Indre wasn't going to leave the box in the corridor for anybody to pick up. She put it on the shelf
+inside the door, as far from the bed as she could get it, and walked the rest of the way.
 
-"Tell me," she said.
+The great-niece was asleep in the chair, with a book shut on her thumb to keep the place. Her name
+was Nell Tamm-Harrin. She was clade on her father's side, so lightly made that at first you might
+have taken the chair for empty. She had come eleven days, on three ships, to sit with a great-aunt
+she had met perhaps a dozen times, because her gran had been Mira's sister and would have wanted to
+know why not. The bed had been wound down until it was nearly on the floor. That was Nell as well.
+She did it every evening, and the day staff wound it up again.
 
-Indre told her. She kept her hands behind her back so the older woman would not see them shake.
+Indre thought about waking her, as she had been asked to. She thought that it could wait until the
+morning.
 
-Olenne finished her count. She wrote the number in her ledger. She capped her pen.
+"Are you the one with the—" said Mira.
 
-"You're certain."
+"I'm Indre."
 
-"I'm certain."
+"Yes," said Mira politely. "It's got too high, you know. I can't see over it."
 
-"You're certain enough to refuse it."
+They nearly all said something of the kind. There was a hill, or they had missed the ship, or they
+had come out without the ticket. Indre had sat with three hundred and some people at the end of
+their lives, and had hardly met one who thought that they were lying in a bed. You didn't argue with
+it. You didn't join in, either.
 
-"Yes."
+"You're in your room," she said. She sat down on the edge of the mattress, which was a long way
+down, and took her hand. "I'm just here, beside you."
 
-Olenne folded her ledger closed. "Mira has perhaps eight hours, Indre. Possibly four. She has been afraid since yesterday morning. Her daughters are not here; the corridor from Tess is too thin this week for civilian traffic. She has a clade-grand-niece in room sixteen who comes and reads to her, but Mira no longer recognizes the voice, only the cadence. Without a stone, she will die in fear."
+"Is Joan coming?"
+
+Joan was Nell's gran, and had been dead eleven years. When Nell was awake she dealt with that one
+herself. She could do the voice, brisk and a little cross. All week she had been saying *I'm here,
+I've come, what's all the fuss?* in it, and on the whole it had worked. Indre didn't care for that.
+She hadn't said so.
+
+"I don't know," she said now. "But I'm here."
+
+"I'm frightened," said Mira. It had come out whole, and she looked surprised at it.
 
 "I know."
 
-"You know."
+"Have you got my—"
 
-"Yes."
+Her free hand was opening and shutting on the blanket. Indre thought that she knew the end of that
+one.
 
-"And you would refuse the stone anyway."
+"There was a stone for you," she said. "Your daughter sent it. It was stolen from somebody, and I'm
+not going to use it. I'm sorry. I know that makes it harder." She always told them. There were
+tuners who didn't, and she thought the less of them for it. Mira attended to every word of this with
+her eyes on Indre's face. It was plain that all she had understood was that the answer was no.
 
-Indre did not answer immediately. The dispensary smelled of antiseptic and the faint sweet rot of old paper labels. A pipe somewhere in the wall ticked through a thermal cycle.
+"So I'm going to give you one of mine instead," said Indre.
 
-"If I give her that stone," she said, "I will be using a person to ease her dying. Not a memory. A person. Someone who is still walking around without a piece of their afternoon, who probably knows something was taken and does not know what, who is lighter tonight than they should be."
+She told her about the courtyard. It was only talk, but she had a low voice and she never hurried.
+She told her how the air used to vent warm there in the evenings, and how all the children came down
+to play a game with chalk and a length of cord. She told her about the cat. It was nobody's cat. It
+had decided for one whole season that it was Indre's, and then it had decided otherwise. Mira liked
+the cat. She wanted to know what color it was. Her hand had gone quiet on the blanket. When Indre
+next looked up, the lamp over the door was nearly back where it belonged, and she could read the
+name on the box.
 
-"That is true."
+Nell had woken. She listened for a bit with her thumb still in the book. Then she smiled at Indre,
+got up without a sound, and went out. The line would be opening again about then.
 
-"And if I do not give it to her, she dies frightened, and the theft stands anyway. The donor doesn't get their memory back because I refused. The harm is already done."
+"We used to stay out till they turned the lights down," said Indre. "And then my mother would come
+out on the stair and call."
 
-"Also true."
+"She's calling," said Mira.
 
-"So the question," Indre said, "is whether I become the person who *uses* what was stolen, or the person who *refuses to use* what was stolen. The stone exists either way. The donor's loss is the same either way."
+"That's right."
 
-Olenne nodded slowly, as though Indre had reached the bottom of a stair Olenne had climbed a long time ago and had been waiting at since.
+"Is it me? Is it me she's calling?"
 
-"That is one question," she said. "It is not the only one."
+Husbands had asked Indre to say things to people at the end, and so had clerics, and once a whole
+family with a lawyer. She never had. In twenty-two years she had not told a dying person one thing
+that wasn't so.
 
-"What's the other?"
+"No, love," she said. "She was calling me. That's my mother."
 
-"Whether you owe the dying woman her comfort more than you owe the living donor your refusal. They cannot both have you tonight."
+Mira thought about it.
 
-Indre felt the floor of her stomach drop a small distance and stop.
+"Nobody's calling me," she said.
 
-"I don't know the donor."
+She tried to get up. There was so little of her that it ought to have been easy to prevent, and
+Indre needed both arms. The lamp over the door went away down the room and kept on going. It was
+getting dark, Mira was saying. She had shouted and shouted, and she mustn't any more, it only made
+it bigger. She said please, several times, with very good manners. "I've got you," said Indre, "I'm
+here, I've got you," and it was perfectly true.
 
-"No."
+So Nell had a long way to come. Indre had her back to the door and would never have heard her. What
+she felt was the note, coming up in her teeth, stronger, then stronger again, and when she looked
+round the girl was at the foot of the bed with the box open in her hand.
 
-"I know Mira."
+"Dorit says you're to give it to her," said Nell. She was crying. "She says you said no. You never
+even told me there was one." She leaned across Indre's arm and put the stone in Mira's hand.
 
-"You have known Mira for six weeks."
+Mira's fingers closed on it.
 
-"That's still knowing."
+"Oh," said Mira, in quite an ordinary voice.
 
-"Yes. It is." Olenne reached across the counter and took Indre's wrist, lightly, the way a sister will when she has nothing to offer but contact. "Indre. I am old, and the Order trained me in a stricter time. I would have refused the stone. I would have sat with Mira myself and held her hand through every hour of it, and I would have considered the holding a sufficient answer. I am telling you this not because I think I was right. I am telling you because I do not think I was right, and I still cannot promise you I was wrong."
+And the note stopped.
 
-"That's not useful."
+Indre had had it in her teeth since lights-down, and now there was only the place where it had been.
+They went quiet, and then they let go. There were three of them at that bed, and a man asleep on the
+other side of the wall. She got Mira's wrist in one hand. With the other she opened her fingers and
+took the stone out of them. It wasn't difficult. Mira was eighty-three. She did hold on.
 
-"No." Olenne let go. "But it is true. And on this bench, the only thing you are ever permitted to use is what is true."
+"Give it *back*!" said Nell. "It's hers! Dorit bought it for her, it's hers!"
 
-She picked up her pen again and went back to her count.
+"It isn't hers," said Indre.
 
-Indre stood in the doorway a moment longer.
+She had pushed it down into her apron pocket and had her arm across it. The note began again, thin
+and high and exactly as before. It hadn't let go. She was so glad of it that for a moment she
+couldn't see.
 
-"The courier," she said. "Drift Clade. Came through Halix Exchange. Halix doesn't move hospice stock."
+"She was there," said Mira. "She was just there. Where's she gone?"
 
-"No."
+Any girl who called that name would have been Joan to her, tonight. Nell got down on the other side
+of the bed. "I'm here," she said, in her gran's voice. "I've come. What's all the fuss?"
 
-"Halix moves Synod stock."
+Mira looked at her.
 
-Olenne did not look up. "Sometimes."
+"No," she said. "You're not."
 
-"So this stone — if I refuse it, if I send it back —"
+After that she called for Joan. She called until she was hoarse, and then she went on calling,
+hoarse. The lamp over the door had got so far away that it lit nothing but itself.
 
-"It does not go back to the donor. The donor is not a destination on its route. If you refuse it, it goes onto the next shelf at the next exchange, and someone else, somewhere else, buys it for someone else's last hour. Or it doesn't sell, and the Synod takes it as a tithe, and they unmake it for sport, because that is what they do."
+"Please," said Nell. It was a good while later, and she had stopped shouting by then. "You told
+Dorit that it'd bring the wall down. Well, it didn't. It didn't do anything."
 
-"So refusing it doesn't undo anything."
+"It might have."
 
-"No. Refusing it lets you sleep."
+"Is that why, then?"
 
-The word hit harder than Indre expected.
+It was ringing away in Indre's pocket, as steady as it had been all night. "No," said Indre.
 
-"That's not the same thing as being right."
+"She'd never know that it was somebody else's."
 
-"It is not." Olenne marked another number. "It is also not nothing."
+"I'd know," said Indre.
 
-## IV. Room Twelve
+Nell looked at her across the bed for some time. She didn't ask again.
 
-Indre walked the long way to room twelve. The hospice corridors at second watch were under low light — the soft yellow the Remembrancers used for the dying hours, on the theory that the human eye, given a choice, preferred to leave the world in something like late afternoon.
+It took until just before the lights came up. Toward the end there was no voice left, only her mouth
+going. She didn't know Indre, or the girl, or that she was in a room. Indre had said that she would
+be there the whole time, and she was.
 
-Mira Calvent's door was open. It was always open now. The hospice did not close the doors of patients in their last day; the closing was meant to come from inside the room, in its own time.
+The night sister came in to write it down, and it took her nineteen steps to get to the bed.
 
-Indre stopped in the doorway.
+## IV. Forty Seconds
 
-Mira lay propped against three pillows, very small, the way the dying often became small in the last hours — as though the body, beginning to forget itself, was rehearsing how little space it would soon need. Her eyes were open and tracking something Indre could not see. Her left hand moved slightly against the blanket, fingers shaping a gesture from a life Indre had never been part of.
+They generally came back, the rooms, by breakfast. Twelve hadn't. When Indre went along there after
+lights-up it was as long as it had been when Mira Calvent died in it. The bed, stripped, at the far
+end, looked like something that nobody had come to collect.
 
-Beside the bed, in the visitor's chair, the clade-grand-niece had fallen asleep with a book in her lap. She was perhaps twenty, fine-boned, the Drift Clade lightness in her sleeping face. Her thumb was still inside the book, keeping the page.
+She hadn't slept. She still had her apron on.
 
-Indre stepped inside.
+Nell was standing in the middle of the floor with the ward line held against her chest and her hand
+over the end of it. It had a long cord, so that people who couldn't come could be put on the pillow
+at the last, and it had always reached. This morning it stopped nine steps short of the bed. She had
+stopped there too.
 
-Mira's eyes moved to her. There was the brief flicker of recognition — not of Indre specifically, but of the *kind* of person Indre was. The robe. The tuning ring at her belt. The presence that meant a stone was nearby.
+"I've told her," she said. "She wants to know what it was."
 
-"Oh," Mira said. Her voice was thinner than yesterday. "Are you the one with the —"
+"What what was?"
 
-She stopped. The sentence had ravelled before she could finish it. Her face did the small searching thing patients did when they had lost a word that, an hour ago, they had owned.
+"The stone." Nell said it again, louder, with no expression at all. "What was in it. He wouldn't let
+her hear it, he said it took the shine off. She says she'd like to know what she bought."
 
-"I'm here," Indre said, which was what one said when one did not know what else.
+It was a fair thing to want. "It's a girl calling somebody in," said Indre. "There's a lot of grass.
+She calls *Mira,* twice, and then she takes hold of her hand. That's as far as I went."
 
-Mira's hand found hers. Mira's hand was warm. Mira's hand was alive.
+Nell didn't pass this on.
 
-"I'm frightened," Mira said. The word arrived clean, and she seemed surprised by it, as though she had not meant to be that honest.
+"What does she say?" she said.
 
-"I know."
+"She says *Mira.*"
 
-"Will you stay?"
+"No, when she gets to her. Does she say she could see the grass moving?"
 
-"Yes."
+"I didn't hear the rest of it," said Indre.
 
-"Do you have —"
+"But that's how it goes," said Nell. "She's only four. It's right up over her head, and she's been
+lost in it for hours and it's getting dark, and she's shouted till she can't. And then Gran comes
+through with her arms all scratched, and she says, *You weren't lost. I could see the grass
+moving.*" She had dropped into her gran's voice for it. "That's them. That's Mira and Gran. They
+used to do it between them, at parties, they each had their bit. Mira told it to *everybody.* She
+told it to the man who came about the vents. Gran said to us once that it wasn't even true, she
+hadn't seen a thing, she'd been running up and down out there screaming. She only said it to stop
+her crying."
 
-She could not finish that sentence either, but she did not need to. Indre felt the weight of the courier-case at her hip the way one feels the weight of an unanswered letter.
+She had begun to go more slowly.
 
-She thought of the donor.
+"I asked her for it, my first day here. I said, do me the grass. She didn't know what I meant. I
+told the day sister, and she said that would be the illness. She's not done it for anybody since
+last winter, since those stairs. And I've been Gran at her all week, and I never did that bit. I
+left it out. I thought, if she's lost it, it'll only upset her. She kept telling me it was too high.
+I thought she meant the *bed.*"
 
-She thought of the cut harmonic — that thin, high, severed note, riding underneath the kindness like a wire under skin. If she pressed the stone to Mira's temple, Mira would not hear the cut harmonic. Mira would hear only the voice, the grass, the warm afternoon. Mira would die in someone else's love and would not know it was stolen.
+Indre put her hand in her apron. The stone had been in there all night, and it had got most of the
+way through the cloth.
 
-She thought, very briefly, that this was a kind of mercy.
+She walked down to the end of the room, sat on the bare mattress, and put the stone on the ticking.
+It was ringing, just as it had on her bench. It had only stopped the once. In twenty-two years she
+had never been told what a cut stone did in the hand it had come out of, and she supposed that there
+was nobody who could have told her. They didn't go back. She unhooked the ring and set her teeth,
+and this time she stayed in.
 
-She thought, immediately after, that *that* was the sentence every coercive extractor in the galaxy told themselves, and the Obsidian Synod had built a doctrine on it, and the Remembrancers had built their entire Order in answer to it.
+It was hot. The grass went up on every side as far as there was, and what she could see of the sky
+between the tops of it was going orange. She was very low down. She had lost a shoe. She had given
+up shouting, because it made the place bigger, and was standing quite still with her hands in fists.
+*Mira!* And nearer, *Mira!* The whole wall of it came open. There was a big girl with blood on her
+arms and her face all over tears, hardly able to breathe, and a hand came down and took hold of
+hers. It came down. It had come down the first time, too.
 
-*The lightness that follows forgetting is neither triumph nor tragedy. It is transformation.*
+*I was lost,* said Mira.
 
-But not the lightness that follows *theft*. The doctrine was specific. The Order had bled to make it specific.
+*You weren't lost,* said the girl. *I could see the grass moving. I could see you the whole time.*
+She was no good at lying, and she was believed on the spot, every word. The hand pulled, and they
+went.
 
-Indre sat down on the edge of the bed. She did not let go of Mira's hand.
+Then there was the edge of it, and the note, and nothing. Indre kept the ring down until it had
+quite finished.
 
-"Mira," she said. "I want to tell you something. I don't know if you'll be able to follow it. That's all right. You don't have to follow it. You just have to hear my voice."
+They had taken forty seconds. They had left her the rest of the afternoon.
 
-Mira's eyes were on her.
+"Does she say it?" said Nell.
 
-"I have a stone," Indre said. "Someone sent it for you. It's a kind stone. It would make this easier. But it isn't — it isn't *honestly* kind. Someone was hurt to make it. I didn't know that until I tuned it. I'm not going to use it. I'm sorry. I know that means tonight will be harder."
+"Yes," said Indre.
 
-Mira's fingers tightened, very slightly, on hers.
+"You said you'd know," said Nell.
 
-"I'm going to stay," Indre said. "I'm going to stay the whole time. And I'm going to tell you about my own afternoon. Not a stone. Just — a thing I remember. From when I was small. It isn't yours, and it isn't anyone you knew, but it's mine and I am giving it to you freely and you can hold onto it on the way."
+Dorit had been asking for some time if anybody was there. Nell took her hand off the end of the line
+and looked at it. Then she seemed to remember who was on it, and she got it up to her mouth in both
+hands.
 
-Mira's mouth moved. It might have been a smile. It might have been the muscles forgetting what a smile was. Either way, Indre took it.
+"Dorit," she said. "Dorit, it's the *grass* one. It's her and Gran, it's the real one!" She was
+nearly laughing, with her nose running. "You'll know it. You'll know it the second you hear it, she
+said you never once let her off, she said you had it every single night—"
 
-She began to talk.
+Indre had got up off the bed. It was nine steps, and an answer always took a while to come. She got
+there before it did. She put out her hand for the line, and then she put it down again.
 
-She told Mira about a courtyard on the station of her childhood, where the air recyclers had vented warm in the late hours and the children had played a game with chalk and a piece of cord. She told her about the smell of someone's cooking through a window. She told her about a cat that had not been anyone's cat, who had decided, for a season, that she belonged to Indre, and then one day had decided otherwise. She told her about the feeling of the chalk dust on her fingers afterward, and the way her mother had not been angry about the dust on her sleeves, because her mother had been a woman who understood the order of importances.
-
-Mira's breathing slowed.
-
-She talked for a long time.
-
-She did not know, after, how long.
-
-## V. Dawn Audit
-
-At some point the clade-grand-niece woke, looked at the bed, looked at Indre, and understood. She did not speak. She came and sat on the other side of the bed and took Mira's other hand, and the three of them stayed that way until Mira's breath, which had been getting smaller for an hour, did not come back from one of its small absences.
-
-The room was very quiet.
-
-The clade-grand-niece bent her head over Mira's hand and made a small Drift Clade sound — a thing between a word and a held breath — that Indre had heard at Drift Clade funerals before. It meant something like *go light*.
-
-Indre let go of Mira's hand and stood up. Her legs were stiff. Her face was wet. She had not noticed when that had started.
-
-She walked back to her bench.
-
-The stone was still in the case where she had left it. It looked, in the dawn light, exactly like what it was: a small, milky, polished pebble that had once been part of a stranger's afternoon.
-
-She did not put it on the shelf with the morning's other reliquaries.
-
-She did not destroy it, either. Destroying a memory stone was not within her authority, and besides — she was not certain anymore that destruction was the right answer for a memory that had not chosen to be taken. The memory itself had done nothing wrong. It was, in a way, still innocent.
-
-She put it in a locked drawer at the back of the bench. She wrote a single line in her audit ledger:
-
-*One stone received off-channel, second watch. Cut harmonic confirmed. Withheld from patient. Provenance investigation requested. — I.V.*
-
-She closed the ledger.
-
-Then she sat down and wrote a second document, in her own hand, on her own paper, not for the audit and not for the Order. A letter.
-
-*To whoever you are,* it began. *Somewhere tonight you are lighter than you should be. I do not know your name. I do not know what was taken from you. I have heard the cut in the stone they made of it, and I am writing this because you should know that someone heard.*
-
-She wrote for a long time.
-
-She knew, even as she wrote, that the letter would never find its donor. The Synod's chains of extraction were too long and too dark; provenance investigations almost never recovered names. The letter would sit in her drawer beside the stone, and one day a Continuity Cleric would find them both and not know what to do with either, and the stone would go to a vault and the letter would go to a fire.
-
-She wrote it anyway.
-
-There were two reasons, and she understood both of them, and she did not despise herself for either.
-
-The first reason was that the donor deserved a witness, even an inadequate one, even one they would never read.
-
-The second reason was that Indre Vael, who had spent the night holding a stranger's hand and refusing a stolen gift, needed the act of writing it to keep her own anchors true. Refusing a thing was a kind of memory you had to make on purpose, or it would not stay. She had learned that her first year on the bench, with her first hard stone, and she had not forgotten it.
-
-She finished the letter. She folded it. She put it in the drawer with the pebble.
-
-She locked the drawer.
-
-She got up to begin the dawn audit, because the dawn audit happened whether the night had been easy or not, and she was, after everything, a Remembrancer.
-
-In the corridor outside, the lights had begun their slow climb toward what the station called morning. Somewhere down the hall, in room sixteen, the clade-grand-niece was making a call to a corridor that was probably too thin to carry her voice clearly, telling daughters in Tess that their mother had gone light.
-
-Indre passed room twelve.
-
-The door, for the first time in six weeks, was closed.
-
-She paused. She put her palm flat against it, very briefly, the way one might rest a hand against an instrument one had recently played and would not play again.
-
-Then she went on to her bench.
-
-The line on the wall, in the rising light, was easier to read than it had been at second watch. The smoke had not lifted; her eyes had simply adjusted.
-
-*Spend only what you can afford. Preserve what must endure.*
-
-She had spent a night, and a small piece of her own childhood, telling a dying woman about a courtyard and a chalk game and a cat that had not been anyone's cat. She had preserved a refusal, and a letter, and the warmth of a hand she had held until it was no longer warm.
-
-It was not a triumph. It was not a tragedy.
-
-It was, she decided, sitting down at her bench and lowering the tuning ring over the morning's first honest stone, transformation.
-
-She had work to do.
-
-She began.
+"Is that what it was?" said Dorit. For once Indre heard her the first time. "I've been trying to
+think. How does it go?"
 
 ---
 

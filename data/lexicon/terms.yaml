@@ -441,3 +441,16 @@ terms:
     # Equipment, consent, and loss: the same manuscript, lines 454-493.
     canonical_source: stories/short_story/the_quiet_census/manuscript.md
     status: canonical
+
+  - id: term-0037
+    term: Cut Note
+    definition: The thin extra tone by which a trained listener knows that the memory in a stone was taken by force. It sounds at the edge of the memory, where it tore, and not in the memory itself. Polishing does not remove it. Listeners call the damage "the cut." The note shows that the memory was forced. It does not show whose memory it was.
+    category: Memory Physics
+    related_terms:
+      - term-0014  # Memory Stone
+      - term-0016  # Personal Memory
+    first_appearance: The Halix Aftermarket
+    # The name: stories/short_story/the_halix_aftermarket/manuscript.md:248-249 (primary canon).
+    # The details: stories/short_story/the_tuner_of_last_lights/manuscript.md, sections I and IV (draft).
+    canonical_source: stories/short_story/the_halix_aftermarket/manuscript.md
+    status: draft

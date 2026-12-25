@@ -1,8 +1,8 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-25T20:38:12.115Z
+Generated: 2026-12-25T22:19:09.199Z
 
-## Entities (186)
+## Entities (191)
 
 - `char-0001` (character, primary_canon, weight 110)
 - `char-0002` (character, primary_canon, weight 110)
@@ -44,6 +44,10 @@ Generated: 2026-12-25T20:38:12.115Z
 - `char-0038` (character, primary_canon, weight 110)
 - `char-0039` (character, deprecated, weight 15)
 - `char-0040` (character, deprecated, weight 15)
+- `char-0041` (character, speculative, weight 60)
+- `char-0042` (character, speculative, weight 60)
+- `char-0043` (character, speculative, weight 60)
+- `char-0044` (character, speculative, weight 60)
 - `event-0001` (event, primary_canon, weight 105)
 - `event-0002` (event, primary_canon, weight 105)
 - `event-0003` (event, primary_canon, weight 105)
@@ -190,8 +194,9 @@ Generated: 2026-12-25T20:38:12.115Z
 - `term-0034` (term, draft, weight 65)
 - `term-0035` (term, primary_canon, weight 110)
 - `term-0036` (term, primary_canon, weight 110)
+- `term-0037` (term, draft, weight 65)
 
-## Relationships (896)
+## Relationships (927)
 
 - `char-0001` → `char-0002` (characters; cross_refs, references)
 - `char-0001` → `char-0003` (characters; cross_refs, references)
@@ -478,6 +483,29 @@ Generated: 2026-12-25T20:38:12.115Z
 - `char-0040` → `loc-0010` (locations; cross_refs)
 - `char-0040` → `mech-0001` (mechanics; cross_refs, references)
 - `char-0040` → `story-0018` (stories; cross_refs, references)
+- `char-0041` → `char-0042` (characters; cross_refs, references)
+- `char-0041` → `char-0043` (characters; cross_refs)
+- `char-0041` → `char-0044` (characters; cross_refs)
+- `char-0041` → `fact-0006` (factions; cross_refs, references)
+- `char-0041` → `mech-0001` (mechanics; cross_refs, references)
+- `char-0041` → `story-0003` (stories; cross_refs, references)
+- `char-0042` → `char-0041` (characters; cross_refs, references)
+- `char-0042` → `char-0043` (characters; cross_refs)
+- `char-0042` → `char-0044` (characters; cross_refs, references)
+- `char-0042` → `fact-0006` (factions; cross_refs)
+- `char-0042` → `mech-0001` (mechanics; cross_refs, references)
+- `char-0042` → `story-0003` (stories; cross_refs, references)
+- `char-0043` → `char-0041` (characters; cross_refs)
+- `char-0043` → `char-0042` (characters; cross_refs, references)
+- `char-0043` → `char-0044` (characters; cross_refs)
+- `char-0043` → `mech-0001` (mechanics; cross_refs, references)
+- `char-0043` → `story-0003` (stories; cross_refs, references)
+- `char-0044` → `char-0041` (characters; cross_refs)
+- `char-0044` → `char-0042` (characters; cross_refs, references)
+- `char-0044` → `char-0043` (characters; cross_refs)
+- `char-0044` → `fact-0004` (factions; cross_refs)
+- `char-0044` → `mech-0001` (mechanics; cross_refs, references)
+- `char-0044` → `story-0003` (stories; cross_refs, references)
 - `event-0001` → `mech-0001` (involved_entities; involved_entities)
 - `event-0001` → `mech-0002` (involved_entities; involved_entities)
 - `event-0001` → `mech-0003` (involved_entities; involved_entities)
@@ -823,6 +851,12 @@ Generated: 2026-12-25T20:38:12.115Z
 - `story-0001` → `mech-0002` (mechanics; cross_refs, references)
 - `story-0001` → `mech-0003` (mechanics; cross_refs, references)
 - `story-0002` → `mech-0001` (mechanics; cross_refs, references)
+- `story-0003` → `char-0041` (characters; cross_refs)
+- `story-0003` → `char-0042` (characters; cross_refs)
+- `story-0003` → `char-0043` (characters; cross_refs)
+- `story-0003` → `char-0044` (characters; cross_refs)
+- `story-0003` → `fact-0004` (factions; cross_refs)
+- `story-0003` → `fact-0006` (factions; cross_refs, references)
 - `story-0003` → `mech-0001` (mechanics; cross_refs, references)
 - `story-0004` → `char-0019` (characters; cross_refs)
 - `story-0004` → `char-0026` (characters; cross_refs)
@@ -1089,6 +1123,8 @@ Generated: 2026-12-25T20:38:12.115Z
 - `term-0035` → `term-0030` (related_terms; related_terms)
 - `term-0036` → `term-0014` (related_terms; related_terms)
 - `term-0036` → `term-0016` (related_terms; related_terms)
+- `term-0037` → `term-0014` (related_terms; related_terms)
+- `term-0037` → `term-0016` (related_terms; related_terms)
 
 ## Orphaned Reference Targets (0)
 
@@ -1096,10 +1132,10 @@ _none_
 
 ## Statistics
 
-- **Total Entities**: 186
-- **Total Relationships**: 896
+- **Total Entities**: 191
+- **Total Relationships**: 927
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
 - **Primary / Working Canon**: 134
-- **Draft Entities**: 29
+- **Draft Entities**: 30
 - **Test / Sandbox / Deprecated Entities**: 18

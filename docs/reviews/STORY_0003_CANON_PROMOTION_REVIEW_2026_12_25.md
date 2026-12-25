@@ -3,6 +3,10 @@
 This review scores draft story-0003, *The Tuner of Last Lights*, against locked canon. It is the last short story still
 in draft.
 
+**Update, December 25, 2026:** the author chose the rebuild, and [section 10](#10-rebuild-of-story-0003) records it.
+Sections 1 to 9 describe the earlier text, and their line numbers refer to commit `785a1f6`. The new text has not
+been scored.
+
 **Result: 41/70 with D = 2, so it is a Hold.** No hard gate fails. A second reader, who had not seen my scores, gave it 37
 with the same craft score, which is also a Hold.
 
@@ -263,6 +267,8 @@ holds it. The rebuild would replace nearly all of them.
 
 ## 8. Author decision
 
+**Decided on December 25, 2026: option A.** See section 10.
+
 **Which route for 0003?**
 
 | Option | What it costs |
@@ -294,3 +300,113 @@ hospice.
   reports that none of them named a target score.
 - The quotations and line numbers were checked against the files.
 - No manuscript, entity, lexicon, timeline, or lore file was changed.
+
+## 10. Rebuild of story-0003
+
+On December 25, 2026, I asked the author, "Should I rebuild story 0003 around the stone holding Mira's own
+memory?" The answer was **"rebuild story 0003 around the stone holding Mira's own memory."** That settles section 8
+as option A. It does not cover a new score or promotion, and the story is still `draft`.
+
+### What changed
+
+The text is new. It is 3,914 words, up from 3,656. The hospice, Indre, Mira, the great-niece with her thumb in the
+book, the courtyard, and the cat are kept.
+
+| Section 7 | Where it is now |
+|-----------|-----------------|
+| 1, the stone arrives | Section I. Indre listens to five seconds of forty. |
+| 2, somebody wants it used | Section II. Dorit Calvent, who runs a canteen, on a line that opens for ten minutes at a time. |
+| 3, Mira asks | Section III. "It's got too high, you know. I can't see over it." |
+| 4, the climax | Indre opens Mira's fingers and takes the stone out. |
+| 5, the cost | Mira dies frightened, in a room that has drawn out to nineteen steps. |
+| 6, morning | Section IV. Nell Tamm-Harrin says what the girl in the memory says before Indre has heard it. |
+| 7, the last image | Changed. See below. |
+
+### Where the rebuild goes beyond the outline
+
+- **The memory is of being found.** Mira was four, and lost in tall grass, and her sister Joan came through and
+  took her hand. Whoever cut the memory out took the finding and left her lost. That is what she is afraid of.
+- **Joan's comforting line was a lie.** She had not seen the grass move at all. Indre has never told a dying person
+  anything untrue, and when Mira asks whether she is the one being called, Indre says no. The story puts the two side by
+  side and does not comment.
+- **Dorit paid with the same story.** The dealer wanted a memory of hers, and she gave him her mother telling her
+  a story in bed. This comes out in section II, where it sounds like nothing more than the price.
+- **There are two refusals.** Indre has a good reason for the first. The stone has gone quiet, and she has been taught that
+  a cut stone goes quiet before it fails. It has not failed, so for the second she has only her principle.
+- **It ends on Dorit's question and not on the voice in the stone.** Playing the stone to Nell would have comforted
+  everybody in the room. Dorit asking how her own bedtime story goes does not.
+
+### Design gate
+
+- **Want:** to have no part in what was done to somebody.
+- **Opponent:** Dorit, who wants her mother not to be frightened, and Nell, who acts for her. They are right.
+- **Climactic act:** she takes the stone out of a dying woman's hand, and later refuses to give it back.
+- **Price:** Mira's last night. Dorit has already lost the story, and now she has paid for nothing.
+- **Turn:** the memory belonged to the woman in the bed.
+- **Difference from recent stories:** a lead who is wrong and is not rescued, a harm done out of principle, and an ending
+  on a question over a line. Nothing turns on a clerk, a record, or an entry.
+
+### What a cold reader changed
+
+A separate AI reader read the first full draft. It was not asked for a score. These points forced a change:
+
+- **The second refusal was one sentence of summary.** It is now a scene. The reader called this the change that would
+  help most, and I agree.
+- **Nell knew the grass story and could do Joan's voice, and had no reason for not putting the two together.** She now
+  says that she left the line out, because Mira had not known the story and she did not want to upset her.
+- **Dorit is too sharp to draw a blank.** In the first draft she said that she did not think she knew that one. She now
+  works out which memory she sold.
+- **Dorit could have heard Nell recite the whole story over the open line.** Nell now has her hand over it.
+- **One clue was unfair.** The hand is said to have come "down" the first time, and it had not been.
+- **Mira's fall was mentioned only in the last scene.** It is now on her card at the start.
+- **The night sister sounded like Dorit.** She now has her own way of speaking.
+- **There was too much "and."** The count of ", and" fell from 94 to 69.
+
+My own ledger found two more errors: the line's cord could not stop four steps short in the middle of a room of
+nineteen, and Nell's voice could not have "been enough" all week if the room had stretched the night before.
+
+### What happened to the problems in section 5
+
+| Item | Now |
+|------|-----|
+| The Synod "for sport," Halix stock, the Remembrancers' founding, the Continuity Cleric | Gone. None of them is named. |
+| A coerced stone treated as safe | Its danger is Indre's first argument, and it damages the tray and her apron. |
+| Telling a memory spends it | Gone. Indre tells hers and keeps it. |
+| Closeness to 0008 | The premise still matches. The opponent, the act, the cost, and the final image do not. |
+| Repeats from 0007 | The doctrine line, the "Dawn Audit" heading, and the ledger entry are gone. |
+| "Tess" as a place; Indre Vael | Gone. She is Indre Lowry. |
+
+### New facts for the author to accept or change
+
+- **Four `speculative` profiles:** Indre Lowry (`char-0041`), Mira Calvent (`char-0042`), Dorit Calvent
+  (`char-0043`), and Nell Tamm-Harrin (`char-0044`).
+- **One `draft` lexicon entry:** Cut Note (`term-0037`). The name is from primary story-0015.
+- **The cut is felt at the edge of the memory, and polishing does not remove it.** The earlier draft said much the same.
+- **Cut stones go quiet before they fail.** Indre was taught this. It leans on the lexicon's Tuning Cradle entry, where
+  a corrupted memory can go silent.
+- **The note stops while Mira holds the stone.** Two explanations are possible and the story offers neither as a
+  rule. This is the largest addition.
+- **Selling one telling of a story can take all the others, if it was always told the same way.** This is Dorit's account
+  of what happened to her.
+- **Rooms at this hospice draw out when a patient is frightened.** Primary story-0007 shows a chamber that seems to
+  lengthen (0007:244).
+- **At this hospice the tuner alone decides,** and need not give a reason before the morning.
+
+### Left alone
+
+`atlas/Halix_Exchange.md` is canonical, and I have not edited it. Lines 145-146 say that this draft "makes" claims about
+hospice stock and Synod stock at Halix. It no longer does. If the author agrees, the sentence could read: "An earlier
+version of draft *The Tuner of Last Lights* (story-0003) made offstage hospice-stock and Synod-stock assertions about Halix. The
+rebuilt story does not, and those claims remain unapproved." The link to story-0003 in its `cross_refs` would go too.
+
+### Weak points to test in a new score
+
+- **Nobody has read it without knowing the turn.** The cold reader could see the author's request, so it could not say
+  whether the turn is a surprise or is given away. A new reader should start in a separate session, with the
+  story and nothing else, and should be asked first when they knew.
+- **There are two coincidences.** Dorit buys her own mother's memory, and she pays for it with the same story. Each has a cause:
+  she asked for the name, and there only ever was the one story. A reader may still feel arranged for.
+- **Indre may look obtuse.** She hears a girl calling *Mira* and never wonders. The story gives her a rule that
+  she breaks, and a reason that she thinks well of herself for.
+- **No second reader has seen the changes** made after the first one.
+- **I wrote both this review and the rebuild,** so this section is not an independent opinion.

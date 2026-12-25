@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:38:12.115Z",
+  "generated": "2026-12-25T22:19:09.199Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -360,6 +360,42 @@
       "canon_tier": "deprecated",
       "source_weight": 15,
       "retrieval_role": "deprecated"
+    },
+    {
+      "canonical_id": "char-0041",
+      "type": "character",
+      "name": "Indre Lowry",
+      "path": "characters/Indre_Lowry.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0042",
+      "type": "character",
+      "name": "Mira Calvent",
+      "path": "characters/Mira_Calvent.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0043",
+      "type": "character",
+      "name": "Dorit Calvent",
+      "path": "characters/Dorit_Calvent.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0044",
+      "type": "character",
+      "name": "Nell Tamm-Harrin",
+      "path": "characters/Nell_Tamm-Harrin.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
     },
     {
       "canonical_id": "event-0001",
@@ -1674,6 +1710,15 @@
       "canon_tier": "primary_canon",
       "source_weight": 110,
       "retrieval_role": "authoritative"
+    },
+    {
+      "canonical_id": "term-0037",
+      "type": "term",
+      "name": "Cut Note",
+      "path": "data/lexicon/terms.yaml",
+      "canon_tier": "draft",
+      "source_weight": 65,
+      "retrieval_role": "active_draft"
     }
   ],
   "edges": [
@@ -4194,6 +4239,204 @@
     {
       "from": "char-0040",
       "to": "story-0018",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0041",
+      "to": "char-0042",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0041",
+      "to": "char-0043",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0041",
+      "to": "char-0044",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0041",
+      "to": "fact-0006",
+      "type": "factions",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0041",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0041",
+      "to": "story-0003",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0042",
+      "to": "char-0041",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0042",
+      "to": "char-0043",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0042",
+      "to": "char-0044",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0042",
+      "to": "fact-0006",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0042",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0042",
+      "to": "story-0003",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0043",
+      "to": "char-0041",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0043",
+      "to": "char-0042",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0043",
+      "to": "char-0044",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0043",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0043",
+      "to": "story-0003",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0044",
+      "to": "char-0041",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0044",
+      "to": "char-0042",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0044",
+      "to": "char-0043",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0044",
+      "to": "fact-0004",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0044",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0044",
+      "to": "story-0003",
       "type": "stories",
       "fields": [
         "cross_refs",
@@ -7137,6 +7380,55 @@
     },
     {
       "from": "story-0003",
+      "to": "char-0041",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0003",
+      "to": "char-0042",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0003",
+      "to": "char-0043",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0003",
+      "to": "char-0044",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0003",
+      "to": "fact-0004",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0003",
+      "to": "fact-0006",
+      "type": "factions",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0003",
       "to": "mech-0001",
       "type": "mechanics",
       "fields": [
@@ -9394,6 +9686,22 @@
     },
     {
       "from": "term-0036",
+      "to": "term-0016",
+      "type": "related_terms",
+      "fields": [
+        "related_terms"
+      ]
+    },
+    {
+      "from": "term-0037",
+      "to": "term-0014",
+      "type": "related_terms",
+      "fields": [
+        "related_terms"
+      ]
+    },
+    {
+      "from": "term-0037",
       "to": "term-0016",
       "type": "related_terms",
       "fields": [

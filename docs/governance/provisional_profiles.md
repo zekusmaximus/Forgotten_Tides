@@ -9,6 +9,7 @@ available to draft workflows without treating its claims as primary canon.
 
 | Source story | Provisional profiles | Review before approval |
 | --- | --- | --- |
+| `story-0003` (*The Tuner of Last Lights*), draft short story, rebuilt on December 25, 2026 | `char-0041` Indre Lowry; `char-0042` Mira Calvent; `char-0043` Dorit Calvent; `char-0044` Nell Tamm-Harrin; draft `term-0037` Cut Note | The rebuilt story needs a new score and the author's decision first. |
 | `story-0009` (*The Doctrine of Empty Stars*), draft novella | `char-0011` Sael Orro; `char-0012` Ives Mar; `char-0013` Veyr Anik; `loc-0012` Narthex of Low Mercy | How novellas become canon is still an open author decision. |
 
 ## Profiles whose source story is retired
