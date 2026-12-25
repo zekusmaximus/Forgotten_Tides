@@ -765,12 +765,12 @@ On December 25, 2026, after section 13, the author wrote: **"Let's drop it and r
   [the provisional register](../governance/provisional_profiles.md).
 - **Dependents.** Nothing in primary canon depended on the story, and no other draft did.
 
-### Left alone
+### Left alone at the retirement
 
-- **`atlas/Solace_Hospice.md:87-88`** still says, "Later draft-0018 material requires separate source and claim
-  approval and does not establish further facilities or procedures here." The first half is out of date. The file
-  is canonical, so I have not edited it. A replacement, if the author wants one: "Story-0018 is retired and
-  establishes nothing here."
+- **`atlas/Solace_Hospice.md:87-88`** said, "Later draft-0018 material requires separate source and claim approval
+  and does not establish further facilities or procedures here." The first half was out of date. The file is
+  canonical, so the retirement left it alone. The author then approved the replacement on December 25, 2026, and
+  the line now reads: "Story-0018 is retired and establishes nothing here."
 - **`design/map/CARTOGRAPHIC_BRIEF.md:250`** quotes a line from the first version of this story, which the rebuild
   removed. It is a note about a past check, and nothing on the map depends on it.
 - **Sections 1 to 13** stand as the record of what was tried.
