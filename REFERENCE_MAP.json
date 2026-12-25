@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T22:19:09.199Z",
+  "generated": "2026-12-25T22:40:01.370Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -6795,14 +6795,6 @@
       "fields": [
         "cross_refs",
         "references"
-      ]
-    },
-    {
-      "from": "loc-0013",
-      "to": "story-0003",
-      "type": "stories",
-      "fields": [
-        "cross_refs"
       ]
     },
     {

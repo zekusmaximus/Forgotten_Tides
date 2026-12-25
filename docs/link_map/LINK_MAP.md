@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-25T22:19:09.199Z
+Generated: 2026-12-25T22:40:01.370Z
 
 ## Entities (191)
 
@@ -196,7 +196,7 @@ Generated: 2026-12-25T22:19:09.199Z
 - `term-0036` (term, primary_canon, weight 110)
 - `term-0037` (term, draft, weight 65)
 
-## Relationships (927)
+## Relationships (926)
 
 - `char-0001` → `char-0002` (characters; cross_refs, references)
 - `char-0001` → `char-0003` (characters; cross_refs, references)
@@ -784,7 +784,6 @@ Generated: 2026-12-25T22:19:09.199Z
 - `loc-0013` → `loc-0008` (locations; cross_refs, references)
 - `loc-0013` → `loc-0015` (locations; cross_refs)
 - `loc-0013` → `mech-0001` (mechanics; cross_refs, references)
-- `loc-0013` → `story-0003` (stories; cross_refs)
 - `loc-0013` → `story-0004` (stories; cross_refs, references)
 - `loc-0013` → `story-0015` (stories; cross_refs, references)
 - `loc-0013` → `story-0019` (stories; cross_refs)
@@ -1133,7 +1132,7 @@ _none_
 ## Statistics
 
 - **Total Entities**: 191
-- **Total Relationships**: 927
+- **Total Relationships**: 926
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
 - **Primary / Working Canon**: 134

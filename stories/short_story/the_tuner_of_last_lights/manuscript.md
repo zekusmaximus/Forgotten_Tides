@@ -91,7 +91,7 @@ continuity_notes:
   - Rebuilt on December 25, 2026 at the author's request. The earlier draft, its night sister Olenne, and its claims about the Obsidian Synod and Halix Exchange are gone.
   - The hospice is not Solace Hospice (loc-0010) and has no name.
   - The note of a cut memory follows primary stories 0011 and 0015 and lore/MEMORY_ECONOMY.md section 2, which also calls such stones unstable.
-  - A personal memory keeps its donor's viewpoint, as in primary stories 0008 and 0011. Nobody notices it here, because Indre does not hear enough of the stone.
+  - A personal memory keeps its donor's viewpoint, as in primary stories 0008 and 0011. Indre hears the child's side of it and takes the child for another Mira.
   - Nothing that was taken or sold is given back. Mira holds the stone for a moment and does not keep it, and Dorit does not recover the story.
   - The note stops while Mira is holding the stone. Indre has one explanation at the time and the reader may have another by the end. Neither is offered as a rule about stones.
   - Rooms at the hospice draw out when a patient is frightened. This one is still nineteen steps long in the morning.
@@ -125,15 +125,14 @@ felt in it. The lid said M. CALVENT. Folded into the felt was a slip of paper th
 calling child. Outdoors. 40 sec.* In the space for the donor somebody had written *Papers to
 follow.*
 
-She had been expecting it for two days. Mira Calvent was eighty-three. She had been found on some
-stairs the winter before, after a fall, and according to her card she had gone to pieces from there,
-as people often do. She had been in twelve for six weeks now. The night sister gave her until
-morning. The daughter had sent word that she had bought something with her mother's name in it, and
-that they were please not to wait for her, because the lane was shut and she wouldn't be coming.
-Indre had been glad to hear it. A stone didn't mend anybody. But when everything else in a person's
-mind had come loose and was going past them in the dark, you could give them one good thing that
-held still. They would take hold of it, and usually they stopped being afraid. Mira Calvent was very
-much afraid.
+She had been expecting it for two days. Mira Calvent was eighty-three. According to her card she had
+gone to pieces the winter before, as people often do. She had been in twelve for six weeks now. The
+night sister gave her until morning. The daughter had sent word that she had bought something with
+her mother's name in it and got it onto the last courier through, and that they were please not to
+wait for her, because the lane was shut and she wouldn't be coming. Indre had been glad to hear it.
+A stone didn't mend anybody. But when everything else in a person's mind had come loose and was
+going past them in the dark, you could give them one good thing that held still. They would take
+hold of it, and usually they stopped being afraid. Mira Calvent was very much afraid.
 
 Indre took the stone out with the tongs and set it in the enamel tray. It was a nice little thing,
 the color of weak tea. She unhooked the ring from her belt and lowered it.
@@ -162,8 +161,8 @@ middle before you knew what you had been listening to. This one was forty second
 heard five. The other thirty-five would have been lovely, and that was what stopped her. Somebody
 had been held down for them. She was not going to sit in a warm room and help herself.
 
-Somewhere there was a woman who had once gone out to call a child in from a field. She didn't have
-it any more. She wouldn't even know what it was that she didn't have.
+Somewhere there was another Mira, who had once been called in out of a field. She didn't have it any
+more. She wouldn't even know what it was that she didn't have.
 
 When Indre went to put the stone back in its box, the tray had gone soft under it. The enamel had
 slumped, and for about the width of a thumb the blue rim was simply not there. That was the other
@@ -256,8 +255,8 @@ wall, and his bed does not stay where I put it."
 
 "Yes. Then count, please, when you go in. I must put a number."
 
-In that house it was the tuner who decided. She couldn't be overruled, or asked for her reasons
-before the morning. It had been Indre who got them to agree to that.
+The Remembrancers ran the house, but it was the tuner who decided. She couldn't be overruled, or
+asked for her reasons before the morning. It had been Indre who got them to agree to that.
 
 ## III. Room Twelve
 
@@ -451,19 +450,18 @@ Nell didn't pass this on.
 "But that's how it goes," said Nell. "She's only four. It's right up over her head, and she's been
 lost in it for hours and it's getting dark, and she's shouted till she can't. And then Gran comes
 through with her arms all scratched, and she says, *You weren't lost. I could see the grass
-moving.*" She had dropped into her gran's voice for it. "That's them. That's Mira and Gran. They
-used to do it between them, at parties, they each had their bit. Mira told it to *everybody.* She
-told it to the man who came about the vents. Gran said to us once that it wasn't even true, she
-hadn't seen a thing, she'd been running up and down out there screaming. She only said it to stop
-her crying."
+moving.*" She had dropped into her gran's voice for it. "Mira and Gran used to do it between them,
+at parties, they each had their bit. Mira told it to *everybody.* She told it to the man who came
+about the vents. Gran said to us once that it wasn't even true, she hadn't seen a thing, she'd been
+running up and down out there screaming. She only said it to stop her crying."
 
 She had begun to go more slowly.
 
 "I asked her for it, my first day here. I said, do me the grass. She didn't know what I meant. I
 told the day sister, and she said that would be the illness. She's not done it for anybody since
-last winter, since those stairs. And I've been Gran at her all week, and I never did that bit. I
-left it out. I thought, if she's lost it, it'll only upset her. She kept telling me it was too high.
-I thought she meant the *bed.*"
+last winter, since she had that fall and they found her on the stairs. And I've been Gran at her all
+week, and I never did that bit. I left it out. I thought, if she's lost it, it'll only upset her.
+She kept telling me it was too high. I thought she meant the *bed.*"
 
 Indre put her hand in her apron. The stone had been in there all night, and it had got most of the
 way through the cloth.
