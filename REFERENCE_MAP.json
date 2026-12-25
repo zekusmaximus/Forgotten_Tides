@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T23:46:10.323Z",
+  "generated": "2026-12-25T18:58:00.396Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -1311,9 +1311,9 @@
       "type": "story",
       "name": "The Navigator Who Forgot Enough",
       "path": "stories/short_story/the_navigator_who_forgot_enough/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0019",

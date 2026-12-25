@@ -34,7 +34,7 @@ taken, and nothing in them should be built on.
 | `story-0015` | The Halix Aftermarket | primary_canon | canonical | [manuscript](./short_story/the_halix_aftermarket/manuscript.md) |
 | `story-0016` | The Lie That Learned the Hallway | primary_canon | canonical | [manuscript](./short_story/the_lie_that_learned_the_hallway/manuscript.md) |
 | `story-0017` | The Loss Ledger | primary_canon | canonical | [manuscript](./short_story/the_loss_ledger/manuscript.md) |
-| `story-0018` | The Navigator Who Forgot Enough | draft | draft | [manuscript](./short_story/the_navigator_who_forgot_enough/manuscript.md) |
+| `story-0018` | The Navigator Who Forgot Enough | deprecated | deprecated | [manuscript](./short_story/the_navigator_who_forgot_enough/manuscript.md) |
 | `story-0019` | The Miniaturist's Name | primary_canon | canonical | [manuscript](./short_story/the_miniaturists_name/manuscript.md) |
 | `story-0020` | The Inventory of Absence | primary_canon | canonical | [manuscript](./short_story/the_inventory_of_absence/manuscript.md) |
 | `story-0021` | Receipt for a Voice | primary_canon | canonical | [manuscript](./short_story/receipt_for_a_voice/manuscript.md) |

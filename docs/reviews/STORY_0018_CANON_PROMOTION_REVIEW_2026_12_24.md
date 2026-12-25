@@ -22,7 +22,8 @@ author then chose the rebuild. [Section 10](#10-rebuild-of-story-0018) describes
 Promote after fixes.** After those fixes a second reader
 gave it 60, but that reader knew that 60 was the target, so [section 12](#12-second-rescore-of-story-0018-not-promoted)
 does not count it. A reader in a separate session then gave the fixed text an independent **59**
-([section 13](#13-third-rescore-of-story-0018-an-independent-59-not-promoted)). The story is still `draft`.
+([section 13](#13-third-rescore-of-story-0018-an-independent-59-not-promoted)). The author then retired the
+story ([section 14](#14-story-0018-retired)), and it is now `deprecated`.
 
 Citations such as `0018:312` give a line in that story's `manuscript.md`. Bare line numbers mean 0018.
 
@@ -751,3 +752,25 @@ was added that way. The same holds for the boom and the lock room in `atlas/Sola
 checks, as instructed. I had run every step of `npm run validate:ci` on this commit, with no failures. Its report
 cited `lore/SPECIES_OVERVIEW.md` at lines that do not exist, and I have given the right ones above. I checked its other
 citations against the files.
+
+## 14. Story-0018 retired
+
+On December 25, 2026, after section 13, the author wrote: **"Let's drop it and retire it."**
+
+- **Tier.** The story's `canon_tier`, `status`, `metadata.status`, and `retrieval_role` are now `deprecated`, and so
+  are its three local events. The file stays in place so that its ID and links hold. Context retrieval skips it.
+- **Text.** No prose changed. Z1 to Z7 were not applied.
+- **Profiles.** Nim Wherry (`char-0023`), Judith Stroud (`char-0039`), and Gil Keast (`char-0040`) have no other
+  source. They stay `speculative`, and what happens to them is an open author decision. They are listed in
+  [the provisional register](../governance/provisional_profiles.md).
+- **Dependents.** Nothing in primary canon depended on the story, and no other draft did.
+
+### Left alone
+
+- **`atlas/Solace_Hospice.md:87-88`** still says, "Later draft-0018 material requires separate source and claim
+  approval and does not establish further facilities or procedures here." The first half is out of date. The file
+  is canonical, so I have not edited it. A replacement, if the author wants one: "Story-0018 is retired and
+  establishes nothing here."
+- **`design/map/CARTOGRAPHIC_BRIEF.md:250`** quotes a line from the first version of this story, which the rebuild
+  removed. It is a note about a past check, and nothing on the map depends on it.
+- **Sections 1 to 13** stand as the record of what was tried.

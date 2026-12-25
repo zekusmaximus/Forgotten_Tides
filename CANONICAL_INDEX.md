@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T23:46:10.323Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T18:58:00.396Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -368,7 +368,6 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0003` - The Tuner of Last Lights (story, draft, weight 65, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004-outline` - The Light Inheritance - Outline (story, draft, weight 55, `stories/short_story/the_light_inheritance/outline.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
-- `story-0018` - The Navigator Who Forgot Enough (story, draft, weight 65, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
 - `term-0022` - Continuity Cleric (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0023` - Liturgy of the Hull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
@@ -399,4 +398,5 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0002` - Memoir of a Nobody (story, deprecated, weight 10, `stories/short_story/memoir_of_a_nobody/manuscript.md`)
 - `story-0005` - The Liturgy of Rust (story, deprecated, weight 10, `stories/short_story/the_liturgy_of_rust/manuscript.md`)
 - `story-0006` - The Anchorless Tide (story, deprecated, weight 10, `stories/short_story/the_anchorless_tide/manuscript.md`)
+- `story-0018` - The Navigator Who Forgot Enough (story, deprecated, weight 10, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
 

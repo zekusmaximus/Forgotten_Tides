@@ -1,6 +1,6 @@
 # Link Map - Entity Relationships
 
-Generated: 2026-12-24T23:46:10.323Z
+Generated: 2026-12-25T18:58:00.396Z
 
 ## Entities (186)
 
@@ -149,7 +149,7 @@ Generated: 2026-12-24T23:46:10.323Z
 - `story-0015` (story, primary_canon, weight 110)
 - `story-0016` (story, primary_canon, weight 110)
 - `story-0017` (story, primary_canon, weight 110)
-- `story-0018` (story, draft, weight 65)
+- `story-0018` (story, deprecated, weight 10)
 - `story-0019` (story, primary_canon, weight 110)
 - `story-0020` (story, primary_canon, weight 110)
 - `story-0021` (story, primary_canon, weight 110)
@@ -1104,5 +1104,5 @@ _none_
 - **Orphaned Targets**: 0
 - **Entity Types**: character, event, faction, location, lore, mechanics, story, term
 - **Primary / Working Canon**: 132
-- **Draft Entities**: 32
-- **Test / Sandbox / Deprecated Entities**: 10
+- **Draft Entities**: 31
+- **Test / Sandbox / Deprecated Entities**: 11

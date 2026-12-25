@@ -9,7 +9,6 @@ available to draft workflows without treating its claims as primary canon.
 
 | Source story | Provisional profiles | Review before approval |
 | --- | --- | --- |
-| `story-0018` (*The Navigator Who Forgot Enough*), draft | `char-0023` Nim Wherry (was Nim Orra); `char-0039` Judith Stroud; `char-0040` Gil Keast | The story comes first. It was rebuilt on December 24, 2026, and two independent readers have scored the rebuild at 59/70. The story is still a draft. |
 | `story-0009` (*The Doctrine of Empty Stars*), draft novella | `char-0011` Sael Orro; `char-0012` Ives Mar; `char-0013` Veyr Anik; `loc-0012` Narthex of Low Mercy | How novellas become canon is still an open author decision. |
 
 ## Profiles whose source story is retired
@@ -24,12 +23,12 @@ canon or cite the retired stories for them.
 | `story-0002` (*Memoir of a Nobody*) | None | Nothing |
 | `story-0005` (*The Liturgy of Rust*) | `char-0005` Kaelen; `char-0006` Vane; `loc-0002` Ostra-Vael; draft terms `term-0022` Continuity Cleric and `term-0023` Liturgy of the Hull | Ostra-Vael is drawn on the map (`design/map/CARTOGRAPHIC_BRIEF.md`, T20). The premise is open again in [Story Opportunities](../STORY_OPPORTUNITIES.md), so a new story could give these entries a source. |
 | `story-0006` (*The Anchorless Tide*) | `char-0007` Kael Voss; `loc-0009` Ebbhaven | Ebbhaven is drawn on the map (T26). Map questions Q13 and Q17 were left to a review of this story, which will not now happen. |
+| `story-0018` (*The Navigator Who Forgot Enough*), retired December 25, 2026 | `char-0023` Nim Wherry; `char-0039` Judith Stroud; `char-0040` Gil Keast | Nothing else depends on them. [The story's review](../reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md) records the rebuild and its scores. |
 
 Promoting a source story starts a separate review of its linked profiles. It
-does not automatically approve every claim in those profiles. Draft
-`story-0018` explicitly depends on `story-0007` and adds later provisional
-experiences for Lira; neither the promotion of `story-0007` nor the subsequent
-bounded profile approvals establish those later events. Primary stories
+does not automatically approve every claim in those profiles. Retired
+`story-0018` depended on `story-0007` and added later experiences for Lira;
+nothing in it is established. Primary stories
 `0013` and `0022` refer to Solace care, and existing lore establishes the
 Remembrancers' hospice mission. Those references do not establish completed
 visits to Solace Hospice or universal procedures at that station.

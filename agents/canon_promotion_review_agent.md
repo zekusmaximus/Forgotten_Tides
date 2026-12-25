@@ -352,13 +352,9 @@ written. Verify each against the current files. Do not inherit a conclusion
 from this list; a flag here is a reason to look, not a score.
 
 - Dependency chains in the current drafts (checked December 22, 2026):
-  story-0014 (primary) → story-0016 (primary); story-0007 (primary) → story-0018.
+  story-0014 (primary) → story-0016 (primary).
   Stories 0003, 0010, 0011, 0019, and 0020 declare no story prerequisite.
   Verify these edges against current `references` before scoring.
-- story-0018 (`The Navigator Who Forgot Enough`) was rebuilt on December 24,
-  2026. Its earlier flags, the witness stone and "three pulls ago," no longer
-  apply. The rebuild is still a draft. Compare it with primary story-0016,
-  which also brings one person back from a failing edge and loses another.
 - Primary story-0016 (`The Lie That Learned the Hallway`) was rebuilt before
   promotion, and its earlier flags no longer apply. It is told aloud by one
   character to another, so nothing in it is confirmed by a second witness.
@@ -377,11 +373,9 @@ from this list; a flag here is a reason to look, not a score.
 - story-0009 is a novella under `stories/novella/`; `promote_story.js` scans
   only `stories/short_story/`. Score it; do not attempt to promote it with the
   tool.
-- The author retired stories 0002, 0005, and 0006 on December 24, 2026. Their
-  `canon_tier` is `deprecated`. Do not score them or build on them.
-- story-0018 takes the `COSMIC_REGIONS.md` line that amnesiacs can navigate the
-  Void freely as literally true. The danger is that the patient does not want to
-  come back. Check that nothing in it narrows or revises that line.
+- The author retired stories 0002, 0005, and 0006 on December 24, 2026, and
+  story 0018 on December 25, 2026. Their `canon_tier` is `deprecated`. Do not
+  score them or build on them.
 - An independent score needs a reader in a separate session. A reader started
   inside the author's session is shown the author's messages, including any
   target score. See section 12 of the story-0018 review.

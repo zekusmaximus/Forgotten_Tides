@@ -5,9 +5,9 @@ contract_version: v1.0.0
 type: story
 title: "The Navigator Who Forgot Enough"
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: deprecated
+canon_tier: deprecated
+retrieval_role: deprecated
 summary_50: "A Solace patient with almost no memory goes into the Void after a drifting lampman, and makes Lira Voss promise to bring them back when they refuse."
 summary_200: "A Canticle lampman has come loose at the edge of the Void beside Solace Hospice. He is alive, and he no longer knows what a clip is for. Anybody sent after him forgets too. Nim Wherry, a patient who keeps things in order by telling them what they are for, asks to go, and makes Lira Voss promise to bring them in when they say no. Out there, for the first time, nothing needs telling, and they want to stay. Lira tells Nim a lie to save him. Judith Stroud, who is master of the lamp tender and the man's wife, asks for one more minute, and Lira breaks her finger to reach the winch. Nim decides that someone who will not take no for an answer cannot be trusted about the lampman either, and pushes him back. Nim comes home without the promise, without knowing Lira, and without the work of telling things. Lira still has all of it."
 cross_refs:
@@ -68,7 +68,7 @@ events:
   - id: event-story-0018-001
     timestamp: "T0-90 minutes"
     summary: "Gil Keast comes loose from the lamp boom at Solace Hospice and drifts into the Void Region beside it. Two Canticle navigators reach him and cannot bring him back."
-    canon_tier: draft
+    canon_tier: deprecated
     source: stories/short_story/the_navigator_who_forgot_enough/manuscript.md
     involved_entities:
       - story-0018
@@ -81,7 +81,7 @@ events:
   - id: event-story-0018-002
     timestamp: "T0+15 minutes"
     summary: "Nim Wherry chooses to go after Keast, on the condition that Lira Voss will bring them in when they say no."
-    canon_tier: draft
+    canon_tier: deprecated
     source: stories/short_story/the_navigator_who_forgot_enough/manuscript.md
     involved_entities:
       - story-0018
@@ -93,7 +93,7 @@ events:
   - id: event-story-0018-003
     timestamp: "T0+40 minutes"
     summary: "Nim moves freely in the Void Region and does not want to leave it. Lira hauls them in against their refusal and Stroud's, and Nim pushes Keast away from the haul. He is lost."
-    canon_tier: draft
+    canon_tier: deprecated
     source: stories/short_story/the_navigator_who_forgot_enough/manuscript.md
     involved_entities:
       - story-0018
@@ -119,7 +119,7 @@ bible_refs:
   - "bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#3-metaphysics-introduced-or-clarified"
   - "bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#7-continuity-guardrails-red-lines"
 metadata:
-  status: draft
+  status: deprecated
   word_count: 4863
   created: "2026-07-07T00:00:00.000Z"
   modified: "2026-12-25T00:00:00.000Z"
