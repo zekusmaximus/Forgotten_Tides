@@ -48,7 +48,7 @@ the Phase 4 decisions of 2026-10-30 (section 2, third pass).
 | D3 | A 2D chart is the canonical artifact. An optional 2.5D gravity-well view may follow. No z-coordinates. |
 | D4 | Heavonly sits at the Drift–Core boundary. No other galaxies are drawn until the novel settles the count. (First limited to the author build; the limit ended on 2026-12-23, when the author approved the entity.) |
 | D5 | **Sleeve:** a band of any region, named relative to the region's inward edge. The Drift's outer sleeve holds nine numbered sleeves, counted outward. **Pull:** a count of drive engagements, never converted to distance or time. Both are lexicon `draft` terms. |
-| D6 | Solace Hospice at the Gap–Void contact; Ostra-Vael on a Seas boundary; black-hole knots; Ebbhaven *E.D.*; Halix on a circuit through the outer sleeve; the Vault at the outer sleeve's inner edge; "the Tides" is not a mapped region. |
+| D6 | Solace Hospice at the Gap–Void contact; Ostra-Vael on a Seas boundary; black-hole knots; Ebbhaven *E.D.*; Halix on a circuit through the outer sleeve; the Vault at the outer sleeve's inner edge; "the Tides" is not a mapped region. (Ebbhaven's mark was withdrawn on 2026-12-25; see T26.) |
 | D7 | **Two builds.** The author build shows every tier, with speculative entities faded. The public build includes only primary and working canon, and excludes draft data at build time. Halix and Skather-Ait received their source-first review in PR #45 and are now primary canon. |
 | D8 | The author build is private, on the VPS behind basic auth. The public build launches with a reader-facing occasion. Public panels carry summaries only. |
 | D9 | Procedural art first; judge a style frame after Phase 2. A commissioned hero map, if wanted, is work made for hire with an assignment backstop. No AI plates. |
@@ -77,11 +77,11 @@ invent geography.
 | Q10 | The fishing-colony moon in the Gap's near sleeve appears as an unnamed historical site. No entity is created. |
 | Q11 | The abandoned Black Horizon station from `story-0012` is not drawn; that story declares it story-local. |
 | Q12 | Sleeves I, III, VI, and VIII show numerals only. The Fourth Sleeve's population stays blank. |
-| Q13 | Nothing named "the Tides" is drawn. The universe-level dark-matter scaffold stays unlabeled. The lore question goes to the `story-0006` review. |
+| Q13 | Nothing named "the Tides" is drawn. The universe-level dark-matter scaffold stays unlabeled. The lore question went to the `story-0006` review. That story was retired, and the author settled the question on 2026-12-25: "the Tides" is the title and an image, not a place. |
 | Q14 | `lore/COSMIC_REGIONS.md` gains an "Arrangement" section that points to this brief. |
 | Q15 | Primary-canon atlas files gain no map topology. Skather-Ait became primary canon in PR #45 after Q16 approved its region field. That value matches its primary source (`ss/the_light_inheritance:42`) and Halix's approved entry, so it was applied. |
 | Q16 | Heavonly: `region: Helios Drift inner sleeve`. Skather-Ait: `region: Helios Drift outer sleeve`. Solace Hospice: `region: Lattice Gap outer sleeve`. No densities are invented. |
-| Q17 | Ebbhaven's `location_type` is deferred to the `story-0006` review. |
+| Q17 | Ebbhaven's `location_type` is deferred to the `story-0006` review. (Closed on 2026-12-25, when the author retired Ebbhaven.) |
 | Q18 | The `story-0003` hospice loses its proper name and becomes "a Remembrancer hospice" or "the hospice." |
 | Q19 | `story-0007` changes "third pull," used as a time of day, to "third watch." |
 | Q20 | The novel gets a continuity note in `notes.md` now. Its prose is revised in the author's next novel pass. |
@@ -164,7 +164,7 @@ sleeve, per T18).
 | T23 | The Tessarine Vault is at the inner edge of the outer sleeve. | D6 | Approved |
 | T24 | Halix and Skather-Ait share one numbered sleeve when Halix is moored; its number is not established. Halix also moves through the outer sleeve. The map reconciles the two as a slow circuit that moors at tether heads. | `ss/the_light_inheritance:42`; `ss/the_halix_aftermarket:858`; D6, Q6 | Canon (shared sleeve, movement); approved (circuit) |
 | T25 | The Skather-Ait tether is a six-hour ride shared with two other pods and a Remembrancer outstation. | `ss/the_light_inheritance:282` | Canon |
-| T26 | Ebbhaven is marked *E.D.* at the buoy's last contact in the outer reaches. | D6 | Approved; speculative entity |
+| T26 | Ebbhaven is marked *E.D.* at the buoy's last contact in the outer reaches. | D6 | Withdrawn 2026-12-25; entity retired |
 | T27 | Nothing named "the Tides" is drawn. | D6, Q13 | Approved |
 | T28 | The abandoned station of `story-0012` is not drawn. | Q11 | Approved |
 | T29 | Consortium nodes lie farther in than Halix's outer sleeve, and clade pods hold farther out. | `ss/the_halix_aftermarket:857-858` | Canon |
@@ -224,7 +224,7 @@ The Voids are holes at 0.00. Sites may peak above their surroundings.
 | Helios Drift | 0.65 | 0.12–0.62 | Region value; pre-breach |
 | Halix Exchange | none | 0.535 | PR #45 removed the unsourced 0.56 when it approved Halix. No sounding is drawn. |
 | Lattice Gap, Heliodrome | 0.31 | 0.62–0.93, 0.76 | |
-| Ostra-Vael | 0.30 | 0.725 | Speculative site peak; verify separately from the story's 30% integrity (`docs/governance/provisional_profiles.md`) |
+| Ostra-Vael | none | 0.725 | The 0.30 was removed on 2026-12-25. It came from the retired story's 30% integrity, which is a different quantity. No sounding is drawn. |
 | Remnant Seas | 0.04 | pockets, 0.70–0.95 | |
 | Narthex of Low Mercy | 0.015 | 1.09 | Speculative; held deliberately light, still above the Horizon value |
 | Black Horizon | 0.01 | 1.00–1.20 | |

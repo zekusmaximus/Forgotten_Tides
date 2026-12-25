@@ -1,8 +1,9 @@
 # Review: the eight profiles and two terms whose source stories are retired
 
-**December 25, 2026. Nothing here has been applied. Five choices need the author.**
+**December 25, 2026. All five recommendations are approved and applied.** Section 10 is the record. Sections 1 to 9
+are the review as it stood before the decision, so "now" there means the earlier state.
 
-| Choice | Entries | Status now | Recommendation |
+| Choice | Entries | Status at review | Recommendation |
 |--------|---------|------------|----------------|
 | A | Kaelen, Vane, Kael Voss, Nim Wherry, Judith Stroud, Gil Keast | speculative | Retire all six |
 | B | Ebbhaven | speculative | Retire it and take it off the map |
@@ -285,3 +286,27 @@ and rebuild the generated files.
 | C | Section 4 text; no density; still speculative | It keeps a population, a history, and a density that nothing supports |
 | D | Section 5 entry, `status: canonical`; first appearance of `term-0024` corrected | It stays draft, with a retired story as its source |
 | E | Section 6 entry, `status: canonical`, `canon_tier: working_canon` | It stays draft, with a retired story as its source |
+
+## 10. Approval and implementation
+
+On December 25, 2026, asked "Should I apply all five as recommended, or retire Ostra-Vael too?", the author answered:
+**"apply all five as recommended, or retire Ostra-Vael too"**.
+
+That approves A, B, D, and E under either reading. It does not say which way to go on C. I applied the recommendation
+and kept Ostra-Vael, because both readings remove everything the story gave it, and it can still be retired later.
+
+| Choice | Applied |
+|--------|---------|
+| A | Six profiles set to `deprecated`, each with one line at the top that says so |
+| B | Ebbhaven set to `deprecated`, with the same line, and taken off the map. T26 is withdrawn, Q17 is closed, and Q13 is settled: "the Tides" is the title and an image, not a place |
+| C | Section 4 text. Ostra-Vael stays `speculative`, with no memory density |
+| D | Section 5 entry, canonical. The first appearance of `term-0024` is now *The Light Inheritance* |
+| E | Section 6 entry, canonical at `working_canon` |
+
+- **Text.** The proposed text is applied as written. In the seven retired files, only the status, the modified date, and
+  the added line changed.
+- **Map test.** `scripts/tests/test_map_render.js` has the replacement described in section 7.
+- **Records.** The brief, the provisional register, the approval log, the editorial plan, the opportunities list, and
+  the story-0018 review are updated.
+- **Not changed.** No manuscript, event, mechanics, lore, or faction file changed. The interface kit in section 8 is as
+  it was.

@@ -57,6 +57,9 @@ now a retired story. The working lore named above still supports the broad role 
 the daily recitation. Whether to retire the two entries or rewrite them from the lore
 alone is an open author decision.
 
+**Settled, December 25, 2026:** The author approved both terms with narrowed definitions.
+See the last section of this file.
+
 ## Atlas Map Decisions — 2026-10-29
 
 **Author decision:** Accept the ten recommendations in
@@ -104,3 +107,18 @@ topology.
 Two draft revisions follow in a separate PR: `story-0003` loses the proper
 name of its hospice, and `story-0007` changes "third pull," used as a time of
 day, to "third watch."
+
+## Entries Whose Source Story Is Retired — 2026-12-25
+
+**Author decision:** Apply the recommendations in
+[the review of all ten entries](../reviews/RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md).
+
+- **`term-0023` Liturgy of the Hull** is working canon. Its one source is
+  `lore/POLITIES_AND_FACTIONS.md`, and its definition says no more than that file does.
+  What the liturgy costs, and whether a cleric's doubt weakens it, are open.
+- **`term-0022` Continuity Cleric** is canonical, on the evidence of the primary faction file
+  `factions/Archivist_Orders.md` and primary `story-0022`.
+- **"The Tides"** is the title and an image. It is not a place. This settles map question Q13.
+- **Ostra-Vael** (`loc-0002`) keeps its approved place on the map and stays speculative. Its
+  `memory_density` of 0.30 is removed.
+- **Ebbhaven** (`loc-0009`) is retired and off the map. Claim T26 is withdrawn, and Q17 is closed.

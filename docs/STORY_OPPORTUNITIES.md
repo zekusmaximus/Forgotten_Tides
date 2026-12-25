@@ -82,7 +82,7 @@ Lira Voss (char-0008) appears in primary *The Hospice Knot* (story-0007), at Sol
 - The Navigant Sect's deliberations, now with Ilka Marsk's self-indicting report (story-0022) on their table
 - The pledged stone that predates its donor (TES-N3-44217, story-0008); its review is deferred as of story-0022 and nobody has heard it
 - Tension between the Orders' three sects over doctrine
-- A Continuity Cleric who recites a dying station every day and has stopped believing that it should be kept. Retired *The Liturgy of Rust* (story-0005) tried this premise. The premise is open again; the text, its events, and its ending are not a starting point
+- A Continuity Cleric who recites a dying station every day and has stopped believing that it should be kept. Retired *The Liturgy of Rust* (story-0005) tried this premise. The premise is open again; the text, its events, and its ending are not a starting point. The station it used, Ostra-Vael (`loc-0002`), is free for a new story, and only its place on the map is settled
 - The Orders beginning to forget their own founding principles. The Tessarine lintel has literally lost a word (story-0022); what a sect does with a doctrine line that no longer restrains is unwritten
 
 **Suggested themes:** `institutional-burden`, `memory-preservation`, `duty-vs-faith`

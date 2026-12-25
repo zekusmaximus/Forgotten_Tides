@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T18:58:00.396Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T20:38:12.115Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -328,6 +328,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0019` - Thinning (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0020` - Zero-Anchoring (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0021` - Light-Bequest (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
+- `term-0022` - Continuity Cleric (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
+- `term-0023` - Liturgy of the Hull (term, working_canon, weight 95, `data/lexicon/terms.yaml`)
 - `term-0024` - Structural Softening (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0025` - Reliquarist (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
 - `term-0026` - Tuning Cradle (term, primary_canon, weight 110, `data/lexicon/terms.yaml`)
@@ -368,26 +370,24 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `story-0003` - The Tuner of Last Lights (story, draft, weight 65, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004-outline` - The Light Inheritance - Outline (story, draft, weight 55, `stories/short_story/the_light_inheritance/outline.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
-- `term-0022` - Continuity Cleric (term, draft, weight 65, `data/lexicon/terms.yaml`)
-- `term-0023` - Liturgy of the Hull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
-- `char-0005` - Kaelen (character, speculative, weight 60, `characters/Kaelen.md`)
-- `char-0006` - Vane (character, speculative, weight 60, `characters/Vane.md`)
-- `char-0007` - Kael Voss (character, speculative, weight 60, `characters/Kael_Voss.md`)
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0023` - Nim Wherry (character, speculative, weight 60, `characters/Nim_Wherry.md`)
-- `char-0039` - Judith Stroud (character, speculative, weight 60, `characters/Judith_Stroud.md`)
-- `char-0040` - Gil Keast (character, speculative, weight 60, `characters/Gil_Keast.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
-- `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
 
 ### Test / Dev / Sample Material
+- `char-0005` - Kaelen (character, deprecated, weight 15, `characters/Kaelen.md`)
+- `char-0006` - Vane (character, deprecated, weight 15, `characters/Vane.md`)
+- `char-0007` - Kael Voss (character, deprecated, weight 15, `characters/Kael_Voss.md`)
+- `char-0023` - Nim Wherry (character, deprecated, weight 15, `characters/Nim_Wherry.md`)
+- `char-0039` - Judith Stroud (character, deprecated, weight 15, `characters/Judith_Stroud.md`)
+- `char-0040` - Gil Keast (character, deprecated, weight 15, `characters/Gil_Keast.md`)
+- `loc-0009` - Ebbhaven (location, deprecated, weight 15, `atlas/Ebbhaven.md`)
 - `novella_test` - Test (story, test, weight 10, `stories/novella/NOVELLA_TEST/manuscript.md`)
 - `novella_test_novella` - Test Novella (story, test, weight 10, `stories/novella/NOVELLA_TEST_NOVELLA/manuscript.md`)
 - `novella_test_novella_outline` - Test Novella - Outline (story, test, weight 10, `stories/novella/NOVELLA_TEST_NOVELLA/outline.md`)

@@ -7,40 +7,38 @@ location_type: station
 tags:
   - station
   - remnant-seas
-  - conceptual-drift
-  - mining
-  - decay
-summary_50: Dying mining station near the Remnant Seas, held together by a single Continuity Cleric's liturgy.
-summary_200: Ostra-Vael is a seven-deck mining station on the edge of the Remnant Seas that has outlived its economic purpose. Once home to three thousand, it now houses three hundred. Its conceptual integrity hovers around thirty percent, maintained only by the daily liturgies of Continuity Cleric Kaelen. The station suffers from progressive softening—corridors forget their geometry, hatches lose their function—and is vulnerable to eddy incursion from the nearby Remnant Seas.
+summary_50: Station on a boundary of the Remnant Seas. It has a place on the map and no story yet.
+summary_200: "Ostra-Vael is a station on a boundary of the Remnant Seas. The author approved that placement for the map, where the station shows in the author build only. Which side of the Seas it is on is not specified. Everything else that was written about it came from story-0005, which is retired. Its age, trade, size, people, and condition are open, and it has no established memory density."
 cross_refs:
-  characters:
-    - char-0005
-    - char-0006
-  factions:
-    - fact-0001
-  mechanics:
-    - mech-0001
-  stories:
-    - story-0005
+  characters: []
+  locations:
+    - loc-0004
+  factions: []
+  mechanics: []
+  stories: []
 references:
-  characters:
-    - char-0005
-    - char-0006
-  factions:
-    - fact-0001
-  mechanics:
-    - mech-0001
-  stories:
-    - story-0005
+  characters: []
+  locations:
+    - loc-0004
+  factions: []
+  mechanics: []
+  stories: []
 coordinates:
   region: Remnant Seas
-  memory_density: 0.30
 metadata:
   status: speculative
   created: '2026-05-23T00:00:00Z'
-  modified: '2026-10-28T01:54:53.000Z'
+  modified: '2026-12-25T20:40:00.000Z'
 ---
 
 # Ostra-Vael
 
-Ostra-Vael is a station whose purpose has outlived its memory. Built during the Lattice Expansion for silicate mining, it now sits empty of industry but still inhabited by those who cannot or will not leave. Its seven decks suffer progressive conceptual decay: floors soften, hatches forget their function, and corridors lose their geometry. A single Continuity Cleric performs daily liturgies to hold the structure together, making Ostra-Vael a case study in the cost of preserving something that the universe is trying to forget.
+A station on a boundary of the Remnant Seas. Which side it is on is not specified.
+
+Source: design/map/CARTOGRAPHIC_BRIEF.md, D6, Q7, and T20.
+
+## What is open
+
+Everything else. Story-0005 gave this station a history, a population, a cleric, and a rescue. That
+story is retired, and none of it is established here. A new story may use the station, and does not
+have to keep any of that.

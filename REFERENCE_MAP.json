@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:58:00.396Z",
+  "generated": "2026-12-25T20:38:12.115Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -42,27 +42,27 @@
       "type": "character",
       "name": "Kaelen",
       "path": "characters/Kaelen.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "char-0006",
       "type": "character",
       "name": "Vane",
       "path": "characters/Vane.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "char-0007",
       "type": "character",
       "name": "Kael Voss",
       "path": "characters/Kael_Voss.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "char-0008",
@@ -204,9 +204,9 @@
       "type": "character",
       "name": "Nim Wherry",
       "path": "characters/Nim_Wherry.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "char-0024",
@@ -348,18 +348,18 @@
       "type": "character",
       "name": "Judith Stroud",
       "path": "characters/Judith_Stroud.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "char-0040",
       "type": "character",
       "name": "Gil Keast",
       "path": "characters/Gil_Keast.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "event-0001",
@@ -735,9 +735,9 @@
       "type": "location",
       "name": "Ebbhaven",
       "path": "atlas/Ebbhaven.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "deprecated",
+      "source_weight": 15,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "loc-0010",
@@ -1545,18 +1545,18 @@
       "type": "term",
       "name": "Continuity Cleric",
       "path": "data/lexicon/terms.yaml",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "term-0023",
       "type": "term",
       "name": "Liturgy of the Hull",
       "path": "data/lexicon/terms.yaml",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "working_canon",
+      "source_weight": 95,
+      "retrieval_role": "working_reference"
     },
     {
       "canonical_id": "term-0024",
@@ -5837,44 +5837,8 @@
     },
     {
       "from": "loc-0002",
-      "to": "char-0005",
-      "type": "characters",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "loc-0002",
-      "to": "char-0006",
-      "type": "characters",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "loc-0002",
-      "to": "fact-0001",
-      "type": "factions",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "loc-0002",
-      "to": "mech-0001",
-      "type": "mechanics",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "loc-0002",
-      "to": "story-0005",
-      "type": "stories",
+      "to": "loc-0004",
+      "type": "locations",
       "fields": [
         "cross_refs",
         "references"
@@ -9127,6 +9091,14 @@
     {
       "from": "term-0023",
       "to": "term-0006",
+      "type": "related_terms",
+      "fields": [
+        "related_terms"
+      ]
+    },
+    {
+      "from": "term-0023",
+      "to": "term-0022",
       "type": "related_terms",
       "fields": [
         "related_terms"

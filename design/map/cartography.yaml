@@ -111,11 +111,6 @@ sites:
     relation: boundary
     claims: [T20]
 
-  - id: loc-0009 # Ebbhaven, the buoy's last contact
-    at: { r: 0.965, theta: 140 }
-    marker: existence-doubtful
-    claims: [T26]
-
   - id: loc-0010 # Solace Hospice, where the Gap's outer sleeve touches a Void
     at: { r: 0.90, theta: 50.7 }
     claims: [T18]
