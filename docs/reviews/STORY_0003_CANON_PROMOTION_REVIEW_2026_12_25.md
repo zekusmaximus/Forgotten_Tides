@@ -1,0 +1,296 @@
+# Canon Promotion Review: Story 0003
+
+This review scores draft story-0003, *The Tuner of Last Lights*, against locked canon. It is the last short story still
+in draft.
+
+**Result: 41/70 with D = 2, so it is a Hold.** No hard gate fails. A second reader, who had not seen my scores, gave it 37
+with the same craft score, which is also a Hold.
+
+- **The story does not know whose memory is in the stone.** Everything turns on a stolen memory, and the text gives
+  three different answers about who it was stolen from. The detail it shows points to an answer that nobody in the story
+  considers: Mira herself.
+- **The dilemma goes away for free.** We are told that without the stone Mira will die in fear. Indre refuses it, talks to
+  her instead, and Mira dies quietly.
+- **The refusal has no real opponent and no price.** The night sister says early on what she would have done. Indre then does it.
+- **It is worth one rebuild,** because its worst mistake is also its best idea. Section 7 sets it out. If you do not want
+  that, I would retire the story. I would not patch it.
+
+Citations such as `0003:132` give a line in that story's `manuscript.md`. Bare line numbers mean 0003.
+
+## 1. Scope and baseline
+
+- **Story:** story-0003, `draft` / `draft` / `metadata.status: draft`.
+- **Commit:** `785a1f6`.
+- **Checks:** all 21 local checks passed, which cover every step of `npm run validate:ci`. There were 0 hard failures
+  and 0 soft warnings, and no report names this story.
+- **Compared against:** primary stories 0004, 0007, 0008, and 0021, and the passages about coerced memory in 0011 and
+  0015.
+
+## 2. Summary table
+
+| ID | Title | Total | Hard gates | Craft (D) | Final recommendation | Fixes | Depends on |
+|----|-------|-------|------------|-----------|----------------------|-------|------------|
+| story-0003 | The Tuner of Last Lights | 41 / 70 | PASS | 2 | **Hold** | 1 rebuild, or 10 fixes | primary canon only |
+
+## 3. Hard-gate failures
+
+None. The device that looks risky is the "cut harmonic," a note that shows a memory was taken by force
+(136-144). It passes, because primary canon already has it. In story-0015, coerced memories "catch on a cut note"
+(0015:248-249). In story-0011, "Coercion left scars in the stone" (0011:471). `lore/MEMORY_ECONOMY.md:66-68` calls
+such stones "unstable" and "damaged." It is damage that a tuner can hear, and not a reading of anybody's mind.
+
+## 4. Recommended order of work
+
+Nothing depends on story-0003, and it depends on no other story. It can be rebuilt, left, or retired without holding
+anything up. Three records mention it: `atlas/Halix_Exchange.md:29` and `:145-146`, `atlas/Solace_Hospice.md:86`, and
+map question Q18.
+
+## 5. Cross-story register
+
+### Nearest story: 0008, *The Reliquarist's Doubt*
+
+| | 0003 (draft) | 0008 (primary) | Match |
+|---|---|---|---|
+| **Premise** | A tuner at a night bench hears something wrong in a stone meant for a family | The same | Yes |
+| **Opponent** | None. A kind senior leaves the choice to her | None. A kind senior chooses not to ask | Yes |
+| **Climactic act** | Refuses the stone and talks at a bedside | Seals the stone and burns a knot | No |
+| **Cost** | Claims "a small piece of her own childhood" (388), but nothing is lost | Loses a childhood memory | Half |
+| **Final image** | At dawn, at her bench under the doctrine on the wall, which she now reads better | At dawn, she stops under the doctrine on the lintel, which she now understands, and goes to bed | Mostly |
+
+That is about three of five. Four would be a finding. It stays under only because the cost in 0003 is not real.
+
+### Repeated from 0007, the other hospice story
+
+| Repeated | 0003 | 0007 |
+|----------|------|------|
+| One line of doctrine on a hospice wall, dark with old smoke | 76-78 | 174-176 |
+| Section V is called "Dawn Audit" | 328 | 520 |
+| A clipped audit entry in italics, then the ledger is closed | 348-350 | 614-616 |
+
+The draft may have come first. Its creation date is four days earlier. Story-0007 is locked, so the draft yields.
+
+### Contradictions
+
+Primary canon is favored in every row.
+
+| Item | Evidence | Finding |
+|------|----------|---------|
+| The Synod destroys stones "for sport" | 244; `factions/Obsidian_Synod.md:56-58`; 0012:180-187, 236-238 | Canon makes the Synod sincere. Its members think that release is mercy, and one of them answers this kind of charge: "Hatred was hot. The work was cool." Olenne could be prejudiced, but the narration agrees with her at 298 and 358. |
+| Halix "moves Synod stock" | 238-240; `atlas/Halix_Exchange.md:78-82, 145-146` | The canonical profile says that a Synod front there is an unproved rumor, and that this story's claims are not approved. |
+| The Remembrancers were founded "in answer to" the Synod | 298 | No source says so. It would become canon in a subordinate clause. |
+| A Continuity Cleric will find the letter | 358; `term-0022` | Clerics keep the liturgies of stations. Auditing stones is a Reliquarist's work (`term-0025`). |
+| The stone would be safe to use | 294, 310; `lore/MEMORY_ECONOMY.md:66-68` | Lore says that coerced stones are unstable and "prone to causing drift." That is the best practical reason not to hold one to a dying woman's head, and nobody mentions it. |
+| Telling a memory spends it | 388; 0004:608-612; `lore/theology/THEOLOGY_OF_MEMORY.md`, section 4 | In canon, telling strengthens. When Yenu recites her grandfather, the wall gets firmer. |
+
+**Names:** "Tess" is a station here (182, 374) and the Halix broker in three primary stories. "Indre Vael" adds another
+V surname, and it repeats half of Ostra-Vael.
+
+## 6. Card
+
+### story-0003 — The Tuner of Last Lights
+
+Current tier: draft / draft / metadata.status draft
+Hard gates: PASS
+Craft minimum: CAPPED at Hold (D = 2)
+Depends on: primary canon only (no story is listed)
+Depended on by: none
+
+**What it establishes:** Indre Vael tunes memory stones for the dying at an unnamed Remembrancer hospice. A
+stone arrives for Mira Calvent, who has one night left, and Indre hears that it was cut from somebody by force. She withholds it,
+sits with Mira, and tells her a memory of her own. Mira dies. Indre locks the stone away and writes the donor a letter
+that will never be delivered.
+
+| Criterion | Score | Weight | Points | Evidence |
+|-----------|-------|--------|--------|----------|
+| A Metaphysical fidelity | 3 | 3 | 9 | The one cost is stated and never shown, and canon says that it would not be a cost (388). The danger of a coerced stone is missing (294). After section II, no scene has a clear physical sign of coherence or decay. |
+| B Bible compliance | 5 | 3 | 15 | No locked character, place, or rule is touched, and nothing burned is restored. |
+| C Tonal fidelity | 3 | 2 | 6 | Quiet and grave throughout. But the talk in section III is an exchange of maxims (224-228, 248-254), and it ends on a creed (386-392). |
+| D Craft and structure | 2 | 2 | 4 | See below. |
+| E Cross-canon coherence | 2 | 2 | 4 | Six conflicts with canon in section 5. Each could be fixed with a sentence. |
+| F Repository hygiene | 1 | 1 | 1 | Three named people have no profile. Five chronology entries have no `events` block (30-40). The factions and the Halix location are missing from both reference lists (13-26). One listed event is not in the story (35-36). "Cut harmonic" has no lexicon entry. |
+| G Canon value | 2 | 1 | 2 | The trade in coerced stones is worth a story, and no primary story has one. This one adds little to what 0011 and 0015 already say, and it would lock the claims in section 5 by accident. |
+| **Total** | | | **41 / 70** | |
+
+**Recommendation: Hold.** The result is not close. It would need nine more points and a craft score of 3 to reach
+Promote after fixes.
+
+#### Whose memory is it?
+
+| Line | What the text says | Whose memory that makes it |
+|------|--------------------|----------------------------|
+| 132 | A woman's voice calls "*Mira.*" The listener feels "a hand around hers, a sense of being seen and unhurried" | The child being called. She is called Mira |
+| 132 | "the donor had clearly been someone close to her, someone whose voice the dying mind would lean toward" | The woman calling |
+| 150 | "A woman, probably a mother or older sister" | The woman calling. Mira is eighty-three (152), so her mother or older sister would be older still, and Indre pictures the donor "still walking around" (194) |
+| 152, 314, 340 | "someone else's love"; "it isn't anyone you knew"; "a stranger's afternoon" | Somebody who has no connection with her |
+
+Canon has a rule for this. A personal memory has a viewpoint (0008:166; 0011:203-205), and the viewpoint is the donor's (0008:244).
+The person whose hand is held lost the afternoon, and her name is Mira. So the donor is a stranger with the same
+name, or she is the woman in room twelve.
+
+Indre has done this work for twenty-two years, and she does not notice. She then writes to the donor, "I do not know your name" (354),
+although the stone has just told her a first name. I do not think that this is a planted clue, because the narrator
+says "stranger" in her own voice. But it is the most interesting thing in the story. The second reader found it independently.
+
+#### Why craft is a 2 and not a 3
+
+1. **The central choice costs nothing.** Olenne says, "Without a stone, she will die in fear" (182). The story's own
+   summary says the same (12). Then Mira's breathing slows (322) and she dies between two people holding her hands (330).
+   Both sides of the dilemma are honored, and no one pays.
+2. **The ending is given away.** Olenne says that she would have "sat with Mira myself and held her hand through every
+   hour of it" (224). That is what happens. She also doubts that it was right, and nothing ever tests the doubt.
+3. **Nobody opposes Indre.** Somebody paid for the stone and told the courier that she would understand (88, 106).
+   Who that was, and why they expected her to look away, is never asked again.
+4. **Nobody asks Mira.** Indre tells a frightened woman that there is something that would help, that she cannot have it, and
+   that "tonight will be harder" (310). The story takes this as honesty. It is also cruel, and the story does not notice.
+5. **It ends five times:** the audit line (346-350), the letter (352-360), its two reasons (362-370), the closed
+   door (376-382), and the doctrine (384-396). The door is the best of them.
+
+**The case for a 3:** the scenes are in a sound order, the death is permanent, and section II is good. A 3 would not
+change the result.
+
+#### Tic counts
+
+| Tic | Limit | Count |
+|-----|-------|-------|
+| "The way a…" similes | 3 per story | 8 (76, 90, 118, 128, 142, 224, 290, 380) |
+| Quoted doctrine | Only when the story changes what it means | 4 (78, 156, 300, 386), and once more in paraphrase (390-392) |
+| One-line paragraphs of narration | 2 per scene as verdicts | 29, with 9 in section IV and 10 in section V. Many are plain actions, but the last two sections run on them |
+| Busy small gesture | Name it or cut it | "did the thing eyes do" (98); "did the small searching thing" (274) |
+| Negated definition | 1 per story | 2 (128, 390) |
+
+`docs/STYLE.md` uses line 390, "It was not a triumph. It was not a tragedy," as its own example of what to avoid.
+
+#### Ledger rows that fail
+
+| Row | Lines | Problem |
+|-----|-------|---------|
+| The donor | 132, 150, 152, 314, 340, 354 | See above. |
+| The case | 290, 340 | Indre has the courier-case at her hip in room twelve. Afterward the stone is "still in the case where she had left it," at her bench. |
+| The tuning ring | 110, 120, 270 | It is a halo that hangs over the bench and is lowered. In room twelve it is on her belt. |
+| The death | 12, 182, 322-330 | It is promised as a death in fear, and it is a quiet one. |
+| What refusing does | 244-248, 346 | They agree that a refused stone goes to the next buyer. Indre locks it in a drawer, which nobody had suggested. |
+| Whom she sat with | 218-224, 366 | Indre insists that six weeks is "still knowing." By morning she has been "holding a stranger's hand." |
+| The door | 260, 378 | It is "always open now," in Mira's last days. Then it is closed "for the first time in six weeks." |
+| Halix | 12, 28, 100 | Indre objects that Halix is "on the outer ring." The frontmatter puts the hospice on the outer rim too. |
+| The last walk | 370-382 | She gets up from her bench to start the dawn audit, passes room twelve, and "went on to her bench." The audit is never shown. |
+| The doctrine | 300-302 | "The doctrine was specific." The line just quoted says nothing about theft. |
+| Olenne's count | 172, 230, 254 | She finishes it and writes the number down. Then she "went back to her count." |
+| The courier | 35-36, 82-108 | The chronology has Indre confront him three hours in. In the story he leaves before she opens the case. |
+
+**What is good:** the two sour notes that she feels in her teeth (94), the account of a clean memory and a torn one
+(142-144), the niece asleep with her thumb in the book (266), Mira's two unfinished questions (272, 288), and the cat who
+"decided, for a season, that she belonged to Indre" (320).
+
+## 7. Fix list
+
+### The rebuild I recommend
+
+Keep the hospice, the stone, the cut note, Mira, the niece, and the night. Change one fact: **the memory was cut from Mira.**
+
+1. **The stone arrives.** Indre hears a woman calling *Mira*, a hand around hers, dry grass, and under them the
+   cut. She lifts the ring at once. She has heard that note four times before, and she will not listen to any more of it. The
+   hand is in plain sight for the reader, and Indre goes straight past it.
+2. **Somebody wants it used.** Mira's elder daughter is on the line from a station that the corridor cannot reach
+   this week. She bought the stone, and it cost more than she had. She did not know that it was cut. When Indre tells her, she says that
+   whoever it was has already paid, and that her mother is frightened tonight.
+3. **Mira asks for it.** Line 288 now stops at "Do you have —". In the rebuild she finishes: does Indre have her
+   sister? Indre takes it for wandering.
+4. **The climax.** Mira gets hold of the stone, and Indre takes it out of her hand.
+5. **It costs what it should.** Indre stays and tells her about the courtyard, the chalk, and the cat. It helps
+   for a while, and then it does not. Mira dies afraid.
+6. **Morning.** The niece asks what was in the stone. Indre tells her about the dry grass and the woman calling. The
+   niece knows it. Mira used to tell that one to everybody, and about a year ago she stopped. They had thought that it was
+   the illness.
+7. **The last image.** The niece asks to hear it. Indre lowers the ring, and a woman calls Mira in from the grass.
+
+| Design gate | Answer |
+|-------------|--------|
+| Want | To have no part in that sound. She has caught it four times, and she is proud of that |
+| Opponent | The daughter, by name, who wants her mother not to be afraid. She is right |
+| Climactic act | She takes the stone out of a dying woman's hand |
+| Price | Mira, who dies without it, and the daughter, who will have to be told |
+| Difference | The lead is wrong and is not rescued. The motives are love and pride, not duty. Nothing is decided by an entry, a seal, or a letter |
+| Turn | The reader thinks that the victim is a stranger a long way off. She is in the bed |
+
+**Why it fits canon.** The rule about viewpoint is already locked. So is the limit: a person can listen to a stone of
+their own, but it "could not put the lived memory back" (0021:367-368). Indre could not have
+cured Mira. She could have let her hear her sister. Remembrancer hospices take people with failing memories
+(`lore/POLITIES_AND_FACTIONS.md:150`), so a theft could easily pass for the illness. The instability of coerced stones
+gives Indre a sound clinical reason, which makes her mistake a reasonable one. The story no longer needs the Synod, Halix, or a
+Cleric, and four of the six conflicts in section 5 go with them.
+
+**What it fills.** [Story Opportunities](../STORY_OPPORTUNITIES.md) asks for someone who is wrong, for an opponent
+with a name and a want, and for love or pride as the motive. This has all three.
+
+**What it risks:**
+
+- **Fairness.** Readers must be able to look back and find the clue. An expert must also have a believable reason to miss it.
+  Lifting the ring too soon is that reason, and it has to be played clearly.
+- **Coincidence.** The daughter buys the one memory that was stolen from her own mother. That needs a cause, and
+  there is a good one: she asked for a stone with her mother's name in it, and there was only one.
+- **Story-0004.** It also has a stone at a deathbed. There the stone is heard and the old man dies content. The rebuild has
+  to stay the reverse of that.
+- **No guarantee.** Story-0018 had a full rebuild and three scores. It reached 59, and you retired it.
+
+**What it costs:** most of sections III to V would be new. Indre, Mira, the niece, and the daughter would need profiles. Indre's surname
+and the station called Tess should change.
+
+This is a proposal and has not been scored.
+
+### Fixes to the current text
+
+These would make the story consistent, but not promotable. I estimate about 50, and craft would still be 2, which
+holds it. The rebuild would replace nearly all of them.
+
+| # | Line | Current | Proposed |
+|---|------|---------|----------|
+| F1 | 132 | "the donor had clearly been someone close to her, someone whose voice the dying mind would lean toward." | "somebody had gone looking for a stone with her name in it." |
+| F1 | 150 | "A woman, probably a mother or older sister, in some warm afternoon, calling Mira's name. Someone had been made to give that up." | "A woman, probably a mother or older sister, in some warm afternoon, calling a child named Mira. That child had been made to give it up." |
+| F1 | 354 | "I do not know your name." | "I know your first name, and nothing else." |
+| F2 | 340 | "The stone was still in the case where she had left it." | "She set the case down and opened it." |
+| F2 | 270 | "The tuning ring at her belt." | Delete |
+| F3 | 190 | After "And you would refuse the stone anyway." | Add: "It was torn out of somebody. I can't promise you that it would hold." |
+| F4 | 238 | "Halix moves Synod stock." | "Somebody there moves stock like this." |
+| F4 | 244 | "Or it doesn't sell, and the Synod takes it as a tithe, and they unmake it for sport, because that is what they do." | "Or it doesn't sell, and somebody breaks it up." |
+| F4 | 298 | ", and the Obsidian Synod had built a doctrine on it, and the Remembrancers had built their entire Order in answer to it" | Delete |
+| F4 | 358 | "The Synod's chains of extraction"; "a Continuity Cleric" | "The chains of extraction"; "some later tuner" |
+| F5 | 388 | "She had spent a night, and a small piece of her own childhood, telling a dying woman" | "She had spent a night telling a dying woman" |
+| F6 | 366 | "holding a stranger's hand" | "holding Mira's hand" |
+| F7 | 182, 374 | "the corridor from Tess"; "telling daughters in Tess" | "the corridor from their station"; "telling two daughters" |
+| F8 | 382-396 | The walk back, the doctrine, and the verdict | Cut. End on the closed door |
+| F9 | 12, 35-36 | "she must let the patient die in fear"; "Indre confronts the courier" | "she must refuse the patient comfort"; "Indre consults the night sister" |
+| F10 | 13-40 | Empty lists and no `events` | Add an `events` block, `fact-0004`, `fact-0006`, `loc-0013`, and profiles and references for Indre, Mira, and Olenne. Give "cut harmonic" a lexicon entry |
+
+## 8. Author decision
+
+**Which route for 0003?**
+
+| Option | What it costs |
+|--------|---------------|
+| **A. Rebuild it around Mira's own memory (recommended)** | In effect a new story under the same title and ID, with new profiles and a new score. It may still fall short |
+| B. Retire it | Nothing depends on it. The cut stone and the hospice could go on the opportunities list |
+| C. Apply the fixes and leave it in draft | A cleaner draft that still cannot be promoted. I advise against it |
+
+If you choose A, who cut the memory from Mira can stay unknown. The story only needs it to have happened before she came to the
+hospice.
+
+## 9. Method note
+
+- I read story-0003 in full for this review, along with primary stories 0007, 0008, and 0021, and 0004 from line 422 to the end;
+  the memory, anchor, and corridor mechanics; the factions, economy, and theology lore; the style guide; the profiles
+  of the Synod, the Remembrancers, the Drift Clades, and Halix; the lexicon definitions; and the bible's red lines and
+  tests. I checked 0011, 0012, and 0015 only at the passages cited.
+- I fixed my scores and wrote the review, including the rebuild, before the second reader's report arrived.
+- **We differ on two scores and by four points.** The reader gave A 2 and F 0, for 37. I gave A 3 and F 1, for 41. The other
+  five scores are the same, and craft is 2 in both. A total of 37 falls one point into the lowest band, "Hold, consider sandbox or
+  deprecate."
+- **On F, the reader has the better case.** The rubric gives 0 when people named in the prose have no files. I have not
+  changed my number.
+- **On A, the reader worried that the cut harmonic is a device that proves consent,** which could fail the gate. I had not given
+  the reader stories 0011 and 0015, where primary canon already has it. With those two sources I think that it passes.
+- The reader added the last walk, the doctrine row, and Olenne's count. I checked each against the text. The reader also
+  advised making the buyer somebody whom Indre has to refuse to their face, which the rebuild already does.
+- **Limit on independence:** the reader ran inside this session and could see three of the author's messages. The reader
+  reports that none of them named a target score.
+- The quotations and line numbers were checked against the files.
+- No manuscript, entity, lexicon, timeline, or lore file was changed.

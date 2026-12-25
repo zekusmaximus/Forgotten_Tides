@@ -132,6 +132,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | --- | --- | --- |
 | 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their profiles and terms were [reviewed and settled](reviews/RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md) on December 25, 2026. Only Ostra-Vael is still speculative. |
 | 0018 | [Reviewed, rebuilt, and scored](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): two independent readers gave the rebuild 59/70. The author retired it on December 25, 2026. | Retired (`deprecated`), and its three profiles with it. |
+| 0003 | [Reviewed](reviews/STORY_0003_CANON_PROMOTION_REVIEW_2026_12_25.md) on December 25, 2026: 41/70 with craft 2, and 37 from a second reader. | Hold (`draft`). The review recommends one rebuild, or else retirement. The choice is the author's. |
 | Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
