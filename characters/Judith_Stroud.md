@@ -67,5 +67,5 @@ rest of her crew on it.
 
 ## Post-Story Status
 
-She has gone home with her two navigators. She thinks that Keast's light went out while she was
-watching it.
+She has gone home with her two navigators. She thinks that Keast's light had gone out of
+sight by the time she left the window.

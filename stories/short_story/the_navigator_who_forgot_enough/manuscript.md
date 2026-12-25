@@ -9,7 +9,7 @@ status: draft
 canon_tier: draft
 retrieval_role: active_draft
 summary_50: "A Solace patient with almost no memory goes into the Void after a drifting lampman, and makes Lira Voss promise to bring them back when they refuse."
-summary_200: "A Canticle lampman has come loose at the edge of the Void beside Solace Hospice. He is alive, and he no longer knows what a clip is for. Anybody sent after him forgets too. Nim Wherry, a patient who keeps things in order by telling them what they are for, asks to go, and makes Lira Voss promise to bring them in when they say no. Out there Nim is not hurt. For the first time nothing needs telling, and they want to stay. Judith Stroud, who is master of the lamp tender and the man's wife, asks for one more minute. Lira tells Nim a lie to save him, and then breaks Stroud's finger to reach the winch. Nim decides that someone who will not take no for an answer cannot be trusted about the lampman either, and pushes him back. Nim comes home without the promise, without knowing Lira, and without the work of telling things. Lira still has all of it."
+summary_200: "A Canticle lampman has come loose at the edge of the Void beside Solace Hospice. He is alive, and he no longer knows what a clip is for. Anybody sent after him forgets too. Nim Wherry, a patient who keeps things in order by telling them what they are for, asks to go, and makes Lira Voss promise to bring them in when they say no. Out there, for the first time, nothing needs telling, and they want to stay. Judith Stroud, who is master of the lamp tender and the man's wife, asks for one more minute. Lira tells Nim a lie to save him, and then breaks Stroud's finger to reach the winch. Nim decides that someone who will not take no for an answer cannot be trusted about the lampman either, and pushes him back. Nim comes home without the promise, without knowing Lira, and without the work of telling things. Lira still has all of it."
 cross_refs:
   characters:
     - char-0008
@@ -60,7 +60,7 @@ timeline:
       event: "Nim makes Lira promise to bring them in when they say no."
     - timestamp: "T0+40 minutes"
       event: "Nim reaches Keast and will not leave. Lira takes the winch from Stroud and hauls. Nim pushes Keast away."
-    - timestamp: "T0+2 hours"
+    - timestamp: "Later the same day"
       event: "Stroud loses sight of Keast's light. Lira can still see it, and says that she cannot."
     - timestamp: "T0+9 days"
       event: "Nim no longer tells things what they are for. Lira does not remind them."
@@ -111,6 +111,7 @@ continuity_notes:
   - "Nobody in the story detects or certifies consent. Lira says that Keast answered yes, and he did not."
   - "Whether Nim was picking at the name tape or at the tape over the helmet catch is left open on purpose. Stroud destroys the evidence without meaning to."
   - "Keast is alive and drifting, with hours of air, when he is last seen. A Drift Clade crew searches for two days and does not find him."
+  - "Lira reports to the Fleet what she did and what she told Nim, and leaves out what she told Stroud at the window. What comes of the report is open."
   - "Nim's losses are permanent. Solace does not restore them, and nobody is shown to try."
   - "Things near Nim go vague and are steadied by being told what they are for. This applies the thinning around people who lose memory (lore/SPECIES_OVERVIEW.md, section 4) and the effect of being named and attended to. It is not a power, and it tires them."
   - "The navigators' and Nim's losses do not establish how long anybody can last in a Void Region."
@@ -119,7 +120,7 @@ bible_refs:
   - "bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#7-continuity-guardrails-red-lines"
 metadata:
   status: draft
-  word_count: 4790
+  word_count: 4835
   created: "2026-07-07T00:00:00.000Z"
   modified: "2026-12-24T00:00:00.000Z"
 tags:
@@ -268,8 +269,9 @@ but there was nobody they would sooner ask.
 
 "No."
 
-"Then I'd better think." They sat down on the bed. "What did she say I'd have to do? The one with
-the—" They made a ring of their finger and thumb, and held it up to their eye.
+"Then I'd better think." They told the bed what it was for, and sat down on it. "What did she say
+I'd have to do? The one with the—" They made a ring of their finger and thumb, and held it up to
+their eye.
 
 "The glass. Captain Stroud."
 
@@ -308,10 +310,9 @@ There was a slate for this. Lira put the time at the top. "Do you want to go?" s
 
 "Yes."
 
-She wrote it down and waited. She asked three times, always, and left a space after each one, long
-enough for a person to hear the question as well as answer it. That was her own habit and not the
-house's. Nim could not have said how they knew it, but they put their hands on their knees and
-waited too.
+She wrote it down and waited. She asked three times, and left a space after each one, long enough
+for a person to hear the question as well as answer it. That was her own habit and not the house's.
+Nim could not have said how they knew it, but they put their hands on their knees and waited too.
 
 "Do you want to go?"
 
@@ -540,12 +541,12 @@ There were two strips of white tape on that collar. One was Keast's name and the
 catch, and Lira could have covered the pair of them with one hand. Stroud had the glass. She might
 have been telling the truth, and she would have said it whichever it was.
 
-"Come in now, Nim," said Lira.
+"It's on the card, Nim," said Lira. "Come in anyway."
 
 "No, thank you," said Nim.
 
 A hand that has made up its mind to hold on can't be pulled open. Lira had learned that in her first
-month, from old men and bed rails. She went for the little finger. She bent it back, and kept
+month, from old men and bed rails. The thing to do was to bend back the little finger and keep
 talking, and the rest of the hand came after it. She had done it some hundreds of times. She had
 always asked first, and she had never hurt anyone.
 
@@ -660,6 +661,9 @@ washers.
 The Drift Clade crew came when they had said they would. They looked for him for two days, and
 Stroud went with them, and then she took her navigators home. A survey party moved the end lamp in
 by five marks. They didn't say which it had been.
+
+Lira wrote down what she had done, and what she had told Nim, and sent it to the Fleet over her own
+name. She left out the window. Nobody had come about it yet.
 
 Nim was quite happy. Everyone who went in to see them came out and said so. They had a good many of
 their words, and lovely manners. They took three sugars in their tea. They were pleased to meet
