@@ -26,7 +26,6 @@ cross_refs:
   mechanics:
     - mech-0001
   stories:
-    - story-0003
     - story-0004
     - story-0015
     - story-0019
@@ -50,7 +49,7 @@ coordinates:
 metadata:
   status: canonical
   created: '2026-07-07T00:00:00.000Z'
-  modified: '2026-12-22T17:50:37.000Z'
+  modified: '2026-12-25T00:00:00.000Z'
 ---
 
 # Halix Exchange
@@ -141,9 +140,6 @@ license. The local trading and release procedures do not become universal
 memory-economy or corridor laws.
 
 ## Unapproved setting proposals
-
-Draft *The Tuner of Last Lights* (story-0003) makes offstage hospice-stock
-and Synod-stock assertions about Halix. Those claims remain unapproved.
 
 Primary *The Miniaturist's Name* (story-0019) refers offstage to Halix
 repair receipts and a courier from Halix. Approval of that story does not approve

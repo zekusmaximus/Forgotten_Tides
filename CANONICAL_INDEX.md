@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T20:38:12.115Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T22:40:11.606Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -43,6 +43,10 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0038` — Rafe Danby (`characters/Rafe_Danby.md`)
 - `char-0039` — Judith Stroud (`characters/Judith_Stroud.md`)
 - `char-0040` — Gil Keast (`characters/Gil_Keast.md`)
+- `char-0041` — Indre Lowry (`characters/Indre_Lowry.md`)
+- `char-0042` — Mira Calvent (`characters/Mira_Calvent.md`)
+- `char-0043` — Dorit Calvent (`characters/Dorit_Calvent.md`)
+- `char-0044` — Nell Tamm-Harrin (`characters/Nell_Tamm-Harrin.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -203,6 +207,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0034` — Sleeve (`data/lexicon/terms.yaml`)
 - `term-0035` — Lineage Registration (`data/lexicon/terms.yaml`)
 - `term-0036` — Reliquary Chip (`data/lexicon/terms.yaml`)
+- `term-0037` — Cut Note (`data/lexicon/terms.yaml`)
 
 ## Canon Views
 
@@ -292,6 +297,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `mech-0002` - CORRIDOR MECHANICS (mechanics, primary_canon, weight 110, `mechanics/CORRIDOR_MECHANICS.md`)
 - `mech-0003` - ANCHOR THEORY (mechanics, primary_canon, weight 110, `mechanics/ANCHOR_THEORY.md`)
 - `story-0001` - The Archivist's Wake (story, primary_canon, weight 110, `stories/short_story/the_archivists_wake/manuscript.md`)
+- `story-0003` - The Tuner of Last Lights (story, primary_canon, weight 110, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004` - The Light Inheritance (story, primary_canon, weight 110, `stories/short_story/the_light_inheritance/manuscript.md`)
 - `story-0007` - The Hospice Knot (story, primary_canon, weight 110, `stories/short_story/the_hospice_knot/manuscript.md`)
 - `story-0008` - The Reliquarist's Doubt (story, primary_canon, weight 110, `stories/short_story/the_reliquarists_doubt/manuscript.md`)
@@ -367,16 +373,20 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `scene_the_doctrine_empty_stars_010` - The Rite of Empty Stars (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md`)
 - `scene_the_doctrine_empty_stars_011` - The Costed Corridor (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md`)
 - `scene_the_doctrine_empty_stars_012` - The First Heavy Thing (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md`)
-- `story-0003` - The Tuner of Last Lights (story, draft, weight 65, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004-outline` - The Light Inheritance - Outline (story, draft, weight 55, `stories/short_story/the_light_inheritance/outline.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
+- `term-0037` - Cut Note (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
+- `char-0041` - Indre Lowry (character, speculative, weight 60, `characters/Indre_Lowry.md`)
+- `char-0042` - Mira Calvent (character, speculative, weight 60, `characters/Mira_Calvent.md`)
+- `char-0043` - Dorit Calvent (character, speculative, weight 60, `characters/Dorit_Calvent.md`)
+- `char-0044` - Nell Tamm-Harrin (character, speculative, weight 60, `characters/Nell_Tamm-Harrin.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
 

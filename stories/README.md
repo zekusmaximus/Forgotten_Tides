@@ -20,7 +20,7 @@ taken, and nothing in them should be built on.
 |----|-------|------|--------|------------|
 | `story-0001` | The Archivist's Wake | primary_canon | canonical | [manuscript](./short_story/the_archivists_wake/manuscript.md) |
 | `story-0002` | Memoir of a Nobody | deprecated | deprecated | [manuscript](./short_story/memoir_of_a_nobody/manuscript.md) |
-| `story-0003` | The Tuner of Last Lights | draft | draft | [manuscript](./short_story/the_tuner_of_last_lights/manuscript.md) |
+| `story-0003` | The Tuner of Last Lights | primary_canon | canonical | [manuscript](./short_story/the_tuner_of_last_lights/manuscript.md) |
 | `story-0004` | The Light Inheritance | primary_canon | canonical | [manuscript](./short_story/the_light_inheritance/manuscript.md), [outline](./short_story/the_light_inheritance/outline.md) |
 | `story-0005` | The Liturgy of Rust | deprecated | deprecated | [manuscript](./short_story/the_liturgy_of_rust/manuscript.md) |
 | `story-0006` | The Anchorless Tide | deprecated | deprecated | [manuscript](./short_story/the_anchorless_tide/manuscript.md) |
