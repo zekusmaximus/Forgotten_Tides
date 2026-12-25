@@ -21,7 +21,8 @@ author then chose the rebuild. [Section 10](#10-rebuild-of-story-0018) describes
 [section 11](#11-rescore-of-story-0018-after-the-rebuild) scores it: **59/70, craft 4, no hard-gate failure,
 Promote after fixes.** After those fixes a second reader
 gave it 60, but that reader knew that 60 was the target, so [section 12](#12-second-rescore-of-story-0018-not-promoted)
-does not count it. The story is still `draft`.
+does not count it. A reader in a separate session then gave the fixed text an independent **59**
+([section 13](#13-third-rescore-of-story-0018-an-independent-59-not-promoted)). The story is still `draft`.
 
 Citations such as `0018:312` give a line in that story's `manuscript.md`. Bare line numbers mean 0018.
 
@@ -615,3 +616,138 @@ the author should accept it knowingly.
 - Y1 needs the author's approval, because it changes the prose. It should be in before any promotion.
 - After that, the author can have the text scored by a reader in a separate session, or decide on the evidence here,
   as with story-0016. The bands limit this review's recommendation and not the author's decision.
+
+## 13. Third rescore of story-0018: an independent 59, not promoted
+
+**Authorization.** On December 25, 2026, the author wrote: **"apply the new fixes and get a score for story 0018
+from a reader in a separate session."** Y1 and Y3 to Y7 are in the text, at commit `1d6defc`, 4,863 words. In this
+section `0018:n` means a line in that version. The instruction did not ask for promotion, and the story is still
+`draft`.
+
+**Result: 59/70 with D = 4 and no hard-gate failure, which is Promote after fixes.** It is one point below the
+Promote band, as in section 11.
+
+### How this reader was kept independent
+
+- It ran in a separate cloud session that was given only the scoring brief and a copy of the repository at that one
+  commit, with no history. It could not see this session or the author's messages.
+- It reported seeing no earlier score, no opinion of the story, and no wish about the outcome.
+- The brief required all seven scores to be fixed in writing before any were added up. It reported doing that and
+  changing none afterward.
+- It did learn, from files that it had to read, that the story had been rebuilt and that an earlier draft existed.
+
+| Criterion | First review | After rebuild | After X1 to X8, not counted | This reader | Points | Deduction in this score |
+|-----------|--------------|---------------|-----------------------------|-------------|--------|-------------------------|
+| A Metaphysical fidelity | 0 | 4 | 4 | 4 | 12 | Nim comes back with less (0018:589-591, 669-671). The prose never says what took it, and the lore says "unhindered" (`lore/SPECIES_OVERVIEW.md:105`). |
+| B Bible compliance | 4 | 5 | 5 | 5 | 15 | None. |
+| C Tonal fidelity | 3 | 4 | 4 | 4 | 8 | The whimsy in sections I and II is denser than the style guide's "Rare, dry" (0018:176-188, 257-263, 327). |
+| D Craft and structure | 3 | 4 | 4 | 4 | 8 | See below. |
+| E Cross-canon coherence | 3 | 4 | 5 | 4 | 8 | No contradiction. The same tension with the lore as under A, and profile wording that departs from the prose. |
+| F Repository hygiene | 2 | 4 | 3 | 4 | 4 | One timeline line overstates (0018:58). The reader also questioned `mech-0003` as a prerequisite. |
+| G Canon value | 2 | 4 | 4 | 4 | 4 | The third story of one shape, after 0014 and 0016, and it locks a large fact about a primary character. |
+| **Total** | **34** | **59** | **60** | **59 / 70** | | |
+
+Hard gates: PASS. Nothing in the story is stated as law.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote after fixes**
+
+**Why D is 4.** Every scene ends on a change that cannot be undone, and the reader found no habit of explaining.
+**Why not 5.** The climax needed a second pass at 0018:554-565, and one question about who knows what stays open
+(below). **Why not 3.** No scene is slack, and the ending changes who these two people are to each other.
+
+**The reader's own doubt.** After adding up, it found that `factions/Canticle_Fleet.md` says nothing about lamp
+tenders, and thought that F was "arguably 3." That would make 58, in the same band. It left the score alone, as the
+brief required.
+
+**What the reader understood unaided.** It followed the crisis on a first reading and skimmed nothing. It stopped
+once, at 0018:556-557, to work out what "the only idea" was for. It took the ending as intended, and it read Lira's
+"No" at the window as her lie repeated, this time as a mercy.
+
+**My own score** was 60, fixed before I read the report. It does not count. I gave F a 5, and I had missed all four
+of the claims in Z1 to Z4, in files that I wrote.
+
+### What does not fully reconcile
+
+- **Does Nim still have the promise at the crisis?** Lira says that Nim would "probably" keep a thing for an hour
+  (0018:201-203), and the promise is about 25 minutes old. But Nim reasons as if nobody had asked for the haul: "I
+  said no, and you've done it anyway" (0018:573). Lira says only "It's on the card" (0018:545), and never "you asked
+  me." The reader took this as intended irony and proposed no fix, because any added line would make Nim answer it
+  and would change the climax. I agree.
+- **What Lira's idea is for.** "People who are jerked off their feet grab at something with both hands" comes after
+  the act (0018:556), and the text never says that the point is to get a hand off the tape. See Z5.
+- **"Without knowing Lira."** Before the crossing Nim already had to be told each morning who she was (0018:330-331).
+  Afterward they are "pleased to meet her again" each day (0018:669-671). The real loss is that the card no longer
+  works on them. The prose is sound, and the summaries overstate the contrast. See Z7.
+- **The search.** Keast has air "until tonight" (0018:146, 615), and the crew arrives four days later. They can only
+  be looking for a body. See Z6.
+
+The marks, the lamps, the hands, the tapes, the three askings, and the days all reconcile. The word count matches
+exactly. The Holt facts match primary 0007 (0007:204, 208, 326).
+
+### What the author would be accepting
+
+- **About Lira Voss, whose profile is canonical:** she lies about a patient's consent, breaks a Fleet master's finger,
+  lies again at the window, and reports only part of it, with the Fleet's answer left open.
+- **About the Void:** an amnesiac moves freely in it and comes back with less. Its edge is within a boom's length of
+  Solace and may move. Writing that crosses it keeps its ink and loses its meaning.
+- **About Solace:** a lamp boom, a lock room, a garden, a linen room, novices, and a lay brother. A patient's
+  Remembrancer can refuse on their behalf.
+- **About the Fleet and the Drift Clades:** the Fleet runs lamp tenders, and Clade crews search the Void.
+
+### Sameness
+
+Story-0016 is nearest again. Premise and cost match, the opponent and the last image match in part, and the
+climactic act does not. That is below the threshold of four. Echoes: "It isn't on the card" (0016:224) beside "It's on
+the card" (0018:284, 545), three and a wait (0016:185-187 and 0018:313-314), a one-word "No" that is a lie
+(0014:698 and 0018:650), and a cheerful survivor who has been emptied (0014:708-712 and 0018:669-671).
+
+### Required fixes
+
+All four are frontmatter or profile wording, and all four are my mistakes.
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| Z1 | 0018:58 | "Judith Stroud asks for Nim Wherry. Lira Voss refuses, and Nim asks to go." | "Judith Stroud means to ask Nim Wherry. Lira Voss refuses before she can, and Nim offers to go." | Stroud says, "I haven't asked you," and "I was going to ask them" (0018:213-217). |
+| Z2 | `characters/Judith_Stroud.md:13` | "who asks Solace for a patient light enough to fetch her husband out of the Void." | "who wants a Solace patient who has forgotten enough to fetch her husband out of the Void." | Her test is forgetting, and not lightness (0018:205-207). |
+| Z3 | `characters/Judith_Stroud.md:14` | "She asks Lira Voss for Nim Wherry, and uses" | "She means to ask Nim Wherry, is refused by Lira Voss first, and uses" | As Z1. |
+| Z4 | `characters/Gil_Keast.md:42` | "When he finishes the end lamp" | "When he gets to the end lamp" | "When he gets to the end one" (0018:637). |
+
+### The reader's fifth required fix, which I would leave until after promotion
+
+The reader wants a line about lamp tenders and warning lamps added to `factions/Canticle_Fleet.md` before promotion.
+That file is canonical. Under `docs/governance/source_first_approvals.md`, a draft's claims go into canonical files
+only after the story is approved, in a separate review of each claim. The paragraph about story-0022 in that file
+was added that way. The same holds for the boom and the lock room in `atlas/Solace_Hospice.md`.
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| Z5 | 0018:556-557 | "She had never met one who didn't. It was the only idea she had." becomes "She had never met one who didn't, and a hand that was grabbing would have to let go of the tape. It was the only idea she had." | Apply. It says what the idea is for, and which tape it was stays open. The reader put the clause one sentence earlier, where it blurred "one who didn't." This wording is mine. |
+| Z6 | `characters/Gil_Keast.md:46` | "He is lost and not known to be dead." becomes "He is lost. His air would have run out that night, and no body was found." | Apply. The wording is mine. |
+| Z7 | 0018:12; `characters/Nim_Wherry.md:52` | In the summary, "without knowing Lira" becomes "without taking the card that names Lira for their own". In the profile, "They do not know Lira or their own handwriting." becomes "They are pleased to meet Lira each day, as if for the first time, and do not know their own handwriting." | Apply. The wording is mine. |
+| Z8 | 0018:43 | Remove `mech-0003` from `references.mechanics`. | Keep it. The navigators lose their names and Nim loses a relationship, which is the "Moderate" loss in `mechanics/ANCHOR_THEORY.md`, section 3.2. |
+
+### Where the story stands
+
+| Reader | Text | Could see a target? | Total | D |
+|--------|------|---------------------|-------|---|
+| Section 11 | The rebuild | No | 59 | 4 |
+| Section 12 | With X1 to X8 | Yes | 60, not counted | 4 |
+| Section 13 | With Y1 to Y7 | No. Separate session | 59 | 4 |
+
+- **Two clean readers put two versions of the text at 59.** Neither found a reason for Hold. Craft was 4 every time,
+  and no gate failed.
+- **Another round of wording fixes is unlikely to move it.** Each round's fixes held, and each new reader took its
+  points off for something else. What is left under A, C, and G is judgment about the story itself: the Void's
+  effect rests on inference, the humor is frequent, and the shape is close to 0016.
+- **Story-0016 was in the same position.** Its readers gave 59, 58, and 59, and the author promoted it at 59.
+- **The strongest reason not to promote it,** in this reader's view, is what it locks about Lira Voss, in the third
+  story of one shape. The reader judged that this needs the author's explicit acceptance and not a revision.
+- The bands limit this review's recommendation and not the author's decision. Z1 to Z4 should be in before any
+  promotion.
+
+**Limits of this reader.** It did not read the pilot manual, the theology and economy lore, or the lexicon. It ran no
+checks, as instructed. I had run every step of `npm run validate:ci` on this commit, with no failures. Its report
+cited `lore/SPECIES_OVERVIEW.md` at lines that do not exist, and I have given the right ones above. I checked its other
+citations against the files.

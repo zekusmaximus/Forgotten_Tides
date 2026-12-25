@@ -131,7 +131,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | Candidate | Dependency or unresolved input | Status |
 | --- | --- | --- |
 | 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their five profiles and two draft terms are listed in [the provisional register](governance/provisional_profiles.md). |
-| 0018 | [Reviewed December 24, 2026](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): 34/70, and it failed the metaphysical-law gate. The author chose a rebuild, which scored 59/70 with craft at 4 and no gate failure (sections 10 and 11). A second reader gave 60 but knew the target, so it is not counted (section 12). | Not promoted. One required prose fix and an independent score are open. |
+| 0018 | [Reviewed December 24, 2026](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): 34/70, and it failed the metaphysical-law gate. The author chose a rebuild, which scored 59/70 with craft at 4 and no gate failure (sections 10 and 11). A second reader gave 60 but knew the target, so it is not counted (section 12). A reader in a separate session gave the fixed text 59 (section 13). | Promote after fixes, at 59. Four metadata fixes are listed, and promotion is the author's decision. |
 | Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's

@@ -382,6 +382,9 @@ from this list; a flag here is a reason to look, not a score.
 - story-0018 takes the `COSMIC_REGIONS.md` line that amnesiacs can navigate the
   Void freely as literally true. The danger is that the patient does not want to
   come back. Check that nothing in it narrows or revises that line.
+- An independent score needs a reader in a separate session. A reader started
+  inside the author's session is shown the author's messages, including any
+  target score. See section 12 of the story-0018 review.
 - Entity status is decided claim by claim after story approval, never by the
   story's promotion alone. See `docs/governance/source_first_approvals.md`.
 - `events` are required by the playbook when `timeline.chronology` has three
