@@ -4,10 +4,11 @@ This review scores draft story-0003, *The Tuner of Last Lights*, against locked 
 in draft.
 
 **Update, December 25, 2026:** the author chose the rebuild, and [section 10](#10-rebuild-of-story-0003) records it.
-Sections 1 to 9 describe the earlier text, and their line numbers refer to commit `785a1f6`. The new text has not
-been scored.
+Sections 1 to 9 describe the earlier text, and their line numbers refer to commit `785a1f6`.
+[Section 11](#11-first-score-of-the-rebuilt-story-0003) scores the new text: **60/70 with D = 4, which is Promote.** The
+story is still `draft`.
 
-**Result: 41/70 with D = 2, so it is a Hold.** No hard gate fails. A second reader, who had not seen my scores, gave it 37
+**Result for the earlier text: 41/70 with D = 2, so it is a Hold.** No hard gate fails. A second reader, who had not seen my scores, gave it 37
 with the same craft score, which is also a Hold.
 
 - **The story does not know whose memory is in the stone.** Everything turns on a stolen memory, and the text gives
@@ -410,3 +411,145 @@ rebuilt story does not, and those claims remain unapproved." The link to story-0
   she breaks, and a reason that she thinks well of herself for.
 - **No second reader has seen the changes** made after the first one.
 - **I wrote both this review and the rebuild,** so this section is not an independent opinion.
+
+## 11. First score of the rebuilt story-0003
+
+On December 25, 2026, the author wrote: **"have a new reader score story 0003 that way."** That meant a separate session
+that got the story first and was asked when it guessed the turn. It did not cover fixes or promotion. The
+story is still `draft`, and nothing in it has changed. In this section `0003:n` means a line at commit `595f5da`.
+
+**Result: 60/70 with D = 4 and no hard-gate failure, which is Promote.** It is the lowest total in that band. The
+reader marked four fixes as required all the same, and I agree that they should land first.
+
+### How this reader was kept independent
+
+- It ran in a separate cloud session. It could not see this session or the author's messages.
+- It read the story one section at a time in the chat, with no tools and no repository, and answered the same questions after each
+  section. It was given the rubric only after the last one.
+- It reported seeing no score, no target, and no wish about the outcome. From the frontmatter it learned that the story
+  had been rebuilt at the author's request.
+- It fixed all seven scores before adding them up, and changed none afterward.
+- **Limit: my questions hinted that there was something to find.** I told the reader not to open the older version because it
+  would spoil the reading, and I asked each time what was "not what it seems." An ordinary reader gets no such hint, so
+  the percentages below are probably high.
+- **An error of mine:** the commit number in my scoring message was wrong. The reader used the branch I had given as a
+  fallback, and it reported the right commit, `595f5da`.
+
+### When the reader knew
+
+| After | "The stone is Mira's own memory" | What gave it away |
+|-------|----------------------------------|-------------------|
+| Section I | 85% | The hand that "took hold of hers"; "found on some stairs"; "gone to pieces from there" |
+| Section II | 95% | "asked me if I'd found her yet"; "there was only the one" |
+| Section III | 99% | The note stops; "It's got too high"; Mira telling Nell "You're not" |
+
+After section II it was also 85% sure that Dorit had paid with the same story.
+
+**The turn is not a surprise, and the story survives that.** The reader went through section III "in dread rather than
+suspense," and wrote: "That helped the scene: every kind, honest sentence of Indre's hurt." It had not foreseen that Joan's
+line was a kind lie, that Nell had left it out on purpose, or that Nell would break the news to Dorit so happily. It called
+the last line "devastating because it is an ordinary question."
+
+**It would still be better a little later.** The reader thought that about 60% after section I would be right. It also said that
+the first half of section IV held it less, because it was waiting for Indre to catch up.
+
+### Scores
+
+| Criterion | Earlier text | This reader | Points | Deduction in this score |
+|-----------|--------------|-------------|--------|-------------------------|
+| A Metaphysical fidelity | 3 | 4 | 12 | The note stops in Mira's hand and no source covers it (0003:370). |
+| B Bible compliance | 5 | 5 | 15 | None. |
+| C Tonal fidelity | 3 | 4 | 8 | Nell's two long explanatory speeches (0003:451-458, 462-466). |
+| D Craft and structure | 2 | 4 | 8 | See below. |
+| E Cross-canon coherence | 2 | 5 | 10 | None. |
+| F Repository hygiene | 1 | 3 | 3 | The prose never names the Remembrancers; the note at 0003:94 is wrong; `atlas/Halix_Exchange.md:145-146` is out of date. |
+| G Canon value | 2 | 4 | 4 | "You weren't lost" echoes a signature line of story-0016. |
+| **Total** | **41** | | **60 / 70** | |
+
+Hard gates: PASS. The note stopping is not stated as a rule.
+Craft minimum: MET (D = 4)
+Recommendation: **Promote**
+
+**Why D is 4.** No scene is slack and the ending is not soft. **Why not 5.** Section IV explains some of what the reader
+already has (0003:454, 465-466, 472-474), and Indre misreads a viewpoint that she has just felt (0003:145-146 against
+165). **Why not 3.** Every scene changes something for good, and the explaining is kept to the one place where Nell and
+Indre have to learn the fact.
+
+**My own score was 59,** fixed before the reader's session was created. It does not count. I gave E a 4 for the Halix profile,
+which the reader counted under F, and I gave F a 4. I had missed three things: how the stone got through, the wrong
+note at 0003:94, and the echo of story-0016. In section 10 I had looked for repeated names and images, and not for that line.
+
+### What does not fully reconcile
+
+- **How the stone arrived.** The lane is shut to Dorit (0003:132) and a courier brings the stone that night (0003:123).
+  Nothing says that it got through first. Fix 1.
+- **Why an expert mistakes the donor.** Indre feels the hand close on hers, so she is inside the child. She then pities
+  the woman who was calling (0003:165). Fix 5.
+- **Why nobody comes** while Mira is calling and Nell is shouting. The reader called this minor, and so do I.
+
+The room counts, the weeks and years, the light, the bed, the stone's movements, and who knows what all reconcile.
+
+### Sameness
+
+- **Nearest primary story: 0021,** *Receipt for a Voice*, at about two points of five. The cost and the last image are close:
+  "Tell me about him" (0021:508) and "How does it go?" The threshold is four.
+- **The strongest echo is 0016:** "Tell my sister I'm not lost" (0016:432) against "You weren't lost" (0003:453, 486). Both lines are
+  the emotional center of their story, and in both the sister is what matters.
+- Smaller echoes of 0004, 0008, and 0022 are matters of setting and sound, and need no change.
+
+### Fix list
+
+The reader's wording, except where I say otherwise. None of these has been applied.
+
+| Fix | Where | Change | Reader | My view |
+|-----|-------|--------|--------|---------|
+| 1 | 0003:131 | "bought something with her mother's name in it" gains "and got it onto the last courier through" | Required | Agree |
+| 2 | 0003:259 | "In that house it was the tuner who decided." becomes "The Remembrancers ran the house, but it was the tuner who decided." | Required | Agree. It also tells us who "them" is in the next line. |
+| 3 | 0003:94 | "Nobody notices it here, because Indre does not hear enough of the stone." becomes "Indre hears the child's side of it and does not draw the conclusion." | Required | Agree |
+| 4 | `atlas/Halix_Exchange.md:145-146`, 29 | Delete the two sentences about this story, and its link | Required | Agree. It is simpler than the wording I proposed in section 10. The profile is canonical, so it needs the author's yes. |
+| 5 | 0003:165-166 | Put Indre on the right side of the memory | Optional | Yes, but not in the reader's words. See below. |
+| 6 | 0003:453, 486 | "You weren't lost" becomes "I knew where you were" | Optional | No. See below. |
+| 7 | 0003:128-130, 463-464 | Take the stairs out of section I and let Nell supply them | Optional | Agree. See below. |
+| 8 | 0003:454 | Delete "That's them. That's Mira and Gran." and begin the next sentence "Mira and Gran used to do it between them" | Optional | Agree |
+
+**Fix 5.** The reader's version is: "Somewhere there was somebody who had once stood in that grass in the sun." It corrects the viewpoint
+and opens a worse question. The girl in the memory is calling *Mira* to whoever is standing in the grass, so Indre would know that
+the donor had the same name as her patient, and would not wonder. I would give her the wrong answer out loud:
+
+> Somewhere there was another Mira, who had once been called in out of a field. She didn't have it any more. She
+> wouldn't even know what it was that she didn't have.
+
+Dorit asked for a stone with that name in it, so another Mira is a reasonable thing to suppose. Fix 3 would then end "and takes
+the child for another Mira." The risk is that it puts the name in front of the reader early. No reader has tested it.
+
+**Fix 6.** The reader says that the original is the stronger line, and it is. Mira says *I was lost,* and Joan's lie has to answer
+that. In 0016 the line is a man's pride, and here it is a girl's lie. I would accept the echo.
+
+**Fix 7.** The first cold reader wanted the fall planted in section I, and this one wants it out. Both can be met. Section I
+keeps the date:
+
+> According to her card she had gone to pieces the winter before, as people often do.
+
+Nell then supplies the cause: "She's not done it for anybody since last winter, since she had that fall and they found her
+on the stairs." Both halves have to change, or neither.
+
+The reader withdrew one of its first suggestions, to cut "He had to ask all round, and there was only the one"
+(0003:229). That line is what makes the coincidence believable.
+
+### What the author would be accepting
+
+The list in section 10 stands. The reader added three points:
+
+- **The note stopping is the strongest reason not to promote.** Later writers could take it for a test of ownership, or for a
+  hint that a stolen memory can go home. The reader did not think that this was enough to stop it, because the story says
+  that nobody knows, says "They didn't go back," and gives Mira nothing back. I agree.
+- **The cut certifies force.** `docs/STYLE.md` section 12 wants a mechanics document before a device certifies consent.
+  The support here is `lore/MEMORY_ECONOMY.md:66-68` and two primary stories, 0011 and 0015.
+- **Dorit lost every telling by selling one.** In 0021 a careful assay finds a memory that is bounded (0021:354-358). The two can both be
+  true if Dorit's dealer was careless or dishonest.
+
+### Method note
+
+- I checked the reader's quotations and line numbers against the files. All those used here are right.
+- The reader did not open the manuscripts of 0010 or 0014 beyond search results, and read 0022 only in part. It read 0016 in full.
+- Fixes 1 to 8 are wording. None adds, removes, or reorders a scene.
