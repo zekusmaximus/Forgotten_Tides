@@ -9,7 +9,6 @@ available to draft workflows without treating its claims as primary canon.
 
 | Source story | Provisional profiles | Review before approval |
 | --- | --- | --- |
-| `story-0003` (*The Tuner of Last Lights*), primary canon | `char-0041` Indre Lowry; `char-0042` Mira Calvent; `char-0043` Dorit Calvent; `char-0044` Nell Tamm-Harrin; draft `term-0037` Cut Note | Source approved December 25, 2026; the full profiles remain speculative, and the term `draft`, pending separate claim review. |
 | `story-0009` (*The Doctrine of Empty Stars*), draft novella | `char-0011` Sael Orro; `char-0012` Ives Mar; `char-0013` Veyr Anik; `loc-0012` Narthex of Low Mercy | How novellas become canon is still an open author decision. |
 
 ## Profiles whose source story is retired
@@ -117,3 +116,19 @@ Heliodrome's file:
 | Wim Tolliver, `char-0037` | The signal he made up and no longer knows. Whether he ever tapped it in the hall, and whether he has lost anything else, are open. |
 | Rafe Danby, `char-0038` | How he came to hold the frame, the door he said, and his last words. He is lost and not known to be dead. Whether he is what taps in the wall is open. |
 | Heliodrome, `loc-0001` | Where Deck Three's people were moved, the lost hall on Deck Six, and how a crew holds a failing frame. Nothing earlier in the file changed. |
+
+## Completed separate claim approvals — December 25, 2026
+
+After `story-0003` was promoted, the author approved all six choices in the
+[claim review](../reviews/STORY_0003_PROFILE_AND_TERM_CLAIM_REVIEW_2026_12_25.md). The four profiles
+and the term are now canonical within the limits stated there. The sixth choice added one paragraph
+to the Remembrancers' file, which was already canonical:
+
+| Entry | Approved and implemented scope |
+| --- | --- |
+| Indre Lowry, `char-0041` | The refusal, her two reasons, taking the stone back, and taking the child in it for another Mira. Why the note stopped, what she says to Dorit, and whether she goes on working are open. |
+| Mira Calvent, `char-0042` | The lost afternoon, the forty seconds that were cut, and her last night. Who cut them, when, and whether that made her ill are open. |
+| Dorit Calvent, `char-0043` | What she sold and what she bought, and the word she sends for Indre by Nell. Whether she takes in whose memory it was is open. The dealer and the yard are not named, and are not to be placed at Halix without the author's decision. |
+| Nell Tamm-Harrin, `char-0044` | Joan's voice, the line she left out, and putting the stone in Mira's hand. Her age and which clade her father came from are open. |
+| Cut Note, `term-0037` | A trace of force. It does not show whose memory it was, and silence does not prove consent. What a cut stone does in the hand it came out of is open. |
+| Remembrancers of Solace, `fact-0006` | A second, unnamed house, and the tuner's rule there. The rule is not established for the order. Nothing earlier in the file changed. |
