@@ -19,7 +19,9 @@ it 32, with D = 2, and failed it at the same gate. Wording fixes alone would lea
 **Sections 1 to 9 are about the old text,** at commit `ea92a38`, and their line numbers point there. The
 author then chose the rebuild. [Section 10](#10-rebuild-of-story-0018) describes it, and
 [section 11](#11-rescore-of-story-0018-after-the-rebuild) scores it: **59/70, craft 4, no hard-gate failure,
-Promote after fixes.** The story is still `draft`.
+Promote after fixes.** After those fixes a second reader
+gave it 60, but that reader knew that 60 was the target, so [section 12](#12-second-rescore-of-story-0018-not-promoted)
+does not count it. The story is still `draft`.
 
 Citations such as `0018:312` give a line in that story's `manuscript.md`. Bare line numbers mean 0018.
 
@@ -518,3 +520,98 @@ author has already settled that the lore is literally true and needs no new word
 the story had been rebuilt, and both they and my brief named 0016 as a comparison, so that finding was prompted. It
 did not run `npm run validate:ci`. I had run every step of it on this text before the commit, with no failures. I
 checked the lines it cites against the files.
+
+## 12. Second rescore of story-0018: not promoted
+
+**Authorization.** The author wrote: **"apply all eight fixes, rescore story 0018, and promote it if it reaches
+60."** X1 to X8 are in the text, at commit `107a82d`. In this section `0018:n` means a line in that version.
+
+**Result: a new reader gave it 60/70 with D = 4 and no hard-gate failure. I have not promoted it, because that
+score was not independent.**
+
+### Why the 60 does not count
+
+- **The reader knew the target.** A reader started from this session is shown the author's messages as background.
+  This one saw the instruction to promote at 60 before it opened the story, and it said so in its report. I had
+  told the author that it could not see that. I was wrong.
+- **It settled two scores after seeing the total.** I asked it how it had scored. E was still open between 4 and 5
+  when it first added up, which gave 59 or 61, "so I knew E decided which side of 60 the story landed on." It chose
+  5. It then lowered F from 4 to 3, which brought the total to exactly 60.
+- **It advised against relying on the number.** "If the decision depends on 60 exactly, have E and F scored by a
+  reader who has not seen the threshold instruction."
+
+| Criterion | First review | After rebuild | After X1 to X8 | Points | Deduction in the latest score |
+|-----------|--------------|---------------|----------------|--------|-------------------------------|
+| A Metaphysical fidelity | 0 | 4 | 4 | 12 | Nim's ease and fluency in the Void rest on inference (0018:435, 444). |
+| B Bible compliance | 4 | 5 | 5 | 15 | None. |
+| C Tonal fidelity | 3 | 4 | 4 | 8 | The humor is steady and not "rare." Stroud tells Lira what Lira did (0018:225-226). |
+| D Craft and structure | 3 | 4 | 4 | 8 | One line breaks the story's own rule. See below. |
+| E Cross-canon coherence | 3 | 4 | 5 | 10 | None. **Settled after the total was known.** |
+| F Repository hygiene | 2 | 4 | 3 | 3 | A wrong word count, and small slips in the profiles. **Settled after the total was known.** |
+| G Canon value | 2 | 4 | 4 | 4 | The boom, the lock room, and the tender are in no atlas file. |
+| **Total** | **34** | **59** | **60 / 70, not counted** | | |
+
+**What can be relied on.** D was fixed at 4 before any total, and A, B, C, and G did not move after it. They match
+section 11. The reader of section 11 could see only "have a new reader rescore story 0018," with no target, so its
+59 is the cleaner number. It belongs to the text before X1 to X8. **My own score** for this text was 60, fixed
+before I opened the report. It does not count, because I wrote the text.
+
+### Earlier promotions had the same exposure
+
+I checked the opening messages of the earlier readers. The ones whose scores led to the promotions of stories 0010,
+0011, 0014, 0019, and 0020 could all see the author's "rescore & promote" message. Those stories were promoted at
+60 or 61. The 0019 review recorded the exposure for one round, and the others did not. The readers of story-0016 saw
+the same kind of message and stopped at 58 and 59, so it does not always push a score up. Nothing here reopens those
+stories. That is for the author to decide.
+
+A reader started in a separate session gets only the brief that it is given. That is the way to get an independent
+score.
+
+### What still fails
+
+- **The search.** "The tender can't go in. Whoever had the helm would end up like him" (0018:223), and ten minutes
+  empties a navigator (0018:165). But the Drift Clade crew looks for him "for two days, and Stroud went with them"
+  (0018:662-663), and she comes back fit to take her crew home. This is a real error, and it is mine.
+- **Nobody tells Nim what the tape may be.** Nim has said, "I'll only want to know what it's for" (0018:389-390).
+  When they ask at the crisis, Lira does not say that it may be their air.
+- **Stroud's view.** Nim faces Keast, so Nim's back should be to the window. Stroud still reports what their hands
+  are doing.
+
+Everything else that the reader checked reconciles: the drift, the marks, the hands, the glass, the lamps, and the days.
+
+### Required fixes
+
+| # | Line | Current | Proposed | Reason |
+|---|------|---------|----------|--------|
+| Y1 | 0018:662-663; `characters/Judith_Stroud.md:52` | "and Stroud went with them, and then she took her navigators home"; "She searches with the Drift Clade crew for two days, and then takes her navigators home." | "and Stroud went as far as the edge with them, and then she took her navigators home"; "She goes as far as the edge with the Drift Clade crew, who search for two days, and then takes her navigators home." | Closes the first failing row. |
+| Y2 | 0018:123 | "word_count: 4835" | "word_count: 4843" | **Corrected with this review.** The other recent stories count everything after the frontmatter, and I had left out the heading marks and the end line. It changes again with Y1. |
+
+### Optional fixes
+
+| # | Line | Change | View |
+|---|------|--------|------|
+| Y3 | 0018:533-536 | "Leave the tape alone, Nim," said Lira. "Let go of the clip." becomes "Leave the tape alone, Nim," said Lira. "It might be your air. Let go of the clip." Then "In a minute," said Nim. "What's it for?" becomes "In a minute," said Nim. "It's nearly off." | Apply. Lira now answers the question, and there is a reason to haul at once. The reader put the answer later, where it would crowd the line about the card. This wording is mine. |
+| Y4 | 0018:449 | Before "There was a knock," add: "Out there the two lights had begun to turn together." | Apply. It explains what Stroud can see and when. |
+| Y5 | `characters/Gil_Keast.md:41` | "He undoes his own clip. Nothing breaks, and nobody pushes him." becomes "He undoes his own clip and lets go of the lamp. Nothing breaks. Nim pushes him only later, away from the haul." | Apply. |
+| Y6 | `characters/Judith_Stroud.md:51`; `characters/Nim_Wherry.md:58` | "throws them away" becomes "scrapes them off against the wall". "They do not remember Keast, the promise, or saying no." becomes "They have lost the promise, and nothing shows that they remember Keast or saying no." | Apply. The prose shows no more than that. |
+| Y7 | 0018:12, 110 | In the summary, put Lira's lie before Stroud's request for a minute. In the note, "no reason to come back" becomes "no reason to come back, and they come back with less". | Apply. |
+
+### Sameness
+
+Story-0016 is nearest again, with two full matches of five and two partial ones, below the threshold of four. New
+echoes: "I know I did" (0010:717) and "I know you did" (0018:570), a lie given away by a pause (0014:543 and 0018:575),
+and a cheerful, courteous person who has forgotten something that matters (0014:335).
+
+### What the author would be accepting
+
+The reader's strongest reason not to promote is that one line of lore becomes a detailed account of what the Void does
+to an amnesiac: ease, then fluency, then further loss. It judged that this is not enough to stop a promotion, and that
+the author should accept it knowingly.
+
+### What happens next
+
+- **The honest reading is 59 to 60, with craft at 4 every time and no gate failure.** One point is within the
+  difference between two readers.
+- Y1 needs the author's approval, because it changes the prose. It should be in before any promotion.
+- After that, the author can have the text scored by a reader in a separate session, or decide on the evidence here,
+  as with story-0016. The bands limit this review's recommendation and not the author's decision.
