@@ -5,32 +5,33 @@ contract_version: v1.0.0
 type: story
 title: "The Navigator Who Forgot Enough"
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
-summary_50: "At Solace, Lira Voss must decide whether an amnesiac patient's lightness makes consent usable at the edge of the Void."
-summary_200: "Canticle asks Solace patient Nim Orra to cross a zero-coherence margin because advanced amnesia has left them light enough to survive the first contact. Lira Voss witnesses the consent audit and the crossing, but retrieving a distress name from the Void costs Nim more selfhood and takes part of Lira's remembered bond with them."
+status: deprecated
+canon_tier: deprecated
+retrieval_role: deprecated
+summary_50: "A Solace patient with almost no memory goes into the Void after a drifting lampman, and makes Lira Voss promise to bring them back when they refuse."
+summary_200: "A Canticle lampman has come loose at the edge of the Void beside Solace Hospice. He is alive, and he no longer knows what a clip is for. Anybody sent after him forgets too. Nim Wherry, a patient who keeps things in order by telling them what they are for, asks to go, and makes Lira Voss promise to bring them in when they say no. Out there, for the first time, nothing needs telling, and they want to stay. Lira tells Nim a lie to save him. Judith Stroud, who is master of the lamp tender and the man's wife, asks for one more minute, and Lira breaks her finger to reach the winch. Nim decides that someone who will not take no for an answer cannot be trusted about the lampman either, and pushes him back. Nim comes home without the promise, without knowing Lira, and without the work of telling things. Lira still has all of it."
 cross_refs:
   characters:
     - char-0008
+    - char-0009
     - char-0023
+    - char-0039
+    - char-0040
   locations:
     - loc-0010
     - loc-0006
   factions:
     - fact-0001
+    - fact-0004
     - fact-0006
   mechanics:
     - mech-0001
-    - mech-0002
     - mech-0003
   stories:
-    - story-0001
     - story-0007
 references:
   characters:
     - char-0008
-    - char-0023
   locations:
     - loc-0010
     - loc-0006
@@ -39,76 +40,89 @@ references:
     - fact-0006
   mechanics:
     - mech-0001
-    - mech-0002
     - mech-0003
   stories:
-    - story-0001
     - story-0007
 themes:
   - ethical-forgetting
   - identity-erosion
   - sacrifice
-  - quiet-heroism
-  - institutional-burden
+  - memory-as-cost
 timeline:
-  setting: "Solace Hospice at the edge of the Void Regions, after the consent precedent of story-0007"
-  duration: "One hospice shift and one zero-coherence margin crossing"
+  setting: "Solace Hospice, where the Lattice Gap's outer sleeve meets a Void Region, some time after story-0007"
+  duration: "One morning, and the nine days after it"
   chronology:
-    - timestamp: "T6"
-      event: "Canticle petitions Solace to let Nim Orra retrieve a distress name from the Void Regions."
-    - timestamp: "T6+1"
-      event: "Lira Voss conducts a consent audit and marks the instability of consent under advanced amnesia."
-    - timestamp: "T6+2"
-      event: "Nim crosses the void margin and retrieves the distress name at cost to selfhood and relationship gravity."
+    - timestamp: "T0-90 minutes"
+      event: "The lampman Gil Keast takes off his own clip at the end lamp and drifts into the Void Region. Two navigators are sent after him, and both come back without their names."
+    - timestamp: "T0"
+      event: "Judith Stroud asks for Nim Wherry. Lira Voss refuses, and Nim asks to go."
+    - timestamp: "T0+15 minutes"
+      event: "Nim makes Lira promise to bring them in when they say no."
+    - timestamp: "T0+40 minutes"
+      event: "Nim reaches Keast and will not leave. Lira takes the winch from Stroud and hauls. Nim pushes Keast away."
+    - timestamp: "Later the same day"
+      event: "Stroud loses sight of Keast's light. Lira can still see it, and says that she cannot."
+    - timestamp: "T0+9 days"
+      event: "Nim no longer tells things what they are for. Lira does not remind them."
 events:
   - id: event-story-0018-001
-    timestamp: "T6"
-    summary: "Canticle requests use of Nim Orra's amnesiac lightness for a zero-coherence margin retrieval at Solace Hospice."
-    canon_tier: draft
+    timestamp: "T0-90 minutes"
+    summary: "Gil Keast comes loose from the lamp boom at Solace Hospice and drifts into the Void Region beside it. Two Canticle navigators reach him and cannot bring him back."
+    canon_tier: deprecated
     source: stories/short_story/the_navigator_who_forgot_enough/manuscript.md
     involved_entities:
       - story-0018
-      - char-0023
-      - char-0008
+      - char-0039
+      - char-0040
       - loc-0010
       - loc-0006
       - fact-0001
-      - fact-0006
-    causal_note: "Frames amnesiac lightness as operationally tempting but ethically unstable."
+    causal_note: "He and the navigators lose what a clip is for. Writing that has been over the edge comes back with its ink and without its meaning."
   - id: event-story-0018-002
-    timestamp: "T6+1"
-    summary: "Lira records that Nim's consent must be re-witnessed because the self giving consent is thinning."
-    canon_tier: draft
+    timestamp: "T0+15 minutes"
+    summary: "Nim Wherry chooses to go after Keast, on the condition that Lira Voss will bring them in when they say no."
+    canon_tier: deprecated
     source: stories/short_story/the_navigator_who_forgot_enough/manuscript.md
     involved_entities:
       - story-0018
-      - char-0023
       - char-0008
+      - char-0023
+      - loc-0010
       - fact-0006
-    causal_note: "Extends Solace consent practice without making it a simple approval mechanism."
+    causal_note: "Nim runs their days by a card that they wrote and do not remember writing. Lira agrees to be the card."
   - id: event-story-0018-003
-    timestamp: "T6+2"
-    summary: "Nim retrieves the distress name from the Void Regions, losing further self-boundary while Lira loses part of her remembered patient-bond."
-    canon_tier: draft
+    timestamp: "T0+40 minutes"
+    summary: "Nim moves freely in the Void Region and does not want to leave it. Lira hauls them in against their refusal and Stroud's, and Nim pushes Keast away from the haul. He is lost."
+    canon_tier: deprecated
     source: stories/short_story/the_navigator_who_forgot_enough/manuscript.md
     involved_entities:
       - story-0018
-      - char-0023
       - char-0008
+      - char-0023
+      - char-0039
+      - char-0040
       - loc-0006
       - mech-0001
-    causal_note: "Confirms that lightness is not a loophole; meaning recovered from zero coherence transfers cost."
+      - mech-0003
+    causal_note: "Lira has told Nim that Keast said yes. When she overrides Nim's own no, Nim stops believing it."
 continuity_notes:
-  - "Nim's amnesia allows delayed dissociation at the void margin, not safe or costless navigation."
-  - "The retrieved distress name does not restore anyone's memories and does not create a reusable Void technique."
-  - "The crossing costs Nim additional identity stability and costs Lira part of her remembered relationship to Nim."
-  - "Solace consent practice remains consent-first but ethically troubled when the consenting self is thinning."
+  - "Follows primary story-0007. Stroud quotes Lira's release of Maren Holt's route anchor against her. The inquiry in that story is not settled here."
+  - "The lore that amnesiacs can navigate Void Regions freely (lore/COSMIC_REGIONS.md, section 5) is literally true in this story. The danger is that Nim has no reason to come back, and they come back with less."
+  - "Nobody in the story detects or certifies consent. Lira says that Keast answered yes, and he did not."
+  - "Whether Nim was picking at the name tape or at the tape over the helmet catch is left open on purpose. Stroud destroys the evidence without meaning to."
+  - "Keast is alive and drifting, with hours of air, when he is last seen. A Drift Clade crew searches for two days and does not find him."
+  - "Lira reports to the Fleet what she did and what she told Nim, and leaves out what she told Stroud at the window. What comes of the report is open."
+  - "Nim's losses are permanent. Solace does not restore them, and nobody is shown to try."
+  - "Things near Nim go vague and are steadied by being told what they are for. This applies the thinning around people who lose memory (lore/SPECIES_OVERVIEW.md, section 4) and the effect of being named and attended to. It is not a power, and it tires them."
+  - "The navigators' and Nim's losses do not establish how long anybody can last in a Void Region."
 bible_refs:
   - "bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#3-metaphysics-introduced-or-clarified"
   - "bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#7-continuity-guardrails-red-lines"
 metadata:
+  status: deprecated
+  word_count: 4863
   created: "2026-07-07T00:00:00.000Z"
-  modified: "2026-07-07T00:00:00.000Z"
+  modified: "2026-12-25T00:00:00.000Z"
 tags:
   - solace
   - void-regions
@@ -117,1021 +131,592 @@ tags:
   - ethical-forgetting
 ---
 
-# THE NAVIGATOR WHO FORGOT ENOUGH
+# The Navigator Who Forgot Enough
 
-## I. The Petition
+## I. The Light
 
-The petition arrived in a blue Canticle sleeve with no wax on it.
+The light was green, and as long as it was green the man was breathing.
 
-That was the first wrongness. Fleet orders came sealed, signed, warm with the
-hand that wanted obedience. This one had been left on Lira Voss's desk between
-morning release and the fourth-bell meal, as if paper could make itself innocent
-by arriving quietly.
+You could see it from the long window in receiving. On that side of Solace Hospice the stars stopped
+partway across the glass. Past them there was nothing at all, and the light was a little way into
+the nothing, by itself. It was a telltale on the back of his pack, no bigger than a button. It was
+turning over. Every so often it went around behind him and came out again.
 
-She read it once. Then she read the weight report beneath it.
+"He's been loose for an hour and a half," said the woman at the window. She had a spotting glass
+with a scale in it to one eye, and she talked without lowering it. "He has air until tonight.
+Cable's the trouble. There are twenty-five marks on your drum, and that's all the cable there is.
+He's at nineteen, and he goes out another one every ten minutes. I make that an hour."
 
-Nim Orra: patient, Solace Hospice, advanced amnesia cascade. Personal
-coherence low. Gravitational imprint light but stable under supervised
-conditions. No active pilot anchors. No recoverable long-form autobiography.
-Retains speech, choice response, humor, object recognition, and a reliable
-preference for bitter tea.
+Her name was Judith Stroud, and she was master of the lamp tender that had docked that morning. The
+Canticle Fleet kept six lamps on a boom off the end of the hospice, so that ships would not run into
+the Void in the dark, and twice a year a tender came to see to them. The man's name was Keast. He
+had been doing it for thirty years.
 
-At the bottom, in the assessor's careful hand:
+"The end lamp's supposed to stand five marks clear," said Stroud. "Either the edge has come in, or
+it was measured wrong. He was talking to me on the line, and he said, 'What's this for?' I was
+reading a gauge. I said, 'What's what for?'" The glass moved a little, following. "It was the clip
+on his belt. He'd taken it off to look at it. Then he let go of the lamp."
 
-Candidate may survive zero-coherence margin contact long enough to retrieve
-distress name.
+Lira Voss, who was the Remembrancer on duty, asked what had been tried.
 
-Lira set the page down.
+They had put a line across him twice. The second time it had come to rest over his arm, and he had
+looked at it and moved the arm out from under. So Stroud had sent one of her navigators out to him
+on the hospice's own cable, shackled on at the back, where she couldn't undo it. She had reached him
+without any trouble. She had shaken hands with him. After ten minutes of that Stroud had hauled her
+in and sent the other navigator, with his instructions written on his glove.
 
-Outside her office, Solace Hospice moved with its usual restraint. Carts passed
-on soft wheels. A novice recited room names to the north corridor because the
-north corridor had begun, in recent months, to answer more slowly. Somewhere, a
-patient laughed once and stopped, either because the joke ended or because the
-person who understood it had thinned out of reach.
+"You can go and look at it," said Stroud. "The ink's all there. It doesn't say anything."
 
-The Void Regions lay beyond the station's outer sleeve. They did not loom. They
-did not shine. The window over Lira's desk showed ordinary black, pricked by
-stars with enough memory to burn. Past the mapped beacons, where those stars no
-longer agreed on distance, there were places without narrative pressure. Matter
-remained. Meaning did not.
+The navigators were on the bench behind her, side by side in their flight linings. A novice with a
+crew list was reading one of them her name. She listened with interest, and said that it was very
+pretty. The other one had cried the whole way in, and Stroud had taken it for relief. Now he was
+trying to put his boot on his hand. The boot was no help to him. It had gone soft, and was folding
+over at the ankle.
 
-The old atlas line said amnesiacs could navigate there freely.
+"That's for feet," said a voice from the door.
 
-Lira had always disliked that sentence.
+Nim had come along from the garden with their white cup. They were not supposed to be in receiving,
+and they had been told so a great many times. They let themselves down onto the floor by the
+navigator's knees, holding on to the bench. The linen room had sewn iron washers into the hem of
+their robe, but Nim was so light that an opening door could still shift them.
 
-Freely was not safely. Freely was what institutions called a body when they had
-found a way to spend it without breaking an existing law.
+"Feet," Nim told the boot. "Not hands. You go on a foot, and you keep it—" They had to stop and look
+for it. "Warm," they said.
 
-The door chimed.
+The boot stood up.
 
-"Enter," she said.
+"There," said Nim.
 
-The Canticle assessor came in without rank tabs. Solace required that much. He
-still carried himself like a man waiting for a deck to salute.
+Things did go soft around people like that. Nim had forgotten so much that there was not enough of
+them left to hold a room to its purpose, and a chair or a cup that spent too long beside them began
+to lose the thread. So they told it. They did it all day long, in passing, as other people
+straighten pictures, and most of the house had stopped noticing.
 
-"Remembrancer Voss."
+Stroud had lowered the glass.
 
-"Assessor."
+"What's the matter with that one?" she said.
 
-His eyes went to the open sleeve. "You have read it."
+"Nothing's the matter with them. That's Nim. They're a patient of mine."
 
-"I have."
+"If I told them something now, would they have it in an hour?"
 
-"Then you understand the urgency."
+"Probably. They wouldn't have it tomorrow."
 
-"I understand the sentence."
+"I don't need it tomorrow." Stroud was looking at the boot. "The atlas says that kind can go where
+they like in there. My old master had it another way. He said the Void would pass any navigator
+who'd forgotten enough. He thought it was funny."
 
-He looked tired enough to be honest if pressed. Lira disliked that too. It was
-easier to refuse monsters. Most institutions sent clerks with clean cuffs and
-reasonable voices.
+Lira knew the line in the atlas. She had never met anyone who had seen it tried.
 
-"A Canticle recovery skiff vanished at the near edge of the Void Regions three
-pulls ago," he said. "No corridor residue. No beacon coherence. We received one
-distress packet before the field flattened it."
+"No," she said.
 
-"The packet contained a name."
+"I haven't asked you."
 
-"Part of one. Enough to know there is a person in the record. Not enough to know
-who."
+"You were going to."
 
-Lira looked at the petition again. "And you believe the missing syllables remain
-inside a zero-coherence margin."
+"I was going to ask them," said Stroud.
 
-"Believe is too strong."
+It was Lira's to refuse. A patient's own Remembrancer could do that, at Solace, and answer for it
+afterward. She told Stroud to look at the bench. "They had their whole lives in their heads an hour
+ago," she said. "Nim hasn't got much left, and they need it."
 
-"Convenient."
+"The tender can't go in. Whoever had the helm would end up like him. There's a Drift Clade crew that
+could do it, and I've sent for them, and they're four days off. I'd go myself." Stroud put the glass
+back to her eye. "I'd get there and shake hands with him. You're Voss, aren't you? You signed for
+Holt. He was the only map to six lost pods, and he wanted it out of his head, and you let him."
 
-"Possible." His mouth tightened. "The families have seven bodies and no names.
-The skiff manifest went with the drive. If the packet came from a survivor, the
-name may be the last coherent fact they made."
+"It was his," said Lira.
 
-"Facts are not free because they are last."
+"That's what you told the Fleet. I thought you were wrong," said Stroud. "But I thought you meant
+it."
+
+The light went around behind him.
+
+"Nineteen and a half," she said, when it came out.
+
+Nim had got up and brought the cup over to the window. They looked too, for some time.
+
+"Is he supposed to be out there?" they said.
+
+"No," said Stroud.
+
+"Does he know that?"
+
+"He doesn't know what anything's for."
+
+"Oh!" said Nim, and turned right around to Lira. She had known them for eight months, and she had
+never seen them look so pleased. "But I can do that," they said.
+
+## II. The Card
+
+Nim never decided anything without looking at the card.
+
+It was pinned to the inside of their door, where they would see it when they woke. It was in their
+own writing, in several different inks, and some of it had been crossed out. What was left said:
+
+*YOUR NAME IS NIM WHERRY.*
+
+*THE TALL ONE IS LIRA. YOU LIKE HER.*
+
+*TEA. NO SUGAR, WHATEVER THEY SAY.*
+
+*THEY WILL CALL YOU IN FROM THE GARDEN AND YOU WILL SAY NO. COME IN ANYWAY. IT GETS COLD.*
+
+They always did what it said. They had told Lira once that they didn't always see the reason for it,
+but there was nobody they would sooner ask.
+
+"It doesn't say anything about this," said Nim, when they had been through it twice.
 
 "No."
 
-That answer was too quick. He had expected the line. Perhaps he had practiced
-against it in the corridor.
+"Then I'd better think." They told the bed what it was for, and sat down on it. "What did she say
+I'd have to do? The one with the—" They made a ring of their finger and thumb, and held it up to
+their eye.
 
-Lira folded the weight report once. "Why Nim?"
+"The glass. Captain Stroud."
 
-"Because every trained navigator we put near the margin dissociated within
-eleven breaths. Their anchors caught on the absence. The more they remembered,
-the harder the field pulled."
+"The glass," said Nim, relieved.
 
-"And Nim remembers less."
+Lira went through it for them: the boom, the cable, the man, the clip, the writing on the glove.
+Then she went through the part that Stroud had left out. They might die of it. They might come back
+without their name.
 
-"Nim's imprint is low enough not to hook."
+"It's on the card," said Nim.
 
-"A clean operational phrase."
+They might come back and not be able to read the card. They might not be able to talk, or to tell
+anybody when something hurt. They might not know her.
 
-"An ugly one," he said. "Still true."
+Nim looked over at the door. "I like you," they said, to make sure.
 
-The room settled around them. A shelf ticked as its wood remembered a different
-humidity. On the wall, above the patient ledgers, Solace doctrine rested in
-dark-cut letters:
+"Yes."
 
-*Spend only what you can afford. Preserve what must endure.*
+"Would you still know me?"
 
-Lira had watched patients read that line as accusation, release, comfort,
-permission. The stone did not change. People did.
+"Yes."
 
-"Nim is under Solace care," she said.
+"Then one of us would have it," said Nim.
 
-"We are requesting cooperation."
+There was a tin of buttons on the shelf, beside the place where the cup went. The linen room sent
+them around. It was supposed to be good for people to have something to sort. "I've done those,"
+said Nim, who had seen her looking. "I can tell. My hands know where they go. I think somebody mixes
+them up again when it's—when the lights are down, so that there'll be something for me to do."
 
-"You are requesting a person."
+Lira did it herself, on her way to bed.
 
-"We are requesting a consent audit for a volunteer."
+"I'd like to do one thing that wasn't just to—" Nim turned one hand over and looked in it, and the
+word wasn't there. "That somebody wanted done," they said. "I'd be good at it."
 
-"Has Nim volunteered?"
+There was a slate for this. Lira put the time at the top. "Do you want to go?" she said.
 
-The assessor hesitated.
+"Yes."
 
-There it was.
+She wrote it down and waited. She asked three times, and left a space after each one, long enough
+for a person to hear the question as well as answer it. That was her own habit and not the house's.
+Nim could not have said how they knew it, but they put their hands on their knees and waited too.
 
-"Nim agreed to hear the request," he said.
+"Do you want to go?"
 
-"That is not the same thing."
+"Yes."
+
+She wrote that down, and waited, and then what she said was, "I don't want you to."
+
+Nim looked interested.
+
+"I'd miss you," said Lira. "I'd miss you doing the cup. I come in here on purpose to hear it."
+
+"It's only so it doesn't leak," said Nim, surprised.
+
+Lira laughed. Nim was pleased to have said something funny, and then they looked at her more
+closely. "Do you get tired of it?" they said. "Telling me who you are? You must have to do it every
+morning."
+
+"No," said Lira, and that was true.
+
+"That's good," said Nim.
+
+There was a knock. "Twenty and a half," said Stroud, through the door.
+
+"Do you want to go?" said Lira.
+
+"Yes," said Nim. "But you'll have to do something for me, because I'll be no use. You'll want me in,
+and I'll say no. I expect I have a reason at the time. I'd write it on my—" Nim held it up. "On
+this. Only the writing won't keep. So you'll have to be the card."
+
+"What does it say?"
+
+Nim shut their eyes to read it. "Bring me in anyway. It doesn't matter what I tell you. It doesn't
+matter what the one with the glass tells you, either. I'll be nice about it. I think I usually am.
+You're not to take any notice of that."
+
+"I'll bring you in," said Lira.
+
+"Say all of it."
+
+"When you say no, I'll bring you in anyway. Whatever you tell me, and whatever anybody else tells
+me. Even if you're nice about it."
+
+Nim nodded. They found the pencil, leaned on the door, and began to write something at the bottom of
+the card, pressing hard. Halfway along they stopped, and asked her how you spelled *navigator*.
+
+## III. The Clip
+
+The suit was Keast's spare. There was a strip of white tape on the collar with his name on it in
+laundry ink.
+
+"Is that who I'm getting?" said Nim.
+
+"That's him," said Stroud.
+
+Lira did up the fastenings. "May I?" she said, each time, before she put a hand on them, and each
+time Nim said that she might.
+
+Stroud showed them what there was. She was good at it. She said a thing once, and then she put it in
+their hands. The cable was shackled on at the back, and they could forget about that. A short strap
+came around under the arm with a clip on the end. When you pressed the side of it, it opened. When
+you let go, it shut. There was a ring in the middle of Keast's chest, and it went on there.
+
+"You're for holding," Nim told the clip. "You go on the ring, and you hold."
+
+They had found something else, up under the chin. "What's this for?"
+
+It was a moment before Stroud answered. "You leave that one alone," she said.
+
+"But what's it for?"
+
+"It takes the helmet off," said Lira. "There isn't any air out there. If you open it, you'll die
+before I can get you in."
+
+Nim thought about this. "Then you'd better cover it up," they said. "I'll only want to know what
+it's for."
+
+Stroud tore a strip off a roll of white tape, laid it over the catch, and pressed it down hard with
+her thumb. "When you get to the end lamp, get your feet on it," she said. "Look at him, and
+straighten your legs. You'll go where you're looking."
+
+"What if I look at something else?"
+
+"There isn't anything else," said Stroud.
+
+The winch was in the lock room, under a square window that looked straight down the boom. The cable
+was marked off in white paint, and the far end of it had been over the edge twice that morning.
+Along there the paint was as good as ever, and had stopped being numbers. The lay brother who kept
+the lock was counting turns of the drum instead. There was one lever. Pushed away, it let the cable
+out. Pulled in, it hauled, and standing straight up it was the brake. Stroud had her right hand
+around it, and she had not offered it to anyone. A horn on the wall gave them the voice line. Lira
+had the handset, which had a key in it that you pressed to speak.
+
+"Twenty-one and a half," said Stroud, with the glass, and the hatch let Nim out.
+
+They had a white lamp on the helmet. It went off along the boom in short pulls, hand over hand, past
+the first red lamp and the second. They talked the whole way.
+
+"You're a rail," said Nim's voice. "You're for holding on to. You're a glove. You keep the hand in.
+You're a—it's another rail. You're for holding on to."
+
+"Do they have to do that all the time?" said Stroud.
+
+"Yes," said Lira.
+
+By the fourth lamp they were out of breath. At the fifth they lost the word for the rail, and had to
+go back to the glove and work forward from there. After the fifth lamp the talking stopped.
+
+Lira had expected that. She had their name ready, to call them back with.
+
+"Nim," she said.
+
+"Hello!" said Nim.
+
+It took her a moment to be sure who it was. "Where are you?" she said.
+
+"I'm on the end one. I'm standing on it with both feet. He's straight in front of me, going around
+and around, and I'm going to look at him and straighten my legs and go where I'm looking." There was
+a breath. "Oh, that's lovely," said Nim.
+
+There was nothing missing from it. In eight months Lira had got so used to the stops, where Nim went
+through their pockets for a word, that she had been waiting for the next one.
+
+The white light came away from the end of the boom and went out over the dark, quite straight. The
+drum turned. Stroud watched through the glass, and near the end she leaned on the lever by a hair at
+a time and slowed them, so that they came up to him no faster than he was going.
+
+"You've stopped telling things," said Lira.
+
+"They don't want it, out here," said Nim. "It all just goes on by itself. Here he is. Hello! His
+eyes are open. He's looking at my light."
+
+"If you want him to hear you, touch helmets," said Stroud, and Lira passed it on.
+
+Out there the two lights had begun to turn together. There was a knock, and then somebody else was
+breathing in the lock room.
+
+It was slow, and it caught at the top of every breath, as if there were a step there that he had
+forgotten about. Stroud took the glass away from her eye.
+
+"That's his nose," she said. "He broke it the year we were married."
+
+Lira looked at her.
+
+"You'd have said I wasn't fit to be on the winch," said Stroud.
+
+"Yes. I would."
+
+"Well, then. Let me have that."
+
+She had the lever in one hand and the glass in the other, so Lira held the handset up to her mouth
+and pressed the key. "Gil," said Stroud. "It's Jude. Gil. It's me."
+
+The breathing went on exactly as before.
+
+They listened to it for a little while. "Thank you," said Stroud. She put the glass back to her eye.
+"Tell them the clip."
+
+"Nim, have you got the clip?" said Lira.
+
+"Yes. It goes on his ring, and it holds," said Nim. "Does he want to be held?"
+
+"What?" said Stroud.
+
+"I'd better ask him," said Nim, and they did. They asked it clearly, and not too fast. "Do you want
+to come in?"
+
+Then they waited. Lira knew that wait. It was hers.
+
+"They don't have to ask him!" said Stroud. "Tell them they don't have to ask him!"
+
+"Nim, you don't need to ask. He can't answer you. Just put it on the ring."
+
+"You have to ask," said Nim kindly, as if she were new there. "Do you want to come in?"
+
+The lay brother had stopped counting. Keast breathed.
+
+"Do you want to come in?" They gave him longer, the third time. "I don't think he does," said Nim.
+"I don't think I do, either. It's so nice here. Nothing wants telling. I used to have to do the
+floor, did you know that? Before I could get up. I had to do the floor, and then the door, and I had
+to do the cup before I could have anything in it, and by then it was cold, and the floor had started
+to go again. I thought everybody did it. I thought the rest of you were just quicker. I've been so
+tired," said Nim. "I didn't know that was what it was."
+
+Lira had brought visitors in to see them do the cup.
+
+"Tell them he said yes," said Stroud.
+
+Lira turned around.
+
+"They'll take it from you. He can't say it. He would if he could, I know him, I ought to know him.
+Tell them he said yes."
+
+More than once Lira had sat on a stone floor for most of a day, waiting for a patient to say that
+word, and when they didn't say it she had gone away without it. She pressed the key.
+
+"Nim," she said, "he said yes. I heard him."
+
+"Did he? I didn't."
+
+"It was very quiet."
+
+"Oh, good," said Nim. "That's all right, then." They could hear Nim moving. "You press the side,"
+Nim said.
+
+"Twenty-three," said Stroud. There were two marks left on the drum, and it was plenty.
+
+"As soon as he's on," said Lira, "I'm going to bring you both in."
+
+"Not me, thank you," said Nim. "He can go. I'm staying here."
+
+"Nim—"
+
+"No, thank you. There's a bit of tape come loose, here, on my neck. What's this for?"
+
+Stroud made a sound. "It's his name," she said. "It's only the name, they've got hold of the end of
+it, I can see it. They've got the clip in the other hand. It's through the ring. They've only got to
+let go of it!"
+
+"Leave the tape alone, Nim," said Lira. "It might be your air. Let go of the clip. That's all you
+have to do. Let go of the clip, and it'll shut."
+
+"In a minute," said Nim. "It's nearly off."
+
+"There!" said Stroud. "They said a minute. Give them the minute!"
+
+There were two strips of white tape on that collar. One was Keast's name and the other was over the
+catch, and Lira could have covered the pair of them with one hand. Stroud had the glass. She might
+have been telling the truth, and she would have said it whichever it was.
+
+"It's on the card, Nim," said Lira. "Come in anyway."
+
+"No, thank you," said Nim.
+
+A hand that has made up its mind to hold on can't be pulled open. Lira had learned that in her first
+month, from old men and bed rails. The thing to do was to bend back the little finger and keep
+talking, and the rest of the hand came after it. She had done it some hundreds of times. She had
+always asked first, and she had never hurt anyone.
+
+She took hold of Stroud's little finger, bent it back until it broke, and pulled the lever in.
+
+People who are jerked off their feet grab at something with both hands. She had never met one who
+didn't. It was the only idea she had.
+
+The drum was slow to take up. The cable lifted out of its curve and went straight. Out at the end of
+it the white light gave a jerk, and then the green one did.
+
+"There's two!" the lay brother shouted. "They're both coming! There's two of them coming in!"
+
+Stroud was back at the glass, with her right hand held against her chest. "It isn't shut," she said.
+"They've got both hands on it. They're holding it open. Tell them to let go!"
+
+"Let go, Nim," said Lira. "Let go of the clip. You don't have to hold on to it."
+
+"I said no," said Nim.
+
+"I know you did. Let go of the clip."
+
+"I said no, and you've done it anyway." Nim said it slowly, like someone going over a sum. "Did he
+really say yes?"
+
+She was about one breath too long over it. "Yes," said Lira.
+
+"I don't think he did," said Nim. "I don't think you mind whether people do."
+
+There was the knock again, and they all heard him, once.
+
+"They've got hold of me," Nim told him. "But you're all right. You stay here."
+
+Then there was only Nim breathing. Out past the end of the boom the two lights had come apart. The
+green one was going the other way, faster than it had ever gone by itself.
+
+"They pushed him," said Stroud.
+
+It took five minutes to bring Nim in, and Lira held the lever over for all of it. "No, thank you,"
+they said, at the end lamp, and they said it again at the fifth. After that they had trouble with
+it. They had to hunt for the second half. By the third lamp it was just no.
+
+Stroud had the helmet off them almost before the hatch was shut. Both pieces of tape came away with
+it, stuck to her fingers and to each other, and she scraped them off against the wall. She got Nim
+out onto the floor. She got her own arm down the sleeve.
+
+"Twenty-six," said the lay brother. He had picked up the glass. He said it as quietly as he could.
+
+There were twenty-five marks on the drum. Stroud stood there with her arm in Keast's sleeve.
+
+Nim had hold of the foot of the winch with both hands, to stay down. They were crying with their
+mouth open. They looked up at Lira, and she could not tell who they thought she was.
+
+"I said no," said Nim. "I said it nicely."
+
+## IV. The Lot
+
+Stroud wouldn't leave the long window, so Lira did the finger there.
+
+"May I?" she said.
+
+Stroud looked at her for some time before she held out the hand.
+
+It was a clean break. Lira cut the splint to length and began to wind. Nim had been given something
+to make them sleep. Keast had air until tonight, and neither Lira nor Stroud had said so.
+
+"It was the name they'd got hold of," said Stroud. "I had the glass on it. Another minute, and I'd
+have had the pair of them."
+
+"You don't know that."
+
+"No. Nor do you." She was watching the light. "Did they ask you to do it? Bring them in like that?"
+
+"This morning. They made me say it back."
+
+"Do they know that now?"
 
 "No."
 
-Again the clean answer. Again the tiredness.
+"Then who was it for?" said Stroud.
 
-Lira stood. "Then we begin there."
+Lira went around the knuckle, and around again.
 
-## II. The Person Light Enough
+The light had been getting smaller all this time. It was about the size that a star would have been,
+if there had been any there.
 
-Nim Orra was in the west garden, teaching a cup to be a cup.
+"When he gets to the end one he says, 'That's the lot, Jude,'" said Stroud. "It's about all he does
+say to me, now. We don't talk on board. We haven't for years. We talk on the line." She rubbed the
+window with her sleeve, though there was nothing on it. "He hadn't got to it yet, this morning. I
+keep thinking I must have missed it. I was reading the gauge."
 
-The west garden had no soil. Soil carried too many embedded seasons for the
-patients nearest release; roots could become arguments. Solace kept this garden
-in low trays of mineral felt, with shallow water and gray-leaved plants that
-held memory poorly. Their fragrance vanished between one breath and the next.
+The glass was still in the lock room. She hadn't asked for it, and Lira hadn't offered to go.
 
-Nim sat cross-legged beside the tray with a white cup in both hands.
+After a while Stroud leaned forward until her forehead was against the window. "I can't see it
+anymore," she said. "Can you?"
 
-"It is for tea," Nim told the cup. "Not for nails. Not for buttons. Tea."
+Lira was a head taller than she was, and had good eyes. It had just come out from behind him. It was
+very small, and it was green.
 
-The cup made the faint ceramic note of an object accepting instruction.
+"No," said Lira.
 
-"Good," Nim said gravely.
+Stroud stayed where she was for a little longer. "That's the lot, then," she said.
 
-Lira stopped at the threshold. The assessor stopped behind her.
+Lira tied off the bandage. When they had taken Stroud to lie down, Lira went back to the window. It
+was another hour and twenty minutes before she lost it.
 
-Nim looked up. Their face was narrow and ageless in the way advanced lightness
-could make a face: not young, not old, only unclaimed by enough continuity to
-settle. The hospice robe hung from their shoulders without quite believing in
-weight. Their hair was clipped short. Lira knew, with the professional part of
-her mind, that she had cut it two days ago because Nim had forgotten the use of
-a comb and become frightened by the teeth.
+## V. The Cup
 
-With the unprofessional part of her mind, she knew Nim had laughed when the
-first lock fell.
+Nim slept for two days, and by the time they woke up the linen room had put in twice as many
+washers.
 
-"Lira," Nim said.
+The Drift Clade crew came when they had said they would. They looked for him for two days, and
+Stroud went as far as the edge with them, and then she took her navigators home. A survey party
+moved the end lamp in by five marks. They didn't say which it had been.
 
-The name landed. It still had force. Good.
+Lira wrote down what she had done, and what she had told Nim, and sent it to the Fleet over her own
+name. She left out the window. Nobody had come about it yet.
 
-"Nim."
+Nim was quite happy. Everyone who went in to see them came out and said so. They had a good many of
+their words, and lovely manners. They took three sugars in their tea. They were pleased to meet
+Lira, and the next day they were pleased to meet her again.
 
-Nim's gaze moved to the assessor. "Blue sleeve."
+One morning she found them standing in front of the card.
 
-"Canticle," Lira said.
+"Whose is this?" said Nim.
 
-"They count things."
+"It's yours."
 
-"Yes."
+They went through it again, with respect. "They're very sure of themselves, aren't they?" they said.
+They had got down to the last line, where the pencil had been pressed so hard that it had gone
+through. "Is that what they were? A navigator?"
 
-"Have they come to count me?"
+"Yes," said Lira.
 
-The assessor inhaled. Lira lifted one hand without looking at him. He kept the
-answer in his mouth.
+"Were they any good?"
 
-Lira knelt on the stone path. "They have come to ask something dangerous."
+"Yes," she said. "They were very good at it."
 
-"Do I like dangerous things?"
+Nim nodded, and seemed glad for whoever it was.
 
-"You like bitter tea and locked doors. Your opinion on danger changes."
+In the evenings she went to the garden and said, "Do you want to come in?" Nim said no, thank you.
+It was still on the card, what to do about that. Lira sat down on the path beside them, and after a
+time she asked again. Some nights it got quite cold.
 
-Nim considered this with evident seriousness. "Locked doors are honest. They
-say no with their whole body."
+Nim had stopped telling things. The novices noticed it before anything else, and were sorry. Chairs
+had to be carried out of the room after a day or two and stood in the corridor to recover. The cup
+wouldn't hold tea, and stayed on its shelf. One of the novices thought that it could be taught them
+again. Nim had been so good at it, and it would only need starting off. Lira said that she would
+think about it.
 
-"Usually."
+On the ninth day she brought her own tea in, as she always had. Nim was on the bed with the button
+tin. They had tipped it out on the blanket, and they weren't sorting anything. They had found a
+green one, and were turning it over, first one side and then the other.
 
-"What is the dangerous thing?"
+Then they noticed the cup. They got it down, keeping hold of the bed frame, and turned it around to
+see the back. It had begun to sag at the rim.
 
-The assessor shifted. Lira let him speak. It mattered that the request not wear
-her voice.
+"What are you for?" they asked it. They gave it plenty of time.
 
-"A distress packet was damaged near the Void Regions," he said. "It carried
-part of a name. We need someone to enter the margin and bring back the rest."
+Lira had the word ready. Nim would have said it after her, and tomorrow there would have been the
+cup again, and then the door. She drank some of her tea.
 
-Nim looked past him toward the window. The garden had one narrow viewport,
-mostly shuttered. Stars showed in a line like pinholes.
+Nim put the green button in the cup. It made a small flat sound, and it stayed in.
 
-"Why me?"
+"There," they said. They looked through the others until they had found one more, and they held it
+out to Lira. "Do you want to do one?"
 
-"Because the margin harms heavy minds quickly," he said. "You are lighter than
-our navigators."
+"Yes," said Lira.
 
-Nim smiled a little. "That sounds like a compliment that has lost its manners."
+---
 
-"It is not a compliment."
-
-"No. I thought not."
-
-Lira set the folded report on the stone between them. "Nim, do you understand
-what the Void Regions are?"
-
-"Places with no memory."
-
-"Yes."
-
-"Places where things stop being held in the world."
-
-"Yes."
-
-"Have I been there?"
-
-"No."
-
-"Have I asked to go?"
-
-"Not yet."
-
-That pleased them. Nim's smile warmed and vanished. "Then I am still polite."
-
-The assessor opened his sleeve and withdrew a thin slate. "The crossing would
-be brief. A tethered excursion from the outer lock, no corridor formation. You
-would remain in voice contact with Remembrancer Voss. You would listen for the
-name and repeat it."
-
-"Listen with ears?"
-
-"With the sensorium ring."
-
-Nim touched their brow, where no ring rested now. "Will it hurt?"
-
-The assessor looked at Lira.
-
-Lira did not rescue him.
-
-"Yes," he said.
-
-"Will I die?"
-
-"We do not expect that."
-
-Nim nodded. "That means maybe."
-
-"Yes."
-
-"Will I forget?"
-
-The assessor's throat moved. "Likely."
-
-"What?"
-
-"We cannot know."
-
-Nim turned the cup in their hands. "That is the trouble with forgetting. It does
-not send a packing list."
-
-The witness stone at Lira's belt remained dark. There was no audit yet. Only a
-conversation.
-
-"If I say yes," Nim asked, "who gets heavier?"
-
-The assessor blinked.
-
-Lira closed her eyes briefly. Nim still did that, sometimes: stepped past all
-procedure to the real weight-bearing wall.
-
-"The name does," Lira said. "The families, perhaps. The Fleet record. Whoever
-made the distress packet, if there is enough of them left to be held by a name."
-
-"And who gets lighter?"
-
-No one answered quickly.
-
-Nim looked at Lira.
-
-"I do," they said.
-
-"Yes."
-
-"Maybe you."
-
-Lira felt the garden settle. The cup in Nim's hands gave a tiny click.
-
-"Maybe," she said.
-
-The assessor's gaze sharpened, but he kept silent. Good. He was learning, or he
-was afraid. Both could look like respect from a distance.
-
-"I want tea," Nim said.
-
-"Now?"
-
-"Before I decide. I make better choices when my mouth remembers bitterness."
-
-Lira stood. "Then tea first."
-
-The assessor almost objected. Solace stone, Solace air, Solace silence pressed
-around him until he remembered where he was.
-
-Tea first.
-
-The universe could wait one cup longer before using someone.
-
-## III. The Audit
-
-They held the audit in the same chamber where patients released anchors, though
-Nim had no anchors left that answered reliably.
-
-That was the second wrongness. The room had been built to witness chosen
-forgetting, not chosen exposure. Its low stone ledges were worn by pilots,
-clerics, citizens, and the occasional commander who arrived certain they wanted
-to let go and spent three hours discovering the difference between relief and
-absence.
-
-Nim sat opposite Lira with the tea cup between both palms. The sensorium ring
-rested dark on the reliquary tray. The witness stone sat beside it.
-
-The assessor waited outside the seal. Lira had not invited him in.
-
-"He looks like a closed door," Nim said.
-
-"He has had a difficult week."
-
-"Doors often have."
-
-Lira touched the witness stone. It woke to a dull gray, ready to hear.
-
-"Nim Orra," she said. "This is not a release rite. This is a consent audit for a
-requested margin crossing. Do you know your name?"
-
-Nim's eyes lowered to the slate in their lap.
-
-"Nim Orra," they read.
-
-"Without the slate, if you can."
-
-Nim closed their eyes. The room held its breath around them.
-
-"Nim," they said.
-
-"And the second name?"
-
-Their brow furrowed. "It begins in the mouth and leaves before the teeth."
-
-"Orra."
-
-"Orra," Nim repeated, relieved and embarrassed. "Yes."
-
-Lira marked the audit. "Do you know where you are?"
-
-"Solace Hospice."
-
-"Do you know why you are here?"
-
-"Because I forgot too much for ordinary rooms."
-
-The witness stone warmed by a single degree.
-
-"Do you know what Canticle has asked?"
-
-"They lost a name near the empty place. They want me to fetch it because I am
-thin enough to slip through."
-
-Not the assessor's language. Not Lira's. Nim's own, for now.
-
-"Do you understand the crossing may cost memory, identity, language, or your
-remaining connection to people who know you?"
-
-Nim looked at the tea. "Say that again."
-
-Lira did.
-
-Nim listened with the full attention of someone receiving weather.
-
-"Again," they said.
-
-Lira said it a third time.
-
-The stone brightened, not because the answer had come, but because the question
-had weight.
-
-"What connection?" Nim asked.
-
-Lira held still.
-
-"To me," she said. "To this place. To the fact that you prefer bitter tea. To
-the part of you that teaches cups. To anything still making a shape called Nim
-Orra."
-
-"Ah." Nim's thumb moved along the cup handle. "That is more than I thought."
-
-"Yes."
-
-"The report says I have little to lose."
-
-Lira did not ask how Nim knew. Patients saw what institutions thought hidden.
-Thin minds slipped through procedural cracks.
-
-"The report is wrong."
-
-"It says low personal coherence."
-
-"That is not the same as little to lose."
-
-"What is the difference?"
-
-Lira looked at the witness stone. It would keep this. It would keep the question
-longer than Nim might.
-
-"A thin thread can still be the thread holding a bridge."
-
-Nim absorbed that. "Am I a bridge?"
-
-"Today, perhaps."
-
-"To whom?"
-
-"That is what worries me."
-
-Nim drank the last of the tea and made a face. "Good. Terrible. Good."
-
-The cup held its shape.
-
-"Why would you say yes?" Lira asked.
-
-Nim leaned back against the ledge. "Because I know what it is to hear only part
-of myself."
-
-The witness stone brightened.
-
-"Because when people speak around me and cannot find the right name for what I
-am, the air gets cold."
-
-Brighter.
-
-"Because if someone is out there becoming less than a packet, and their name is
-still knocking, I think the door should be opened."
-
-The stone turned milk-white.
-
-Consent, then. Or something near enough to frighten her.
-
-Lira continued. "Do you choose this because Canticle asked you?"
-
-"No."
-
-"Because Solace asked you?"
-
-"No."
-
-"Because you believe your life has less value than the name?"
-
-Nim's face changed. Offense arrived cleanly, a welcome sign of density.
-
-"No."
-
-"Because you want to die?"
-
-"No."
-
-"Because you want to be useful?"
-
-Nim hesitated.
-
-The stone dimmed.
-
-Lira waited.
-
-"A little," Nim admitted.
-
-"Useful to whom?"
-
-"Anyone." Their voice thinned on the last syllable. "No. That is not a good
-answer. Wait."
-
-They pressed both hands flat to the floor. Lira recognized the gesture. She had
-taught it to them six days ago during a room-fright. The stone floor is here.
-The hands are here. The person between them is here.
-
-"Useful to the person whose name it is," Nim said at last. "Not to the Fleet.
-Not first."
-
-The witness stone recovered its light.
-
-Lira let out a breath she had not meant to hold.
-
-"Do you understand you may return unable to reaffirm this choice?"
-
-"Yes."
-
-"Do you understand that if you cannot reaffirm it, the record may be all that
-remains of your consent?"
-
-Nim smiled without amusement. "That is already how mornings work."
-
-Lira's hand tightened around the stylus.
-
-"Do you choose the crossing?"
-
-Nim looked at the wall. Their eyes found *afford*. Then *endure*.
-
-"I choose to try," they said. "I do not choose to be spent."
-
-The witness stone flared.
-
-That distinction entered the room like a bell.
-
-Lira marked it in her own hand.
-
-## IV. The Margin
-
-The outer lock had been built for maintenance crews, not rites. Solace had made
-what corrections it could. Someone had carved the doctrine into the inner
-hatch, smaller than in the chambers, so a person leaving could touch each word
-with one hand.
-
-Nim touched *spend*. Then *afford*. Then stopped.
-
-"What if I cannot afford it after all?"
-
-Lira stood beside them with the sensorium ring held in both hands. "Then we
-bring you back."
-
-"What if I cannot tell you?"
-
-"Then I watch for what your words cannot carry."
-
-Nim accepted this with a nod. It was not comfort. Comfort would have been a lie
-with soft edges. This was only a task.
-
-The assessor waited at the console with two Solace novices and a Canticle
-technician whose hands never stopped moving. The tether spool lay between them:
-physical cable, voice line, sensorium filament. No corridor. No memory drive.
-Nothing to thicken a path. A path would only give the Void something to unmake.
-
-"Three breaths to margin," the technician said.
-
-"No countdown," Lira said.
-
-The technician looked up.
-
-"This is not a launch."
-
-The assessor spoke quietly. "Do as she says."
-
-Lira set the ring on Nim's brow. The metal looked too heavy for them until it
-touched skin. Then it seemed to forget its own burden.
-
-"Name what remains," Lira said.
-
-Nim glanced at the slate strapped to their wrist. "Nim. Solace. Bitter tea. Cup
-for tea, not nails. Lira."
-
-Each word answered in the ring: faint, but present.
-
-"Again."
-
-"Nim. Solace. Bitter tea. Cup for tea. Lira."
-
-"Again."
-
-"Nim. Solace. Bitter tea. Lira."
-
-Lira did not let the loss show on her face.
-
-"Good."
-
-The outer hatch opened.
-
-Black waited beyond it. Not dark. Dark had texture; dark remembered light. This
-was only the absence of claims.
-
-The tether drew Nim out by degrees.
-
-At first nothing happened. The station hum continued. The novices breathed too
-loudly. The assessor gripped the console edge until his knuckles whitened.
-
-Then the voice line flattened.
-
-"Nim," Lira said.
-
-"Here."
-
-The word came back without echo.
-
-"Name what remains."
-
-"Nim. Solace. Bitter..." A pause. "Bitter is a taste."
-
-"Yes."
-
-"Tea is the cup's reason."
-
-"Yes."
-
-The tether extended another meter.
-
-The sensorium feed showed no corridor geometry, no eddy curvature, no drift
-pattern. Instruments disliked absence. They tried to make numbers and produced
-hesitation.
-
-"Margin contact," the technician whispered.
-
-The room's meaning changed.
-
-The console was still a console, but for one breath Lira could not remember why
-hands belonged on it. The hatch became a circle without promise. The novices
-blurred into robes, robes into vertical pale. The assessor's blue sleeve lost
-the authority it had carried and became color, then less than color.
-
-Lira pressed her palm to the hatch frame.
-
-Metal. Solace. Patient.
-
-"Nim."
-
-No answer.
-
-The tether did not jerk. That was worse.
-
-"Nim Orra," Lira said.
-
-Static breathed through the line. Not sound. A pressure where sound had been.
-
-Then Nim's voice, very small: "Too many edges gone."
-
-"Come back one meter."
-
-"No."
-
-The witness stone at Lira's belt went hot.
-
-Consent had not ended. Neither had danger.
-
-"Nim, come back one meter."
-
-"The name is near."
-
-"You do not have to retrieve it."
-
-"I know."
-
-"Say what remains."
-
-Silence.
-
-"Nim."
-
-"I am..." A pause long enough for the room to tilt. "I am the one hearing."
-
-The assessor shut his eyes.
-
-Lira understood then what the report had not. Nim's lightness did not let them
-pass untouched. It let the Void reach deeper before there was enough self to
-resist. A heavy mind struck the absence and shattered at the surface. Nim sank.
-
-The name was not waiting like an object. It was caught in the only place a name
-could catch: in a relation. Someone had called for someone. The packet had
-carried the call until the margin stripped everything but need.
-
-To bring it back, Nim had to become the listener.
-
-And a listener needed weight.
-
-Lira felt the first pull in her own memory. Not pain. Reclassification.
-
-Nim in the west garden, instructing the cup. The recollection loosened. It did
-not vanish at once. It became less hers, as if someone had moved it from a lived
-room into an archive drawer.
-
-"No," Lira said softly.
-
-The Void did not answer. It had no manners and no malice.
-
-The second pull took Nim's laugh when the cut hair fell across their knees. Lira
-kept the fact, lost the sound. Her mind supplied a blank where warmth had been.
-
-"Remembrancer?" the assessor said.
-
-"Quiet."
-
-She could sever the tether. She could bring Nim back without the name, perhaps
-with enough of them remaining to teach cups again. She could preserve what was
-in her care and let the distress packet flatten into namelessness.
-
-Nim had said: I choose to try. I do not choose to be spent.
-
-The distinction held like a blade.
-
-Lira leaned into the voice line. "Nim, listen to me."
-
-"Lira?"
-
-The name came back uncertain, but it came.
-
-"You are not the name. You are not the packet. You are not Canticle's need."
-
-"I know." Then, smaller: "I do not know. Say it again."
-
-Lira said it again.
-
-The third pull took the afternoon Nim had refused sweet tea with theatrical
-disgust. Lira remembered writing the preference in the chart. She no longer
-remembered why she had smiled.
-
-Relationship was memory under tension. The Void could use it.
-
-"You may return without it," Lira said. "That is still a kept choice."
-
-"Someone called."
-
-"Yes."
-
-"No one should call forever."
-
-Lira closed her eyes.
-
-There was the cost, plain at last. Not rescue. Not restoration. Only ending one
-unanswered call by thinning the caller, the listener, and the witness who held
-the line between them.
-
-"If you bring it," Lira said, "bring only the name. Not the fear. Not the route.
-Not the silence around it."
-
-"Only the name."
-
-"Only enough."
-
-The tether line went slack.
-
-For one terrible breath the instruments found Nim's weight and measured nothing.
-
-Then the voice returned, carrying syllables that were not for the open air.
-Lira heard them. The witness stone heard them. The assessor heard enough to
-cover his mouth with one hand.
-
-The name entered the room and made the room heavier.
-
-The cost followed.
-
-Nim screamed once, but the scream did not know whether it belonged to a body or
-a signal. Lira hit the recall. The tether snapped taut. The technician swore
-under his breath and hauled with both hands. The novices began the room litany,
-naming hatch, hinge, rail, floor.
-
-Lira named Nim.
-
-She named Solace.
-
-She named bitter tea and cup and the hand that had held it.
-
-On the fifth repetition she could not remember the hand.
-
-On the sixth, Nim crossed the hatch.
-
-## V. What Came Back
-
-Nim returned breathing.
-
-At first that was the whole report.
-
-They lay on the lock floor with the sensorium ring dark on their brow and frost
-on their eyelashes, though the Void was not cold. Cold was only how the body
-translated absence after the fact.
-
-Lira knelt beside them. "Nim."
-
-Their eyes moved.
-
-"Nim Orra."
-
-Their gaze caught on her face with no recognition in it.
-
-The assessor stood behind Lira, silent. The name he had wanted was sealed in the
-witness stone now. He had not asked for it to be played back. Not yet. Some
-decency had survived the crossing, or some fear.
-
-"Where?" Nim whispered.
-
-"Solace Hospice."
-
-The words did not settle.
-
-"What is that?"
-
-Lira put one hand flat on the floor where Nim could see it. "A place that keeps
-people from being used too quickly."
-
-Nim thought about this. "Did it keep me?"
-
-The question struck harder than accusation.
-
-"Not enough," Lira said.
-
-The assessor flinched. Lira did not look away from Nim.
-
-"Did I agree?"
-
-"Yes."
-
-"Was I... clear?"
-
-Lira reached for the witness stone at her belt. It was no longer hot. Its
-surface had gone clear as old ice.
-
-"You were clear enough to frighten me," she said.
-
-Nim seemed to accept that. Their hand rose, touched the cup-shaped absence of
-the sensorium ring, then fell.
-
-"Do I know you?"
-
-Lira opened her mouth.
-
-The answer should have been easy. Yes. I am Lira. I have sat with you through
-six dawns. I know how you take tea. I know you teach cups their purpose. I know
-you laugh when frightened by harmless things because laughter makes a rail for
-the room.
-
-Most of that was in the ledger now. Some of it might have been true. The shape
-remained. The gravity had gone.
-
-She knew Nim clinically. She knew the record. She knew the duty.
-
-The bond answered weakly, like a struck cup in another chamber.
-
-"A little," she said.
-
-Nim nodded with grave sympathy, as if Lira were the patient. Perhaps she was.
-
-"We can start there."
-
-The assessor turned away then. He moved to the console and stood with his head
-bowed over the sealed playback. He had the name. It would go into a Fleet ledger
-and then to families who would finally have a sound to gather around. A body
-could be remembered. A death could become particular. Grief could find its
-handle.
-
-That mattered.
-
-It did not cleanse the method.
-
-When the medics lifted Nim, their robe barely shifted the stretcher springs.
-Lira watched for some private sign of the person who had entered the lock: a
-preference, a joke, a glance toward the cup waiting on the bench.
-
-Nim looked at the cup without interest.
-
-"Tea?" Lira asked.
-
-"Is that what it is for?"
-
-"Yes."
-
-"Then it is a good cup."
-
-No recognition. Only logic.
-
-Lira turned away before the loss could become expression.
-
-The dawn audit took three hours.
-
-The assessor gave his testimony without ornament. He did not say successful. He
-said recovered. He did not say minimal loss. He said ongoing assessment. Twice,
-he began to call Nim a candidate and corrected himself to patient.
-
-Lira recorded every correction.
-
-At the end, he remained seated across from her in the audit chamber, the sealed
-witness stone between them.
-
-"There will be pressure to repeat this," he said.
-
-"Yes."
-
-"If the families learn how the name was retrieved-"
-
-"They should learn."
-
-He looked up sharply.
-
-"Not the syllables," Lira said. "Those belong where they are going. But the cost
-must be recorded."
-
-"It will make the Fleet look predatory."
-
-"The Fleet was predatory."
-
-He accepted the word like a man taking a measured wound. "And Solace?"
-
-Lira looked toward the west garden through the chamber slit. From here she could
-see only the gray leaves, their poor memory a mercy in the artificial light.
-
-"Solace opened the door."
-
-"Nim chose."
-
-"Yes."
-
-"You witnessed it."
-
-"Yes."
-
-"Was that not enough?"
-
-The witness stone sat clear and hard between them. Consent valid. Name
-recovered. Patient alive.
-
-A perfect procedural sentence. A terrible moral one.
-
-"It was enough to proceed," Lira said. "It was not enough to make proceeding
-clean."
-
-He covered his eyes with thumb and forefinger. For a moment rank, institution,
-and argument fell away, leaving only a tired person who had helped spend another
-tired person.
-
-"What do I tell command?"
-
-"Tell them amnesiac lightness is not a method. It is an injury."
-
-He lowered his hand.
-
-"Tell them the margin did not spare Nim because Nim had less to lose. It took
-what remained with greater precision."
-
-The assessor nodded once.
-
-"And the name?"
-
-"Tell them a name came back heavier than the person who carried it."
-
-After he left, Lira replayed the audit alone.
-
-Not the distress name. That remained sealed under Fleet and Solace witness. She
-played Nim's consent.
-
-The stone gave back Nim's voice: I choose to try. I do not choose to be spent.
-
-Lira listened three times. On the fourth, she stopped. Repetition could preserve
-a thing or wear it smooth. The difference depended on why the hand kept
-returning.
-
-She wrote the final ledger in her own hand.
-
-*Canticle petition granted under protest. Patient Nim Orra consented with
-documented instability and repeated comprehension checks. Void margin crossing
-retrieved one distress name. Retrieval caused measurable loss of patient
-self-boundary, loss of prior preference recall, and attenuation of witnessed
-patient-bond in attending Remembrancer. No memory restored. No route recovered.
-No protocol established.*
-
-She let the ink dry.
-
-In the west garden, Nim sat beside the mineral tray with the white cup in their
-hands.
-
-Lira stood at the threshold. She did not know whether she had watched this
-before. The chart said she had. The room did not give back the feeling.
-
-Nim looked up.
-
-"Lira," they read from the slate.
-
-"Yes."
-
-"Nim," they read next, touching their own chest.
-
-"Yes."
-
-They considered the cup.
-
-"It is for tea," Nim said.
-
-"Yes."
-
-"Not nails."
-
-"No."
-
-"Not buttons."
-
-"No."
-
-The cup made a faint ceramic note. It was not memory, not yet. Only an object
-accepting a use.
-
-Nim smiled politely, as one stranger might smile to another at the beginning of
-a long and difficult kindness.
-
-Lira sat beside them.
-
-Beyond the shuttered window, the Void Regions remained untroubled by what had
-been taken from them, and the recovered name began its heavy journey home.
+**END**

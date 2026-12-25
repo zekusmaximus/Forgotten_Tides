@@ -102,9 +102,9 @@ Heliodrome's file on the lost hall and how a crew holds a failing frame.
   no objective consent detector, universal clinical precision, Fleet immunity
   or permanent cure. Do not reopen the completed 38/70 findings as blockers.
 - Primary 0013/0022 establish Solace-care references, not every detailed
-  profile claim. Hael's transfer to Solace has not happened on-page. Draft
-  0018, Nim, the Void crossing and later witness-device behavior remain
-  provisional; 0018 depends on now-primary 0007 and is not selected here.
+  profile claim. Hael's transfer to Solace has not happened on-page. Story
+  0018 was retired on December 25, 2026; Nim, the Void crossing and the lamp
+  boom are not established.
 - Solace's separately approved profile preserves the cartographic brief's
   T18/Q16 placement as labeled working topology. Its witnessed station
   classification is primary evidence; map geometry remains interpretation.
@@ -130,9 +130,8 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 
 | Candidate | Dependency or unresolved input | Status |
 | --- | --- | --- |
-| 0005 plus later profile/term reviews | Zero-anchor/eddy outcome, anchor costs and Ostra-Vael density need review. Continuity Cleric and Liturgy of the Hull stay draft. | Unselected. |
-| 0006 | Anchor accounting, physical “Tides,” Ebbhaven fate/classification and metadata need review. | Reserve candidate; unselected. |
-| 0018 | Now has an approved 0007 source, but its later claims and mechanics need their own full review. | Dependency partly cleared; no review/revision/promotion implied. |
+| 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their five profiles and two draft terms are listed in [the provisional register](governance/provisional_profiles.md). |
+| 0018 | [Reviewed, rebuilt, and scored](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): two independent readers gave the rebuild 59/70. The author retired it on December 25, 2026. | Retired (`deprecated`). Its three profiles are listed in [the provisional register](governance/provisional_profiles.md). |
 | Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's

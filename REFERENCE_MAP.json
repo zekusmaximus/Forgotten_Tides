@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:56:39.687Z",
+  "generated": "2026-12-25T18:58:00.396Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -202,8 +202,8 @@
     {
       "canonical_id": "char-0023",
       "type": "character",
-      "name": "Nim Orra",
-      "path": "characters/Nim_Orra.md",
+      "name": "Nim Wherry",
+      "path": "characters/Nim_Wherry.md",
       "canon_tier": "speculative",
       "source_weight": 60,
       "retrieval_role": "exploratory"
@@ -342,6 +342,24 @@
       "canon_tier": "primary_canon",
       "source_weight": 110,
       "retrieval_role": "authoritative"
+    },
+    {
+      "canonical_id": "char-0039",
+      "type": "character",
+      "name": "Judith Stroud",
+      "path": "characters/Judith_Stroud.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0040",
+      "type": "character",
+      "name": "Gil Keast",
+      "path": "characters/Gil_Keast.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
     },
     {
       "canonical_id": "event-0001",
@@ -1140,9 +1158,9 @@
       "type": "story",
       "name": "Memoir of a Nobody",
       "path": "stories/short_story/memoir_of_a_nobody/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0003",
@@ -1176,18 +1194,18 @@
       "type": "story",
       "name": "The Liturgy of Rust",
       "path": "stories/short_story/the_liturgy_of_rust/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0006",
       "type": "story",
       "name": "The Anchorless Tide",
       "path": "stories/short_story/the_anchorless_tide/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0007",
@@ -1293,9 +1311,9 @@
       "type": "story",
       "name": "The Navigator Who Forgot Enough",
       "path": "stories/short_story/the_navigator_who_forgot_enough/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "deprecated",
+      "source_weight": 10,
+      "retrieval_role": "deprecated"
     },
     {
       "canonical_id": "story-0019",
@@ -2978,11 +2996,18 @@
     },
     {
       "from": "char-0023",
-      "to": "fact-0001",
-      "type": "factions",
+      "to": "char-0039",
+      "type": "characters",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0023",
+      "to": "char-0040",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -3015,15 +3040,6 @@
     {
       "from": "char-0023",
       "to": "mech-0001",
-      "type": "mechanics",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "char-0023",
-      "to": "mech-0002",
       "type": "mechanics",
       "fields": [
         "cross_refs",
@@ -4041,6 +4057,143 @@
     {
       "from": "char-0038",
       "to": "story-0016",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "char-0008",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "char-0009",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "char-0023",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "char-0040",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "loc-0006",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "loc-0010",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0039",
+      "to": "story-0018",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "char-0008",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "char-0023",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "char-0039",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "loc-0006",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "loc-0010",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "mech-0001",
+      "type": "mechanics",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0040",
+      "to": "story-0018",
       "type": "stories",
       "fields": [
         "cross_refs",
@@ -7987,11 +8140,34 @@
     },
     {
       "from": "story-0018",
+      "to": "char-0009",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0018",
       "to": "char-0023",
       "type": "characters",
       "fields": [
-        "cross_refs",
-        "references"
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0018",
+      "to": "char-0039",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "story-0018",
+      "to": "char-0040",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -8001,6 +8177,14 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "story-0018",
+      "to": "fact-0004",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -8041,26 +8225,8 @@
     },
     {
       "from": "story-0018",
-      "to": "mech-0002",
-      "type": "mechanics",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "story-0018",
       "to": "mech-0003",
       "type": "mechanics",
-      "fields": [
-        "cross_refs",
-        "references"
-      ]
-    },
-    {
-      "from": "story-0018",
-      "to": "story-0001",
-      "type": "stories",
       "fields": [
         "cross_refs",
         "references"

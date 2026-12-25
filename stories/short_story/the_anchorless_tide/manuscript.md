@@ -5,8 +5,9 @@ contract_version: v1.0.0
 type: story
 title: "The Anchorless Tide"
 story_type: short-story
-status: draft
-canon_tier: draft
+status: deprecated
+canon_tier: deprecated
+retrieval_role: deprecated
 summary_50: "A freelance salvager intercepts a rogue memory buoy pulsing with the echoes of a lost colony in the Forgotten Tides."
 summary_200: "Kael, drifting in the outer reaches aboard the Quiet Drift, encounters an ancient buoy leaking unanchored memories from a vanished settlement. As the conceptual tide threatens to overwhelm his ship, he must choose between expending his final personal anchor to preserve the past or releasing it into the greater currents of forgetting."
 cross_refs:
@@ -24,8 +25,9 @@ references:
 themes: ["memory-as-cost", "ethical-forgetting", "quiet-heroism"]
 tags: ["anchorless-tide", "memory-buoy", "salvager", "forgotten-echoes"]
 metadata:
+  status: deprecated
   created: "2026-05-23T10:09:00.000Z"
-  modified: "2026-05-23T10:13:00.000Z"
+  modified: "2026-12-24T22:30:00.000Z"
 ---
 
 # THE ANCHORLESS TIDE

@@ -3,7 +3,7 @@
 **Format:** Short Story (~5,000 words)
 **POV:** Vess (first person recommended)
 **Tone:** Very dark comedy
-**Canon Status:** Approved expansion (eddy internalization unique to Vess)
+**Canon Status:** Retired by the author on December 24, 2026. Nothing in this outline is canon, including eddy internalization.
 
 ---
 

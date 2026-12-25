@@ -51,6 +51,12 @@ an association, not approval of the draft definition. The dependency report
 does not trace `related_terms` or prose mentions, so these links and mentions
 need review when `story-0005` is considered for canon.
 
+**Update, December 24, 2026:** The author retired `story-0005`, so it will not be
+considered for canon. Both terms are still `draft`, and their only detailed source is
+now a retired story. The working lore named above still supports the broad role and
+the daily recitation. Whether to retire the two entries or rewrite them from the lore
+alone is an open author decision.
+
 ## Atlas Map Decisions — 2026-10-29
 
 **Author decision:** Accept the ten recommendations in

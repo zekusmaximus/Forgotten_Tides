@@ -2,9 +2,9 @@
 
 A living document listing underexplored territory in *The Forgotten Tides* universe. Use this as a menu when deciding what to write next. Each entry describes a narrative gap, an open character arc, or thematic territory that is thin. Where a draft already touches an area, it is named so you can read it first and build on it rather than reinvent it.
 
-`story-0001`, `story-0004`, `story-0007`, `story-0008`, `story-0010`, `story-0011`, `story-0012`, `story-0013`, `story-0014`, `story-0015`, `story-0016`, `story-0017`, `story-0019`, `story-0020`, `story-0021`, and `story-0022` are primary canon. Other stories cited below are drafts: prior claims to reconcile with, not locked canon. Check `CANONICAL_INDEX.md` before trusting any coverage statement here.
+`story-0001`, `story-0004`, `story-0007`, `story-0008`, `story-0010`, `story-0011`, `story-0012`, `story-0013`, `story-0014`, `story-0015`, `story-0016`, `story-0017`, `story-0019`, `story-0020`, `story-0021`, and `story-0022` are primary canon. Stories `0002`, `0005`, `0006`, and `0018` are retired. Other stories cited below are drafts: prior claims to reconcile with, not locked canon. Check `CANONICAL_INDEX.md` before trusting any coverage statement here.
 
-Canon status checked: December 24, 2026. Opportunity inventory and theme counts last reviewed: October 20, 2026.
+Canon status checked: December 25, 2026. Opportunity inventory and theme counts last reviewed: October 20, 2026.
 
 ---
 
@@ -67,10 +67,10 @@ Primary *The Quiet Census* (story-0011) is set here: a field researcher finds an
 ## Underexplored Factions
 
 ### The Remembrancers of Solace
-Lira Voss (char-0008) appears in primary *The Hospice Knot* (story-0007) and draft *The Navigator Who Forgot Enough* (story-0018), both at Solace Hospice. Her full profile remains speculative pending separate claim approval. Still open:
+Lira Voss (char-0008) appears in primary *The Hospice Knot* (story-0007), at Solace Hospice. Retired story-0018 also used her, and nothing in it should be built on. Her profile is canonical for story-0007 only. Still open:
 - Hael (char-0029) after story-0022: a man with no knots whom rooms forget. Who consents for him, and what does Solace do with a patient it cannot hold in attention?
 - A Remembrancer called to mediate between the Archivist Orders and the Consortium
-- The order's own doctrine and training; story-0007 and story-0018 show one practitioner's ethics, never the institution's
+- The order's own doctrine and training; story-0007 shows one practitioner's ethics, never the institution's
 - A Remembrancer who discovers their patient holds a secret that would destabilize a faction
 
 **Suggested themes:** `ethical-forgetting`, `quiet-heroism`, `sacrifice`
@@ -82,6 +82,7 @@ Lira Voss (char-0008) appears in primary *The Hospice Knot* (story-0007) and dra
 - The Navigant Sect's deliberations, now with Ilka Marsk's self-indicting report (story-0022) on their table
 - The pledged stone that predates its donor (TES-N3-44217, story-0008); its review is deferred as of story-0022 and nobody has heard it
 - Tension between the Orders' three sects over doctrine
+- A Continuity Cleric who recites a dying station every day and has stopped believing that it should be kept. Retired *The Liturgy of Rust* (story-0005) tried this premise. The premise is open again; the text, its events, and its ending are not a starting point
 - The Orders beginning to forget their own founding principles. The Tessarine lintel has literally lost a word (story-0022); what a sect does with a doctrine line that no longer restrains is unwritten
 
 **Suggested themes:** `institutional-burden`, `memory-preservation`, `duty-vs-faith`
@@ -130,7 +131,7 @@ Counts are from the `themes` frontmatter of the twenty-one short stories as of O
 | `institutional-burden` | Strong | 14 | The dominant mode since story-0010; the gap is now personal, not institutional |
 | `memory-preservation` | Strong | 11 | Mostly institutional; the personal angle is still thin |
 | `conceptual-fragility` | Moderate | 10 | Heliodrome stories and story-0022; a slow, domestic decay story is missing |
-| `ethical-forgetting` | Moderate | 10 | Argued on-page from the Synod side (story-0012) and the Remembrancer side (story-0007, story-0018) |
+| `ethical-forgetting` | Moderate | 10 | Argued on-page from the Synod side (story-0012) and the Remembrancer side (story-0007) |
 | `quiet-heroism` | Moderate | 9 | Present but rarely the spine of a story |
 | `sacrifice` | Moderate | 8 | Strong where it appears; story-0022 sets the ceiling |
 | `identity-erosion` | Moderate | 7 | Core to several arcs; no story has stayed with one person through the whole slope |
@@ -178,7 +179,7 @@ consequences. Each is a story.
   sequestration, anchor reconstruction therapy, ethical erasure. Someone has to choose one,
   and the Inquisition has never been seen working.
 - **Hael at Solace.** A man with no knots, present in body, whom rooms forget. Lira Voss
-  (story-0007, story-0018) has witnessed consent from the thinning before. Who consents for a
+  (story-0007) has witnessed consent from the thinning before. Who consents for a
   man the room cannot hold?
 - **The sealed hall.** Four null stones sit on four things that are not cradles. No pledge in
   the outer sleeve can be audited until someone walks into a place that has forgotten it is a

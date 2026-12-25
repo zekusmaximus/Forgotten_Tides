@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-24T17:56:39.687Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T18:58:00.396Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -25,7 +25,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0020` — Nessa Iral (`characters/Nessa_Iral.md`)
 - `char-0021` — Corin Tave (`characters/Corin_Tave.md`)
 - `char-0022` — Lysa Korr (`characters/Lysa_Korr.md`)
-- `char-0023` — Nim Orra (`characters/Nim_Orra.md`)
+- `char-0023` — Nim Wherry (`characters/Nim_Wherry.md`)
 - `char-0024` — Yaret Ivo-Senn (`characters/Yaret_Ivo-Senn.md`)
 - `char-0025` — Toma Vey (`characters/Toma_Vey.md`)
 - `char-0026` — Yenu Skather-Ait (`characters/Yenu_Skather-Ait.md`)
@@ -41,6 +41,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0036` — Agda Pike (`characters/Agda_Pike.md`)
 - `char-0037` — Wim Tolliver (`characters/Wim_Tolliver.md`)
 - `char-0038` — Rafe Danby (`characters/Rafe_Danby.md`)
+- `char-0039` — Judith Stroud (`characters/Judith_Stroud.md`)
+- `char-0040` — Gil Keast (`characters/Gil_Keast.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -363,13 +365,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `scene_the_doctrine_empty_stars_010` - The Rite of Empty Stars (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md`)
 - `scene_the_doctrine_empty_stars_011` - The Costed Corridor (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md`)
 - `scene_the_doctrine_empty_stars_012` - The First Heavy Thing (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md`)
-- `story-0002` - Memoir of a Nobody (story, draft, weight 65, `stories/short_story/memoir_of_a_nobody/manuscript.md`)
 - `story-0003` - The Tuner of Last Lights (story, draft, weight 65, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004-outline` - The Light Inheritance - Outline (story, draft, weight 55, `stories/short_story/the_light_inheritance/outline.md`)
-- `story-0005` - The Liturgy of Rust (story, draft, weight 65, `stories/short_story/the_liturgy_of_rust/manuscript.md`)
-- `story-0006` - The Anchorless Tide (story, draft, weight 65, `stories/short_story/the_anchorless_tide/manuscript.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
-- `story-0018` - The Navigator Who Forgot Enough (story, draft, weight 65, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
 - `term-0022` - Continuity Cleric (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0023` - Liturgy of the Hull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
@@ -382,7 +380,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0023` - Nim Orra (character, speculative, weight 60, `characters/Nim_Orra.md`)
+- `char-0023` - Nim Wherry (character, speculative, weight 60, `characters/Nim_Wherry.md`)
+- `char-0039` - Judith Stroud (character, speculative, weight 60, `characters/Judith_Stroud.md`)
+- `char-0040` - Gil Keast (character, speculative, weight 60, `characters/Gil_Keast.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0009` - Ebbhaven (location, speculative, weight 60, `atlas/Ebbhaven.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
@@ -395,4 +395,8 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `scene_9fb5cd97d313e440a565fdffc9bc933411b6b453` - Test Scene (story, test, weight 5, `stories/novella/NOVELLA_TEST_NOVELLA/scenes/SCENE_9FB5CD97D313E440A565FDFFC9BC933411B6B453.md`)
 - `scene_screenplay_sample_001` - scene_screenplay_sample_001 (story, test, weight 10, `stories/screenplay/SCREENPLAY_SAMPLE/scenes/SCENE_SCREENPLAY_SAMPLE_001.md`)
 - `screenplay_sample` - Screenplay Sample (story, test, weight 10, `stories/screenplay/SCREENPLAY_SAMPLE/manuscript.md`)
+- `story-0002` - Memoir of a Nobody (story, deprecated, weight 10, `stories/short_story/memoir_of_a_nobody/manuscript.md`)
+- `story-0005` - The Liturgy of Rust (story, deprecated, weight 10, `stories/short_story/the_liturgy_of_rust/manuscript.md`)
+- `story-0006` - The Anchorless Tide (story, deprecated, weight 10, `stories/short_story/the_anchorless_tide/manuscript.md`)
+- `story-0018` - The Navigator Who Forgot Enough (story, deprecated, weight 10, `stories/short_story/the_navigator_who_forgot_enough/manuscript.md`)
 
