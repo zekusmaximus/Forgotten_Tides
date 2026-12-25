@@ -5,11 +5,11 @@ contract_version: v1.0.0
 type: story
 title: The Tuner of Last Lights
 story_type: short-story
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
-summary_50: "A hospice tuner refuses a dying woman a stolen memory stone, takes it out of her hand, and finds out in the morning whose memory it was."
-summary_200: "Indre Lowry tunes memory stones for the dying at a Remembrancer hospice. A stone arrives for Mira Calvent, who has one night left and is very frightened. Mira's daughter, Dorit, has paid for it with her own memory of her mother telling her a story. Indre hears that it was cut from somebody by force, and she stops listening after five of its forty seconds. She will not use it. Mira's great-niece, Nell, puts it in Mira's hand, and Indre takes it out again. Nell asks for it once more, and Indre says no. Mira dies frightened, calling for her dead sister, Joan. In the morning Nell knows the memory from Indre's description. It was Mira's own: she was four, and lost in tall grass, and Joan came through and found her. Whoever cut it out took the finding and left her lost. Nell tells Dorit on the line that she will know it at once, and Dorit asks how it goes."
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
+summary_50: 'A hospice tuner refuses a dying woman a stolen memory stone, takes it out of her hand, and finds out in the morning whose memory it was.'
+summary_200: 'Indre Lowry tunes memory stones for the dying at a Remembrancer hospice. A stone arrives for Mira Calvent, who has one night left and is very frightened. Mira''s daughter, Dorit, has paid for it with her own memory of her mother telling her a story. Indre hears that it was cut from somebody by force, and she stops listening after five of its forty seconds. She will not use it. Mira''s great-niece, Nell, puts it in Mira''s hand, and Indre takes it out again. Nell asks for it once more, and Indre says no. Mira dies frightened, calling for her dead sister, Joan. In the morning Nell knows the memory from Indre''s description. It was Mira''s own: she was four, and lost in tall grass, and Joan came through and found her. Whoever cut it out took the finding and left her lost. Nell tells Dorit on the line that she will know it at once, and Dorit asks how it goes.'
 cross_refs:
   characters:
     - char-0041
@@ -33,23 +33,23 @@ references:
   stories: []
 timeline:
   setting: An unnamed Remembrancer hospice
-  duration: One night, from lights-down until shortly after lights-up
+  duration: 'One night, from lights-down until shortly after lights-up'
   chronology:
     - event: A stone arrives for Mira Calvent. Indre Lowry hears the cut in it and stops listening.
       timestamp: T0
     - event: Indre refuses the stone to Dorit Calvent on the line.
-      timestamp: T0+same night, first opening of the line
-    - event: Indre sits with Mira. Nell Tamm-Harrin puts the stone in Mira's hand, and Indre takes it back.
-      timestamp: T0+same night, second opening of the line
+      timestamp: 'T0+same night, first opening of the line'
+    - event: 'Indre sits with Mira. Nell Tamm-Harrin puts the stone in Mira''s hand, and Indre takes it back.'
+      timestamp: 'T0+same night, second opening of the line'
     - event: Mira dies.
       timestamp: T0+just before lights-up
-    - event: Nell recognizes the memory, and Indre hears the stone through. Dorit does not know the story.
+    - event: 'Nell recognizes the memory, and Indre hears the stone through. Dorit does not know the story.'
       timestamp: T0+after lights-up
 events:
   - id: event-story-0003-001
-    timestamp: T0+same night, second opening of the line
-    summary: "Mira Calvent holds a stone that was cut from her own mind, and nobody in the room knows it. The tuner Indre Lowry takes it out of her hand, and later refuses to give it back."
-    canon_tier: draft
+    timestamp: 'T0+same night, second opening of the line'
+    summary: 'Mira Calvent holds a stone that was cut from her own mind, and nobody in the room knows it. The tuner Indre Lowry takes it out of her hand, and later refuses to give it back.'
+    canon_tier: primary_canon
     source: stories/short_story/the_tuner_of_last_lights/manuscript.md
     involved_entities:
       - story-0003
@@ -58,11 +58,11 @@ events:
       - char-0044
       - fact-0006
       - mech-0001
-    causal_note: "Indre has heard five seconds of forty. When the note of the cut stops in Mira's hand, she takes it for the quiet of a stone about to fail. The second refusal is on principle."
+    causal_note: 'Indre has heard five seconds of forty. When the note of the cut stops in Mira''s hand, she takes it for the quiet of a stone about to fail. The second refusal is on principle.'
   - id: event-story-0003-002
     timestamp: T0+just before lights-up
-    summary: "Mira Calvent dies, frightened, in a room that has drawn out to nineteen steps."
-    canon_tier: draft
+    summary: 'Mira Calvent dies, frightened, in a room that has drawn out to nineteen steps.'
+    canon_tier: primary_canon
     source: stories/short_story/the_tuner_of_last_lights/manuscript.md
     involved_entities:
       - story-0003
@@ -70,11 +70,11 @@ events:
       - char-0042
       - char-0044
       - mech-0001
-    causal_note: "She has the memory of being lost and no longer has the memory of being found."
+    causal_note: She has the memory of being lost and no longer has the memory of being found.
   - id: event-story-0003-003
     timestamp: T0+after lights-up
-    summary: "Nell Tamm-Harrin recognizes the memory as Mira's, and Indre hears all of it. Dorit Calvent, who sold her memory of the story to buy the stone, asks how it goes."
-    canon_tier: draft
+    summary: 'Nell Tamm-Harrin recognizes the memory as Mira''s, and Indre hears all of it. Dorit Calvent, who sold her memory of the story to buy the stone, asks how it goes.'
+    canon_tier: primary_canon
     source: stories/short_story/the_tuner_of_last_lights/manuscript.md
     involved_entities:
       - story-0003
@@ -82,26 +82,26 @@ events:
       - char-0042
       - char-0043
       - char-0044
-    causal_note: "Dorit asked for a stone with her mother's name in it, and there was only the one."
+    causal_note: 'Dorit asked for a stone with her mother''s name in it, and there was only the one.'
 themes:
   - memory-as-cost
   - identity-erosion
   - conceptual-fragility
 continuity_notes:
-  - Rebuilt on December 25, 2026 at the author's request. The earlier draft, its night sister Olenne, and its claims about the Obsidian Synod and Halix Exchange are gone.
+  - 'Rebuilt on December 25, 2026 at the author''s request. The earlier draft, its night sister Olenne, and its claims about the Obsidian Synod and Halix Exchange are gone.'
   - The hospice is not Solace Hospice (loc-0010) and has no name.
-  - The note of a cut memory follows primary stories 0011 and 0015 and lore/MEMORY_ECONOMY.md section 2, which also calls such stones unstable.
-  - A personal memory keeps its donor's viewpoint, as in primary stories 0008 and 0011. Indre hears the child's side of it and takes the child for another Mira.
-  - Nothing that was taken or sold is given back. Mira holds the stone for a moment and does not keep it, and Dorit does not recover the story.
+  - 'The note of a cut memory follows primary stories 0011 and 0015 and lore/MEMORY_ECONOMY.md section 2, which also calls such stones unstable.'
+  - 'A personal memory keeps its donor''s viewpoint, as in primary stories 0008 and 0011. Indre hears the child''s side of it and takes the child for another Mira.'
+  - 'Nothing that was taken or sold is given back. Mira holds the stone for a moment and does not keep it, and Dorit does not recover the story.'
   - The note stops while Mira is holding the stone. Indre has one explanation at the time and the reader may have another by the end. Neither is offered as a rule about stones.
   - Rooms at the hospice draw out when a patient is frightened. This one is still nineteen steps long in the morning.
-  - Who cut the memory from Mira, and what Dorit is told, are open.
+  - 'Who cut the memory from Mira, and what Dorit is told, are open.'
 metadata:
-  status: draft
+  status: canonical
   word_count: 3914
   author: AI Generated (Claude)
   created: '2026-05-23T00:00:00Z'
-  modified: '2026-12-25T00:00:00Z'
+  modified: '2026-12-25T22:40:11.276Z'
 tags:
   - remembrancers-of-solace
   - memory-stone

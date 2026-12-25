@@ -83,7 +83,7 @@ Source: design/map/CARTOGRAPHIC_BRIEF.md, authority section and Q16/T18.
 The Remembrancers' general ethical-forgetting and hospice mandate is order
 context. Story-0013 offers a Solace consult; story-0022 recommends Solace for
 Hael. Neither shows a completed visit to this station, and Hael's transfer
-has not happened on-page. The unnamed hospice in draft story-0003 is a
+has not happened on-page. The unnamed hospice in primary story-0003 is a
 different house. Story-0018 is retired and establishes nothing here.
 
 Sources: factions/Remembrancers_of_Solace.md;

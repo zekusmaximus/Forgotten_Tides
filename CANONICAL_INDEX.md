@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T22:19:09.199Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T22:40:11.606Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -297,6 +297,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `mech-0002` - CORRIDOR MECHANICS (mechanics, primary_canon, weight 110, `mechanics/CORRIDOR_MECHANICS.md`)
 - `mech-0003` - ANCHOR THEORY (mechanics, primary_canon, weight 110, `mechanics/ANCHOR_THEORY.md`)
 - `story-0001` - The Archivist's Wake (story, primary_canon, weight 110, `stories/short_story/the_archivists_wake/manuscript.md`)
+- `story-0003` - The Tuner of Last Lights (story, primary_canon, weight 110, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004` - The Light Inheritance (story, primary_canon, weight 110, `stories/short_story/the_light_inheritance/manuscript.md`)
 - `story-0007` - The Hospice Knot (story, primary_canon, weight 110, `stories/short_story/the_hospice_knot/manuscript.md`)
 - `story-0008` - The Reliquarist's Doubt (story, primary_canon, weight 110, `stories/short_story/the_reliquarists_doubt/manuscript.md`)
@@ -372,7 +373,6 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `scene_the_doctrine_empty_stars_010` - The Rite of Empty Stars (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md`)
 - `scene_the_doctrine_empty_stars_011` - The Costed Corridor (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md`)
 - `scene_the_doctrine_empty_stars_012` - The First Heavy Thing (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md`)
-- `story-0003` - The Tuner of Last Lights (story, draft, weight 65, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004-outline` - The Light Inheritance - Outline (story, draft, weight 55, `stories/short_story/the_light_inheritance/outline.md`)
 - `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)

@@ -1,12 +1,13 @@
 # Canon Promotion Review: Story 0003
 
-This review scores draft story-0003, *The Tuner of Last Lights*, against locked canon. It is the last short story still
-in draft.
+This review scores story-0003, *The Tuner of Last Lights*, against locked canon. It was the last short story still in
+draft.
 
 **Update, December 25, 2026:** the author chose the rebuild, and [section 10](#10-rebuild-of-story-0003) records it.
 Sections 1 to 9 describe the earlier text, and their line numbers refer to commit `785a1f6`.
-[Section 11](#11-first-score-of-the-rebuilt-story-0003) scores the new text: **60/70 with D = 4, which is Promote.** The
-story is still `draft`.
+[Section 11](#11-first-score-of-the-rebuilt-story-0003) scores the new text: **60/70 with D = 4, which is Promote.** Seven
+wording fixes followed, and the story is now `primary_canon`.
+[Section 12](#12-fixes-applied-and-story-0003-promoted) records both.
 
 **Result for the earlier text: 41/70 with D = 2, so it is a Hold.** No hard gate fails. A second reader, who had not seen my scores, gave it 37
 with the same craft score, which is also a Hold.
@@ -415,8 +416,8 @@ rebuilt story does not, and those claims remain unapproved." The link to story-0
 ## 11. First score of the rebuilt story-0003
 
 On December 25, 2026, the author wrote: **"have a new reader score story 0003 that way."** That meant a separate session
-that got the story first and was asked when it guessed the turn. It did not cover fixes or promotion. The
-story is still `draft`, and nothing in it has changed. In this section `0003:n` means a line at commit `595f5da`.
+that got the story first and was asked when it guessed the turn. It did not cover fixes or promotion, which
+came later (section 12). In this section `0003:n` means a line at commit `595f5da`.
 
 **Result: 60/70 with D = 4 and no hard-gate failure, which is Promote.** It is the lowest total in that band. The
 reader marked four fixes as required all the same, and I agree that they should land first.
@@ -499,7 +500,7 @@ The room counts, the weeks and years, the light, the bed, the stone's movements,
 
 ### Fix list
 
-The reader's wording, except where I say otherwise. None of these has been applied.
+The reader's wording, except where I say otherwise. Section 12 says which were applied.
 
 | Fix | Where | Change | Reader | My view |
 |-----|-------|--------|--------|---------|
@@ -553,3 +554,47 @@ The list in section 10 stands. The reader added three points:
 - I checked the reader's quotations and line numbers against the files. All those used here are right.
 - The reader did not open the manuscripts of 0010 or 0014 beyond search results, and read 0022 only in part. It read 0016 in full.
 - Fixes 1 to 8 are wording. None adds, removes, or reorders a scene.
+
+## 12. Fixes applied, and story-0003 promoted
+
+On December 25, 2026, the author wrote: **"apply those seven fixes, including the Halix Exchange edit, and promote story
+0003 to primary canon."** Both are done.
+
+### The seven fixes
+
+| Fix | What changed |
+|-----|--------------|
+| 1 | The daughter "got it onto the last courier through." |
+| 2 | "The Remembrancers ran the house, but it was the tuner who decided." |
+| 3 | The continuity note now says that Indre "hears the child's side of it and takes the child for another Mira." |
+| 4 | `atlas/Halix_Exchange.md` no longer mentions this story, and the link to it is gone. |
+| 5 | "Somewhere there was another Mira, who had once been called in out of a field." This is my wording and not the reader's. |
+| 7 | Mira's card gives only the winter. Nell supplies the fall and the stairs in section IV. |
+| 8 | Nell's "That's them. That's Mira and Gran." is gone. |
+
+Fix 6 was not applied, so "You weren't lost" stands. The word count is still 3,914.
+
+**What has not been tested.** No reader has seen the text with these changes. The score of 60 belongs to the text before them. All
+seven are wording, and none changes who does what. Fixes 5 and 7 pull in opposite directions on how early the turn
+shows: one puts Mira's name nearer the front, and the other takes a clue away.
+
+### The promotion
+
+- Tier, status, retrieval role, and the three local events were changed by `scripts/promote_story.js`. The text of the story is
+  byte-identical to the version with the fixes.
+- **Still provisional:** the four character profiles are `speculative` and the Cut Note entry is `draft`. Approving the story does
+  not approve them. They need their own claim review.
+- **Tier wording only:** `atlas/Solace_Hospice.md:86`, `data/lexicon/terms.yaml`, `stories/README.md`, and the planning and
+  governance documents now call this story primary.
+- **No shared event** was added to `data/timeline/events.yaml`. All three events stay local to the story.
+- **One test had to change.** `scripts/tests/test_map_depth.js` checks that a map plate cannot cite a draft, and it used this
+  story as its example of one. There is no other draft short story, so the test now writes its own. The rule it
+  checks is the same.
+- Section 10 of the review agent now warns against reading the quiet stone as a test of ownership.
+
+### Left alone
+
+Primary story-0004 has a continuity note that its Halix scenes follow an "offstage mention in draft story-0003"
+(`the_light_inheritance/manuscript.md:136`), and its outline says the same in two places (`outline.md:103, 168-169`). None of
+that is true any more: this story is not a draft and does not mention Halix. The manuscript is locked, so I have not
+edited it. The note could read: "Sets Halix Exchange on page."

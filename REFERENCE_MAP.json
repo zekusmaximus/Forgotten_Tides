@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T22:40:01.370Z",
+  "generated": "2026-12-25T22:40:11.606Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -1203,9 +1203,9 @@
       "type": "story",
       "name": "The Tuner of Last Lights",
       "path": "stories/short_story/the_tuner_of_last_lights/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "story-0004",

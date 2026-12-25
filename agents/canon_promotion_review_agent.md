@@ -355,6 +355,11 @@ from this list; a flag here is a reason to look, not a score.
   story-0014 (primary) → story-0016 (primary).
   Stories 0003, 0010, 0011, 0019, and 0020 declare no story prerequisite.
   Verify these edges against current `references` before scoring.
+- Primary story-0003 (`The Tuner of Last Lights`) was rebuilt before promotion, and
+  its earlier flags no longer apply. A stolen stone goes quiet in the hand of the
+  woman it was cut from, and the story does not say why. It is not a test of
+  ownership, and it does not show that a stolen memory can go home. A later story
+  that settles it needs the author's decision.
 - Primary story-0016 (`The Lie That Learned the Hallway`) was rebuilt before
   promotion, and its earlier flags no longer apply. It is told aloud by one
   character to another, so nothing in it is confirmed by a second witness.

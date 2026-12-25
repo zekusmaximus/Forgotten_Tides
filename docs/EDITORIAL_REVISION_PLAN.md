@@ -26,9 +26,9 @@ change or new story selection.
 | PR #59 | Story-0007 F1–F7 revision implemented, 62/70. Consent-detecting stone removed; written testimony, consistent evacuation knot, scoped clinical outcome, prose cuts, six local draft events and source links added. Three speculative profiles corrected; faction causal provenance cleaned up. |
 | PR #62 | Story-0007 promoted to primary canon at `d9ec94d`. Approved prose unchanged; all six events primary and local. No profile status changes. |
 
-Current primary stories: **0001, 0004, 0007, 0008, 0010, 0011, 0012, 0013, 0014,
+Current primary stories: **0001, 0003, 0004, 0007, 0008, 0010, 0011, 0012, 0013, 0014,
 0015, 0016, 0017, 0019, 0020, 0021, 0022** (0011, 0019, and 0020 added December 22, 2026; 0010 added
-December 23, 2026; 0014 and 0016 added December 24, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
+December 23, 2026; 0014 and 0016 added December 24, 2026; 0003 added December 25, 2026). Verify against `CANONICAL_INDEX.md` and frontmatter;
 this dated list does not override later source changes.
 
 PR #62 passed final-head local CI parity and all eleven GitHub checks,
@@ -124,7 +124,8 @@ remains suspended; model certification is not free passage or physical repair,
 and twelve cycles is an attributed estimate. Tess's charge is financial, with
 no established sanctions, lost bench rights or permanent bankruptcy. Do not
 date 0021 relative to Elior's unfiled run or invent its unnamed cost. Halix's
-draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
+story-0019 assertions remain isolated, not leftover PR #57 blockers. Story-0003 was
+rebuilt and no longer mentions Halix.
 
 ## Deferred queue: author choice required
 
@@ -132,8 +133,7 @@ draft-0003/0019 assertions remain isolated, not leftover PR #57 blockers.
 | --- | --- | --- |
 | 0002, 0005, 0006 | None. The author retired all three on December 24, 2026. | Retired (`deprecated`). Their profiles and terms were [reviewed and settled](reviews/RETIRED_SOURCE_PROFILE_AND_TERM_REVIEW_2026_12_25.md) on December 25, 2026. Only Ostra-Vael is still speculative. |
 | 0018 | [Reviewed, rebuilt, and scored](reviews/STORY_0018_CANON_PROMOTION_REVIEW_2026_12_24.md): two independent readers gave the rebuild 59/70. The author retired it on December 25, 2026. | Retired (`deprecated`), and its three profiles with it. |
-| 0003 | [Reviewed](reviews/STORY_0003_CANON_PROMOTION_REVIEW_2026_12_25.md) on December 25, 2026: 41/70 with craft 2, and 37 from a second reader. The author chose a rebuild the same day. An independent reader gave the rebuilt story 60/70 with craft 4. | Rebuilt, scored in the Promote band, and still `draft`. Eight wording fixes and the promotion await the author. |
-| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims. | Available later, without priority or approval inferred from an opportunities list. |
+| Other drafts and standalone definition reviews | draft Pull/Sleeve; wider Drift Clades claims; the four story-0003 profiles and the draft Cut Note term. | Available later, without priority or approval inferred from an opportunities list. |
 
 Deliberately open story outcomes, including H-37 recertification, Corin's
 review, Elior's cost, Hael's care, Jory's judgment and the pledged stone's
