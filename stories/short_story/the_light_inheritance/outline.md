@@ -100,7 +100,7 @@ field, or honor it the way her clade honors what it cannot put down.
 |---|---|---|
 | Bedside recitation | Establish Drift Clade dying-rite & POV voice | New cultural detail; consistent with SPECIES_OVERVIEW §3 |
 | Pod elder & the kettle | Externalize the family's silent expectation | Establishes the Skather-Ait pod's local frame design |
-| Halix counter | Test the stone without completing its intended hearing | Assay is local to Yenu's stone; same exchange named in draft *The Tuner of Last Lights* |
+| Halix counter | Test the stone without completing its intended hearing | Assay is local to Yenu's stone |
 | Two registers | Show the signature of Yenu's missed-generation bequest | This stone's tuning, not a wider subtype rule |
 | Aurel Ket's offer | Put a guaranteed price and permanent custody against the repair bill | General field pitch; concealed node drift stays secret |
 | Listening together | Make Yenu's choice irreversible through her own action | Closed-inheritance state for this stone |
@@ -165,8 +165,6 @@ practice in the story.
   remains a separate planning artifact.
 - The broader Light-Bequest category is established in primary stories;
   two-register tuning and closure are established for Yenu's stone only.
-- *The Tuner of Last Lights* (story-0003) mentions Halix Exchange but is
-  draft context, not a causal prerequisite for Yenu's plot.
 - The grandfather dies naturally. His recitation correction remains "could
   not afford to," which draft story-0021 later uses as the sound Yenu loses.
 - Tess's warning about a nearby Synod front is an unverified Halix rumor;

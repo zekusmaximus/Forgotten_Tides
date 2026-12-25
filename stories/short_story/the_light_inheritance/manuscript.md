@@ -133,7 +133,7 @@ continuity_notes:
   - Adds Drift Clade selfhood-by-recitation as a positive cultural practice consistent with SPECIES_OVERVIEW §3 and POLITIES_AND_FACTIONS §4
   - Introduces clade-traditional thinning as a non-Synod, non-Remembrancer mode of chosen lightness; sits between the existing ethical poles without altering them
   - Light-bequests occur in primary stories 0008 and 0022; this particular missed-generation stone's two-register and closed-carrier behavior is established here, not as a rule for the subtype or broad category.
-  - Sets Halix Exchange on page after its offstage mention in draft story-0003; no story-0003 plot outcome is required.
+  - Sets Halix Exchange on page.
   - Aurel Ket pitches cultural-memory acquisition and civic reinforcement without disclosing the Consortium's concealed node drift; his technical promises remain unverified claims.
   - Tess reports an unverified rumor that a nearby Halix booth fronts for the Synod; no Synod operation is shown, preserving story-0022's first on-page operation in the Helios Drift.
   - Tess's ring exposes only a trace of this stone; Yenu's direct, chosen hearing at the bedside closes its particular hearer-shaped hollow.
