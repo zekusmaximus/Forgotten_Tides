@@ -7,9 +7,8 @@ alone does not approve a full profile. The entity schemas currently use
 `metadata.status: speculative` for this state. This status keeps the profile
 available to draft workflows without treating its claims as primary canon.
 
-| Source story | Provisional profiles | Review before approval |
-| --- | --- | --- |
-| `story-0009` (*The Doctrine of Empty Stars*), primary-canon novella | `char-0011–0013` Sael Orro, Ives Mar, Veyr Anik · `char-0045–0049` Tovan, Ilet, Aven Tor, Rin, Lio · `loc-0012` Narthex of Low Mercy · `loc-0017–0019` Tern Gate, Vesper, Pell | [Source approved on December 26, 2026](../reviews/STORY_0009_STATUS_PROPOSAL_2026_12_26.md). All twelve profiles await separate claim review, including the Narthex density estimate. |
+No active source story has profiles awaiting review. Ostra-Vael remains
+provisional under the retired-source decision below.
 
 ## Profiles whose source story is retired
 
@@ -132,3 +131,17 @@ to the Remembrancers' file, which was already canonical:
 | Nell Tamm-Harrin, `char-0044` | Joan's voice, the line she left out, and putting the stone in Mira's hand. Her age and which clade her father came from are open. |
 | Cut Note, `term-0037` | A trace of force. It does not show whose memory it was, and silence does not prove consent. What a cut stone does in the hand it came out of is open. |
 | Remembrancers of Solace, `fact-0006` | A second, unnamed house, and the tuner's rule there. The rule is not established for the order. Nothing earlier in the file changed. |
+
+## Completed separate claim approvals — December 26, 2026
+
+Following approval of [The Doctrine of Empty Stars](../reviews/STORY_0009_STATUS_PROPOSAL_2026_12_26.md)
+(`story-0009`), the author approved promotion of all twelve revised profiles.
+The [claim review](../reviews/STORY_0009_PROFILE_CLAIM_REVIEW_2026_12_26.md)
+records the evidence and limits of each primary-canon entry.
+
+| Profiles | Scope |
+| --- | --- |
+| `char-0011–0013` Sael Orro, Ives Mar, Veyr Anik | Sael’s term ends at clearance. Ives signs two distinct restrictions. Veyr’s admission leaves the cell speakers unidentified. |
+| `char-0045–0049` Tovan, Ilet, Aven Tor, Rin, Lio | The station party’s fate is open. Aven answers two delayed checks. Rin answers with uncertainty. The refusal belongs to the adult. |
+| `loc-0012` Narthex of Low Mercy | Inside the Black Horizon, without a measured density. |
+| `loc-0017–0019` Tern Gate, Vesper, Pell | Unplotted records under D10 and T45–T47. The station’s position, Vesper’s fate and Pell’s arrival remain open. |

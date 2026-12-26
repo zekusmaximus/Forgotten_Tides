@@ -119,6 +119,9 @@ function buildMapData({ root = layout.DEFAULT_ROOT, build = 'author' } = {}) {
     .map(({ id, at, relation = 'inside', band_position = null, marker = 'pin', circuit = null, claims = [] }) => ({
       ...entityFields(id), at, xy: xy(at), relation, band_position, marker, circuit, claims
     }));
+  const unplotted = (cartography.unplotted || [])
+    .filter(entry => keepEntity(entry.id))
+    .map(({ id, context, claims }) => ({ ...entityFields(id), context, claims }));
   const features = (cartography.features || [])
     .filter(feature => !isPublic || feature.tier !== 'draft')
     .map(feature => ({
@@ -190,6 +193,7 @@ function buildMapData({ root = layout.DEFAULT_ROOT, build = 'author' } = {}) {
     field: cartography.field,
     regions,
     sites,
+    unplotted,
     features,
     routes,
     ...depth
@@ -306,7 +310,7 @@ function main() {
     const out = option('--out') ? path.resolve(option('--out')) : path.join(root, 'out', 'map', `atlas.${build}.json`);
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, `${JSON.stringify(data, null, 2)}\n`);
-    console.log(`Atlas map data (${build}): ${data.regions.length} regions, ${data.sites.length} sites, ` +
+    console.log(`Atlas map data (${build}): ${data.regions.length} regions, ${data.sites.length} sites, ${data.unplotted.length} unplotted, ` +
       `${data.features.length} features, ${data.routes.length} routes -> ${path.relative(process.cwd(), out)}`);
   } catch (err) {
     console.error(`Map data build failed: ${err.message}`);

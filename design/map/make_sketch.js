@@ -337,9 +337,9 @@ add(`<text class="snd" x="${CX}" y="${CY + 5}" text-anchor="middle" fill="#3A2A1
   add(`<text class="region" font-size="20" x="${f(tx + 64)}" y="${f(ty + 30)}">VOID REGIONS</text>`);
   add(`<text class="snd" x="${f(tx + 64)}" y="${f(ty + 49)}">0.00 · nothing charted inside</text>`); }
 
-// Narthex (speculative), Ebbhaven (E.D.), Black Horizon sounding.
-{ const [x1, y1] = pin(1.09, 78, false);
-  callout(x1, y1, x1 + 40, y1 - 40, [['label', 'Narthex of Low Mercy'], ['snd', '0.015']], true);
+// Narthex, Ebbhaven (E.D.), Black Horizon sounding.
+{ const [x1, y1] = pin(1.09, 78, true);
+  callout(x1, y1, x1 + 40, y1 - 40, [['label', 'Narthex of Low Mercy']], false);
   const [ex, ey] = P(0.965, 140);
   add(`<g class="spec"><text class="mono" x="${f(ex)}" y="${f(ey)}" text-anchor="middle">E.D.</text>`);
   add(`<text class="small" x="${f(ex - 6)}" y="${f(ey + 16)}" text-anchor="end">Ebbhaven buoy, last contact</text></g>`);
@@ -427,7 +427,7 @@ const gx = LX + 30, gy = ly + 8, gw = W - LX - 80, gh = 150;
 add(`<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="#2A313A"/>`);
 const gX = (r) => gx + (r / 1.2) * gw, gY = (d) => gy + gh - d * gh;
 add(`<polyline points="${PROFILE.map(([r, d]) => `${f(gX(r))},${f(gY(d))}`).join(' ')}" fill="none" stroke="#A8AEB6" stroke-dasharray="3 3" stroke-width="1"/>`);
-const marks = [[0.06, 0.97, 'Core'], [0.124, 0.82, 'Heavonly*'], [0.37, 0.65, 'Drift'], [0.45, 0.78, 'Vault'], [0.76, 0.31, 'Gap'], [0.725, 0.30, ''], [0.83, 0.04, 'Seas'], [1.09, 0.015, ''], [1.1, 0.01, 'Horizon']];
+const marks = [[0.06, 0.97, 'Core'], [0.124, 0.82, 'Heavonly*'], [0.37, 0.65, 'Drift'], [0.45, 0.78, 'Vault'], [0.76, 0.31, 'Gap'], [0.725, 0.30, ''], [0.83, 0.04, 'Seas'], [1.1, 0.01, 'Horizon']];
 for (const [r, d, name] of marks) {
   add(`<circle cx="${f(gX(r))}" cy="${f(gY(d))}" r="3.2" fill="#E8A856"/>`);
   if (name) add(`<text class="mono" font-size="10.5" x="${f(gX(r) + 5)}" y="${f(gY(d) - 5)}">${name}</text>`);

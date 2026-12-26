@@ -61,6 +61,7 @@ const BRIEF = `# Fixture brief
 |----|-------|
 | T1 | The Core touches the Belt. |
 | T2 | The Station sits mid-band. |
+| T3 | The cutter was seen at the relay. | Canon (unplotted loc-9009) |
 
 | ID | Rule |
 |----|------|
@@ -318,6 +319,49 @@ test('a well-formed fixture passes, with one warning for an unplaced speculative
   assert.strictEqual(report.warnings, 1);
   assert.match(report.findings[0].message, /loc-9008 \(Lost, speculative\) has no placement/);
 });
+
+function cutterFixture(edit = () => {}, status = 'canonical') {
+  return {
+    atlas: a => { a['atlas/Cutter.md'] = { id: 'loc-9009', name: 'Cutter', type: 'ship', status }; },
+    cartography: c => {
+      const record = {
+        id: 'loc-9009', context: 'Seen at the relay.', claims: ['T3'],
+        sources: ['stories/short_story/canon_story/manuscript.md:6']
+      };
+      c.unplotted = [record];
+      edit(record, c);
+    }
+  };
+}
+
+test('an unplotted ship has a searchable record, no geometry and normal tier filtering', () => {
+  for (const status of ['canonical', 'speculative']) {
+    const root = makeFixture(cutterFixture(undefined, status));
+    try {
+      const author = buildMapData({ root });
+      const pub = buildMapData({ root, build: 'public' });
+      assert.strictEqual(author.unplotted[0].context, 'Seen at the relay.');
+      assert.strictEqual(author.unplotted[0].xy, undefined);
+      assert(!author.sites.some(site => site.id === 'loc-9009'));
+      assert.strictEqual(pub.unplotted.length, status === 'canonical' ? 1 : 0);
+    } finally {
+      fs.rmSync(root, { recursive: true, force: true });
+    }
+  }
+});
+
+for (const [name, edit, message] of [
+  ['an unrelated claim', entry => { entry.claims = ['T2']; }, 'explicit unplotted claim for this ID'],
+  ['a missing citation', entry => { entry.sources = []; }, 'fewer than 1 items'],
+  ['a draft citation', entry => { entry.sources = ['stories/short_story/draft_story/manuscript.md:6']; }, 'cite a canon passage'],
+  ['an unqualified source', entry => { entry.sources = ['stories/short_story/canon_story/manuscript.md']; }, 'cite a canon passage'],
+  ['a coordinate', entry => { entry.at = { r: 1, theta: 90 }; }, 'additional properties'],
+  ['a duplicate pin', (entry, c) => { c.sites.push({ id: entry.id, at: { r: 1, theta: 90 }, rules: ['R1'] }); }, 'placed more than once'],
+  ['a mapped station', entry => { entry.id = 'loc-9006'; }, 'without a fixed region or sounding'],
+  ['a region', entry => { entry.id = 'loc-9008'; }, 'only a station or ship']
+]) {
+  test('unplotted records reject ' + name, () => expectError(lintWith(cutterFixture(edit)), message));
+}
 
 const DEFECTS = [
   ['an unknown location ID', { cartography: c => { c.sites.push({ id: 'loc-9999', at: { r: 0.5, theta: 10 }, rules: ['R1'] }); } }, 'loc-9999 is not an atlas location'],

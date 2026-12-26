@@ -59,6 +59,9 @@
     for (const site of data.sites || []) {
       items.push({ kind: 'site', id: site.id, name: site.name, tier: site.tier, xy: site.xy, summary: site.summary_50, ref: site });
     }
+    for (const item of data.unplotted || []) {
+      items.push({ kind: 'unplotted', id: item.id, name: item.name, tier: item.tier, summary: item.summary_50, ref: item });
+    }
     for (const feature of data.features || []) {
       if (feature.xy) {
         items.push({ kind: 'feature', id: feature.key, name: feature.label, tier: feature.tier, xy: feature.xy, summary: feature.note || '', ref: feature });

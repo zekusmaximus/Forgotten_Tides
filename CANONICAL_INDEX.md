@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-26T07:47:50.582Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-26T14:20:13.948Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -227,6 +227,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0008` - Lira Voss (character, primary_canon, weight 110, `characters/Lira_Voss.md`)
 - `char-0009` - Maren Holt (character, primary_canon, weight 110, `characters/Maren_Holt.md`)
 - `char-0010` - Inya Solven (character, primary_canon, weight 110, `characters/Inya_Solven.md`)
+- `char-0011` - Sael Orro (character, primary_canon, weight 110, `characters/Sael_Orro.md`)
+- `char-0012` - Ives Mar (character, primary_canon, weight 110, `characters/Ives_Mar.md`)
+- `char-0013` - Veyr Anik (character, primary_canon, weight 110, `characters/Veyr_Anik.md`)
 - `char-0014` - Sera Dask (character, primary_canon, weight 110, `characters/Sera_Dask.md`)
 - `char-0015` - Oren Vale (character, primary_canon, weight 110, `characters/Oren_Vale.md`)
 - `char-0016` - Nara Oss (character, primary_canon, weight 110, `characters/Nara_Oss.md`)
@@ -255,6 +258,11 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0042` - Mira Calvent (character, primary_canon, weight 110, `characters/Mira_Calvent.md`)
 - `char-0043` - Dorit Calvent (character, primary_canon, weight 110, `characters/Dorit_Calvent.md`)
 - `char-0044` - Nell Tamm-Harrin (character, primary_canon, weight 110, `characters/Nell_Tamm-Harrin.md`)
+- `char-0045` - Tovan (character, primary_canon, weight 110, `characters/Tovan.md`)
+- `char-0046` - Ilet (character, primary_canon, weight 110, `characters/Ilet.md`)
+- `char-0047` - Aven Tor (character, primary_canon, weight 110, `characters/Aven_Tor.md`)
+- `char-0048` - Rin (character, primary_canon, weight 110, `characters/Rin.md`)
+- `char-0049` - Lio (character, primary_canon, weight 110, `characters/Lio.md`)
 - `event-0001` - The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0002` - Corridor instability detected; Tari fades semi-permanent; Rell performs illegal zero-anchoring and burns one anchor to stabilize. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
 - `event-0003` - Galley aftermath; Sutira and Estavan confront Rell; Heliodrome telemetry shows conceptual dementia expanding. (event, primary_canon, weight 105, `data/timeline/events.yaml`)
@@ -297,10 +305,14 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `loc-0008` - Helios Drift (location, primary_canon, weight 110, `atlas/Helios_Drift.md`)
 - `loc-0010` - Solace Hospice (location, primary_canon, weight 110, `atlas/Solace_Hospice.md`)
 - `loc-0011` - Tessarine Vault (location, primary_canon, weight 110, `atlas/Tessarine_Vault.md`)
+- `loc-0012` - Narthex of Low Mercy (location, primary_canon, weight 110, `atlas/Narthex_of_Low_Mercy.md`)
 - `loc-0013` - Halix Exchange (location, primary_canon, weight 110, `atlas/Halix_Exchange.md`)
 - `loc-0014` - Heavonly (location, primary_canon, weight 110, `atlas/Heavonly.md`)
 - `loc-0015` - Skather-Ait pod (location, primary_canon, weight 110, `atlas/Skather-Ait_Pod.md`)
 - `loc-0016` - H-37 Route Chart (location, primary_canon, weight 110, `atlas/H_37_Route_Chart.md`)
+- `loc-0017` - Tern Gate (location, primary_canon, weight 110, `atlas/Tern_Gate.md`)
+- `loc-0018` - Vesper (location, primary_canon, weight 110, `atlas/Vesper.md`)
+- `loc-0019` - Pell (location, primary_canon, weight 110, `atlas/Pell.md`)
 - `lore-0001` - COSMIC REGIONS (lore, working_canon, weight 95, `lore/COSMIC_REGIONS.md`)
 - `lore-0002` - MEMORY ECONOMY (lore, working_canon, weight 95, `lore/MEMORY_ECONOMY.md`)
 - `lore-0003` - POLITIES AND FACTIONS (lore, working_canon, weight 95, `lore/POLITIES_AND_FACTIONS.md`)
@@ -392,19 +404,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
 ### Speculative / Sandbox Material
-- `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
-- `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
-- `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
-- `char-0045` - Tovan (character, speculative, weight 60, `characters/Tovan.md`)
-- `char-0046` - Ilet (character, speculative, weight 60, `characters/Ilet.md`)
-- `char-0047` - Aven Tor (character, speculative, weight 60, `characters/Aven_Tor.md`)
-- `char-0048` - Rin (character, speculative, weight 60, `characters/Rin.md`)
-- `char-0049` - Lio (character, speculative, weight 60, `characters/Lio.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
-- `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
-- `loc-0017` - Tern Gate (location, speculative, weight 60, `atlas/Tern_Gate.md`)
-- `loc-0018` - Vesper (location, speculative, weight 60, `atlas/Vesper.md`)
-- `loc-0019` - Pell (location, speculative, weight 60, `atlas/Pell.md`)
 
 ### Test / Dev / Sample Material
 - `char-0005` - Kaelen (character, deprecated, weight 15, `characters/Kaelen.md`)

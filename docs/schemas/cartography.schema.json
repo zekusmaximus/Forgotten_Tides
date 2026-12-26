@@ -59,6 +59,21 @@
     },
     "regions": { "type": "array", "items": { "$ref": "#/definitions/region" } },
     "sites": { "type": "array", "items": { "$ref": "#/definitions/site" } },
+    "unplotted": {
+      "description": "Sourced station or ship records without a fixed point (D10).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "context", "claims", "sources"],
+        "properties": {
+          "id": { "$ref": "#/definitions/locId" },
+          "context": { "type": "string", "pattern": "\\S" },
+          "claims": { "allOf": [{ "$ref": "#/definitions/claims" }], "minItems": 1, "maxItems": 1 },
+          "sources": { "allOf": [{ "$ref": "#/definitions/sources" }], "minItems": 1 }
+        }
+      }
+    },
     "features": { "type": "array", "items": { "$ref": "#/definitions/feature" } },
     "routes": { "type": "array", "items": { "$ref": "#/definitions/route" } },
     "relations": { "type": "array", "items": { "$ref": "#/definitions/relation" } },

@@ -122,6 +122,7 @@ sites:
 
   - id: loc-0012 # Narthex of Low Mercy, inside the Black Horizon
     at: { r: 1.09, theta: 78 }
+    claims: [T44]
     sources:
       - atlas/Narthex_of_Low_Mercy.md
 
@@ -145,6 +146,26 @@ sites:
     rules: [R3]
     sources:
       - stories/short_story/the_light_inheritance/manuscript.md:42
+
+# Searchable atlas records. No coordinate or route follows from these encounters.
+unplotted:
+  - id: loc-0017 # Tern Gate
+    context: The evacuation account gives no position for the station.
+    claims: [T45]
+    sources:
+      - stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md:206-234
+  - id: loc-0018 # Vesper
+    context: Seen beyond the corridor mouth from Tern Gate during the evacuation. Later position unknown.
+    claims: [T46]
+    sources:
+      - stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md:234-248
+      - stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md:318-345
+  - id: loc-0019 # Pell
+    context: Clamped to the west maintenance seam of the Narthex of Low Mercy before departure. No fixed berth is recorded.
+    claims: [T47]
+    sources:
+      - stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md:33
+      - stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md:21-31
 
 features:
   - key: inner-relay

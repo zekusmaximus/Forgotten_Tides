@@ -95,11 +95,44 @@ const pinHidden = (page, id) => page.$eval(`#pins [data-id="${id}"]`, node => no
     const staleUrl = await listen(servers[servers.push(createMapServer({ build: 'author', outDir: staleDir })) - 1]);
     browser = await chromium.launch(process.env.PW_CHROMIUM_PATH ? { executablePath: process.env.PW_CHROMIUM_PATH } : {});
 
+    await test('unplotted canon opens by link, search and list without moving the chart', async () => {
+      const { page, errors } = await openMap(browser, `${publicUrl}#loc-0017`);
+      const camera = () => page.evaluate(() => {
+        const view = window.__map.state.viewer.viewport;
+        const { x, y } = view.getCenter();
+        return [x, y, view.getZoom()];
+      });
+      let start = await camera();
+      const check = async (id, name, context) => {
+        assert.equal(await page.textContent('#panel h2'), name);
+        assert.match(await page.textContent('#panel'), context);
+        assert.equal(await page.$(`#pins [data-id="${id}"], #labels [data-id="${id}"]`), null);
+        assert.deepEqual(await camera(), start);
+        assert.equal(await page.evaluate(() => location.hash.split('@')[0]), '#' + id);
+      };
+      await check('loc-0017', 'Tern Gate', /Unplotted .*no position/);
+      await page.fill('#search', 'Vesper');
+      await page.waitForSelector('#results li');
+      await page.press('#search', 'Enter');
+      await check('loc-0018', 'Vesper', /Unplotted .*corridor mouth/);
+      await page.click('#list-toggle');
+      // Opening the sidebar resizes the viewport. Measure selection separately.
+      await page.waitForFunction(() => {
+        const { viewer } = window.__map.state;
+        return viewer.viewport.getContainerSize().x === viewer.container.clientWidth;
+      });
+      start = await camera();
+      await page.click('#list button[data-id="loc-0019"]');
+      await check('loc-0019', 'Pell', /Unplotted .*west maintenance seam/);
+      assert.deepEqual(errors, []);
+      await page.close();
+    });
+
     await test('the author build opens on every tier, with speculative pins faded', async () => {
       const { page, errors } = await openMap(browser, authorUrl);
       assert.equal(await page.$eval('.lens [aria-checked="true"]', node => node.dataset.lens), 'speculative');
-      assert.equal(await pinHidden(page, 'loc-0012'), false, 'the Narthex is visible');
-      assert(await page.$eval('#pins [data-id="loc-0012"]', node => node.classList.contains('speculative')), 'the Narthex is faded');
+      assert.equal(await pinHidden(page, 'loc-0002'), false, 'Ostra-Vael is visible');
+      assert(await page.$eval('#pins [data-id="loc-0002"]', node => node.classList.contains('speculative')), 'Ostra-Vael is faded');
       assert.equal(await page.$eval('#build-badge', node => node.textContent), 'Author build');
       assert.deepEqual(errors, []);
       await page.close();
@@ -131,7 +164,8 @@ const pinHidden = (page, id) => page.$eval(`#pins [data-id="${id}"]`, node => no
           return problems;
         }, lens);
         assert.deepEqual(mismatches, [], `lens ${lens}`);
-        assert.equal(await pinHidden(page, 'loc-0012'), lens !== 'speculative', `the Narthex under ${lens}`);
+        assert.equal(await pinHidden(page, 'loc-0002'), lens !== 'speculative', `Ostra-Vael under ${lens}`);
+        assert.equal(await pinHidden(page, 'loc-0012'), false, `the Narthex under ${lens}`);
         await page.screenshot({ path: path.join(SCREENSHOTS, `lens-${lens}.png`) });
       }
       // Every tile URL, from the first load or a later pan, carries the
@@ -477,7 +511,8 @@ const pinHidden = (page, id) => page.$eval(`#pins [data-id="${id}"]`, node => no
     await test('the public build carries no speculative material and disables that lens', async () => {
       const { page } = await openMap(browser, publicUrl);
       assert.equal(await page.$eval('.lens [data-lens="speculative"]', node => node.disabled), true);
-      assert.equal(await page.$('#pins [data-id="loc-0012"]'), null, 'no Narthex pin at all');
+      assert.equal(await page.$('#pins [data-id="loc-0002"]'), null, 'no Ostra-Vael pin at all');
+      assert.equal(await pinHidden(page, 'loc-0012'), false, 'the public chart includes the Narthex');
       const tiers = await page.evaluate(() => window.__map.state.items.map(item => item.tier));
       assert(!tiers.includes('speculative') && !tiers.includes('draft'));
       assert.equal(await page.$eval('#build-badge', node => node.textContent), 'Public build');

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T07:47:50.582Z",
+  "generated": "2026-12-26T14:20:13.948Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -96,27 +96,27 @@
       "type": "character",
       "name": "Sael Orro",
       "path": "characters/Sael_Orro.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0012",
       "type": "character",
       "name": "Ives Mar",
       "path": "characters/Ives_Mar.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0013",
       "type": "character",
       "name": "Veyr Anik",
       "path": "characters/Veyr_Anik.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0014",
@@ -402,45 +402,45 @@
       "type": "character",
       "name": "Tovan",
       "path": "characters/Tovan.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0046",
       "type": "character",
       "name": "Ilet",
       "path": "characters/Ilet.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0047",
       "type": "character",
       "name": "Aven Tor",
       "path": "characters/Aven_Tor.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0048",
       "type": "character",
       "name": "Rin",
       "path": "characters/Rin.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "char-0049",
       "type": "character",
       "name": "Lio",
       "path": "characters/Lio.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "event-0001",
@@ -843,9 +843,9 @@
       "type": "location",
       "name": "Narthex of Low Mercy",
       "path": "atlas/Narthex_of_Low_Mercy.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "loc-0013",
@@ -888,27 +888,27 @@
       "type": "location",
       "name": "Tern Gate",
       "path": "atlas/Tern_Gate.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "loc-0018",
       "type": "location",
       "name": "Vesper",
       "path": "atlas/Vesper.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "loc-0019",
       "type": "location",
       "name": "Pell",
       "path": "atlas/Pell.md",
-      "canon_tier": "speculative",
-      "source_weight": 60,
-      "retrieval_role": "exploratory"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "lore-0001",
@@ -2278,6 +2278,22 @@
     },
     {
       "from": "char-0011",
+      "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0011",
+      "to": "char-0049",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0011",
       "to": "fact-0005",
       "type": "factions",
       "fields": [
@@ -2301,6 +2317,14 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "char-0011",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -2359,6 +2383,22 @@
     },
     {
       "from": "char-0012",
+      "to": "char-0047",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0012",
+      "to": "char-0048",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0012",
       "to": "fact-0001",
       "type": "factions",
       "fields": [
@@ -2391,6 +2431,30 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "char-0012",
+      "to": "loc-0017",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0012",
+      "to": "loc-0018",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0012",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -2440,6 +2504,30 @@
     },
     {
       "from": "char-0013",
+      "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0013",
+      "to": "char-0046",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0013",
+      "to": "char-0049",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0013",
       "to": "fact-0005",
       "type": "factions",
       "fields": [
@@ -2463,6 +2551,14 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "char-0013",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -4532,6 +4628,14 @@
     },
     {
       "from": "char-0045",
+      "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
       "to": "char-0013",
       "type": "characters",
       "fields": [
@@ -4590,6 +4694,14 @@
     {
       "from": "char-0046",
       "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0046",
+      "to": "char-0048",
       "type": "characters",
       "fields": [
         "cross_refs"
@@ -4663,7 +4775,23 @@
     },
     {
       "from": "char-0048",
+      "to": "char-0011",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0048",
       "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0048",
+      "to": "char-0046",
       "type": "characters",
       "fields": [
         "cross_refs"
@@ -4713,6 +4841,14 @@
     {
       "from": "char-0049",
       "to": "loc-0017",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0049",
+      "to": "loc-0019",
       "type": "locations",
       "fields": [
         "cross_refs"
@@ -6987,6 +7123,22 @@
     },
     {
       "from": "loc-0012",
+      "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0012",
+      "to": "char-0046",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0012",
       "to": "fact-0005",
       "type": "factions",
       "fields": [
@@ -7001,6 +7153,14 @@
       "fields": [
         "cross_refs",
         "references"
+      ]
+    },
+    {
+      "from": "loc-0012",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
       ]
     },
     {
@@ -7422,7 +7582,23 @@
     },
     {
       "from": "loc-0018",
+      "to": "char-0011",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0018",
       "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0018",
+      "to": "char-0049",
       "type": "characters",
       "fields": [
         "cross_refs"
@@ -7504,6 +7680,14 @@
     {
       "from": "loc-0019",
       "to": "loc-0012",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "loc-0018",
       "type": "locations",
       "fields": [
         "cross_refs"
