@@ -4,25 +4,33 @@ schema_version: v1.0.0
 contract_version: v1.0.0
 type: story
 title: "The Doctrine of Empty Stars"
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: canonical
+canon_tier: primary_canon
+retrieval_role: authoritative
 tags:
   - novella
   - black-horizon
   - obsidian-synod
   - duty-vs-faith
 story_type: novella
-summary_50: "A Synod acolyte in the Black Horizon must choose between mercy and witness when she learns her order feeds unwilling memories to the dark."
-summary_200: "At the Narthex of Low Mercy, an Obsidian Synod station deep in the Black Horizon, acolyte Sael Orro prepares memory-erasure rites for captives the order calls voluntary pilgrims. When Canticle recovery captain Ives Mar breaches the station seeking proof of a failed evacuation, Sael discovers the Synod has been preserving one forbidden memory only to use it as navigational bait. To release the dead would complete her faith; to preserve the memory would betray everything she was taught. The novella puts a believer inside the doctrine of oblivion and asks whether ethical forgetting can survive contact with coercion."
+summary_50: "A release clerk hears an adult refuse the mercy her order claims was freely requested. Keeping the evidence intact will cost her an office and put a child's fear back to work."
+summary_200: "At the Narthex of Low Mercy, Sael Orro finds a child's name in a memory marked voluntary. A Canticle captain recognizes fragments from a failed evacuation. He took Pell into the Black Horizon below reserve after command closed the search. Sael risks her anchors to audit the memory and hears an adult refuse release. Her teacher Veyr admits the Synod used the evacuees' fear to hold a path open. He withdraws her office and orders the imprint released after the rite. Sael preserves the sealed account, then calls the turns that carry Pell out of the Horizon using the very fear she has condemned the Synod for using."
 cross_refs:
   characters:
     - char-0011
     - char-0012
     - char-0013
+    - char-0045
+    - char-0046
+    - char-0047
+    - char-0048
+    - char-0049
   locations:
     - loc-0007
     - loc-0012
+    - loc-0017
+    - loc-0018
+    - loc-0019
   factions:
     - fact-0001
     - fact-0005
@@ -36,9 +44,17 @@ references:
     - char-0011
     - char-0012
     - char-0013
+    - char-0045
+    - char-0046
+    - char-0047
+    - char-0048
+    - char-0049
   locations:
     - loc-0007
     - loc-0012
+    - loc-0017
+    - loc-0018
+    - loc-0019
   factions:
     - fact-0001
     - fact-0005
@@ -49,37 +65,38 @@ references:
   stories: []
 timeline:
   setting: Narthex of Low Mercy, an Obsidian Synod station inside the Black Horizon
-  duration: Approximately nine days, from a preparation rite to the first stable exit corridor
+  duration: Nine local days from first resonance to Pell clearing the Black Horizon
   chronology:
     - event: Sael catalogs the witness memory before a release rite
       timestamp: T0
     - event: The outer threshold repair makes the Narthex easier to find
       timestamp: T0+1 day
-    - event: Ives Mar's Canticle recovery team breaches the outer narthex
+    - event: Pell clamps to the west maintenance seam and three survivors breach the Narthex
       timestamp: T0+2 days
     - event: Sael confirms the witness memory surface has been edited
       timestamp: T0+3 days
-    - event: Sael's full resonance audit reveals coerced witness route pressure
+    - event: Sael hears the adult refuse release and Veyr confirms route use
       timestamp: T0+4 days
-    - event: Veyr marks Sael for release after the rite
+    - event: Veyr withdraws Sael's office and places her under watch until the rite
       timestamp: T0+4 days
-    - event: Sael preserves the memory through the costed exit corridor
+    - event: Pell clears the Black Horizon with four people and the sealed witness after spending its reserve stone
       timestamp: T0+9 days
 events:
   - id: story-0009-event-001
     timestamp: T0
-    summary: Sael Orro prepares a Synod release rite around a preserved evacuation memory.
-    canon_tier: draft
+    summary: Sael Orro withholds certification and writes Lio in the release ledger.
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
       - loc-0012
       - fact-0005
+      - char-0049
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md
   - id: story-0009-event-002
     timestamp: T0+4 days
-    summary: Sael's audit reveals the Synod retained unwilling witness fear as Black Horizon route pressure.
-    canon_tier: draft
+    summary: Sael hears an adult refuse release and Veyr confirms the Synod used fear to hold a route.
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -87,17 +104,24 @@ events:
       - loc-0007
       - loc-0012
       - fact-0005
+      - char-0049
+      - loc-0017
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md
   - id: story-0009-event-003
     timestamp: T0+9 days
-    summary: Sael preserves the witness memory and exits the Narthex with the Canticle team as the station thins.
-    canon_tier: draft
+    summary: Pell clears the Horizon on its reserve stone with four aboard and the witness sealed. Sael records her use of its fear and Ives signs a hold.
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
       - char-0012
       - loc-0012
       - fact-0001
+      - char-0047
+      - char-0048
+      - char-0049
+      - loc-0019
+      - loc-0007
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md
 themes:
   - ethical-forgetting
@@ -108,16 +132,51 @@ themes:
 continuity_notes:
   - Uses existing Black Horizon and Obsidian Synod canon without resolving what the Synod ultimately discovered at the perimeter.
   - Treats forgetting as physical entropy and memory preservation as costly; no burned anchor or erased memory is restored.
-  - Touches corridor failure, eddy behavior, and anchor-loss territory established by the Archivist's Wake bible, but avoids locked characters and locations.
+  - Aven answers two delayed checks in their own voice. Ives loses the name of his first ship during exit preparation and can still recall its rail.
 bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md
+scenes:
+  - id: scene_the_doctrine_empty_stars_001
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md
+    order: 1
+  - id: scene_the_doctrine_empty_stars_002
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md
+    order: 2
+  - id: scene_the_doctrine_empty_stars_003
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md
+    order: 3
+  - id: scene_the_doctrine_empty_stars_004
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_004.md
+    order: 4
+  - id: scene_the_doctrine_empty_stars_005
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_005.md
+    order: 5
+  - id: scene_the_doctrine_empty_stars_006
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md
+    order: 6
+  - id: scene_the_doctrine_empty_stars_007
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md
+    order: 7
+  - id: scene_the_doctrine_empty_stars_008
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md
+    order: 8
+  - id: scene_the_doctrine_empty_stars_009
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_009.md
+    order: 9
+  - id: scene_the_doctrine_empty_stars_010
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md
+    order: 10
+  - id: scene_the_doctrine_empty_stars_011
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md
+    order: 11
+  - id: scene_the_doctrine_empty_stars_012
+    file: scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md
+    order: 12
 metadata:
+  status: canonical
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-06-23T00:00:00.000Z'
-  word_count: 0
+  modified: '2026-12-26T00:00:00.000Z'
+  word_count: 29346
 ---
 
 # The Doctrine of Empty Stars
-
-Draft manuscript scaffold. Scenes will be drafted under `scenes/` and integrated here
-after each act pass.

@@ -4,11 +4,11 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "The Costed Corridor"
 order: 11
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
-location: Lower nave and exit seam, Narthex of Low Mercy
+location: Lower nave and west maintenance seam of the Narthex, then aboard Pell
 tags:
   - novella
   - doctrine-empty-stars
@@ -18,31 +18,31 @@ tags:
   - witness-memory
   - costed-corridor
   - station-thinning
-summary: "Ives opens a narrow exit corridor through the Tern Gate failure line, Sael stabilizes the sealed witness memory by carrying it intact as unburned custody inside her own anchor sequence, and Veyr chooses to remain with the thinning Narthex rather than be rescued."
+summary: "Sael keeps the sealed witness in use on the climb to Pell. Veyr stays to hold the seam. Ives spends the last reserve stone to open a corridor and flies against the pull toward Tern Gate."
 stakes:
-  summary: "If the corridor cannot hold long enough for the witness to reach the Canticle ship, the memory will shear, burn, or be released inside the collapsing Narthex."
-  risk: "The route may pull backward through the failed evacuation, the station may forget critical rooms behind the escaping party, or Sael may become fuel if she confuses custody with zero-anchoring."
-  cost: "Sael accepts the intact witness as a sealed burden inside herself until the ship clears the Black Horizon, losing the self that believed release was always mercy."
+  summary: "The crew must bring the projected course and the sealed witness to Pell before the stair loses its function."
+  risk: "The failing stair may strand the party. The sealed witness draws the course back toward the failed evacuation, and Pell has stock for only one attempt."
+  cost: "Sael lets the archive go to hold the stair for Rin. Rin injures their right wrist at the hatch. Pell spends its reserve as Sael calls the turns."
   level: existential
   irreversibility: true
 knowledge_delta:
   - entity: costed_exit_corridor
     change: reveal
-    note: "The exit corridor opens only as a narrow line through the Tern Gate failure after Lio's named weight makes the route legible."
+    note: "Pell's memory drive consumes its last reserve stone at departure. Ives holds the beacon while the sealed witness supplies a course that pulls back toward Tern Gate."
   - entity: sael_witness_custody
     change: reveal
-    note: "Sael stabilizes the corridor by preserving the sealed witness memory intact inside her anchor sequence until the ship clears the Horizon, without burning or opening it."
+    note: "Sael holds Lio's name beside her own until clear. The contents stay sealed in the casing."
   - entity: narthex_room_forgetting
     change: reveal
-    note: "The Narthex pays for the added memory weight by forgetting rooms and functions behind the escaping party."
+    note: "The acolytes concentrate on the way out and the upper compartments. Unattended rooms lose their functions behind them."
   - entity: veyr_remains
     change: reveal
     note: "Veyr chooses to stay with the thinning station and its remaining acolytes rather than accept rescue through the corridor."
 events:
   - id: story-0009-scene-011-event-001
     timestamp: T0+9 days
-    summary: "Ives opens a narrow exit corridor from the interrupted rite, using the route made legible by Lio's named witness weight."
-    canon_tier: draft
+    summary: "Ives and Aven carry the projected course up the service stair as the acolytes hold the way to Pell."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -52,11 +52,16 @@ events:
       - mech-0001
       - mech-0002
       - mech-0003
+      - char-0045
+      - char-0046
+      - char-0047
+      - char-0048
+      - loc-0019
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md
   - id: story-0009-scene-011-event-002
     timestamp: T0+9 days
-    summary: "Sael rejects zero-anchoring and instead stabilizes the sealed, unburned witness by carrying it intact as preserved custody until the ship clears the Black Horizon."
-    canon_tier: draft
+    summary: "Sael refuses zero-anchoring at the false chapel and keeps Lio's name distinct from her own while the case stays sealed."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -66,11 +71,13 @@ events:
       - fact-0005
       - mech-0002
       - mech-0003
+      - char-0045
+      - char-0049
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md
   - id: story-0009-scene-011-event-003
     timestamp: T0+9 days
-    summary: "Veyr remains with the Narthex as rooms forget behind the escape, while Sael and the Canticle survivors carry the unburned witness toward the exit."
-    canon_tier: draft
+    summary: "Veyr stays at the seam. Rin turns the key on Ives's order and Pell burns its last reserve stone to enter the corridor."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -80,18 +87,23 @@ events:
       - loc-0007
       - fact-0001
       - fact-0005
+      - char-0045
+      - char-0046
+      - char-0047
+      - char-0048
+      - loc-0019
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md
 moral_actions:
   - actor: Sael Orro
-    action: "refuses to stabilize the corridor by zero-anchoring or by burning the witness memory, choosing intact custody instead"
-    direction: aid
+    action: "keeps the witness sealed and uses its fear to find the way out"
+    direction: mixed
     weight: 5
   - actor: Ives Mar
     action: "opens the narrow corridor without restoring his lost first-ship name or spending the witness as fuel"
     direction: aid
     weight: 4
   - actor: Veyr Anik
-    action: "remains with the Narthex and its remaining acolytes rather than using the corridor margin to save himself"
+    action: "declines a chance to leave and holds the seam with Tovan and Ilet"
     direction: mixed
     weight: 4
 pov_pressure:
@@ -99,20 +111,21 @@ pov_pressure:
   consequence_density: 5
 ---
 
-The corridor opened badly.
+The turn fitted under Ives Mar's fingernail.
 
-That was the mercy of it. A clean opening would have lied.
+"Four," he said. "And the case."
 
-The route mark on Ives Mar's board widened by less than a finger. It did not
-become a door. It became a refusal in the air above the cracked chalk: a narrow
-place where the lower nave no longer agreed to be only station, and the failed
-Tern Gate evacuation no longer agreed to remain past.
+Aven bent close to the glass. "If you can take that turn in one."
 
-Sael felt the line before she saw it.
+The projection climbed the inside of the glass and went on into the air above the
+cracked chalk. Sael could see the curve of it laid across the lower nave, the
+long reach out from Pell and the shorter, vicious hook back toward Tern Gate.
 
-It pulled through her hand on the witness casing, through Lio beside her name,
+The ship was still on its clamps. Rin had the key.
+
+The hook pulled through her hand on the casing, through Lio beside her name,
 through the slate that still named the memory preserved, unburned, and under her
-custody. The pull did not ask for release. It asked for sequence.
+custody. She knew the sequence.
 
 Child to guardian.
 
@@ -124,100 +137,49 @@ Station to home.
 
 The line had been there since the full resonance. It had been hidden under false
 offering, under donor phrases, under the clean black patience of the Narthex.
-Now Lio's name gave it enough weight to cut a path through failure, and every
-wall near the lower nave had to decide what it would stop being in order for the
-path to hold.
 
-Ives bent over the board. His shoulders had begun to shake with fatigue, but his
-hands stayed disciplined: one on the contact plate, one near the depleted
-memory-drive key and not on it.
-
-"Narrow," Aven Tor said.
-
-"Yes," Ives said.
-
-"Too narrow."
-
-"Also yes."
-
-No one mistook the answers for calm.
+Ives drew his finger a little to the left. The hook followed. When he eased the
+pressure it came back twice as far.
 
 Rin's lips moved around their own name. The board took the name each time and
 gave back less. The Black Horizon was close enough now that even repetition
 spent itself. Beyond the high panels, the service stair showed in broken pieces
-where the wall had thinned under Lio's added weight. The acolytes held the
-station sequence in a low murmur.
+where the wall had thinned. Ilet stood at the join, barefoot on one side. The
+trapped sandal still had the shape of her foot.
 
-Wall.
-
-Floor.
-
-Threshold.
-
-Chapel.
-
-Nave.
-
-Each word made a small repair. Each repair cost the room around it.
-
-Veyr stood opposite Sael with the release bed between them. He had not resumed
-the rite. He had not forgiven the interruption. His hands were folded in his
-sleeves as if mercy could still be kept warm there.
+Veyr stood an arm's length from Sael on her side of the bed. His hands were
+folded in his sleeves again.
 
 "Captain Mar," he said, "can you make passage?"
 
-Ives looked at the line. "For three people and a casing, maybe."
+"From the lock, if we get there while I can still see the turn."
 
-Aven did not turn. "Four."
+Veyr looked along the ring. "Ilet. Take the young ones up the parallel passage.
+Put a pair at each landing. Send the others on to the upper compartments."
 
-"Four if no one asks the corridor to be kind."
+"And the nave?" she asked.
 
-Kind had become a technical term. Sael hated that she understood it.
+For the first time since Sael had served under him she saw the elder count the
+people in a room.
 
-The corridor flickered. The thin opening folded toward the casing, not hungry,
-not cruel. Simply accurate. The witness memory was the heaviest relation in the
-room. Any route trying to remain itself near the Black Horizon would seek the
-thing with the most memory and use it for shape.
-
-Use was not the only harm.
+"Leave it to me."
 
 Sael kept her palm on the casing strap. The cold had already passed through
 pain into numbness. That frightened her more than pain would have. Pain still
 argued that a boundary existed.
 
-"If we move now," Ives said, "we follow the stair. The route can only stay open
-where the station still knows threshold from wall."
+"Tovan," Veyr said. "Give them the stair."
 
-Tovan's recitation stuttered for one syllable. He recovered.
+Tovan broke off in the middle of chapel. He looked at the three hands still on
+the nearest stretch of wall. Then he called the stair, tread by tread,
+beginning with the one Sael could see through the panel.
 
-Veyr heard the implication. "Behind them?"
-
-Ives's eyes stayed on the board. "Behind us, the station spends what it stops
-needing."
-
-No one spoke for a moment.
-
-Sael looked at the lower nave.
-
-It had once seemed beautiful to her because it had asked so little of the world.
-No ornament except what procedure required. No names on the walls. No history
-pressed into stone to make grief civic and permanent. The room had been built
-to hold a burden only until the burden could be set down.
-
-Now the room had to pay because the burden had not been cleanly offered.
-
-The chalk arcs nearest the release bed lifted at their edges. One line broke
-from itself and slid toward the corridor mark as a pale curve without ritual
-meaning. The release bed sank by a fraction, not into the floor but into
-importance. The rest of the nave became lighter around it.
+The acolytes took up Tovan's count. A crack ran through the chalk at the place
+where Ilet had been kneeling.
 
 "Move the casing," Ives said.
 
-Veyr's gaze came to Sael.
-
-Not permission. Not command.
-
-A question he would not soften by asking aloud.
+Veyr's gaze came to Sael. He waited.
 
 Sael lifted the transit strap.
 
@@ -231,35 +193,22 @@ Tovan stepped forward. "Custodian."
 He did not say her office. He did not say acolyte.
 
 Sael almost thanked him. She did not have room for gratitude. She gave him the
-rear strap instead. Together they raised the casing enough for Aven to slide
-the transit cradle beneath it.
+rear strap instead. Aven put a foot against the bed and helped them draw the
+runners of the cradle free of the cracked chalk.
 
-The corridor mark steadied.
+The mark on the board steadied.
 
-Ives exhaled once. "Board first. Aven with me. Rin, drive key only if I tell
-you. Sael stays on the casing."
+"Aven, take the weight of the board. Rin, keep the key on you. Wait for my
+order at the drive."
 
-"I will not be placed behind my own custody," Sael said.
+Rin tucked the key into their belt.
 
-He looked at her. His face tightened, then accepted the correction because
-there was no time to spend on rank.
-
-"Casing first," he said. "Board beside. I hold the opening. You hold the
+"Casing first," Ives said. "Board beside. I'll hold the turn. You hold the
 witness."
-
-The phrase entered the lower nave and did damage.
-
-You hold the witness.
-
-It sounded like Canticle evidence. It sounded like Synod custody. It sounded
-like a sentence no doctrine could make harmless.
 
 Veyr's eyes lowered to the casing. "Witness can become a second captivity."
 
 "Yes," Sael said.
-
-The answer surprised him. It surprised her less. The old truth had not stopped
-being true because he had brought it to a stolen room.
 
 She tightened her grip on the strap. "That is why it must remain sealed."
 
@@ -267,102 +216,65 @@ She tightened her grip on the strap. "That is why it must remain sealed."
 
 "Until the ship clears the Horizon."
 
-Veyr closed his eyes briefly. When he opened them, sorrow had been folded back
-into exactness. "An interval can become a shrine if the living fear its end."
+"And after that?"
 
-"Then I will have to answer for the interval."
+"After that I'll have to answer for the interval."
 
 "You will."
 
-No threat. No absolution.
+The first tread came level with the floor. Air came through the partition, cold
+and smelling of the dust that collected under the steps. Tovan put his heel
+against the panel and it folded around his foot.
 
-The corridor line flared.
-
-It found the service stair.
-
-Not the visible stair behind the thinning panel, but the function of stair: a
-permission for one level to become another without pretending distance had
-vanished. The high wall peeled open along a seam it had not possessed a moment
-before. The panel did not slide away. It forgot enough of its wallhood to let
-the stair be reached.
-
-Cold air came through. It smelled of dust, metal, and a room that had just lost
-its reason to remain hidden.
+Across the chamber Ilet led the last pair into the parallel passage. Veyr stood
+alone in the broken ring, speaking the responses from both sides of it.
 
 "Now," Ives said.
 
 They moved.
 
-The lower nave did not let them go cleanly. Sael took three steps with the
-casing cradle dragging between her and Tovan, and the floor under her feet
-lightened each time. Not collapse. Collapse would have been simpler. The floor
-remembered support only where weight requested it. Behind the cradle, pale
-patches opened in the black material and showed a cable run below, then a dark
-void where the cable run forgot that it had ever served a wall.
+Sael took three steps with the cradle dragging between her and Tovan. Each time
+the floor lightened under her feet. Behind the runners, pale patches opened in
+the black material and showed a cable run below, then a dark void where the
+cable run forgot that it had ever served a wall.
 
-Acolytes held their ring and recited station function.
+"Wall," Veyr said behind her. "Floor. Threshold."
 
-Wall.
+Sael slowed. He was leaving room for the answer.
 
-Floor.
+"Chapel," she said.
 
-Threshold.
+"Nave," they said together.
 
-Chapel.
+Then he had to leave the ring to keep the passage open for the others. Sael saw
+him take the first step after Ilet. He was still saying nave when the room lost
+the shape of a rite.
 
-Nave.
+The bed remained. The chalk remained. Sael knew where to stand to receive a
+burden. She could have taken him to the place with her eyes shut.
 
-On the last word, the release nave behind Sael lost the shape of a rite.
-
-She felt it go.
-
-The change was not visible at first. The cracked chalk remained. The release
-bed remained. The acolytes remained with their hands open and their faces
-strained. But the room stopped knowing why they stood in a ring. It became a
-large lower chamber with a heavy object leaving it and a group of people
-spending breath to keep surfaces from thinning too fast.
-
-Nave went out of it.
+There was nowhere to stand.
 
 Sael nearly stumbled.
 
-Tovan took more of the casing's weight without comment. That, too, was mercy.
-The kind that did not ask to be named.
+Tovan took more of the casing's weight.
 
-The corridor pressed them onto the service stair.
+They turned the cradle on its side to get it onto the stair. Aven carried the
+board high enough to clear Sael's shoulder. Ives climbed backward, one hand on
+the plate. Every few steps Rin reached past him and set his heel on the next
+tread.
 
-The stair was too narrow for the cradle. It widened only where the route touched
-it, one step at a time, and closed behind them with the delicacy of a wound
-refusing infection. Sael could not see the top. She could see only the next
-step, the casing, Ives's board line cutting thin beside her shoulder, and Rin's
-hands closed around a key they had been ordered not to use.
+She checked the seal with her thumb at every step.
 
-The witness memory remained sealed.
-
-That was the first rule she held.
-
-Not open. Not burn. Not speak through her.
-
-Sealed.
-
-Lio sat beside her name, not in her mouth, not behind her eyes. A relation, not
-a passenger. The distinction had to be made again with every step because the
-corridor wanted simpler arrangements. It wanted the heavy thing to lead or the
-heavy thing to burn. It wanted a clean use.
-
-Sael gave it neither.
+Lio sat beside her name. Under her hand the casing kept trying to go home.
 
 At the first landing, the stair forgot the level below.
 
-There had been a lower nave. There had been a release bed. There had been chalk
-and Veyr across from her and the moment Lio became weight in the room. Sael
-remembered all of it, and because she remembered it, the absence behind her had
-shape. But the station no longer spent itself on making the lower nave reachable
-from the stair.
+She looked down between the runners. A blank wall stood where the stair had
+turned.
 
-The opening behind them closed into a wall with no seam.
-
-Ilet's voice, distant now, held the station sequence without breaking.
+Through the partition came the voices of the first pair Ilet had left in the
+passage.
 
 Wall.
 
@@ -370,34 +282,24 @@ Floor.
 
 Threshold.
 
-Sael wanted to look back.
+Sael wanted to call down to them.
 
 "Do not," Ives said.
 
-His voice was flat with effort. He had not recovered the name of his first ship.
-He had not reached for it again. The route board had accepted lost as a true
-answer and now used that honesty as one of its few stable edges.
+His heel hung out over empty air until Rin moved it.
 
 "I know," Sael said.
 
 "I said it because I did not."
 
-That small confession passed between them without comfort. He was tired enough
-to become honest where a stronger man might have performed command.
-
 They climbed.
 
 At the second landing, the deep chapel door appeared in the wall where no door
 belonged. Sael recognized its clean black threshold, the slight bevel at the
-edge, the quiet that had once seemed kind. The corridor had drawn it here
-because her body knew the route from chapel to casing to full resonance, and
-the Black Horizon had learned to press on known paths.
+edge, the quiet that had once seemed kind. Her body knew the way from
+chapel to casing to full resonance. The Black Horizon had found it in her.
 
 The door stood open.
-
-Inside, no room waited.
-
-Only the idea of a place where burdens were made ready to end.
 
 The casing pulled toward it.
 
@@ -408,239 +310,178 @@ Ives shoved the board against the stair rail. "Sael."
 
 "I have it."
 
-She did not.
-
 The casing tilted toward the false chapel with enough force to drag the cradle
-sideways. The corridor narrowed. Aven braced one shoulder into the wall. Rin
-made a thin sound and lifted the memory-drive key.
+sideways. Aven braced one shoulder into the wall. On the board the two ends of
+the line were parting.
 
-"No," Ives said.
+"We could take it down there," Sael said.
 
-Rin froze.
+Tovan pulled hard on the rear strap. "Look at the sill."
+
+She looked. There was a place worn into it by her own knees.
 
 The false chapel widened by an inch.
 
-Sael felt the answer the Synod had prepared for emergencies like this. Empty
-yourself. Become so light that the burden cannot catch in you. Give the corridor
-your raw presence and let everything else pass through absence.
+She knew how to kneel there. How to empty herself of station, office, doctrine,
+until there was only the name.
+
+At the ship she could ask for the ring. Take the plate herself. Give the drive
+what was left of Sael Orro.
 
 Zero-anchoring.
 
-The word came with all its forbidden precision. It would work, perhaps. It
-would give the line a clean absence to hold around. It would burn what it found
-of her and call that cost. She had been trained toward lightness all her life.
-Her mind knew the posture. Her body almost took it.
+She had never flown a ship. Still, for the space of a breath she could see
+herself doing it with the ease of a familiar rite. Then it would be her own
+fear she spent. She could go down on her knees with the relief she had seen in
+so many faces.
 
-Name.
+"Sael," Tovan said.
 
-Sael Orro.
-
-If she zero-anchored, even briefly, she might make herself empty enough for the
-corridor to pass the casing through without relation.
-
-Lio.
-
-And then the witness would be unclaimed at the exact moment every force in the
-room wanted to claim it.
-
-No.
+She had begun to turn the cradle toward the door.
 
 Sael set both hands on the casing and stopped trying to be light.
 
-The weight hit her.
-
-Not the full memory. The casing did not open. No scene entered her. No child's
-voice rose to make a wound useful. The witness remained sealed, and because it
-remained sealed it arrived inside her as pressure with walls: an intact room she
-was not allowed to enter and not allowed to abandon.
-
 Her knees struck the stair.
 
-Tovan took the rear strap before the cradle could slide.
+Tovan hauled up on the rear strap. For a moment the whole weight of the forward
+end hung from her wrists.
 
-Ives said something that might have been her name.
+"Name," she said.
 
-Sael could not answer. She was busy making grammar where the corridor wanted
-fuel.
+Ives began his answer. He stopped when he heard hers.
 
-Name: Sael Orro.
+"Sael Orro."
 
-Witness: Lio.
+The pull went on through the heels of her hands. The seal bands were cold under
+her thumbs. She could feel the little ridges where the ends overlapped. She
+counted them twice before she could get the next word out.
 
-Status: sealed.
+"Lio."
 
-Burn status: unburned.
+The pull had a direction again. Sael gave it to him.
 
-Custody: until the ship clears the Black Horizon.
+"Toward the door. Harder on my left."
 
-Not forever.
+"I have it," Ives said.
 
-Not evidence without mourning.
-
-Not release by stolen hand.
-
-Until clear.
-
-The sealed room inside her held.
-
-It hurt in a way pain did not know how to imitate. It was not memory burn. It
-was not possession. It was continuity under load. The witness pressed against
-her anchor sequence and found a place beside her name, not beneath it now, not
-inside it, never replacing it. Beside. A line shared by two weights, one living
-and one sealed, both refusing to become fuel.
+He brought the line around against it. She watched the bend ease on the glass
+and knew what she would have to keep doing until the ship cleared the Horizon.
 
 The false chapel door thinned.
 
 The casing settled back into the cradle.
 
-Ives's board answered with a hard pulse. The corridor opened another handspan
-along the stair, still narrow, still injured, but no longer bending toward the
-chapel.
+Through the thinning partition she could see Veyr in the parallel passage, a
+hand spread against the wall at the height of her face.
 
-Veyr's voice came from below.
+"What have you taken in?" he asked.
 
-"Sael."
+"The name."
 
-She looked down despite Ives's warning.
+"And the account?"
 
-The wall where the lower nave had been was no longer closed. It had become
-transparent to function, if not to sight. Through it she saw Veyr on the
-landing below, one hand against the wall, acolytes behind him in scattered
-positions where the ring had broken into station work. He must have followed as
-far as the room allowed. His face was pale. Not with fear. With recognition.
+She pressed a thumb against the ridges. "Under seal."
 
-"You did not zero-anchor," he said.
-
-The words were not accusation. They were audit.
-
-"No."
-
-"You took custody inward."
-
-"Sealed custody."
+"How long will you hold the line for him?"
 
 "Until clear."
 
-"Yes."
+"Until clear," he repeated. "I want you to remember you said that."
 
-He held her gaze through the failing wall. "Then the cost is not yet fully
-known."
-
-"No."
-
-Veyr nodded once. "Good. Do not trust a mercy that accounts for itself too
-quickly."
-
-The sentence entered her like a kindness and a blade together.
-
-Then the wall remembered itself and cut him from sight.
+Then the two at the landing got the wall to hold and she lost sight of him.
 
 They climbed.
 
 After that, the station forgot faster.
 
-The archive access behind the third landing lost archive first and access
-second. Rows of narrow shelves appeared through the wall, then became stacked
-matter, then a smooth dark pressure with no invitation to record. The silence
-cells opened along the corridor for three steps, their doors lined like closed
-eyes. As Sael passed, the cells forgot silence. Sound struck their interiors
-and came back wrong, full of bootfalls and breath and the scrape of the cradle.
-Then they forgot cells.
+At the third landing the silence cells opened along the passage for three
+steps, their doors lined like closed eyes. As Sael passed, the cells forgot
+silence. Sound struck their interiors and came back full of bootfalls and
+breath and the scrape of the cradle. Then the doors went.
 
-Only doors remained.
+Through the partition at the head of the flight she saw the first row of the
+archive. She could pick out the release ledgers by the way they leaned. They
+were all heavier at the spine.
 
-Then not doors.
+A voice on the far side of the wall called for help with an upper door. The
+pair at the landing went to answer. The shelf nearest Sael lost the little lip
+that kept the ledgers from sliding out.
 
-Each forgetting steadied the corridor ahead by a fraction.
+She began the archive response. Tovan joined her on the second word. A lip the
+width of a thread came up along the shelf.
 
-Sael understood and hated understanding. The Narthex was spending rooms that no
-longer mattered to immediate survival so the route could keep one narrow
-sentence open: out, with witness unburned.
+The tread under Rin gave.
 
-This was not sacrifice freely offered by wood or stone. Rooms did not consent.
-Stations remembered what people taught them to remember. The Narthex had been
-taught lightness so thoroughly that now, under strain, it could only save the
-center by letting its limbs forget their names.
+"Stair," Sael said quickly.
 
-Veyr had helped teach it that.
+"Stair," Tovan answered.
 
-So had she.
+Rin found the tread again. The ledgers slid out together. Sael heard them
+strike, one heavy blow and then the long soft turning of pages.
+
+She kept saying stair. By the time she could spare the breath for archive the
+way in was gone.
 
 Office.
 
 Past.
 
-The answer struck harder here, among rooms losing function. Her office was over
-not because Veyr had withdrawn a title, not only because the lower slate said
-so, but because the self who could have returned to the ledger cells and called
-release the first mercy no longer existed in a form the Narthex could house.
+At the head of the stair Sael and Tovan turned the cradle back onto its
+runners. Ahead of them Rin was picking black binding wax out of the west
+maintenance seam.
 
-The knowledge did not make her anti-Synod.
+"Under the fold," Tovan said.
 
-It made her homeless inside the doctrine that had raised her.
+Rin got both hands under the lip of the bent panel. The wax came away in one
+long strip, black on one side, white with frost on the other. The panel swung
+in against the wall where the two sidearms had lain.
 
-At the top of the service stair, the west maintenance seam waited.
+Beyond it the Pell's recovery lock was still pressed to the tear. The clamps
+groaned each time the Narthex forgot what outside meant.
 
-It had been the Canticle breach once. Now it was a ragged threshold with the
-Pell's recovery lock pressed against it from outside, the small ship holding
-itself to the station by clamps that groaned each time the Narthex forgot what
-outside meant.
+Rin opened the hatch and stood back for the board.
 
-The Pell was not large enough for dignity.
-
-Its hatch stood open. Aven went first with the route board, backing in because
-Ives would not release contact until the last possible moment. Rin followed,
-still holding the unused key. Ives remained at the seam with one hand on the
-board and one against the hatch frame.
+Aven had to back into the lock with the board against their chest and turn
+sideways to fit it to the drive socket just inside the hatch. Ives kept one
+hand on the plate and braced the other against the frame. Rin ducked under his
+arm and came up beside the socket.
 
 Beyond him, the ship's interior flickered with corridor weather. Sael saw a
 row of lockers become a childhood hall and recover itself. She saw the deck
-rise toward the witness casing and flatten when Aven spoke the ship's name.
-
-"Pell," Aven said. "Recovery auxiliary. Current assignment."
-
-The ship held.
-
-Not proudly. Proud things wasted force.
+rise toward the witness casing and flatten when Aven braced both boots against
+it and called for deck.
 
 Tovan helped Sael guide the casing over the seam. The threshold tried to decide
 whether the cradle belonged to station or ship and briefly became neither. The
-front runners dropped through absence. Sael's arms took the weight. The sealed
-room inside her slammed against her ribs.
+front runners dropped through absence. Sael's arms took the weight. One corner
+of the casing struck the lip of the hatch and crumpled.
 
 Lio remained beside her name.
 
-From inside the lock, Rin lunged and caught one runner before the cradle could
-twist fully sideways. The threshold remembered edge against their wrist before
-it remembered floor. Dark blood appeared at the cuff and was immediately less
-important than the fact that they did not let go.
+From inside the lock, Rin lunged and caught one runner in their right hand. The
+threshold remembered edge against their wrist before it remembered floor. Dark
+blood appeared at the cuff and was immediately less important than the fact
+that they did not let go.
 
-She did not pray. Prayer would have asked someone else to hold the line.
+Sael pulled with them. The strap cut through her sleeve.
 
 "Now," Ives said.
 
 The threshold remembered enough floor to receive the cradle.
 
-They pushed the casing into the Pell.
+They pushed the casing into the Pell. Sael came over with it and sat down hard
+on the deck, one hand caught in the strap.
 
-The ship darkened around it. Not failure. Adjustment. Loose tools in the lock
+The ship darkened around it. Loose tools in the lock
 rolled toward the cradle. A torn strip of insulation lifted and laid itself
 against the casing strap as if even damage wanted relation.
 
 Ives looked past Sael to Tovan. "Come."
 
-Tovan's hands stayed on the rear strap.
+Tovan let go of the rear strap.
 
-For the first time since Sael had known him, he looked young.
-
-"I have stationside function," he said.
-
-"You have a door," Ives said.
-
-"No." Tovan's gaze went to Sael. "I have walls that still answer my voice."
-
-Sael wanted to argue. She could not find a clean sentence. Tovan had chosen the
-same exactness that had damned and steadied them all.
+Tovan put the heel of his bandaged hand against the wall. "Somebody has to keep
+this side."
 
 Ilet appeared behind him on the maintenance side, breathless, one sleeve torn
 and one palm blackened from contact with a thinning panel. She did not try to
@@ -648,46 +489,30 @@ enter the ship. She touched Tovan's shoulder, then the seam.
 
 "Elder is coming," she said.
 
-Veyr reached the west seam as the corridor narrowed behind him.
+Veyr followed her out of the parallel passage as the way narrowed behind him.
 
-He had shed his outer robe somewhere below. Without it he looked less like an
-elder and more like an old man who had carried doctrine until it shaped his
-bones. Acolytes moved in the passage behind him, reciting wall, floor,
-threshold in broken overlaps. Some were guiding others toward upper compartments
-that still held pressure. Some were sealing doors that no longer knew what seal
-meant. No one was screaming. That restraint made the scene worse.
+He had shed his outer robe somewhere below. Behind him, acolytes called wall,
+floor, threshold in broken overlaps. Some were guiding others toward the upper
+compartments that still held pressure. Some were sealing doors.
 
 Ives shifted at the hatch. "Elder Anik."
 
 Veyr looked at him. "Captain Mar."
 
-"There is margin for one more."
+"I can try for one more."
 
-The corridor shivered at the lie or the hope.
+"Four," Aven said from inside the lock.
 
-Veyr smiled faintly. It was not warmth. It was grief recognizing courtesy in a
-language it distrusted.
+"I know what I said."
 
-"No," he said.
-
-Sael had known before he spoke. Knowing did not keep the word from hurting.
-
-Ives did not press like a hero. He only checked the board, the seam, the casing,
-the narrowing corridor. "You can still leave."
-
-"I can still remain."
-
-"That is not the same thing."
-
-"No. It is the truer one."
+"No," Veyr said. "Keep the margin for the four."
 
 The station passage behind Veyr thinned. Through one wall Sael saw the outline
 of the lower ledger stairs, then the outline lost stairs and became a slant of
 dark. Acolytes continued their recitation inside it, voices making structure
 where architecture no longer could.
 
-Sael stepped to the hatch edge. The sealed witness inside her made every motion
-feel delayed.
+Sael leaned across the casing to the hatch edge.
 
 "You marked me for release," she said.
 
@@ -695,105 +520,49 @@ feel delayed.
 
 "You would still, if I stayed."
 
-Veyr's face did not change. "Yes."
-
-Ives made a small movement behind her. She ignored it.
-
-"Then why hold the corridor for me?"
-
-Veyr looked at the casing inside the Pell. "Because release cannot correct a
-lie by completing it faster."
-
-The answer was so nearly what she needed that she distrusted it.
-
-He saw that too.
-
-"Do not make me clean in your memory," he said.
-
-Sael's throat tightened.
-
-"I will not."
-
-"Do not make Captain Mar clean either."
-
-Ives said, quietly, "No danger of that."
-
-Veyr's gaze moved to him. "Your command will want a weapon."
-
 "Yes."
 
-"Your dead will want justice."
+"Then why hold the door for me?"
 
-"Some of the living will call revenge justice before the report dries."
+Veyr put his palm flat against the seam. The metal remembered station under his
+hand.
 
-Veyr inclined his head. "Then you understand one burden."
+"If you go with the witness unburned, you take it out of my reach. If you fail,
+Sael, I will still release it."
 
-"Not enough of yours."
+Sael gripped the strap. "Come anyway."
 
-"No."
+For an instant he looked down at the gap he would have to cross. Sael shifted
+her knee to make room for his foot.
 
-There it was again: no innocence, no easy exchange. Only two compromised forms
-of care meeting at a threshold neither had built cleanly.
+"Child," he said.
 
-Sael gripped the hatch frame. "Come anyway."
+He used to call her that when she fell asleep over the practice slate.
 
-The words left her before doctrine could inspect them.
-
-Veyr looked at her then with such tenderness that she almost stepped back.
-
-"Child," he said, and the old address hurt because it had once been safe. "If I
-leave, the Narthex becomes only what you carry away from it. That would also be
-false."
-
-"It is thinning."
+"The station is thinning," she said.
 
 "Yes."
 
 "It may not hold."
 
-"Then it should not be left with no one who knows what it tried to be."
+"Then I want someone here who remembers what this house tried to be."
 
 "What it did."
 
 "Both."
 
-The correction passed through her and found no contradiction. The Narthex had
-been a mercy house. The Narthex had stolen witness. The Narthex had sheltered
-release. The Narthex had turned fear into route. A record that held only one
-truth would become another false rite.
+For a moment Sael held the loose end of the strap out to him, as if he had
+asked for help across.
 
-Veyr placed one hand on the seam.
+The turn slid clear of Ives's finger.
 
-The metal remembered station under his palm.
+Ives's board snapped once, a sharp sound like bone under cloth.
 
-"I will hold what remains long enough for your ship to clear," he said.
+"Captain," Aven called from inside the ship.
 
-"Why?"
+Ives bent over the glass. "How far have the others got?"
 
-"Because you are carrying the witness unburned." His eyes went to the casing,
-then back to Sael. "And because I would still release it if you failed. That,
-too, is reason for me to stay where my hand can no longer reach it."
-
-Dangerous.
-
-Merciful.
-
-Coherent.
-
-Wrong at the exact point where stolen fear asked to disappear.
-
-Sael could not forgive him. She could not reduce him. Both refusals had weight.
-
-The corridor began to close.
-
-Ives's board snapped once, a sharp sound like bone under cloth. Aven called his
-name from inside the ship.
-
-"Captain."
-
-Ives did not look away from Veyr. "Your acolytes?"
-
-"Those who can move are moving upward. Those who can hold are holding."
+"Some have reached the upper doors. I can still hear a pair below us."
 
 "And you?"
 
@@ -804,47 +573,18 @@ alive by refusing every other fear.
 
 "I remain with the Narthex," Veyr said.
 
-Not for punishment.
+Sael drew the strap back inside.
 
-Not for rescue.
+She could remember the girl at the join, standing patiently with her fingers on
+two surfaces, sure that if she held the floor long enough everyone who came to
+her would go away lighter. She could remember how good it had felt in the
+evening when the ache came out of her hand.
 
-For witness of another kind.
+She could still do the work. She could never again be that certain what it was
+for.
 
-Sael wanted the old doctrine to tell her what to do with that. It offered only
-fragments.
-
-A burden set down is not betrayal.
-
-A burden cannot be set down by the hand that stole it.
-
-No star is owed a wound.
-
-No wound is owed a shrine.
-
-No shrine is owed a name.
-
-There the doctrine failed.
-
-Here the doctrine did not fail enough to let her hate it.
-
-The cost arrived fully then. Not the sealed witness. Not the cold in her hands.
-Not the loss of office. A simpler, larger break.
-
-Sael could never return to the self that believed release was always mercy.
-
-That self had been sincere. That self had been useful. That self had recorded
-less than she noticed because she trusted that less could be kindness. It had
-not been evil. It had not been enough.
-
-That self did not burn. It remained as memory, intact and uninhabitable.
-
-Ives touched Sael's shoulder once, two fingers only, to move her through the
-hatch before the seam forgot permission.
-
-She went.
-
-The Pell's lock closed behind her by halves. First pressure. Then door. Then
-seal. Each function had to be named by Aven before it held.
+Ives brought his trailing foot over the lip of the hatch. He touched Sael's
+shoulder once, two fingers only. She pulled her robe clear.
 
 "Hatch," Aven said.
 
@@ -860,31 +600,74 @@ The outer pressure steadied.
 
 The ship answered with a low structural groan.
 
-Through the narrowing view, Sael saw Veyr on the station side. Tovan stood to
-his left. Ilet to his right. Behind them the west passage lost depth. Rooms
-unstacked themselves from memory: silence cells, service stair, lower nave,
-deep chapel, ledger access. They did not vanish. Vanishing would have been too
-simple. They became matter without enough function to call them back.
+Through the little port Sael saw Veyr on the station side. Tovan stood to his
+left. Ilet to his right. Behind them the passage lost depth. Silence cells,
+service stair, lower nave. The walls showed through one another until she could
+no longer tell which room a wall belonged to.
 
 Veyr lifted his hand.
 
-Not farewell.
-
-An acknowledgment entered into no ledger.
-
 Then the seam forgot it had ever been a door.
 
-The Pell lurched.
+The clamps let go. The Pell rolled away from the seam and the casing came half
+out of the cradle into Sael's lap.
 
-Sael fell against the witness casing. The sealed room inside her held. Lio's
-name stayed beside her own, distinct and heavy, while the ship turned toward
-the thread Ives had opened through the failed route.
+"Board seated," Aven said.
 
-The corridor received them without kindness.
+Ives drew the sensorium ring down over his temples. Aven ran him through the
+checks again. At first ship he answered lost without taking his eyes off the
+glass.
 
-It was narrow. It was costed. It was not clean.
+"Reserve tuned," Aven said.
 
-Behind them, the Narthex of Low Mercy paid in rooms.
+Rin pulled the key from their belt with their left hand and fitted it to the
+board. Their right cuff dripped on the deck between their boots.
 
-Ahead, the Black Horizon waited to see whether the living could carry one
-unburned witness farther than mercy had allowed.
+"Which feed?" they asked.
+
+"Ship's stores only. One pull. On my word."
+
+Aven called the bearing of the beacon. The white line went out to meet it and
+turned too soon.
+
+"Sael?"
+
+She knew the place by the pressure on her palm. At Tern Gate a small hand had
+been spread that wide against the metal. She let the terror in the arm around
+the child rise until she felt the turn.
+
+"There," she said.
+
+Ives caught the turn. "Lock."
+
+"Meaning-lock," Aven answered.
+
+"Burn."
+
+Rin turned the key.
+
+The green bar began to shorten. Under the deck the memory drive took up a low,
+uneven note. The line on the glass thickened. A strip of starlight opened in
+the port, so fine that at first Sael took it for a crack.
+
+The Pell entered the corridor.
+
+For an instant she could see the back of a door where the stars had been. The
+ship swung hard toward it. An access panel tore loose above Rin's shoulder. A
+bolt spun free and hung there turning.
+
+"Beacon," Aven said.
+
+Ives had both hands on the plate. Aven called the bearing again and this time
+he gave it back, a little ahead of them, correcting even as he spoke.
+
+The door slid to one side. Starlight scraped along the hull.
+
+Sael felt the pull slacken. Her fingers opened in relief.
+
+The door came back.
+
+She closed her hand on the strap. She knew now how much of the fear to let
+herself feel and how long to hold it before she told him to turn.
+
+The next time she told him before he asked.

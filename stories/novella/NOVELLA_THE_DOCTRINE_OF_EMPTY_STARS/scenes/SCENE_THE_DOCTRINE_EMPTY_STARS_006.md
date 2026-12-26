@@ -4,9 +4,9 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "Canticle Arithmetic"
 order: 6
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
 location: Outer silence cells and deep chapel, Narthex of Low Mercy
 tags:
@@ -19,9 +19,9 @@ tags:
   - full-resonance
 summary: "After marking the evacuation memory as held under irregularity, Sael questions Ives Mar in custody and hears a spare account of a failed evacuation before choosing a forbidden full resonance check at cost to her own anchor sequence."
 stakes:
-  summary: "If Sael accepts the edited surface without deeper audit, mercy may complete a coercion; if she performs full resonance, she makes the disputed witness part of herself."
+  summary: "Sael must decide whether to risk her own anchors to test the record she has already challenged."
   risk: "Ives may be using Sael to recover Canticle evidence, while Synod obedience may release a falsified offering as peace."
-  cost: "The forbidden check will imprint part of the witness memory onto Sael's anchor sequence before she knows what the memory contains."
+  cost: "Sael registers without an elder seal and accepts imprint. The hand answers before contact."
   level: high
   irreversibility: true
 knowledge_delta:
@@ -30,7 +30,7 @@ knowledge_delta:
     note: "Ives reduces the case to Tern Gate Station, one late evacuation corridor, the missing auxiliary Vesper, and a recovery order quietly closed."
   - entity: canticle_command_complicity
     change: reveal
-    note: "Ives does not present Canticle command as clean; the late corridor and closed recovery order remain part of the moral arithmetic."
+    note: "Ives admits command closed the search at the near edge and he took Pell in below reserve anyway."
   - entity: full_resonance_check
     change: reveal
     note: "A full resonance audit can test the edited surface but will let the witness memory imprint against the auditor's anchor sequence."
@@ -41,7 +41,7 @@ events:
   - id: story-0009-scene-006-event-001
     timestamp: T0+4 days
     summary: "Sael questions Ives Mar in the outer silence cells after marking the preserved evacuation memory as held under irregularity."
-    canon_tier: draft
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -49,22 +49,25 @@ events:
       - loc-0012
       - fact-0001
       - fact-0005
+      - loc-0017
+      - loc-0018
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md
   - id: story-0009-scene-006-event-002
     timestamp: T0+4 days
-    summary: "Ives gives Sael the minimal Canticle arithmetic of the failed evacuation without asking her to believe Canticle virtue."
-    canon_tier: draft
+    summary: "Ives owns the decision to continue after closure. Only after he gives his account does Sael disclose the splice."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
       - char-0012
       - fact-0001
       - fact-0005
+      - loc-0019
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md
   - id: story-0009-scene-006-event-003
     timestamp: T0+4 days
     summary: "Sael chooses to initiate a forbidden full resonance check, accepting anchor imprint as the cost of honest audit."
-    canon_tier: draft
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -91,15 +94,10 @@ pov_pressure:
   consequence_density: 5
 ---
 
-The outer silence cells were not built for prisoners.
+In the outer silence cells the water slots opened from both sides. A penitent
+could change their mind about being alone as easily as that.
 
-That made their new use worse, not better. A prison admitted its function. It
-kept bodies by force and taught its doors the grammar of refusal. The outer
-silence cells had been shaped for people who requested an hour without pleading
-voices before release. Their walls softened sound. Their water slots opened from
-both sides. Their thresholds remembered privacy, not judgment.
-
-For one dimming, three Canticle survivors had breathed behind them under Synod
+For two dimmings, three Canticle survivors had breathed behind them under Synod
 seal.
 
 Sael stood in the lower corridor with the deep chapel record in her hand and
@@ -120,13 +118,10 @@ wall light made its small adjustment across his face.
 
 "Yes, Elder."
 
-"Record only what can be borne without making the dead useful to fear."
+"Take the captain's statement. Record only what can be borne without making the
+dead useful to fear."
 
-No order to release. No order to conceal. No absolution.
-
-Sael had bowed because obedience still had a shape inside her, and because
-nothing in Veyr's instruction was false. That had become the difficulty with
-him. He rarely gave her a sentence she could reject cleanly.
+Sael had bowed. He rarely gave her a sentence she could reject cleanly.
 
 Tovan waited beside the first outer silence door. He had washed the pressure mark
 on his palm and bound it in gray cloth. The bandage had already begun to lose
@@ -148,19 +143,9 @@ the same body.
 
 "The claim must be recorded."
 
-Tovan did not ask whose claim. The Canticle captain's presence had made a claim
-the moment he entered through the maintenance seam and recognized the thrum in
-the wall. The edited surface had made another. The station itself had a claim,
-too: not to be loaded with indefinite witness until its lower rooms forgot how
-to return. None of those claims canceled another.
-
 Sael pressed the slate against her ribs. "Is he coherent?"
 
-"Enough to resent water."
-
-"That is not an anchor state."
-
-"No." Tovan glanced at the door. "But it is a state."
+"He can keep water down now. Ask him before he tires."
 
 The cell's pressure line held steady. On the other side, someone breathed in the
 controlled rhythm of a pilot keeping nausea from becoming panic. The outer
@@ -174,12 +159,10 @@ Sael set two fingers to the door mark.
 The door considered the word. It had been taught silence, not interrogation.
 Then the seal recognized the lower slate and opened by the width of her hand.
 
-Ives Mar sat on the floor with his back to the white wall, knees drawn up, hands
-open where Sael could see them. His helmet lay beside him. Someone had cleaned
-the blood from beneath his nose, but not completely. A dry line remained in the
-crease above his mouth, dark as an unfinished mark. His Canticle jacket had been
-removed. Without armor he looked less like an invader and more like a man who
-had spent too much of himself on a door that was not there anymore.
+Ives Mar sat against the white wall with his knees drawn up, hands open where
+Sael could see them. His helmet lay beside him. Someone had cleaned the blood
+from beneath his nose. A dry line remained in the crease above his mouth, dark
+as an unfinished mark.
 
 The first officer slept against the far wall, or had been placed in the shape of
 sleep. Their hands twitched at intervals against the floor, counting controls.
@@ -190,33 +173,11 @@ Ives watched her watch them.
 
 "No names?" he asked.
 
-"Not unless offered cleanly."
+"Only if they offer them."
 
-"Your elder's kindness has rules."
-
-"All kindness that survives use has rules."
-
-He looked away first. That gave her no pleasure.
-
-Sael knelt outside the open line of the door, not crossing the threshold. It was
-not fear. It was procedure, and therefore also fear given useful bones. The cell
-was permitted to hold bodies under care. It was not permitted to become a room
-where opposing doctrines took shape around a wounded man.
-
-She set the slate across her knees.
+Sael knelt just outside the threshold and set the slate across her knees.
 
 "State your claim," she said.
-
-Ives laughed once through his nose. It cost him. The sound became a cough he
-held behind his teeth.
-
-"That is what you call it?"
-
-"Yes."
-
-"Efficient."
-
-"Necessary."
 
 He rubbed his thumb against the base of each finger on his right hand. Anchor
 sequence, abbreviated. Thumb to first finger. Thumb to second. The third touch
@@ -229,16 +190,10 @@ coat pocket. "Canticle recovery. Assignment closed. Claim active."
 
 "A closed assignment cannot claim active standing."
 
-"That is true on forms."
+"Then leave standing blank."
 
-"Forms are where claims survive the room."
-
-"Forms are also where they go to die quietly."
-
-Sael did not write that. She let the silence cell keep it instead.
-
-Ives leaned his head back against the wall. The posture should have looked like
-rest. It looked like rationing.
+Sael did. It gave her a small, unbecoming satisfaction to see how closely he
+watched the stylus.
 
 "What did you find in the chapel?" he asked.
 
@@ -248,9 +203,6 @@ rest. It looked like rationing.
 
 "State it."
 
-His mouth tightened. Exhaustion made anger slow across his face, more sediment
-than flame. Good. Flame would have been easier to dismiss.
-
 "One station," he said.
 
 Sael opened the first blank line.
@@ -259,20 +211,9 @@ Sael opened the first blank line.
 
 "Tern Gate."
 
-The slate took it. Not as proof. As pressure.
-
 "One station," Ives said again. "Outer ring already thinning. Families moved to
 evacuation tiers before the second corridor window. Canticle command had two
 routes and not enough memory weight for both."
-
-"That is more than one station."
-
-"That is the arithmetic that made it one station."
-
-Sael looked at him.
-
-He did not look triumphant. He did not look ashamed enough to be cleansed by it.
-He looked like a man reading numbers from the inside of a sealed room.
 
 "Go on," she said.
 
@@ -283,8 +224,6 @@ chance of clean return. Tern Gate got the second opening."
 "Canticle triage."
 
 "Yes."
-
-The admission came without defense. That made it heavier.
 
 "How late?" Sael asked.
 
@@ -306,11 +245,7 @@ by repetition.
 
 The survivor's lips moved.
 
-"Anchor," he repeated.
-
-No answer.
-
-He lowered his hand. His face did not change. Sael saw the cost of that too.
+He waited, hand raised, until the lips fell still. Then he lowered it.
 
 "The ship," she said.
 
@@ -322,20 +257,12 @@ It entered transmission range. Then it did not enter the return manifest."
 
 "Missing."
 
-"Those are often the same mercy."
+Sael had begun the downstroke of destroyed. She lifted the stylus.
 
-His eyes came back to her. "No."
+"What would you have if it broke up?"
 
-The word had no volume. It struck anyway.
-
-Sael held his gaze because looking down would have let him keep the force of it
-unchallenged. "No?"
-
-"Destroyed leaves wreckage. Wreckage remembers impact, heat, hull break, prayer,
-if there was time for prayer. Missing is an account with a hole in it. Holes
-keep charging interest."
-
-Canticle language, she thought. Ledger language wearing a different uniform.
+"A piece of hull that remembered the impact. A prayer in the metal, if anybody
+had time." He watched her erase the stroke. "We haven't got that."
 
 "And the recovery order?" she asked.
 
@@ -348,42 +275,40 @@ fourth finger did not answer at once.
 
 "Command."
 
-"That is not a person."
+"Where were you when the order reached you?"
 
-"No."
+"Three aboard. Captain, first officer, one more on the board. I had the first
+watch and my officer had the second. We were taking them short by then."
 
-"Then it is not a complete answer."
+"Captain. Where?"
 
-He gave her a tired look. "You asked for arithmetic."
+"At the near edge."
 
-"Arithmetic has authors."
+Sael drew the point of the stylus back to the empty space beside standing.
+"Then who sent you in?"
 
-"So does doctrine."
+The smaller survivor on the cot stirred. Ives waited for them to settle.
 
-The silence cell took the sentence and blunted it before it could become an
-argument. Sael was grateful. She disliked being grateful.
+"I took Pell in. We were below reserve for entry and I took her in anyway."
+
+She turned the slate so he could see the words as she wrote them. Only the
+statement showed.
+
+"Put my name there," he said. "You have it."
+
+Sael wrote Ives Mar beside the order to continue. He watched until she finished
+the last stroke. Sael turned the slate back.
 
 Ives looked at the sleeping officer, then at the cot. "We recovered three
-fragments before closure. Warning chime clipped before the rise. Passenger count
-by number. Hand on bulkhead near the recorder. No image. No full voice. Enough
-pattern to search. Not enough proof to move command against its own triage."
-
-Sael's hand stopped over the slate.
-
-Not because he had said anything new. He had given her those fragments in the
-service passage. But then he had been a breach, a weapon risk, a voice entering
-the rite. Now he was only a wounded claimant in a room built to keep last wishes
-from being crowded. The facts had less noise around them.
-
-That made them worse.
+fragments before closure. Warning chime clipped before the rise. Passenger
+count by number. Hand on bulkhead near the recorder. We could search on that
+pattern. I couldn't get command to reopen a triage decision on it."
 
 "Why close it?" she asked.
 
-"Officially?" His mouth moved around something that was not quite a smile.
-"Search density exceeded survivable return threshold. Continued recovery risked
-additional anchor loss without probable retrieval."
-
-It sounded like a clean sentence. It sounded like water over sealed stone.
+"Officially?" He gave her the wording at dictation speed. "Search density
+exceeded survivable return threshold. Continued recovery risked additional
+anchor loss without probable retrieval."
 
 "And unofficially?"
 
@@ -391,33 +316,16 @@ It sounded like a clean sentence. It sounded like water over sealed stone.
 missing ship makes families dangerous for years. A destroyed ship lets them
 build a wall."
 
-Sael wrote nothing.
+Sael rested the stylus across her knees.
 
-Ives watched her not write.
-
-"Do you hear me making Canticle holy?" he asked.
-
-"No."
-
-"Good. Don't."
-
-The instruction unsettled her more than a plea would have.
-
-He rested his head against the wall again. "My command triaged Tern Gate late.
-My command closed the recovery when proof got expensive. My Fleet would use that
-memory if we got it out. Hearings. Charges, route revisions, public grief, all
-the machinery. Veyr is not wrong about use."
+He leaned back against the wall and closed his eyes. "My command triaged Tern
+Gate late. My command closed the recovery when proof got expensive. My Fleet
+would use that memory if we got it out. Hearings. Charges, route revisions,
+public grief, all the machinery. Veyr is not wrong about use."
 
 He opened his eyes. "If we return with it, the first record will not begin as
 mourning unless someone forces the line. It will begin as chain of custody.
 Recovered material. Possible route evidence. Command will call that discipline."
-
-The honesty did not cleanse him. It only showed Sael where the dirt would enter
-the form.
-
-Sael's thumb tightened on the slate edge. Veyr's name in Ives's mouth should
-have felt like trespass. It felt instead like a tool set on a table between
-them.
 
 "Then why come?" she asked.
 
@@ -431,18 +339,18 @@ Ives closed his eyes.
 
 Sael did not write it. It had not been offered to her. It had escaped a wound.
 
-After a moment Ives opened his eyes again. "Someone had that memory. Someone
-edited it. Someone brought it here under a voluntary phrase. Maybe Synod hands.
-Maybe not at first. Maybe my people made the first clean absence and yours are
-only finishing it with better manners. I don't know."
+After a moment Ives opened his eyes again. "If somebody put an offering over
+what happened on that tier, I want to know what they had to take out to make it
+fit."
 
-That last sentence mattered. Sael felt it enter the cell and find a place to
-stand.
+"What makes you think anybody took anything out?"
 
-I don't know.
+"You have been here long enough to put me on a charge with my own command. You
+haven't once told me the memory was freely given."
 
-It was the first thing he had said that did not try to pull her toward his
-shape of the world.
+He looked at the back of her slate.
+
+"That's all I have."
 
 "You want the reliquary," she said.
 
@@ -459,10 +367,8 @@ closed."
 
 She looked at him sharply.
 
-He let the look land. "I want you to audit it honestly. If honest audit says the
-memory was offered freely after something ugly, I will still hate it. That will
-not make me right. If honest audit says it was coerced, then release completes
-the coercion. That will not make Canticle clean."
+"I want an honest audit. If they came to you after the Gate and offered it
+freely, I'll have to take that back to the families."
 
 Sael's pulse had begun to beat in the hand holding the slate. She placed that
 hand flat on her knee until it steadied.
@@ -473,62 +379,40 @@ hand flat on her knee until it steadied.
 
 "No."
 
-He accepted the correction without flinching. Perhaps he was too tired to defend
-his pride. Perhaps he had spent it elsewhere.
-
 Sael looked at the white wall behind him, at the water slot, at the door line
 that had opened for statement and would close for silence. The cell was doing
 its best with a function it had not been built to carry. So was she.
 
-"Surface resonance has already failed," she said.
+"There's a join in the count," she said.
 
 Ives went still.
 
-She should not have given him that. Not in those words. The slate seemed to
-warm in warning against her knee.
+"At ten. Whoever did it borrowed the breath under nine. I can feel the same
+knock against the rail under both."
 
-"Failed how?" he asked.
+"Then they took out a passenger."
 
-"Do not make my sentence useful before it is complete."
+"I said a breath."
 
 He shut his mouth.
 
-That obedience did not make him trustworthy. It made him disciplined. Sael was
-learning the difference mattered more than comfort.
+The correction had come easily. She wished she had been half as quick with
+herself when she heard the name.
 
-She went on because she had begun and because stopping there would be a more
-elegant dishonesty than speaking. "A surface check can show an irregularity. It
-cannot tell whether the edit hides refusal, route data, panic, or a petition
-damaged before arrival. It cannot tell whether release would be theft or mercy
-with an ugly history."
+"Someone worked on the surface," she said. "I don't know who. I don't know what
+was there before. And if the person on that tier came to us afterward and asked
+for release, nothing I've heard so far would tell me."
 
 "What can?"
 
 She did not answer at once.
 
-The forbidden thing did not look forbidden when named in her mind. That was part
-of its danger. It had no blade shape, no hidden appetite, no theatrical darkness.
-It was only a deeper procedure used where surface and custody could no longer
-bear the weight of ambiguity.
+She had copied the procedure often enough. In full resonance the auditor lent
+the memory coherence. For the length of the audit it could use the self as a
+room.
 
-Full resonance.
-
-Not witness in the ordinary sense. Witness kept the auditor near the edge of a
-memory, letting pressure and pattern report class, burden, consent, risk. Full
-resonance lowered the wall between the memory's surviving structure and the
-auditor's anchor sequence. The auditor did not merely observe. The auditor lent
-coherence. The memory used the self as a temporary room.
-
-Afterward, some part of the witness remained.
-
-Not a restored memory. Not a clean copy. Nothing so useful or so merciful. An
-imprint. A pressure under an anchor. A borrowed weight that could make one
-sentence in the self answer with another person's gravity.
-
-That was why acolytes were forbidden.
-
-That was why elders did not use it unless the alternative had become a cruelty
-with paperwork.
+And when it left, one sentence in that self might still answer with another
+person's weight.
 
 Ives watched her face and did not ask again.
 
@@ -540,9 +424,6 @@ Sael's own breathing came back too close.
 
 Ives said, "Can Veyr do it?"
 
-She heard the care in the question and almost hated him for it. He had not asked
-can you. He had not yet placed the cost in her hands.
-
 "Yes," she said.
 
 "Will he?"
@@ -550,64 +431,25 @@ can you. He had not yet placed the cost in her hands.
 Veyr's voice returned to her, gentle and exact: You will not make the dead
 useful to your doubt.
 
-The instruction was still right.
-
-That was the problem. A forbidden audit could become appetite. Sael could enter
-the memory because doubt wanted proof, because Ives wanted evidence, because
-the first crack in faith often mistook itself for honesty when it was only
-hunger turned around.
-
-But obedience could become appetite too. The appetite for being clean. The
-appetite for letting an elder decide where the weight belonged. The appetite for
-keeping her own anchors uncontaminated while a child's hand kept striking the
-same metal inside a polished lie.
+If he would do it she could be upstairs by the time the water ran out of the
+basin. She could eat, sleep a whole night, wake with four answers she knew.
 
 "I do not know," she said.
 
-Ives nodded once.
+"Then ask the memory."
 
-The nod carried no victory. If anything, it cost him hope.
+"You came here for evidence. Will you put my name on the list of people you
+used to get it?"
 
-"Then ask the memory," he said.
-
-"That is what you want."
-
-"Yes."
-
-"That does not make it honest."
-
-"No."
-
-"You may be using me."
-
-"Yes."
-
-Again the answer came without defense.
-
-Sael looked at him then, really looked. His face held no clean courage for her
-to admire. His eyes were red from corridor sickness and inadequate sleep. His
-hands still lay open because a closed fist inside a cell would become an
-argument. He had broken into her station, frightened her rite, brought weapons
-beside penitents, and carried a claim his own command had set down when the
-numbers became inconvenient.
-
-He was not a hero.
-
-That did not make his arithmetic false.
+He looked down at his hands. "Yes."
 
 "If I perform full resonance," she said, "the memory will touch my anchors."
 
 "I know."
 
-"You know as a pilot knows cost in another body."
+"Which one did you think I could spare?"
 
-He flinched then. Slightly. Enough.
-
-"Yes," he said.
-
-"If it carries fear, I will carry pressure from fear."
-
-"Yes."
+He rubbed the base of his fourth finger. "I didn't get that far."
 
 "If it carries a name, the name may answer where my own doctrine should."
 
@@ -618,37 +460,20 @@ His gaze dropped to her hands.
 "If the surface has been prepared to steer an auditor, it may try to use me as
 well."
 
-That possibility had not occurred to him cleanly. She saw it enter. She saw him
-do the arithmetic and fail to make the sum smaller.
-
 "Then don't," he said.
 
-The words were quiet.
-
-Sael did not understand them at first.
-
-Ives swallowed. "Don't do it because I ask. Don't do it because I came through a
-wall and bled near your chapel and said a ship name with enough damage in my
-voice. If that is what this is, don't."
-
-For the first time since the breach, he sounded angry at her.
-
-No. Not at her.
-
-At the machinery that could turn even refusal into leverage.
+"Leave my ship out of it," Ives said. "If you go down there because you heard
+the way I said Vesper, don't go."
 
 "What should I do instead?" she asked.
 
 "Audit your own record."
 
-The cell held that.
-
 He leaned forward by a fraction. It made his outline less certain. He corrected
 himself with an anchor touch against his sternum.
 
-"You marked something," he said. "You don't have to tell me what. You marked it
-because the memory did not match its label. Audit that. Not Canticle. Not Synod.
-Not me. Your mark."
+"You must have marked the join before you came here. You were careful enough
+with what you wrote against me. Do the same for your own line."
 
 Sael looked down at the slate.
 
@@ -656,10 +481,7 @@ Held under irregularity.
 
 Cause: edited surface.
 
-Her own mark. Her own hand. Not Veyr's argument. Not Ives's claim. Not the
-Canticle Fleet's hunger for proof or the Synod's hunger for lightness. A line
-she had opened because the room was kind and the kindness could have completed
-the edit.
+The mark was hers. She had opened the line before she had heard of Vesper.
 
 She closed the slate.
 
@@ -667,11 +489,10 @@ She closed the slate.
 
 Ives did not move.
 
-It was Tovan, outside the cell, who drew a short breath.
+Behind her Tovan drew a short breath.
 
-Sael had forgotten he stood close enough to hear if the cell chose not to soften
-a word. Or perhaps the station had let him hear because the decision had become
-too heavy for one witness.
+She had forgotten how close he stood. The cell could soften what Ives said. Her
+own words had reached Tovan as plainly as if she had turned to tell him.
 
 Ives said, "You are not authorized."
 
@@ -683,75 +504,39 @@ Ives said, "You are not authorized."
 
 "Your anchors may not come back clean."
 
-"They are already not clean."
-
-That was not rebellion. She knew it as she said it. Rebellion would have been
-larger, warmer, easier to mistake for courage. This was smaller and colder. A
-ledger correction. A refusal to let a false category do work because it had been
-given a gentle room.
+"The fourth one catches every time I say it."
 
 Ives bowed his head.
 
-Not gratitude. She would have refused gratitude.
-
-It looked like a man making space for a cost he could not pay.
-
 "Sael," Tovan said from the corridor.
 
-She stood before she answered. Her knees complained after the long kneel. The
-complaint steadied her. Bodies were honest in ways doctrine tried to teach and
-institutions often forgot.
+"Silence," she told the door. The narrow opening closed.
+
+She stood slowly. Pain came back into her knees.
 
 At the cell door, Tovan blocked her without touching her.
 
-"You cannot take him with you," he said.
+"Does the seal give you leave to do that?"
 
-"I know."
+"It gave me leave to take a statement."
 
-"You cannot take his account as proof."
+"Then I have to call him."
 
-"I know."
+She looked at the strip of gray cloth around his hand. She knew where to catch
+the sleeve above it.
 
-"You cannot make Veyr's delay into permission."
+"I won't stop you, Tovan."
 
-That one struck.
+"And when he asks how far you'd got before I called?"
 
-Sael held the slate against her ribs. "I know."
+"Tell him where you saw me last."
 
-Tovan looked at the closed door line, then at her. His bandaged palm flexed once.
+He put his good hand to the door mark. For a moment she thought he was going to
+summon Veyr with her still beside him.
 
-"Then what is this?"
-
-She wanted a better answer than the one she had. A doctrinal answer. A line with
-the old architecture under it. Instead she had only the weight of the mark she
-had made.
-
-"A record trying not to lie," she said.
-
-Tovan's face changed by almost nothing.
-
-"That can become pride."
-
-"Yes."
-
-"It can become harm."
-
-"Yes."
-
-"It can also become obedience by a longer road," he said.
-
-Sael looked at him.
-
-Tovan lowered his bound hand. "I do not know which. That is why I am afraid."
+"I'll have to tell him I moved," he said.
 
 He stepped aside.
-
-The corridor beyond him seemed longer than before. The Narthex had not changed
-its architecture. It had changed her relation to distance. Above lay Veyr and
-the release chapel and the folio where Lio's name bent a page. Behind lay Ives
-Mar and two Canticle survivors, their failed anchor checks breathing inside a
-room designed for consent. Below waited the deep chapel, clean and kind and no
-longer innocent to her.
 
 Sael went down.
 
@@ -764,16 +549,8 @@ left palm, exact and cool.
 
 At the first landing, she stopped.
 
-Not from doubt. Doubt had followed her from the first ledger line. This was
-calculation.
-
-Full resonance required three permissions in ordinary practice: custodial hold,
-elder authorization, and auditor anchor registration. She had the first. She did
-not have the second. The third was the cost. It could not be borrowed. It could
-not be assigned to a room or a doctrine or a superior whose voice made pain
-orderly.
-
-Auditor anchor registration.
+Full resonance required a custodial hold, an elder's authorization and the
+auditor's anchors. She had the first. The space for the second was still empty.
 
 The phrase had once seemed dry to her. Now it looked like a door with her name
 on it.
@@ -789,8 +566,6 @@ had taught them attention.
 
 The casing rested on the bed under hold.
 
-No stain. No visible wrongness. The chamber was still almost kind.
-
 Sael washed her hands. The basin accepted sweat, slate dust, the faint metal
 trace from the outer cell door. It kept none of them. When the water drained,
 her fingers looked too clean for what they intended.
@@ -801,21 +576,16 @@ Held under irregularity.
 
 Cause: edited surface.
 
-A third blank opened because she touched it with intent.
+She touched the audit mark.
 
 Audit class.
 
-Sael did not press the first mark. Surface review. It would be lawful, careful,
-inadequate.
-
-She did not press the second. Elder referral. It would be obedient, careful,
-inadequate for the thing that had already happened in her own record.
-
-She pressed the third.
+Her thumb passed over surface review and elder referral. She pressed the third
+mark.
 
 Full resonance.
 
-The chapel floor lowered by a fraction. Not warning. Accounting.
+The chapel floor lowered a fraction.
 
 A new line opened beneath the audit mark.
 
@@ -834,28 +604,21 @@ The word entered like appetite.
 
 Sael lifted her thumb.
 
-She did not falsify Veyr's seal. She did not enter authorization where none had
-been given. That would have made the record lie before the memory had a chance
-to answer.
+The seal stayed blank.
 
-Instead she touched the line below, the one no unauthorized hand was meant to
-open.
+Below it lay the gray space, just the width of her thumb.
 
 Auditor assumes cost.
 
-The slate woke beneath her fingers.
+Whose hand will you look for if I do?
 
-This was the forbidden path. Not hidden. Not dramatic. Only narrow, old, and
-left in the procedure because sometimes every authorized answer arrived too late
-or too clean. An auditor could assume cost without elder seal. The record would
-not call it lawful. It would call it attributable.
+Veyr had waited for her to take her hand away that day. She remembered how much
+longer it had taken her to work out why.
 
-Attributable was a hard word. It meant no doctrine would carry the weight for
-her.
+Sael pressed down.
 
-Sael pressed her thumb to the cost line.
-
-The slate opened her anchor registration.
+The slate opened her anchor registration. Her name would go to Veyr with the
+empty space above it.
 
 Name.
 
@@ -880,24 +643,12 @@ Doctrine.
 
 Sael closed her eyes.
 
-The old line waited. It had not abandoned her. That was the grief of it. She
-still believed it, though belief no longer made it a floor.
-
 "A burden set down is not betrayal."
 
 The reliquary answered.
 
-No vision opened. No corridor unfolded. The full resonance had not begun. The
-casing remained sealed on the release bed, and Sael's hands were not in the
-contact grooves.
-
-But the witness memory had heard the shape of her anchors.
-
-Pressure moved under the fourth line.
-
-Not enough to break it. Not enough to replace it. A small palm against metal,
-wide-fingered and cold through condensation, settled beneath the word burden as
-if it had found the first place in her that could bear weight.
+Her hands were still clear of the contact grooves. Under the word burden a
+small palm settled against metal, wide-fingered and cold through condensation.
 
 Sael opened her eyes.
 
@@ -905,17 +656,10 @@ The slate had recorded the registration.
 
 Auditor: Sael Orro.
 
-Authorization: assumed.
+Elder authorization: absent.
 
 Cost: anchor imprint accepted.
-
-The letters held steady. They did not ask whether she was brave. They did not
-ask whether she was faithful. They only made her accountable.
 
 Inside the casing, the hand struck once.
 
 This time Sael felt it answer from within her own sequence.
-
-The audit had not started.
-
-The cost had.

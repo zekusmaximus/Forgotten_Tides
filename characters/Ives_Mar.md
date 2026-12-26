@@ -8,7 +8,7 @@ tags:
   - recovery
   - black-horizon
 summary_50: Canticle Fleet recovery captain who enters the Black Horizon to recover proof of a failed evacuation.
-summary_200: Ives Mar is a Canticle Fleet recovery captain assigned to a closed evacuation case whose last evidence appears inside Obsidian Synod territory. He enters the Black Horizon with depleted anchor reserves and a practical distrust of institutions, seeking proof rather than revenge.
+summary_200: Ives Mar is a Canticle Fleet recovery captain who takes Pell into the Black Horizon below reserve after command closes the Vesper search. He loses his first ship's name before departure and orders a burn of ship's stores. His signed limits on use can be overruled.
 cross_refs:
   characters:
     - char-0011
@@ -43,14 +43,14 @@ continuity:
   invariants:
     - Operates under Canticle discipline but does not idealize Canticle command.
     - Wants recoverable truth, not conquest of Synod territory.
-    - Enters the Black Horizon with limited anchor margin.
+    - The brass rail survives the loss of his first ship's name. The name remains lost.
   watchlist:
     - Do not make Ives a swaggering military hero; the setting demands exhausted competence.
     - Keep his distrust of Sael active until she pays a visible cost.
 metadata:
   status: speculative
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-06-22T00:00:00.000Z'
+  modified: '2026-12-26T00:00:00.000Z'
 ---
 
 # Ives Mar

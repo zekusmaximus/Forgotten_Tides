@@ -4,9 +4,9 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "Full Resonance"
 order: 7
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
 location: Deep chapel, Narthex of Low Mercy
 tags:
@@ -18,23 +18,20 @@ tags:
   - witness-memory
   - full-resonance
   - anchor-imprint
-summary: "Sael performs the forbidden full resonance audit and learns the preserved memory came from evacuees taken after a corridor collapse, their fear retained to stabilize a Black Horizon route."
+summary: "Inside an unidentified adult's account of Tern Gate, Sael hears a refusal beneath the donor phrase and voices linking fear to a failing line. She leaves the audit with Lio's name in her anchors."
 stakes:
   summary: "If Sael completes the audit, the witness memory can answer past its edited surface, but it will use her anchor sequence as temporary shelter."
   risk: "The memory may imprint fear, route pressure, or the child's name into Sael's own doctrine anchor before she can separate witness from self."
-  cost: "Sael learns the offering was coerced and exits the resonance carrying Lio's name inside her own mind."
+  cost: "Sael hears the adult refuse release. The child's name remains in her anchor sequence after she withdraws."
   level: high
   irreversibility: true
 knowledge_delta:
-  - entity: preserved_evacuation_memory
+  - entity: adult_refusal_under_donor_phrase
     change: reveal
-    note: "Full resonance shows evacuees taken after a corridor collapse rather than pilgrims entering Synod care willingly."
+    note: "The adult holding Lio refuses release. The donor phrase lies across that answer. Neither Lio's wishes nor the means of extraction are established."
   - entity: synod_fear_retention
     change: reveal
-    note: "The Synod did not erase the evacuees at once; it retained their fear because that fear continued to point toward home."
-  - entity: black_horizon_route_stabilization
-    change: reveal
-    note: "The audit reveals a Black Horizon route being stabilized by unwilling witness pressure."
+    note: "The adult hears Synod personnel delay relief because the line fades as the evacuees quiet."
   - entity: sael_anchor_imprint_lio
     change: reveal
     note: "Lio's name now answers from inside Sael's own anchor sequence rather than remaining only in the ledger."
@@ -42,7 +39,7 @@ events:
   - id: story-0009-scene-007-event-001
     timestamp: T0+4 days
     summary: "Sael begins the forbidden full resonance audit under assumed cost in the deep chapel."
-    canon_tier: draft
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -54,8 +51,8 @@ events:
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md
   - id: story-0009-scene-007-event-002
     timestamp: T0+4 days
-    summary: "The witness memory reveals evacuees taken after the Tern Gate evacuation corridor collapsed rather than voluntary pilgrims offering release."
-    canon_tier: draft
+    summary: "The adult remembers the collapse on the boarding tier, emergency aid and a later silence cell. The intervening transfer is missing."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -63,11 +60,14 @@ events:
       - fact-0001
       - fact-0005
       - mech-0002
+      - char-0049
+      - loc-0017
+      - loc-0018
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md
   - id: story-0009-scene-007-event-003
     timestamp: T0+4 days
-    summary: "Sael learns the Synod retained evacuee fear as navigational pressure for a Black Horizon route and leaves resonance carrying Lio's name in her anchors."
-    canon_tier: draft
+    summary: "Sael records the adult's refusal, suspects route use and leaves resonance with Lio's name beneath her own."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -76,6 +76,8 @@ events:
       - fact-0005
       - mech-0001
       - mech-0003
+      - char-0049
+      - loc-0017
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md
 moral_actions:
   - actor: Sael Orro
@@ -83,7 +85,7 @@ moral_actions:
     direction: mixed
     weight: 4
   - actor: Obsidian Synod
-    action: "takes corridor-collapse evacuees into custody and retains their fear as navigational pressure before release"
+    action: "delays relief for evacuees while their fear holds a line"
     direction: harm
     weight: 4
   - actor: Canticle command
@@ -95,53 +97,34 @@ pov_pressure:
   consequence_density: 5
 ---
 
-The full resonance did not begin with vision.
+Before full resonance could begin, the room asked Sael if she was still willing
+to be the room.
 
-It began with the room asking Sael whether she was still willing to be the room.
-
-The question had no voice. The deep chapel did not speak. It adjusted. The seven
-chalk lines around the release bed darkened by a shade her eyes could barely
-hold, and the lower slate warmed under its own marks.
+Seven chalk lines darkened around the release bed. In its slot the lower slate
+warmed.
 
 Full resonance.
 
 Auditor: Sael Orro.
 
-Authorization: assumed.
+Elder authorization: absent.
 
 Cost: anchor imprint accepted.
-
-The letters did not tremble. Procedure had done its one cold mercy: it had made
-her disobedience exact.
-
-Sael stood beside the release bed with her hands too clean from the basin and
-the witness memory answering beneath the fourth line of herself. The casing
-remained sealed. Veyr's authorization was absent. Ives Mar was sealed above in a
-cell built for silence, not victory. Tovan had let her pass because fear could
-be honest even when obedience could not help.
-
-None of them could enter this cost for her.
 
 She checked the chapel before touching the reliquary. White floor. Soft black
 walls. Basin drained. Low bed holding the black casing in its slight inward
 flex. Dust along the lower seam, still gathered in the crescent the memory had
 taught it to keep.
 
-No ugliness had arrived to excuse her.
-
-That remained the worst part.
-
-Sael set the lower slate into its wall slot and opened the audit field with two
+Sael reached to the slate in its wall slot and opened the audit field with two
 fingers.
 
 The slate gave one new line.
 
 Contact.
 
-She did not remove her gloves. Full resonance did not require skin. It required
-sequence. Skin could lie about courage. Sequence could not. The memory had
-already heard the doorways by which Sael called herself back from pressure:
-name, station, office, doctrine.
+Sael drew on the gloves, working each finger down to the seam. The memory had
+already heard the sequence by which she called herself back from pressure.
 
 She put her left hand into the first contact groove.
 
@@ -151,15 +134,9 @@ She put her right hand into the second.
 
 The reliquary took both hands as if it had been waiting for the shape of them.
 
-At surface resonance, the casing had answered with pressure. Corridor wall.
-Warning chime. Breath. Palm. It had remained an object outside her, a burden she
-could measure and refuse or hold.
-
-Now the pressure entered and did not stop at her palms.
-
-It moved through the small bones of her wrists, up her forearms, into the
-hinges of her elbows. It did not hurt. Pain would have made the boundary cleaner.
-This was weight learning where it could rest.
+At surface resonance the pressure had stopped at her palms. Now it moved
+through the small bones of her wrists, up her forearms, into the hinges of her
+elbows.
 
 Sael breathed once.
 
@@ -174,23 +151,18 @@ a second pressure moved, too small to be a full name, too exact to be noise.
 
 Lio.
 
-Not spoken. Not yet. Settled.
-
 Sael did not pull away.
 
 "Station."
 
 Narthex of Low Mercy.
 
-The black walls drew the sentence inward. The room remembered itself just enough
-to remain available, just enough to know it had agreed to hold what Sael could
-not hold alone.
+The black walls drew the sentence inward.
 
 Beneath station came another place.
 
-Not a name at first. An edge. A boarding tier losing its line. A floor whose
-painted arrows still pointed toward evacuation after the floor itself had begun
-to forget level.
+An edge. A boarding tier losing its line. A floor whose painted arrows still
+pointed toward evacuation after the floor itself had begun to forget level.
 
 Tern Gate.
 
@@ -202,9 +174,7 @@ Keeper of release ledgers.
 
 This time the memory answered with a hand gripping a bulkhead rail, knuckles
 wide, adult, trying to keep a smaller body pressed between hip and wall while
-other bodies leaned in the same direction. Not a pilgrim's hand. Not the open
-palms of someone walking toward release. An evacuee's hand, blunt with duty and
-condensation.
+other bodies leaned in the same direction.
 
 Sael kept her breath slow.
 
@@ -214,33 +184,18 @@ For one breath the chapel waited with her.
 
 A burden set down is not betrayal.
 
-The old sentence arrived.
-
-She still believed it.
-
-That was what let the memory enter.
-
-The edited surface rose first, smooth and obedient.
+The edited surface rose first. A breath caught twice in the count, then twice
+again.
 
 I set down what no longer carries me.
 
-Surface resonance had shown Sael the seam. Full resonance asked what sequence
-the seam had been made to hide.
-
-The donor phrase spread across Sael's doctrine anchor like a cloth laid over a
-table. It was beautiful in the way a perfectly finished seam could be beautiful
-until someone noticed the flesh held shut beneath it. The phrase sought the old
-shape in her: burden, set down, not betrayal. It knew where to fit because the
-person who had laid it over the memory had known Synod language well enough to
-make mercy answer itself.
+The syllable came loose on carries. It fitted itself to the place where the
+word burden still pressed against her ribs. She could almost finish the phrase
+for whoever had begun it.
 
 Sael let the phrase touch her doctrine.
 
 She did not accept it.
-
-The audit was not an argument. It was a room. A room did not win against the
-things placed inside it. It held them apart long enough for relation to show
-weight.
 
 "Held under irregularity," she said.
 
@@ -254,15 +209,12 @@ The child's hand struck the bulkhead.
 
 Full resonance opened.
 
-Not like a door. Doors were agreements between one side and another. This was a
-wall remembering it had been made from pressure before it had been made from
-matter.
+Sael felt the white floor under her slippers. Under the adult's left hand a
+rail went slick with the sweat of the people ahead. Someone had wound a strip
+of an evacuation notice around the rail for purchase. She could read the
+station name between two fingers.
 
-Sael stood in the deep chapel.
-
-Sael stood in Tern Gate Station.
-
-Both were true enough to be dangerous.
+Tern Gate.
 
 The evacuation tier had already begun to lose the difference between wall and
 floor. Painted lane marks curled at the edges. A gate light flashed amber, then
@@ -276,36 +228,27 @@ Passengers without anchor training, hands on rail.
 
 Children counted by guardian.
 
-The voice was not cruel. That mattered. It was trained and hoarse and late. It
-had been speaking too long into too much fear. It kept refusing to break because
-if it broke the line would become a crowd, and if the crowd surged the corridor
-mouth would take bodies without meaning.
+The voice went hoarse on guardian. Sael could hear how long it had been
+speaking and how close the line was to becoming a crowd.
 
-Canticle discipline, doing what discipline did when mercy had become arithmetic.
-
-The person whose memory Sael occupied stood three bodies back from the gate,
-left hand on the rail, right arm around a child. The child's hair was damp
-against their sleeve. Sael did not see the face. The audit gave her pressure, not
-ownership. She felt only the body weight tucked under the adult's ribs, the small
-shoulder sharp through fabric, the child's right hand reaching past the adult's
-hip to press against the bulkhead.
+Three bodies back from the gate, the adult had their left hand on the rail,
+their right arm around a child. Damp hair against a sleeve. A small shoulder
+sharp through fabric. The child's right hand reached past the adult's hip and
+pressed against the bulkhead.
 
 The station shuddered.
 
 The lane marks lifted from the floor like threads in water. Someone screamed
 once and bit the sound in half because the children were listening.
 
-The corridor mouth opened at the end of the tier.
-
-It was not a tunnel. Sael knew that even inside the memory. It was a region of
-spacetime being forced to remember a path strongly enough for matter to follow.
-Its edges thickened and thinned around the Canticle pilots' attention. Beyond it,
-the auxiliary waited half-real in the bright pressure of departure.
+The corridor mouth opened at the end of the tier. For an instant the adult
+could see down the length of the rail to a ship hanging in bright pressure
+beyond it. A name on a hull plate came clear between two shoulders.
 
 Vesper.
 
-The name appeared on a hull plate for less than a breath before angle took it.
-Not enough for reverence. Enough for record.
+The taller shoulder moved. The adult rose on tiptoe and the rail drove hard
+into their hip. All they could see now was the back of a coat.
 
 The boarding line moved.
 
@@ -321,14 +264,9 @@ The adult whose memory held Sael lifted the child as the line compressed. A
 woman ahead of them turned to ask whether another tier had been cleared, but her
 question lost its last word when the corridor mouth raveled.
 
-Raveling did not sound like tearing.
-
-It sounded like the station forgetting what a destination was.
-
 The gate light went white and stayed white. The floor dropped without moving.
-People leaned toward the corridor and away from it at the same time. The Vesper's
-hull plate stretched into unreadable letters. A Canticle crewman at the threshold
-shouted a number, not a name, and the number came back wrong.
+The coat swung away. A Canticle crewman at the threshold shouted a number, and
+the number came back wrong.
 
 Nineteen.
 
@@ -346,16 +284,12 @@ Nineteen.
 
 "It will not."
 
-The sentences came broken by alarm, by static, by the memory's own protection
-around what could not be borne cleanly. Sael did not know who spoke. She did not
-make the voices useful. The audit was not for blame beyond what it could hold.
+The adult cupped a hand over the child's nearer ear. The alarm got in through
+the bones of the wrist.
 
 The child under the adult's arm twisted.
 
 "Hold Lio's hand," the adult said.
-
-The words came from inside the memory, not from the polished surface. They were
-not donor language. They were instruction given too late and with love under it.
 
 The child reached.
 
@@ -363,40 +297,21 @@ Small palm. Bulkhead condensation. Five fingers spread wide.
 
 The corridor collapsed.
 
-The deep chapel lurched under Sael's feet though the chapel had not moved. The
-chalk lines around the release bed bent inward. Her hands locked in the contact
-grooves.
+In the deep chapel her hands locked in the grooves.
 
-For a moment, meaning failed before matter.
+The woman ahead turned about, a mouth open on the first sound of a name. At the
+threshold the crewman's hand went back and forth between two levers. The adult
+holding Lio remembered the child's weight before remembering why the weight
+mattered.
 
-Names went first.
+Before the words came back, fear gave the adult a direction. Sael felt it pull
+through the arm around Lio. Child to guardian, guardian to exit, exit to
+station, station to home already failing behind them.
 
-Not all of them. Not dramatically. A woman in the line turned toward someone she
-loved and opened her mouth around an absence where address should have been. A
-Canticle crewman reached for a control and forgot whether the lever opened,
-sealed, or confessed. The adult holding Lio remembered the child's weight before
-remembering why the weight mattered.
-
-Then fear did what fear did best.
-
-It pointed.
-
-Not as doctrine. Not as a law on a slate. As a body under pressure. Fear found
-the relation that mattered before language returned: child to guardian, guardian
-to exit, exit to station, station to home already failing behind them. The
-adult's terror made a line through the collapse because terror still knew what
-it could not bear to lose.
-
-The Synod did not arrive in ceremony.
-
-That was the next truth, and it refused simplicity.
-
-Black-sealed figures entered through the broken pressure after the corridor
-mouth raveled. They did not chant. They did not laugh at the Canticle dead or
-the Canticle living. One knelt beside a man whose leg had lost certainty below
-the knee and bound him before asking anything. Another took a child from a
-woman who could no longer hold both breath and body. Someone passed water from a
-plain flask and spoke in a voice soft enough not to teach panic a larger room.
+Black-sealed figures came through the broken pressure. One knelt beside a man
+whose leg had lost certainty below the knee and bound him before asking
+anything. Another took a child from a woman who could no longer hold both
+breath and body. Someone passed water from a plain flask.
 
 "This way," the voice said. "Less sound. Less strain."
 
@@ -404,58 +319,42 @@ The adult holding Lio tried to ask whether the Vesper had cleared.
 
 The question would not form.
 
-The Synod figure touched two fingers to the adult's wrist, not unkindly.
+Two fingers settled on the adult's wrist.
 
 "You have survived the mouth," they said.
 
-Not: you are safe.
-
-Not: you are free.
-
-Sael felt the distinction enter her own blood.
-
-The evacuees were moved after the collapse. Not pilgrims walking into the
-Narthex with donor phrases in their mouths. Not penitents who had asked for
-silence before release. People with emergency bands still on their wrists.
-People carrying station dust in their hair and Vesper frost on their sleeves.
-People whose terror had not finished understanding that rescue and custody could
-use the same hand.
-
-The memory did not show the whole transfer. It had been cut there. But full
-resonance held relation where the surface had been made smooth, and relation had
-weight.
-
-Sael followed the pull through the edit.
-
-The donor phrase rose again.
+The fingers were still on the adult's wrist when the donor phrase came across
+them.
 
 I set down what no longer carries me.
 
-It tried to cover the passage between collapse and chapel. It tried to make the
-evacuees into pilgrims by removing the movement that had carried them. Sael felt
-the seam. Not with eyes. With the part of her anchor sequence the memory now used
-as floor.
+Then the same wrist under the child's cheek. The emergency band had worked
+around until the buckle was on the inside. It had left a little square of dents
+in the skin.
 
-"No," she whispered.
+Sael waited for the journey between those two touches.
 
-The deep chapel accepted the word because it was not denial. It was a boundary.
+She got the buckle again.
 
-The surface split along its polished absence.
+She let the interval go. The first thing she could place on the far side of it
+was the smell of water standing in a slot too long. She knew it from serving
+the silence cells. The cup had to be pushed the last finger's width from
+outside or the slot would stay open.
 
-Behind it was a silence cell.
+Lio slept against the adult's side. Across the cell someone with an evacuation
+band still on repeated the boarding count under their breath.
 
-Not the one above where Ives Mar breathed under custody. An older cell, or a
-cell like it, held in the witness memory by fear and not by architecture. The
-walls softened sound. The water slot opened from both sides. The threshold
-remembered privacy.
+Eight. Nine.
 
-The evacuees sat inside it anyway.
+The adult's throat tightened. Sael caught herself waiting to hear what belonged
+at ten.
 
-Lio slept against the adult's side with one fist still curled as if around a
-bulkhead that was no longer there. Across the cell, someone repeated a Canticle
-boarding count under their breath. Eight. Nine. Eleven. Twelve. The missing ten
-had a bevel around it. Sael recognized the shape from the edited surface and
-felt her stomach tighten.
+Eleven. Twelve.
+
+The person across the cell went on counting. Sael had wanted a stranger in a
+room full of hurt people to do a clerk's work for her.
+
+A cup scraped along the slot and stopped short.
 
 Outside the cell, Synod voices moved carefully.
 
@@ -469,99 +368,46 @@ Outside the cell, Synod voices moved carefully.
 
 "Yes."
 
-No one sounded pleased.
+A hand pushed the cup the last little way. The voices went soft at once.
 
-That, too, mattered.
+The adult eased their arm out from under Lio's cheek and pushed the cup back. The
+rim caught. Sael felt the strain of holding it there against the hand on the
+other side.
 
-The memory carried no spectacle of cruelty, no open appetite. The voices were
-tired, precise, and almost gentle. They belonged to people who had been taught,
-as Sael had been taught, that pain made weight and weight had to be handled with
-care.
-
-"If we quiet them fully, the line fades," one said.
+"If we quiet them fully, the line fades," one voice said.
 
 Another answered, lower, "Fear still points home."
 
-The words entered Sael's doctrine anchor and found the child's hand already
-there.
+The hand withdrew. Water ran over the adult's fingers.
 
-She understood before the memory showed her.
+Lio woke. The child reached for the wet hand and found the square of dents with
+a fingertip. In the adult's chest the boarding alarm began again, quite
+soundlessly, each beat lifting the child a little higher against the ribs.
 
-She wished she had not.
+"Hold it there," someone said outside. "We've got the turn."
 
-The next chamber was not a chapel. It had no bed, no chalk ring, no basin. It
-was a route room only in function, and the Narthex had kept its function sparse.
-A black table. A field of low pressure above it. Thin marks opened and closed
-across that field, none stable enough to become a map a mind could keep without
-damage.
+The adult drew the cup in. The slot shut.
 
-The Black Horizon lay beyond the marks.
+Sael strained to hear the next order. She knew what a line could mean in the
+Black Horizon. She wanted a bearing. A ship. A voice she knew.
 
-Not the whole of it. Not the secret at its far edge, not the thing the Synod had
-found or believed it had found among black-hole superclusters and time made
-uneven by forgetting. The audit did not open that door. It gave Sael only the
-part this memory had touched.
+Her right hand was twisting in the groove. The harder she listened the more the
+last voice acquired Veyr's careful way of speaking to a room where someone was
+asleep.
 
-A route.
+She loosened her hand. The likeness went.
 
-Unstable. Narrow. Refusing to remain itself.
+She had come to hear an answer to a question about release. She had very nearly
+put a man in the passage.
 
-Whenever the evacuees' fear thinned, the route thinned with it. Whenever Lio
-woke and reached for the adult, whenever the adult remembered the collapsed
-mouth and pulled the child close, the pressure line above the black table
-steadied by a fraction.
-
-Fear made relation.
-
-Relation made weight.
-
-Weight held a path where the Horizon wanted all paths to become less.
-
-Sael's hands hurt now. The contact grooves had borrowed pressure from her palms
-and did not return it cleanly. The deep chapel, the route room, and Tern Gate
-pressed through one another. White floor. Black table. Evacuation tier. Cell
-wall. Bulkhead. Child's hand.
-
-The audit wanted more.
-
-That was how appetite entered honest work. Not with greed, not with hunger that
-announced itself as hunger. With the reasonable desire to know enough. To know
-who gave the order. To know whether Veyr had known then or learned after. To
-know whether the Narthex had saved more than it stole, whether any of the
-evacuees later chose true release, whether Canticle command's late corridor had
-doomed them before Synod hands ever touched them.
-
-The memory tugged at her anchors as if those answers might lie one pressure
-deeper.
-
-Sael did not follow.
-
-Full resonance was not permission to become endless.
-
-She held to the audit field she had opened.
-
-Cause: edited surface.
-
-Question: offering status.
-
-Result.
-
-The memory answered by returning to the cell.
-
-The adult was awake. Lio was awake. The child did not cry. Sael hated that more
-than crying. Crying would have spent fear into air. Silence kept it dense.
+When the door opened the adult put the cup on the floor and held Lio closer.
 
 A Synod acolyte knelt at the threshold with a slate. Sael could not see the
-face. Perhaps the memory had not retained it. Perhaps the edit had removed it.
-Perhaps the face had never mattered to the fear.
+face.
 
 "You may set down what no longer carries you," the acolyte said.
 
-The adult looked past the slate to the corridor.
-
-Not toward mercy.
-
-Toward exit.
+The adult looked past the slate, down the length of the passage.
 
 "The Vesper," they said.
 
@@ -573,43 +419,24 @@ Toward exit.
 
 "Lio."
 
-The acolyte's hand moved on the slate.
+The acolyte lowered the slate.
 
-The child pressed closer to the adult's side.
+"Shall I enter your wish for release?"
+
+Lio reached across the adult's wrist toward the cup.
 
 "No," the adult said.
 
-The word was small, damaged, and present.
-
-The donor phrase returned over it.
+Sael felt the tongue lift behind the teeth. The sound still trembled in the
+adult's face when another voice came over it.
 
 I set down what no longer carries me.
 
-Now Sael heard what the surface had hidden. The phrase had not replaced an
-offering. It had been laid across a refusal that was too useful to erase at
-once and too dangerous to leave unshaped forever.
+That little fray on carries. She had been grateful for it.
 
-The Synod had preserved the fear because fear pointed home.
+She tried to lift her hands out of the grooves.
 
-It had preserved the witness because the route needed weight.
-
-It had not erased them at once because mercy, for a time, had been less useful
-than terror with a direction.
-
-The knowledge did not make the Canticle corridor early. It did not open the
-Vesper's manifest. It did not turn Ives Mar into a clean messenger or Veyr Anik
-into a monster waiting behind a gentle mouth. It did not prove that every release
-rite in the Narthex was false.
-
-It proved enough.
-
-Sael tried to withdraw.
-
-The memory held.
-
-Not with malice. That would have been simpler. It held because she had offered
-her anchor sequence as temporary room, and something in the memory had learned
-which part of the room could carry the child.
+Only her heels came up.
 
 Name.
 
@@ -617,10 +444,8 @@ Sael Orro.
 
 Lio.
 
-The second pressure rose under the first, no longer only settled beneath it. The
-name came with the bulkhead condensation, with the weight under the adult's arm,
-with the child's silence in the cell. Sael kept her own name above it by force
-of practice and nothing more romantic than practice.
+The second name rose with the weight under the adult's arm. She had one breath
+to get hers out first.
 
 "Sael Orro," she said aloud.
 
@@ -634,24 +459,14 @@ The station answered, reluctant and real.
 
 The lower slate warmed.
 
-Doctrine waited.
+"Doctrine."
 
-The memory waited with it.
-
-Sael knew the old sentence would not come back unchanged. Not because it was
-false. False things could be discarded. True things that had been used for harm
-had to be carried differently.
-
-She spoke it anyway.
+The first word stuck. She tried again.
 
 "A burden set down is not betrayal."
 
-Lio moved beneath burden.
-
-The child's name did not replace the doctrine. That would have been too merciful
-a damage, clear enough to mark as loss. It settled under the word and gave the
-word new gravity. From now on, every time Sael asked whether a burden could be
-set down, a child who had not offered fear would be there to answer.
+By the time she reached burden, Lio was there. She had to finish the sentence
+with those three letters in it.
 
 The contact grooves released her hands.
 
@@ -663,136 +478,53 @@ Then the black walls.
 
 Then the basin, dry and empty.
 
-Then the release bed with the casing still sealed on it, as if no corridor had
-collapsed, no cell had held evacuees awake in useful terror, no route line had
-steadied over a black table when a child remembered home.
+Then the release bed with the casing still sealed on it. She had the taste of
+water at the corner of her mouth. She had never seen the adult drink.
 
 Her knees had bent. She did not remember letting them. One hand still rested in
 the groove. The other lay flat against the side of the bed, fingers spread in a
 shape too small for her palm.
 
-She lifted that hand slowly.
-
-The shape remained in sensation after the motion ended.
-
-Small fingers.
-
-Wide spread.
-
-Cold metal.
-
-Lio.
-
-Sael closed her eyes before the room could become too kind again.
-
-She did not pray. She counted.
-
-Memory can burden the living.
-
-True.
-
-Witness can become captivity.
-
-True.
-
-Release can be mercy.
-
-True.
-
-An offering can be falsified.
-
-True.
-
-Fear can be preserved for use.
-
-Also true.
-
-The last sentence entered the others and made them heavier. It did not cancel
-them. That was the cruelty of a precise truth.
+She lifted that hand slowly. Her fingers straightened. She could still feel
+five small points of cold metal where her own fingertips could never have
+reached together.
 
 The lower slate opened without her touching it.
 
 Audit result.
 
-Sael stood carefully. Her legs obeyed, but not as things she owned without
-question. The full resonance had not taken an anchor cleanly away. It had done
-something less visible. It had added weight where a line used to answer fast.
+She made it to the wall with one hand trailing along the edge of the bed. At
+least the slate would take her voice. She could not have held a stylus.
 
-She crossed to the slate.
+"Tern Gate evacuation," she said. "Adult unidentified. In Synod custody after
+the collapse."
 
-Her handwriting would have shaken if the slate needed handwriting. It did not.
-It needed pressure and words.
+The slate took her words.
 
-She pressed the first result mark.
+"Asked whether to enter a wish for release. Answered no. Donor phrase laid over
+the answer."
 
-Offering status: coerced.
+The floor lowered under her heels. Sael waited for it to settle.
 
-The chapel floor lowered by a fraction.
+She could have stopped there. The adult had given her enough to prevent
+certification. Everything else would mean asking a question of Veyr.
 
-A second line opened.
+She gave the record the words that had come through the water slot. She took
+care to give them in sequence. The request to delay release. The line fading.
+The turn.
 
-Witness origin.
+"Possible route use," she said. "I could hear them from the cell."
 
-Sael's mouth tasted of cold metal.
+She took her finger off the slate and looked at the last line. It was a small
+mistake. Veyr would have caught it on the first reading.
 
-"Tern Gate evacuation," she said.
+She struck out I.
 
-The slate took the words.
-
-She did not add every image. Not the route room's black table. Not the exact
-shape of the child's silence. Not the adult's no repeated under the donor phrase.
-A record could become another use if it grew hungry for pain. But omission had
-already shown her its teeth. The line had to bear enough.
-
-She opened the third mark.
-
-Custody after corridor collapse.
-
-The slate accepted it.
-
-A fourth line opened, heavier than the others.
-
-Retained burden.
-
-Sael looked at the casing.
-
-The donor phrase lay silent now. The child did not strike the bulkhead. The
-memory had spent the force it could spend through her and returned to hold. That
-silence was not peace.
-
-"Fear retained as route pressure," she said.
-
-The deep chapel changed.
-
-Not dramatically. The walls did not crack. The bed did not throw the reliquary
-from itself. No alarm climbed the stair to summon Veyr by sound.
-
-The room simply became heavier than its design preferred.
-
-It had been built to hold burdens before release. It could hold a coerced
-witness. It could hold an irregularity. It could even, for a while, hold the
-record of institutional harm committed in the name of mercy.
-
-But this line altered function.
-
-The chapel now held proof that the Narthex had not merely received an edited
-memory. Somewhere in its order, someone had kept fear alive because fear gave
-the Black Horizon a path.
-
-The room did not know how to be light around that.
-
-Neither did Sael.
+"The adult could hear them from the cell."
 
 The slate opened one final field.
 
 Auditor cost.
-
-She almost laughed. The sound did not reach her throat. Procedure, with its
-merciless little mercy, had remembered to ask what the auditor had lost.
-
-Not lost, Sael corrected.
-
-Changed.
 
 She pressed the field.
 
@@ -801,81 +533,29 @@ Anchor imprint.
 Accepted was already there, recorded before contact. Now the field asked for
 class.
 
-Sael did not want to answer.
-
-That told her the answer.
-
 "Name-bearing," she said.
 
 The slate waited.
 
-It wanted the name.
+The field for a name opened. She could enter child-name present and leave it to
+Veyr to ask which child.
 
-Her first instinct was refusal. Names were hooks. Names gathered mass. Names
-made records heavier and gave institutions handles by which to lift the dead
-into use. She could mark child-name present. She could mark minor witness tether.
-She could leave Lio inside herself and keep the slate clean enough to protect
-the child from a process that would not know how to mourn before using.
-
-She had made that kind of mercy before.
-
-The name had bent a ledger page because she had written it where no name
-belonged.
-
-Now it bent her.
-
-Sael touched the slate with the edge of her thumb and spoke the smallest whole
-truth she could bear.
+She touched the slate with the edge of her thumb.
 
 "Lio."
 
-The deep chapel kept the name.
-
-So did she.
-
-For a moment nothing moved.
-
-Then somewhere above, beyond the lower stair, the Narthex corrected its light.
-The shift came down through walls trained to forget footsteps and through cells
-built for willing silence, past the sealed Canticle survivors and the bent
-maintenance seam and the release chapel where Veyr had completed real kindness
-under a breached roof.
-
-It reached the deep chapel as a pressure change, almost tender.
-
-The room had called an elder.
-
-Not with alarm. With weight.
+The light corrected overhead. A moment later the change reached her through the
+floor. The weight she had put on the slate had called an elder.
 
 Sael took her hand from the slate.
 
-She should have been afraid of Veyr coming down the stair. She was. She was also
-afraid that he would come calmly, that he would read every line and not deny it,
-that he would make sense around the horror without lying. She was afraid of how
-much of him might remain true.
-
-Above, no door opened yet.
-
-The interval belonged to her.
-
-She returned to the release bed and stood beside the reliquary. She did not
-touch it. The casing had used enough of her for one audit, and she had offered
-enough to know offering from taking.
+She knew how long it would take him to come down. She went back to the bed.
 
 "You are held," she told it.
 
-The words sounded inadequate.
+"Under seal," she added. "I have entered your answer."
 
-She tried again, not louder.
-
-"Not released."
-
-The casing gave no answer.
-
-That was allowed.
-
-Sael ran her anchors because she had to know what remained before anyone else
-entered and gave the damage a doctrine.
+She ran her anchors while there was still time to hear them alone.
 
 Name.
 
@@ -889,58 +569,26 @@ Name.
 
 Sael Orro.
 
-The child's name did not vanish. It stayed beneath, not claiming the line, not
-leaving it clean.
+Lio stayed beneath it.
 
 Station.
 
 Narthex of Low Mercy.
 
-For the first time, the station name hurt. Not because she hated it. Hate would
-have made the syllables simple. It hurt because the Narthex had been kind to her,
-had taught her precision, had released real burdens, had given silence to people
-who asked for silence, had taken coerced fear and made route pressure from it.
+For the first time the station name hurt. The Narthex had given silence to
+people who asked for it. Sael had carried water to them herself.
 
-All true.
+She tried to remember how often she had pushed a cup the last finger's width
+while someone on the other side was trying to keep the slot open.
 
 Office.
 
 Keeper of release ledgers.
 
-The office answered. Still hers. No elder had removed it yet. No record had
-crossed out the hand that made the mark.
+The office answered at once.
 
 Doctrine.
 
-Sael waited.
+She finished the fourth line. Lio stayed under burden.
 
-A burden set down is not betrayal.
-
-Lio settled beneath burden.
-
-Not accusation.
-
-Not forgiveness.
-
-Weight.
-
-Sael opened her eyes.
-
-The deep chapel remained clean. The black walls gave back rest. The basin stood
-empty. The release bed held the witness memory with exact care, and the lower
-slate kept its new lines without smoothing them.
-
-Footsteps began on the stair above.
-
-Slow. Measured. Familiar.
-
-Sael faced the door with her hands visible and empty. There was no triumph in
-her. No conversion clean enough to stand upright and call itself courage. Only a
-record that would not lie as easily as before, and a child's name inside the
-place where doctrine used to answer alone.
-
-The footsteps descended.
-
-The memory stayed held.
-
-Inside Sael, Lio did not become less.
+She knew the step on the stair. Sael turned to meet Veyr with her hands open.

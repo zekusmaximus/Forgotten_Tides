@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:17:57.852Z",
+  "generated": "2026-12-26T07:47:50.582Z",
   "nodes": [
     {
       "canonical_id": "char-0001",
@@ -396,6 +396,51 @@
       "canon_tier": "primary_canon",
       "source_weight": 110,
       "retrieval_role": "authoritative"
+    },
+    {
+      "canonical_id": "char-0045",
+      "type": "character",
+      "name": "Tovan",
+      "path": "characters/Tovan.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0046",
+      "type": "character",
+      "name": "Ilet",
+      "path": "characters/Ilet.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0047",
+      "type": "character",
+      "name": "Aven Tor",
+      "path": "characters/Aven_Tor.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0048",
+      "type": "character",
+      "name": "Rin",
+      "path": "characters/Rin.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "char-0049",
+      "type": "character",
+      "name": "Lio",
+      "path": "characters/Lio.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
     },
     {
       "canonical_id": "event-0001",
@@ -839,6 +884,33 @@
       "retrieval_role": "authoritative"
     },
     {
+      "canonical_id": "loc-0017",
+      "type": "location",
+      "name": "Tern Gate",
+      "path": "atlas/Tern_Gate.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "loc-0018",
+      "type": "location",
+      "name": "Vesper",
+      "path": "atlas/Vesper.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
+      "canonical_id": "loc-0019",
+      "type": "location",
+      "name": "Pell",
+      "path": "atlas/Pell.md",
+      "canon_tier": "speculative",
+      "source_weight": 60,
+      "retrieval_role": "exploratory"
+    },
+    {
       "canonical_id": "lore-0001",
       "type": "lore",
       "name": "COSMIC REGIONS",
@@ -1068,108 +1140,108 @@
       "type": "story",
       "name": "The Ledger of Lightness",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_002",
       "type": "story",
       "name": "The Outer Narthex Forgets Its Door",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_003",
       "type": "story",
       "name": "The Breach Without Trumpets",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_004",
       "type": "story",
       "name": "Veyr Names Mercy",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_004.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_005",
       "type": "story",
       "name": "The Deep Chapel",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_005.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_006",
       "type": "story",
       "name": "Canticle Arithmetic",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_007",
       "type": "story",
       "name": "Full Resonance",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_008",
       "type": "story",
       "name": "The Elder's Answer",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_009",
       "type": "story",
       "name": "Anchor Weather",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_009.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_010",
       "type": "story",
       "name": "The Rite of Empty Stars",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_011",
       "type": "story",
       "name": "The Costed Corridor",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "scene_the_doctrine_empty_stars_012",
       "type": "story",
       "name": "The First Heavy Thing",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md",
-      "canon_tier": "draft",
-      "source_weight": 55,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 100,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "screenplay_sample",
@@ -1266,9 +1338,9 @@
       "type": "story",
       "name": "The Doctrine of Empty Stars",
       "path": "stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md",
-      "canon_tier": "draft",
-      "source_weight": 65,
-      "retrieval_role": "active_draft"
+      "canon_tier": "primary_canon",
+      "source_weight": 110,
+      "retrieval_role": "authoritative"
     },
     {
       "canonical_id": "story-0010",
@@ -4451,6 +4523,211 @@
       ]
     },
     {
+      "from": "char-0045",
+      "to": "char-0011",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
+      "to": "char-0013",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
+      "to": "char-0046",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
+      "to": "fact-0005",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
+      "to": "loc-0012",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0045",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0046",
+      "to": "char-0013",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0046",
+      "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0046",
+      "to": "fact-0005",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0046",
+      "to": "loc-0012",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0046",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0047",
+      "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0047",
+      "to": "char-0048",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0047",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0047",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0047",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0048",
+      "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0048",
+      "to": "char-0047",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0048",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0048",
+      "to": "loc-0019",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0048",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "char-0049",
+      "to": "char-0011",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0049",
+      "to": "loc-0017",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "char-0049",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
       "from": "event-0001",
       "to": "mech-0001",
       "type": "involved_entities",
@@ -7103,6 +7380,145 @@
       ]
     },
     {
+      "from": "loc-0017",
+      "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0017",
+      "to": "char-0049",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0017",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0017",
+      "to": "loc-0018",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0017",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "loc-0018",
+      "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0018",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0018",
+      "to": "loc-0017",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0018",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "char-0011",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "char-0012",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "char-0047",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "char-0048",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "fact-0001",
+      "type": "factions",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "loc-0007",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "loc-0012",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "loc-0019",
+      "to": "story-0009",
+      "type": "stories",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
       "from": "lore-0003",
       "to": "fact-0002",
       "type": "factions",
@@ -7160,6 +7576,46 @@
     },
     {
       "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "char-0046",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "char-0047",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "char-0048",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "char-0049",
+      "type": "characters",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
       "to": "fact-0001",
       "type": "factions",
       "fields": [
@@ -7185,6 +7641,30 @@
     {
       "from": "lore-doctrine-empty-stars-continuity-brief",
       "to": "loc-0012",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "loc-0017",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "loc-0018",
+      "type": "locations",
+      "fields": [
+        "cross_refs"
+      ]
+    },
+    {
+      "from": "lore-doctrine-empty-stars-continuity-brief",
+      "to": "loc-0019",
       "type": "locations",
       "fields": [
         "cross_refs"
@@ -7796,6 +8276,51 @@
     },
     {
       "from": "story-0009",
+      "to": "char-0045",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "char-0046",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "char-0047",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "char-0048",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "char-0049",
+      "type": "characters",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
       "to": "fact-0001",
       "type": "factions",
       "fields": [
@@ -7824,6 +8349,33 @@
     {
       "from": "story-0009",
       "to": "loc-0012",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "loc-0017",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "loc-0018",
+      "type": "locations",
+      "fields": [
+        "cross_refs",
+        "references"
+      ]
+    },
+    {
+      "from": "story-0009",
+      "to": "loc-0019",
       "type": "locations",
       "fields": [
         "cross_refs",

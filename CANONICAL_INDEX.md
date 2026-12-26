@@ -1,6 +1,6 @@
 # Canonical Index
 
-This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-25T23:17:57.852Z
+This index lists canonical entities, their IDs, source paths, and retrieval roles. Generated: 2026-12-26T07:47:50.582Z
 
 ## Character
 - `char-0001` — Rell (`characters/Rell.md`)
@@ -47,6 +47,11 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0042` — Mira Calvent (`characters/Mira_Calvent.md`)
 - `char-0043` — Dorit Calvent (`characters/Dorit_Calvent.md`)
 - `char-0044` — Nell Tamm-Harrin (`characters/Nell_Tamm-Harrin.md`)
+- `char-0045` — Tovan (`characters/Tovan.md`)
+- `char-0046` — Ilet (`characters/Ilet.md`)
+- `char-0047` — Aven Tor (`characters/Aven_Tor.md`)
+- `char-0048` — Rin (`characters/Rin.md`)
+- `char-0049` — Lio (`characters/Lio.md`)
 
 ## Event
 - `event-0001` — The Archivist's Wake establishes memory corridor travel, anchor-loss consequences, memory stones, and conceptual decay as primary canon. (`data/timeline/events.yaml`)
@@ -102,6 +107,9 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `loc-0014` — Heavonly (`atlas/Heavonly.md`)
 - `loc-0015` — Skather-Ait pod (`atlas/Skather-Ait_Pod.md`)
 - `loc-0016` — H-37 Route Chart (`atlas/H_37_Route_Chart.md`)
+- `loc-0017` — Tern Gate (`atlas/Tern_Gate.md`)
+- `loc-0018` — Vesper (`atlas/Vesper.md`)
+- `loc-0019` — Pell (`atlas/Pell.md`)
 
 ## Lore
 - `lore-0001` — COSMIC REGIONS (`lore/COSMIC_REGIONS.md`)
@@ -300,11 +308,24 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `mech-0001` - MEMORY PHYSICS (mechanics, primary_canon, weight 110, `mechanics/MEMORY_PHYSICS.md`)
 - `mech-0002` - CORRIDOR MECHANICS (mechanics, primary_canon, weight 110, `mechanics/CORRIDOR_MECHANICS.md`)
 - `mech-0003` - ANCHOR THEORY (mechanics, primary_canon, weight 110, `mechanics/ANCHOR_THEORY.md`)
+- `scene_the_doctrine_empty_stars_001` - The Ledger of Lightness (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md`)
+- `scene_the_doctrine_empty_stars_002` - The Outer Narthex Forgets Its Door (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md`)
+- `scene_the_doctrine_empty_stars_003` - The Breach Without Trumpets (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md`)
+- `scene_the_doctrine_empty_stars_004` - Veyr Names Mercy (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_004.md`)
+- `scene_the_doctrine_empty_stars_005` - The Deep Chapel (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_005.md`)
+- `scene_the_doctrine_empty_stars_006` - Canticle Arithmetic (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md`)
+- `scene_the_doctrine_empty_stars_007` - Full Resonance (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md`)
+- `scene_the_doctrine_empty_stars_008` - The Elder's Answer (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md`)
+- `scene_the_doctrine_empty_stars_009` - Anchor Weather (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_009.md`)
+- `scene_the_doctrine_empty_stars_010` - The Rite of Empty Stars (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md`)
+- `scene_the_doctrine_empty_stars_011` - The Costed Corridor (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md`)
+- `scene_the_doctrine_empty_stars_012` - The First Heavy Thing (story, primary_canon, weight 100, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md`)
 - `story-0001` - The Archivist's Wake (story, primary_canon, weight 110, `stories/short_story/the_archivists_wake/manuscript.md`)
 - `story-0003` - The Tuner of Last Lights (story, primary_canon, weight 110, `stories/short_story/the_tuner_of_last_lights/manuscript.md`)
 - `story-0004` - The Light Inheritance (story, primary_canon, weight 110, `stories/short_story/the_light_inheritance/manuscript.md`)
 - `story-0007` - The Hospice Knot (story, primary_canon, weight 110, `stories/short_story/the_hospice_knot/manuscript.md`)
 - `story-0008` - The Reliquarist's Doubt (story, primary_canon, weight 110, `stories/short_story/the_reliquarists_doubt/manuscript.md`)
+- `story-0009` - The Doctrine of Empty Stars (story, primary_canon, weight 110, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
 - `story-0010` - The Error That Remembered Itself (story, primary_canon, weight 110, `stories/short_story/the_error_that_remembered_itself/manuscript.md`)
 - `story-0011` - The Quiet Census (story, primary_canon, weight 110, `stories/short_story/the_quiet_census/manuscript.md`)
 - `story-0012` - The Mercy Doctrine (story, primary_canon, weight 110, `stories/short_story/the_mercy_doctrine/manuscript.md`)
@@ -366,20 +387,7 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `scene_541938a8fd6140a456619c4030b828ccc5ac4298` - Floaters (story, draft, weight 55, `stories/novel/NOVEL_FORGOTTEN_TIDES/scenes/SCENE_541938A8FD6140A456619C4030B828CCC5AC4298.md`)
 - `scene_96a0a49f0f2bca0ee73308e6fd97da80711debbc` - Opening Scene (story, draft, weight 50, `stories/novella/NOVELLA_FIRST_CORRIDOR/scenes/SCENE_96A0A49F0F2BCA0EE73308E6FD97DA80711DEBBC.md`)
 - `scene_d9b9e99cd4cdd7109b0756ce955e9574912e36a6` - Second Scene (story, draft, weight 50, `stories/novella/NOVELLA_FIRST_CORRIDOR/scenes/SCENE_D9B9E99CD4CDD7109B0756CE955E9574912E36A6.md`)
-- `scene_the_doctrine_empty_stars_001` - The Ledger of Lightness (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md`)
-- `scene_the_doctrine_empty_stars_002` - The Outer Narthex Forgets Its Door (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md`)
-- `scene_the_doctrine_empty_stars_003` - The Breach Without Trumpets (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md`)
-- `scene_the_doctrine_empty_stars_004` - Veyr Names Mercy (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_004.md`)
-- `scene_the_doctrine_empty_stars_005` - The Deep Chapel (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_005.md`)
-- `scene_the_doctrine_empty_stars_006` - Canticle Arithmetic (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md`)
-- `scene_the_doctrine_empty_stars_007` - Full Resonance (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md`)
-- `scene_the_doctrine_empty_stars_008` - The Elder's Answer (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md`)
-- `scene_the_doctrine_empty_stars_009` - Anchor Weather (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_009.md`)
-- `scene_the_doctrine_empty_stars_010` - The Rite of Empty Stars (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md`)
-- `scene_the_doctrine_empty_stars_011` - The Costed Corridor (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md`)
-- `scene_the_doctrine_empty_stars_012` - The First Heavy Thing (story, draft, weight 55, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md`)
 - `story-0004-outline` - The Light Inheritance - Outline (story, draft, weight 55, `stories/short_story/the_light_inheritance/outline.md`)
-- `story-0009` - The Doctrine of Empty Stars (story, draft, weight 65, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md`)
 - `term-0033` - Pull (term, draft, weight 65, `data/lexicon/terms.yaml`)
 - `term-0034` - Sleeve (term, draft, weight 65, `data/lexicon/terms.yaml`)
 
@@ -387,8 +395,16 @@ This index lists canonical entities, their IDs, source paths, and retrieval role
 - `char-0011` - Sael Orro (character, speculative, weight 60, `characters/Sael_Orro.md`)
 - `char-0012` - Ives Mar (character, speculative, weight 60, `characters/Ives_Mar.md`)
 - `char-0013` - Veyr Anik (character, speculative, weight 60, `characters/Veyr_Anik.md`)
+- `char-0045` - Tovan (character, speculative, weight 60, `characters/Tovan.md`)
+- `char-0046` - Ilet (character, speculative, weight 60, `characters/Ilet.md`)
+- `char-0047` - Aven Tor (character, speculative, weight 60, `characters/Aven_Tor.md`)
+- `char-0048` - Rin (character, speculative, weight 60, `characters/Rin.md`)
+- `char-0049` - Lio (character, speculative, weight 60, `characters/Lio.md`)
 - `loc-0002` - Ostra-Vael (location, speculative, weight 60, `atlas/Ostra-Vael.md`)
 - `loc-0012` - Narthex of Low Mercy (location, speculative, weight 60, `atlas/Narthex_of_Low_Mercy.md`)
+- `loc-0017` - Tern Gate (location, speculative, weight 60, `atlas/Tern_Gate.md`)
+- `loc-0018` - Vesper (location, speculative, weight 60, `atlas/Vesper.md`)
+- `loc-0019` - Pell (location, speculative, weight 60, `atlas/Pell.md`)
 
 ### Test / Dev / Sample Material
 - `char-0005` - Kaelen (character, deprecated, weight 15, `characters/Kaelen.md`)
