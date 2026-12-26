@@ -4,9 +4,9 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "The Elder's Answer"
 order: 8
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
 location: Deep chapel, Narthex of Low Mercy
 tags:
@@ -17,17 +17,20 @@ tags:
   - witness-memory
   - release-mark
   - doctrine-crisis
-summary: "Veyr catches Sael after the forbidden full resonance audit, accepts the coerced-witness facts without denial, argues that brief coercion may spare generations from endless remembrance, and marks Sael for release after the rite."
+summary: "Veyr accepts Sael's finding and confirms that the Synod used the evacuees' fear to hold a path. He refuses to say what passed through, withdraws her office and orders release of the imprint."
 stakes:
   summary: "If Sael cannot make Veyr deny the audit, she must face a coherent mercy that can admit coercion and still choose release."
   risk: "Veyr may fold Sael's horror back into Synod doctrine, treating her anchor contamination as another burden to be released."
-  cost: "Sael is marked for release after the rite, ending her place in the Synod even if she survives."
+  cost: "Sael loses her office immediately. Veyr orders release of her imprint after the rite despite her refusal."
   level: high
   irreversibility: true
 knowledge_delta:
   - entity: veyr_doctrinal_answer
     change: reveal
-    note: "Veyr does not deny the coerced evacuees, retained fear, or unwilling route pressure; he frames them as a finite coercion meant to end larger cycles of remembrance."
+    note: "Veyr accepts the adult's refusal and admits keeping evacuees afraid for a route. He withholds what, if anything, went through."
+  - entity: black_horizon_route_stabilization
+    change: reveal
+    note: "Veyr confirms the line was a Black Horizon route. The adult heard the voices through the slot. Sael cannot identify a beneficiary."
   - entity: sael_anchor_imprint_lio
     change: reinforce
     note: "Lio's name now answers inside Sael's identity sequence, making Sael herself a contested witness."
@@ -36,12 +39,12 @@ knowledge_delta:
     note: "Veyr classifies Sael for release after the rite because she carries an unauthorized name-bearing imprint."
   - entity: sael_synod_status_loss
     change: reveal
-    note: "Sael's office as keeper of release ledgers is withdrawn; survival will not restore her former place in the Narthex."
+    note: "When Sael tries the office response again, it comes back in the past tense."
 events:
   - id: story-0009-scene-008-event-001
     timestamp: T0+4 days
-    summary: "Veyr enters the deep chapel after Sael's forbidden full resonance audit and reads the coerced-witness result."
-    canon_tier: draft
+    summary: "Veyr accepts Sael's unauthorized audit and confirms the Synod's use of fear to hold a route."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -51,11 +54,12 @@ events:
       - fact-0005
       - mech-0001
       - mech-0003
+      - char-0049
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md
   - id: story-0009-scene-008-event-002
     timestamp: T0+4 days
-    summary: "Veyr argues that retained fear and brief coercion can prevent generations from making one collapse into endless institutional remembrance."
-    canon_tier: draft
+    summary: "Veyr defends the duration of the coercion and declines to identify a beneficiary."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -67,7 +71,7 @@ events:
   - id: story-0009-scene-008-event-003
     timestamp: T0+4 days
     summary: "Veyr marks Sael for release after the rite and withdraws her office as keeper of release ledgers."
-    canon_tier: draft
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -75,6 +79,7 @@ events:
       - loc-0012
       - fact-0005
       - mech-0003
+      - char-0049
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md
 moral_actions:
   - actor: Sael Orro
@@ -96,13 +101,6 @@ pov_pressure:
 
 Veyr did not hurry down the stair.
 
-That was the first cruelty and the first mercy. A hurried elder would have given
-Sael fear to stand against. A hurried elder would have made the deep chapel into
-a room where wrongdoing could be caught by the wrist and named before it
-learned to defend itself.
-
-Veyr descended as if the stair still deserved patience.
-
 The footsteps reached the threshold and stopped.
 
 Sael kept her hands visible and empty beside the release bed. The witness memory
@@ -111,34 +109,18 @@ new lines cooling into record. The chalk lines around the bed had not recovered
 their shape. Each one bent inward by less than a hair, enough for a trained eye
 to know that the room had carried more than permitted resonance.
 
-Inside Sael, Lio remained beneath her name.
-
-Not pressing. Not crying out. Only there, with the immodest exactness of a thing
-that had not asked to become evidence and had not become less real for refusing
-to ask.
-
 Veyr stood at the door. The gray stair light drew the hollows of his face into
 plain relief. He looked first at the bed, then at the lower slate, then at Sael.
 He did not look surprised.
 
-That frightened her more than anger would have.
-
 "May I enter?" he asked.
 
-The question was not courtesy. The deep chapel had been opened under assumed
-cost. Until an elder accepted the record or broke it, the room held Sael as the
-auditor of contact. Even Veyr would not step into a costed field by habit.
-
-Procedure remained beautiful when people did not deserve beauty.
+Until an elder accepted the record or broke it, Sael alone could admit someone
+to the field. He had taught her that too.
 
 "Yes, Elder," Sael said.
 
 He crossed the threshold.
-
-The chapel accepted him without lifting a sound. It did not brighten around his
-authority. It did not accuse Sael by softening for him. White floor, black walls,
-empty basin, sealed reliquary, slate in its slot. The room kept all its facts and
-offered none of them comfort.
 
 Veyr stopped outside the chalk lines.
 
@@ -146,186 +128,160 @@ Veyr stopped outside the chalk lines.
 
 "No."
 
-"Did you open the assumed-cost path?"
+"Whose thumb is on the cost line?"
 
-"Yes."
+"Mine."
 
-"Did the slate resist attribution?"
+He nodded once. "Then the breach of law is yours. Let me see the record."
 
-"No."
-
-He nodded once. "Then the record is unlawful, not false."
-
-The distinction should not have steadied her. It did. Sael hated the part of
-herself that still received precision as kindness.
+She stepped aside to give him room.
 
 Veyr approached the lower slate. He did not touch it at first. His hands
 remained folded in his sleeves while his eyes moved down the lines Sael had
 made.
 
-Offering status: coerced.
+He stopped over the correction.
 
-Witness origin: Tern Gate evacuation.
+"You struck out I."
 
-Custody after corridor collapse.
+"Yes."
 
-Retained burden: fear retained as route pressure.
+"Why?"
 
-Auditor cost: anchor imprint, name-bearing, Lio.
+"I was in the deep chapel. The adult was in the cell."
 
-The slate gave the lines no drama. That was what slates were for. Paper bowed.
-Voices shook. Bodies made weather around what they could not bear. A slate held
-the same mark for mercy and atrocity until a hand taught it sequence.
+He went back to the beginning. Sael could follow him by the places where he
+stopped. The adult's answer. The words through the slot. The name she had
+entered against her own cost.
 
-Veyr read each line twice.
+He read the correction again.
 
-Sael waited for denial and discovered, with a shame that entered almost as
-relief, that she wanted it.
-
-She wanted Veyr to say the audit had been contaminated by Canticle proximity.
-She wanted him to say the edited surface had steered her through her own pity.
-She wanted him to say Lio was a residue, not a child, or a child freely carried,
-or a pressure echo given too much shape by a young acolyte under forbidden
-resonance.
-
-Denial would have made him smaller.
-
-She could have survived a smaller Veyr more easily.
+She wanted him to find a fault. The proximity of the Canticle crew. The way the
+voice at the slot had begun to sound like his. She could give him that one
+herself.
 
 He touched the slate with two fingers.
 
 "The result stands," he said.
 
-The words entered the deep chapel and changed nothing visible.
+"The refusal?"
 
-Sael felt them as a loss of floor.
+"The refusal. You heard it as far as anyone could hear it."
 
-"You do not dispute it," she said.
+"And the line?"
+
+He read the words back to her. "Possible route use."
+
+"The adult heard a turn called. From the cell. What were they holding?"
+
+"A path through the Black Horizon," Veyr said. "When we eased their fear the
+path began to go. We stopped easing it."
+
+For a moment she had the sensation of a cup being pressed very hard into her
+palm.
+
+"Did it hold?"
+
+"A little. Enough."
+
+"Enough for what?"
+
+"Enough to keep one path from becoming another generation's shrine."
+
+"I asked what went through."
+
+Veyr took his fingers off the slate.
+
+Sael had watched him wait out a penitent who had taken most of a watch to
+finish a sentence. He had taught her how to do it. Keep the hand open. Let the
+other person see that the stylus is at rest.
+
+She laid her hand open on the edge of the bed.
+
+"Will you tell me?" she asked.
 
 "No."
 
-"The evacuees were taken after the corridor collapse."
+She waited a little longer because sometimes the first answer was only the
+breath a person needed before the second.
 
-"Yes."
+Veyr reached past her and straightened the wrapping on the cradle handle.
 
-"Their fear was retained."
+"Then I will leave the line open," she said.
 
-"Yes."
+"Do."
 
-"Because fear pointed home."
+He drew his thumb along the frayed place until the loose end lay flat.
 
-"Yes."
-
-"And the route answered to it."
-
-Veyr's fingers remained on the slate. "A little. Enough."
-
-The old anger Sael had expected did not come. Her body had prepared for heat and
-found instead a coldness so exact it nearly became calm.
-
-"Enough for what?" she asked.
-
-Veyr looked at her then.
-
-There it was, the locked door she had feared. Not the door to the Black Horizon's
-far secret. Not the thing the Synod believed the perimeter was teaching them.
-The audit had not opened that, and Veyr did not offer it. His answer stayed
-inside the small terrible room Sael had earned.
-
-"Enough to keep one path from becoming another generation's shrine," he said.
-
-Sael did not understand at once. Perhaps she did and refused the form of it.
-
-Veyr withdrew his hand from the slate. "A collapse does not end when the mouth
-ravels. You know this."
-
-"Yes."
-
-"Canticle knows it too. Families know it. Command offices know it, though they
-prefer numbers to names when a number lets them close a door. A failed corridor
-continues. It continues in inquiries, recoveries, route revisions, memorial
-petitions, children raised around a missing ship as if absence were an heirloom.
-One late evacuation can teach generations to orbit the same wound."
-
-The reliquary settled in the release bed.
+Sael went to the wall slot. Beneath the words from the cell she entered his
+confirmation of the route use. He watched her leave the next line empty.
 
 Sael heard Lio under her own name, quiet and present.
 
-"That does not make taking mercy," she said.
-
-"No." Veyr's answer came without hesitation. "It makes taking taking."
-
-The simplicity of it struck harder than excuse.
-
-"Then how do you stand there?"
-
-"By not making one harm carry every name for harm." He turned from the slate to
-the reliquary. "The world had already taken from them. Canticle delay took time.
-The corridor collapse took passage. The Black Horizon took edges from their
-names before they could finish saying where home was. We took them after that.
-We did not make the first wound. We made a second one."
-
-Sael's hands closed, then opened again at her sides. Empty. Visible. Useless.
-
-"A second wound is still a wound."
+"You gave them water," she said.
 
 "Yes."
 
-"And you used it."
+"How long did you let them believe you were going to help?"
 
-"Yes."
+"We did help." His voice roughened. "There were people on that
+tier who would have bled out in the time it took us to bind them. I want that
+in any record you make."
 
-The deep chapel held the word. It did not crack. It did not become the ugly room
-Sael had once wanted it to become.
+"You can put it in yourself."
 
-Veyr's face had not hardened. Sorrow had entered it, or perhaps sorrow had been
-there all along and Sael had mistaken it for age.
+He turned back to the slate.
 
-"Listen carefully," he said. "Not because I am owed obedience. Because you have
-paid enough to require a true answer."
+"The bleeding was real, Sael. So was the relief when we stopped it."
 
-She did not bow. She could not. She also did not turn away.
+"You let them think you would quiet the fear too."
 
-"Fear points," Veyr said. "That is not holy. It is not beautiful. It is a body
-under pressure finding relation before language returns. Child to guardian.
-Guardian to exit. Exit to station. Station to home. The route took weight from
-that relation because all routes take weight from relation. Canticle burns
-anchors for the same law and calls it duty."
+He looked down at the place where she had struck out I. "Yes."
+
+"I can tell you why we kept the path open," he said.
+
+Sael folded her hands. "I am listening."
+
+"Fear points. Child to guardian. Guardian to exit. Exit to station. Station to
+home. We took the weight of that relation while it still held. A Canticle pilot
+can spend an anchor on the same work."
 
 "Pilots offer anchors."
 
 "Do they?"
 
-The question had no triumph. That made it dangerous.
+Sael thought of Ives in the outer silence cell, his thumb waiting on the fourth
+finger.
 
-Sael thought of Ives Mar in the outer silence cell, thumb moving from finger to
-finger and failing at the fourth. She thought of Canticle command closing a
-recovery because further search cost too much. She thought of pilots trained
-until offering and obedience shared one muscle.
-
-"Not all offering is clean," she said.
-
-"Good."
-
-"That does not excuse this."
-
-"No. It places this among the other unclean things by which the living continue
-to call themselves merciful."
+"You could ask Captain Mar," she said. "He's upstairs."
 
 Sael looked at the reliquary. The black casing gave back no face, no hand, no
 small body under an adult's arm. Only sealed glass and dust along the lower seam.
 
 "Lio said no."
 
-She had not meant to speak the name.
+The chalk darkened under the bed.
 
-The chapel took it.
+Sael felt her tongue against the backs of her teeth. She remembered the
+line she had struck through the word I.
 
-The chalk lines darkened by a shade. Veyr closed his eyes briefly, not in pain
-performed for her, but as one might steady a cup before it spilled.
+"Wait," she said.
 
-"Someone in that cell said no," Sael said. "The adult said no. The child held to
-them. The donor phrase was laid across refusal."
+Veyr waited.
+
+"The adult said no. Lio reached for the cup."
+
+He had let the child's name stand. For the first time in all the years she had
+brought him her work she wondered how many mistakes he had been willing to
+leave in it.
+
+"Would you have corrected me?"
+
+"Would you have let me?"
+
+She almost said yes out of habit.
+
+"The adult refused," she said. "Someone laid the donor phrase across it."
 
 "Yes."
 
@@ -333,18 +289,7 @@ them. The donor phrase was laid across refusal."
 
 "If refusal remains a choice, yes."
 
-Sael stared at him.
-
-Veyr opened his eyes. "This is where your horror becomes sentimental, Sael."
-
-The sentence landed with such gentleness that she almost missed the wound of it.
-
-"Sentimental."
-
-"You hear pain and believe pain has made a permanent claim. That is the oldest
-temptation of witness. Pain feels honest because it costs the body to speak it.
-But pain can lie about time. It can keep insisting a choice exists long after the
-world has destroyed the conditions under which choosing could mean anything."
+"How long would you keep them in that cell to be sure?" he asked.
 
 "They could have chosen later."
 
@@ -353,50 +298,19 @@ held a path no other anchor could hold."
 
 "That is why asking mattered."
 
-"Asking mattered because without it we became thieves." Veyr's voice did not
-rise. "But theft is not always repaired by making the stolen thing carry its
-own injury forever."
-
-The old doctrine moved in Sael before she could stop it.
-
-Witness can become a second captivity.
-
-She still believed that.
-
-The belief did not save Veyr. It did not save her from hearing him.
+"And once you have the answer, how long will you make them keep giving it?"
 
 "You kept their fear alive," she said.
 
 "Briefly."
 
-"Briefly is not innocence."
+"Is that what you would put in the record?"
 
-"No." Veyr looked toward the slate. "Briefly is the only part I can defend."
+Veyr looked toward the slate. "Briefly is the only part I can defend."
 
-Sael had no answer ready for that.
+The casing thrummed once.
 
-He gave her none of the monstrous sentences anger had prepared her to reject. He
-did not say the evacuees deserved it, or that Lio's name was small beside the
-work, or that mercy purified every instrument it touched. He stood in the clean
-room and admitted the wound to the same depth he defended the hand that made it.
-
-"Generations can inherit a failed corridor," he said. "They can feed it
-anniversaries, hearings, vengeance routes, recovered fragments, ship names
-spoken until children who never saw Tern Gate wake with its alarm in their
-sleep. The wider galaxy calls that remembrance. Sometimes it is only pain
-learning to reproduce."
-
-The reliquary thrummed once.
-
-Not protest. Not agreement. Pressure.
-
-Veyr continued. "We held one fear in one place for one task. We did not release
-it at once because release would have closed the only line still pointing
-through the collapse. That was coercion. I will not insult your audit by naming
-it otherwise. But after the route held enough, the burden should have ended.
-That is the mercy Captain Mar would prevent."
-
-Ives remained absent from the room. Still, the name changed the air.
+"How long will Captain Mar need?" he asked.
 
 "He wants evidence," Sael said.
 
@@ -414,21 +328,11 @@ Ives remained absent from the room. Still, the name changed the air.
 
 "Yes."
 
-Truths did not become lighter because they disliked sharing a line.
-
-Veyr had taught her that. She hated him for being right in the language by which
-she had learned to be honest.
-
 "Then what separates us from him?" she asked.
 
-"Not innocence."
-
-The answer moved through her like a blade too clean to feel at first.
-
-Veyr stepped closer to the release bed, still outside the chalk lines. "Only the
-direction in which we intend use to end. Canticle will preserve until process is
-satisfied. Process is never satisfied. It only changes offices. We intend
-release."
+Veyr stepped closer to the release bed, still outside the chalk lines. "I
+intend the use to end here. Show me the last office in the Fleet that can call
+for that record."
 
 "Without offering."
 
@@ -440,17 +344,11 @@ release."
 
 Sael looked down at her hands.
 
-They had touched the grooves. They had accepted the cost line. They had written
-Lio where the slate demanded the name. They looked clean because the basin had
-not known how to keep proof of what passed through them.
-
 "Finite for whom?" she asked.
 
 Veyr did not answer quickly.
 
-When he did, the answer was the turn in the room.
-
-"For the dead, if we succeed. Not for you."
+"For the dead, if we succeed. For you I cannot say."
 
 Sael lifted her head.
 
@@ -464,8 +362,6 @@ preserve a penitent's last anger because the anger felt like proof of love.
 Neither had returned to ledger work.
 
 Both had lived, Sael thought.
-
-She did not know why that failed to comfort her.
 
 "No," she said.
 
@@ -491,31 +387,22 @@ Veyr lowered his hand.
 
 "Yes."
 
-The word was almost tender.
+"The child's name answers inside the sequence by which you return to yourself.
+Captain Mar might call that proof. You might call it obligation. Both would
+keep the child working."
 
-Sael felt Lio under her own name.
+"I accepted the risk," Sael said. "I knew a name could stay."
 
-"You have become a witness," Veyr said. "Not by office. By imprint. The child's
-name now answers inside the sequence by which you return to yourself. Captain
-Mar would call that proof if he knew how to read it. You may call it obligation.
-Both names would keep the child working."
+"Yes."
 
-"I did not ask for it."
+"I don't know what Lio wanted."
 
-"No."
+"Neither do I."
 
-"Neither did Lio."
+"Then do not use the child to tell me what I want."
 
-"No."
-
-"Then do not use that likeness against me."
-
-For the first time, Veyr's face changed sharply enough that Sael saw the wound
-beneath his patience.
-
-"I am using it for you."
-
-The answer should have been crueler than it sounded. It sounded like grief.
+Veyr drew his sleeves back from his wrists and laid his hands flat beside the
+slate.
 
 "Run your anchors," he said.
 
@@ -523,22 +410,13 @@ The answer should have been crueler than it sounded. It sounded like grief.
 
 "Sael."
 
-Her name in his mouth still knew how to summon obedience. That was part of what
-she would have to survive.
-
 "You have no right to ask me to make the damage useful to your ruling."
 
-"I am not asking for my ruling. I am asking because if the name has entered your
-first anchor, you cannot continue as keeper. Every release you mark will pass
-through a child's retained refusal before it reaches doctrine."
+"I am asking because if the name has entered your first anchor, you cannot
+continue as keeper. Every release you mark will pass through that cell before
+it reaches doctrine."
 
 "Perhaps it should."
-
-The sentence surprised them both.
-
-It was not rebellion as Sael had imagined rebellion might feel. It carried no
-heat, no clean certainty. It came out small and exact, like a ledger correction
-made in cramped script because there was no room left in the margin.
 
 Veyr looked at her for a long time.
 
@@ -546,19 +424,7 @@ Veyr looked at her for a long time.
 
 The field remained open on the slate.
 
-Sael could feel the Narthex listening through its lowest walls. Not as a mind.
-Not as judgment. As architecture trained by years of permitted function. The
-deep chapel knew release. The ledger cells above knew office. The station knew
-her by the routes she had taken between them: Sael Orro, keeper of release
-ledgers, acolyte under Veyr Anik, a hand that recorded less than it noticed
-until one name bent the page.
-
 "Run them," Veyr said again, more softly.
-
-She did.
-
-Not because he had won. Because if she refused to know the shape of the damage,
-she would be committing the old mercy in reverse.
 
 "Name," she said.
 
@@ -572,13 +438,11 @@ the same word.
 
 Veyr heard the pause.
 
-Sael saw him hear it.
-
 "Station," he said.
 
 "Narthex of Low Mercy."
 
-The room answered. Still hers. Still not kind enough to lie.
+The room answered.
 
 "Office."
 
@@ -586,9 +450,7 @@ She closed her eyes.
 
 Keeper of release ledgers.
 
-The line arrived, but it had to pass through Lio first. Burden. Offering.
-Coercion. Fear retained because fear pointed home. Sael felt the old office
-catch on the new name and come back altered.
+The line had to pass through Lio first.
 
 "Keeper of release ledgers," she said.
 
@@ -602,22 +464,9 @@ Office: withdrawn.
 
 Post-rite burden: release.
 
-The letters formed without shaking. The lower record did not understand
-kindness except as accuracy.
-
-Sael did not move.
-
-Something in the Narthex changed around her. Not the walls. Not the floor. A
-route closed, perhaps. A permission withdrawn from the station's memory of her.
-Above, the ledger cells would still open if Veyr ordered them. Her hand would
-still know the script. The old folios would not reject her touch.
-
-But office had been removed from the sequence by which the station knew what she
-was for.
-
-She had thought exile would feel like being pushed out.
-
-This felt like being made available for mercy.
+Sael waited for the rest of the entry. There should have been a place for a
+receiving house, an order to report to a new elder. She had copied enough
+transfers to know the space they took.
 
 "After the rite," Veyr said, "the imprint will be released."
 
@@ -633,95 +482,57 @@ this room."
 
 Sael looked at the slate.
 
-The line office withdrawn carried no malice. That made it harder to hate.
-
 "This is punishment," she said.
 
 "No."
 
 "You mark me because I disobeyed."
 
-"I mark you because you succeeded." Veyr's voice was quiet. "If the audit had
-failed, discipline would be simple. You would be removed, corrected, perhaps
-restored after fasting. The audit did not fail. It made you the carrier of a
-truth the Narthex cannot ask you to keep without becoming another institution of
-witness."
+"I mark you because you succeeded. What do you propose we do with a keeper who
+carries the names home?"
 
 "So you will erase me to keep from using me."
 
-"No. I will release the burden you did not know you were offering yourself to
-carry."
+"I will release the burden you took into yourself."
 
-"I did not offer."
+He laid his thumb over the place where she had laid hers. Sael remembered the
+practice slate, how patiently he had waited for her to take her hand away.
 
-"You opened the assumed-cost path."
+"You accepted the cost," he said.
 
-"I offered cost for audit, not release."
+"Read what your thumb is covering."
 
-"Yes."
+He lifted his hand.
 
-They stood with that between them.
+"Anchor imprint."
 
-For once, Veyr had no sentence that made the distinction smaller.
+"What did I agree to?"
 
-Sael felt the old doctrine press upward, wounded and still true.
+"To bear the cost of the audit."
 
-A burden set down is not betrayal.
+"Yes," Sael said. "I did not agree to release."
+
+He drew his hand back.
+
+The old doctrine came as far as set down. Sael finished with the words he had
+taught her for disputed petitions.
 
 "A burden cannot be set down by the hand that stole it," she said.
-
-Veyr's face went still.
-
-The line had come from Synod teaching. Not a common novice phrase. Older. Used
-in disputes over family petitions and state-ordered erasures, when a living
-custodian tried to donate another person's grief to release because its weight
-had become inconvenient.
-
-Veyr had taught it to her in her second year.
 
 "No," he said. "It cannot."
 
 "Then who sets Lio down?"
 
-The question entered the chapel.
+He looked at his hands.
 
-It moved through the chalk lines, the slate, the sealed reliquary, the basin
-that had drained too cleanly. It moved through Sael's name and found Lio beneath
-it. For one breath, even the Black Horizon beyond the station seemed to pause in
-its endless subtraction, not because it cared, but because relation had made
-weight.
-
-Veyr's answer was barely louder than the room.
-
-"No one cleanly."
-
-Sael had wanted him to fail. She had wanted hypocrisy to show its seam.
-
-Instead he gave her the truth his doctrine could bear and the truth his doctrine
-could not survive without wounding someone.
-
-"That is not mercy," she said.
-
-"It may be the only mercy left after every cleaner mercy has arrived too late."
+"No one cleanly," he said.
 
 He touched the slate again and sealed the disposition.
 
-This time the mark entered the room.
-
-Sael felt it against her sternum first, a small inward pressure, then in her
-palms, then along the anchor sequence where office had answered since her first
-month of ledger training. The Narthex did not forget her office. Forgetting would
-have been simpler. It reclassified the office as past-tense, a function already
-moving away from her.
-
-Keeper of release ledgers became a thing she had been.
-
-Not yet entirely. Not in her muscles, not in memory, not in the years of trained
-restraint that shaped how she stood even now. But the station's record had
-turned.
-
-Even if she lived, no door would open to that old purpose without another hand's
-permission.
+Sael felt the seal against her sternum, then in both palms. She knew the cut of
+every letter in the release script. She could have laid out the stand in the
+dark. But when she tried to tell the room her office, the answer came back in
+the past tense.
 
 "Until the rite," Veyr said, "you remain near the witness memory. It has learned
 your shape. Removing you now would tear the imprint wider."
@@ -732,133 +543,32 @@ He took the accusation without flinching. "Yes."
 
 "Briefly?"
 
-The word struck him. Sael saw it.
-
 "Briefly," he said.
 
-There it was. The mercy and the horror in the same mouth.
-
-Sael almost laughed. The sound would have broken something useful, so she kept
-it inside. Her body did not know what to do with the understanding that Veyr
-could be wrong without lying, merciful without innocence, dangerous because he
-could stand inside contradiction and still make a mark.
-
 "You will not return to the upper ledger cells," he said. "You will not speak
-with Captain Mar. You will not open the casing. You will keep your anchors under
-watch until the rite."
+with Captain Mar. You will not open the casing. From this hour until the rite
+you will give your anchors under watch."
 
-"And after?"
+"How long?"
 
-"After, we set down what can be set down."
+"Five dimmings."
 
-Sael looked at the reliquary.
-
-The casing remained sealed. Lio did not strike the bulkhead. The adult did not
-say no. No vision came to rescue her from the clean room and the elder who had
-not denied one fact.
-
-She understood then that she had wanted proof to behave like a blade. Something
-that cut false from true, mercy from harm, Synod from Canticle, Veyr from the
-facts he had allowed to stand.
-
-Proof had done something worse.
-
-It had added weight.
-
-Veyr withdrew his hand from the slate.
+She inclined her head.
 
 "Sael."
 
-She did not answer.
+"Yes, Elder."
 
 "I grieve this."
 
-The sentence angered her so sharply that her vision cleared.
+She gave him the answer again, slowly enough for a clerk to take down.
 
-"Do not make grief into absolution."
-
-Veyr bowed his head once.
-
-"No."
-
-It would have been easier if he had defended himself.
-
-He stepped away from the slate and moved toward the threshold. At the door he
-paused, not turning fully.
-
-"Your horror is not false," he said. "Only incomplete."
-
-Sael thought of Lio, of the hand on the bulkhead, of fear pointing home because
-fear had not yet learned that home could be used as a line.
-
-"So is your mercy," she said.
-
-Veyr accepted that too.
+"I do not consent to release."
 
 He left the deep chapel with the same measured steps by which he had entered.
 The stair took his weight and released it. Took and released. Took and released,
 until the sound diminished into the station's trained quiet.
 
-Sael remained beside the release bed.
+Sael tried the third anchor once more, alone.
 
-The lower slate kept its marks.
-
-Offering status: coerced.
-
-Retained burden: fear retained as route pressure.
-
-Auditor cost: anchor imprint, name-bearing, Lio.
-
-Acolyte disposition: held until rite.
-
-Office: withdrawn.
-
-Post-rite burden: release.
-
-The scene of her life had changed with no raised voice, no blade, no exile
-threshold. That was how the Narthex did harm when it believed harm might prevent
-a larger cruelty. It kept the room clean. It kept the record exact. It made sure
-no one enjoyed the wound.
-
-Sael ran her anchors because there was nothing else to hold.
-
-Name.
-
-Sael Orro.
-
-Lio.
-
-Station.
-
-Narthex of Low Mercy.
-
-Office.
-
-The old answer rose by habit.
-
-Keeper of release ledgers.
-
-The deep chapel did not give it back.
-
-Not denied. Not erased. Past.
-
-Sael opened her eyes and looked at the sealed reliquary.
-
-Doctrine.
-
-For a long moment, no sentence came.
-
-Then, not cleanly, not as a floor, not as comfort:
-
-A burden set down is not betrayal.
-
-Lio settled beneath burden.
-
-Sael understood, with a calm that felt borrowed from the room itself, that she
-was not outside the Synod yet. That would have been a simpler mercy. She was
-inside it more completely than before, classified by its tenderness, held by its
-procedure, already named as something it meant to release.
-
-The witness memory stayed quiet.
-
-So did she.
+I kept the release ledgers.

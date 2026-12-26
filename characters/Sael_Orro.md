@@ -43,14 +43,14 @@ continuity:
   invariants:
     - Begins as a sincere Synod believer, not an undercover opponent.
     - Her break with the Synod is ethical, not a sudden rejection of all forgetting.
-    - Carries a preserved witness memory at the end of the novella at real personal cost.
+    - Loses her office. Once Pell clears the Horizon, her emergency custody ends. She retains Lio's name. The witness account remains sealed aboard Pell.
   watchlist:
     - Do not make Sael casually pro-preservation; her worldview should remain shaped by doctrinal debates over mercy.
-    - Do not let her preserve the witness memory without identity pressure or anchor contamination.
+    - Keep her name-bearing imprint distinct from custody of the account. Her first record admits she called the turns.
 metadata:
   status: speculative
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-06-22T00:00:00.000Z'
+  modified: '2026-12-26T00:00:00.000Z'
 ---
 
 # Sael Orro

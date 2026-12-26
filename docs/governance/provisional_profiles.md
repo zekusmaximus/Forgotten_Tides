@@ -9,7 +9,7 @@ available to draft workflows without treating its claims as primary canon.
 
 | Source story | Provisional profiles | Review before approval |
 | --- | --- | --- |
-| `story-0009` (*The Doctrine of Empty Stars*), draft novella | `char-0011` Sael Orro; `char-0012` Ives Mar; `char-0013` Veyr Anik; `loc-0012` Narthex of Low Mercy | How novellas become canon is still an open author decision. |
+| `story-0009` (*The Doctrine of Empty Stars*), primary-canon novella | `char-0011–0013` Sael Orro, Ives Mar, Veyr Anik · `char-0045–0049` Tovan, Ilet, Aven Tor, Rin, Lio · `loc-0012` Narthex of Low Mercy · `loc-0017–0019` Tern Gate, Vesper, Pell | [Source approved on December 26, 2026](../reviews/STORY_0009_STATUS_PROPOSAL_2026_12_26.md). All twelve profiles await separate claim review, including the Narthex density estimate. |
 
 ## Profiles whose source story is retired
 

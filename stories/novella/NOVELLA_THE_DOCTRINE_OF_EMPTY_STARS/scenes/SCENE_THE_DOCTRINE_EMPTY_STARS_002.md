@@ -4,9 +4,9 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "The Outer Narthex Forgets Its Door"
 order: 2
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
 location: Narthex of Low Mercy
 tags:
@@ -20,7 +20,7 @@ summary: "A Black Horizon pressure shift causes an outer threshold to lose funct
 stakes:
   summary: "If the threshold cannot be made to remember its function, the outer Narthex may open itself to the Black Horizon."
   risk: "Strengthening the station enough to restore the door increases its memory signature and makes it easier for searchers to find."
-  cost: "Sael helps make the Narthex heavier while carrying the child-name she has already written into the release ledger."
+  cost: "Keeping access to the three penitents exposes the west seam to a return flash and leaves Tovan's palm marked."
   level: high
   irreversibility: true
 knowledge_delta:
@@ -32,7 +32,7 @@ knowledge_delta:
     note: "Acolytes maintain station coherence by reciting only what the Narthex is permitted to remember."
   - entity: canticle_beacon
     change: reveal
-    note: "A Canticle signal flashes outside the Narthex's memory shadow before the breach."
+    note: "A Canticle beacon repeats two groups of three. An unidentified long return traces the west maintenance seam."
   - entity: station_memory_signature
     change: reveal
     note: "Restoring the threshold requires making the Narthex remember itself more strongly, reducing its concealment."
@@ -40,7 +40,7 @@ events:
   - id: story-0009-scene-002-event-001
     timestamp: T0+1 day
     summary: "Sael, Tovan, and Ilet partially restore an outer Narthex threshold by strengthening the station's permitted self-memory."
-    canon_tier: draft
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -48,11 +48,13 @@ events:
       - loc-0007
       - fact-0005
       - mech-0001
+      - char-0045
+      - char-0046
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md
   - id: story-0009-scene-002-event-002
     timestamp: T0+1 day
-    summary: "A Canticle beacon flashes beyond the Narthex's memory shadow after the station becomes easier to find."
-    canon_tier: draft
+    summary: "Ilet takes over at the threshold as a long flash answers the beacon and reveals the west maintenance seam."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -60,6 +62,8 @@ events:
       - loc-0007
       - fact-0001
       - fact-0005
+      - char-0045
+      - char-0046
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md
 moral_actions:
   - actor: Sael Orro
@@ -79,17 +83,17 @@ pov_pressure:
   consequence_density: 3
 ---
 
-The outer threshold failed without drama.
+The next morning the outer threshold failed.
 
-No bell sounded. No shutter dropped. The Narthex did not believe in alarms that
-taught fear how to gather. It gave one small correction through the floor, a
-tilt so slight Sael first mistook it for the heaviness in her own hand.
+The floor gave one small correction, a tilt so slight Sael first mistook it for
+the heaviness in her own hand.
 
-She was halfway between the release chapel and the lower ledger cells, carrying
-the sealed folio against her ribs. The folio held the morning's work: custody
-marks, burden class, donor phrase, one name written where no name belonged. Lio
-did not press through the cover. Ink was not memory, not fully. Still, the folio
-had made her sleeve hang wrong.
+Sael was halfway between the release chapel and the lower ledger cells,
+carrying yesterday's sealed folio against her ribs. She had taken it back to
+the stand at first light to check the binding once more. She had found another
+thread of paste.
+
+All morning the weight of the folio had made her sleeve hang wrong.
 
 Another correction passed underfoot.
 
@@ -100,9 +104,6 @@ a breath.
 
 From the far end of the corridor, Tovan called, "Outer mark."
 
-He did not shout. In the Narthex, volume was a kind of architecture. Too much of
-it taught rooms to expect crisis.
-
 Sael slid the folio into the wall lock beside the ledger cells. The lock accepted
 it reluctantly. For one bad moment the slot remained open around the leather, a
 mouth uncertain whether it was meant to swallow or speak. Then the inner catch
@@ -110,10 +111,6 @@ remembered itself and closed.
 
 She pressed two fingers to the plate until the witness seal cooled under her
 touch.
-
-Lio, the ledger held.
-
-Not hers to carry. Already carried.
 
 She went toward the outer mark.
 
@@ -124,13 +121,9 @@ years. Near the exterior threshold even those kindnesses thinned. Walls met floo
 without molding. Doors were pressure-lines only, their frames kept shallow so the
 station would not become fond of division.
 
-The Black Horizon leaned there.
-
-Sael had no better word for it. Pressure did not come from one direction. It was
-not wind or vacuum or gravity in any clean sense. It was the universe's urge to
-spend less memory on the fact of walls. It arrived as quiet subtraction. Edges
-softened. Directions became negotiable. A passage that had always led outward
-began to wonder whether out was a burden worth maintaining.
+The closer she came to the outer mark, the harder it was to keep walking
+outward. At the turn she found herself facing back the way she had come. She
+put a hand to the wall and followed it the last few paces.
 
 Tovan and Ilet were already at the threshold.
 
@@ -142,14 +135,14 @@ write down.
 
 Between them, the door stood open and closed.
 
-That was the only way Sael could understand it at first. The threshold's black
-inner surface reflected the corridor behind her. It also showed the outer service
-lock beyond, a narrow tube ribbed with frost. Between those two images lay a
-third: not darkness, but the absence of an agreed place for darkness to be.
+The black inner surface reflected the corridor behind her. It also showed the
+outer service lock beyond, a narrow tube ribbed with frost. Between them a
+third image kept opening, a strip in which she could find no place to rest her
+eyes.
 
 "How long?" Sael asked.
 
-"Three pulls since the first drift," Ilet said.
+"Since the lights went gray," Ilet said.
 
 Tovan kept his hand on the reveal. "It still takes pressure. It does not take
 meaning."
@@ -160,41 +153,33 @@ bulkhead would resist. Matter still had a grip on matter.
 
 But function had thinned.
 
-A door was not only a slab and a hinge. It was an agreement: this side and that
-side, admitted and refused, shelter and exposure. The threshold had lost the
-agreement. It showed the service lock because light reached it. It showed the
-corridor because polish held it. It showed the third thing because the Black
-Horizon had found a place where purpose had been kept too light.
+A door was an agreement. This side and that side. Admitted and refused. Shelter
+and exposure. The Black Horizon had found a place where purpose had been kept
+too light.
 
 Sael had copied the maintenance doctrine as a novice:
 
 A threshold may remember function. It may not remember ceremony.
 
-No founding passage. No first arrival. No names of those who had entered for
-release. A door in the Narthex was permitted to know opening, closing, pressure,
-seal. Nothing more. The rule had seemed severe until the first time Sael watched
-a memorial arch in a ruined station fold around its own importance and crush the
-hall it had meant to dignify.
+Opening, closing, pressure, seal. The rule had seemed severe until Sael watched
+a memorial arch in a ruined station fold around its own importance and crush
+the hall it had meant to dignify.
 
 "Can it be let go?" Ilet asked.
 
-She did not mean abandon the station. She meant permit the threshold to release
-its function and seal the outer narthex behind a blank wall. It would save weight.
-It would cost access, evacuation, repair, the modest dignity of choosing where
-one could stand.
+If they let the threshold release its function, the outer narthex would seal
+behind a blank wall. It would save weight.
 
 Tovan answered before Sael could. "There are three penitents in outer silence."
 
-Ilet closed her eyes once.
+Beyond the turn in the passage, three people had asked for a little time
+without the voices of their families pleading through the walls. Sael had
+served them water that morning. She could still feel the last cup tipping in
+its slot as the hand on the other side took the weight.
 
-The outer silence cells held those preparing for release rites who had asked to
-be kept away from human voice. Voluntary burdens, the records said. People who
-wanted the last hours before erasure to contain no pleas from the living. Sael
-had served water through those walls. She had never asked their names.
+If they gave up the threshold, there would be no way back to those doors.
 
 "Then we cannot set it down," Ilet said.
-
-No one praised the mercy of that. It was only work.
 
 Sael drew her focus into the trained sequence. Name. Station. Office. Doctrine.
 
@@ -206,8 +191,8 @@ Keeper of release ledgers.
 
 A burden set down is not betrayal.
 
-The fourth line answered with a hitch. Not a refusal. A small snag, as if some
-unfiled thing had caught in the words. She kept her face still.
+The fourth line caught again. This time the hitch was deep enough that she felt
+it in her throat.
 
 Tovan noticed anyway. "You came from the chapel."
 
@@ -227,9 +212,6 @@ Sael looked at the threshold. "It may not hold."
 
 "It does not need to hold forever," Ilet said.
 
-That, too, was doctrine. Forever was one of the great cruelties. Enough was the
-kinder measure, if one had the courage to stop at it.
-
 They took their marks.
 
 Tovan remained at the left reveal, weight through his arm, body offered as a
@@ -237,16 +219,15 @@ measure of inside. Ilet stood at the right, seal board against her sternum. Sael
 knelt at the floor-line and set both hands on the cold strip where the threshold
 should have known bottom from passage.
 
-The strip was losing temperature. Not cooling. Forgetting heat as a relevant
-property.
+The strip was forgetting heat. She had to look to be sure her hands were
+touching it.
 
 Sael began, because ledger-keepers were trained to bind only what had been
 authorized.
 
 "This is the outer threshold of the Narthex of Low Mercy."
 
-The words entered the metal. Not strongly. They made a faint density beneath her
-palms, a remembered grain.
+A faint grain came up in the metal under her palms.
 
 Tovan followed. "It opens for service."
 
@@ -267,9 +248,8 @@ Sael's turn came. Her mouth shaped the required phrase.
 
 Lio moved behind her knuckles.
 
-Not sound. Not vision. Only the old pressure of a small palm striking a bulkhead
-from inside someone else's terror. Sael held the phrase steady until it left her
-clean.
+She held the last syllable steady through the pressure of a small palm striking
+a bulkhead.
 
 The threshold answered. The black inner surface drew inward by the width of a
 fingernail. Frost in the service lock sharpened into ribs. Behind Sael, the
@@ -278,8 +258,6 @@ corridor reflection lost a little of its depth.
 "Again," Tovan said.
 
 His voice had roughened. The reveal was taking weight through his bones.
-
-They recited again.
 
 This is the outer threshold of the Narthex of Low Mercy.
 
@@ -295,10 +273,8 @@ It does not keep grief.
 
 It remembers function only.
 
-The door thickened. Sael felt the station gather itself around the words, not
-proudly, not hungrily, but with the weary obedience of a body asked to rise from
-fasting. The wall seams darkened. The pressure-line at the floor grew definite
-enough to cast a shadow.
+The door thickened. The wall seams darkened. The pressure-line at the floor
+grew definite enough to cast a shadow.
 
 Then the Horizon pushed back.
 
@@ -306,10 +282,8 @@ The third image widened.
 
 For one instant Sael saw through it.
 
-Not far. The Narthex's memory shadow lay close around the station, a region of
-deliberate unimportance where search patterns slid away and attention found
-nothing to hold. Beyond that shadow, the Black Horizon opened without scenery.
-No stars that the eye could trust. No fixed dark. Only distance relieved of its
+The Narthex's memory shadow lay close around the station. Search patterns slid
+away from it. Beyond it the Black Horizon opened into distance relieved of its
 duty to mean.
 
 Something flashed there.
@@ -322,19 +296,10 @@ Ilet's recitation stopped on an inhale.
 
 Tovan did not look away from the reveal. "Say the line."
 
-The pulses came again.
+The same short question came again.
 
-Sael knew the shape from old caution tablets, from Synod lessons that never
-raised their voice when teaching danger. Canticle search discipline favored
-minimal witness: brief light, tight interval, no mournful call into the dark.
-They believed a beacon should ask a question without making the universe carry a
-speech.
-
-Three pulses. A pause. Three pulses.
-
-Outside the station's memory shadow.
-
-Not at the door. Not yet.
+Sael knew the intervals from the old caution tablets. A Canticle search beacon,
+still beyond the station's memory shadow.
 
 Ilet swallowed. "If we strengthen the threshold, the shadow thins."
 
@@ -344,25 +309,11 @@ Sael kept her hands on the floor-line. The cold had passed through her gloves.
 Her fingertips felt far away, as if they belonged to the strip and the strip had
 not decided whether fingers were useful.
 
-The correct choice existed. That did not make it clean.
+Give the station an edge and the next sweep might catch it.
 
-To leave the Narthex light was to keep it hidden. Lightness had protected them
-for years in a region where pursuit had to remember what it pursued. The Canticle
-Fleet could not easily find a station that refused most of its own story.
-
-To make the threshold remember was to give the station an edge. Edges caught
-attention. Attention drew search. Search carried engines, orders, weapons, proof.
-
-But behind the threshold were three penitents in outer silence, and all the
-acolytes who had fed them water without names, and the release chapel with its
-plain benches, and the ledger cell where Lio had become four letters of weight.
-The Narthex was not innocent. It was also not empty.
-
-Sael thought of Veyr's teaching: mercy is not the worship of less; it is the
-refusal to make suffering permanent.
-
-A threshold that forgot itself would make suffering brief. Brief was not always
-merciful.
+In the morning there would be three empty cups in the water slots. Who would
+fill them if the wall went blank? Farther in, behind the same turn, Lio lay in
+the dark of a ledger cell. Three letters of weight.
 
 She said the first line before either of the others could ask who had chosen.
 
@@ -372,12 +323,9 @@ Tovan closed his eyes in relief or pain. "It opens for service."
 
 Ilet joined a beat late. "It closes for shelter."
 
-The station took the words.
-
-Not merely the threshold this time. The corridor behind Sael stiffened. The
-shallow door-frames along the passage deepened by a visible fraction, remembering
-that they had been frames before doctrine had thinned them. Somewhere overhead, a
-rail settled into its brackets. The Narthex became more itself.
+The corridor behind Sael stiffened. The shallow door frames along the passage
+deepened by a visible fraction. Somewhere overhead, a rail settled into its
+brackets. The Narthex became more itself.
 
 Sael felt it as weight in her knees.
 
@@ -389,9 +337,7 @@ Tovan: "It does not keep names."
 
 Ilet: "It does not keep grief."
 
-Sael's mouth dried. The final phrase waited. If she spoke it, the threshold
-would draw the station's permitted memory into one hard enough line to close.
-Permitted memory. Function. Shelter. Service. No names.
+Sael's mouth dried. One phrase left to close the door.
 
 Lio.
 
@@ -412,13 +358,10 @@ the metal had borrowed pressure from him.
 
 "Enough for the outer cells?"
 
-Ilet checked her board. "Enough for bodies. Not for memory bleed."
+Ilet checked her board. "It'll hold for bodies. Memory bleed will get through."
 
-Enough, Sael thought, had become a narrower word.
-
-The threshold gave one soft knock from inside itself. Then another. Not a hand.
-Not Lio. Only the service lock equalizing around a door that had remembered too
-quickly and not well.
+The threshold gave one soft knock from inside itself. Then another. She had
+lifted her hand to answer before she recognized the service lock equalizing.
 
 Sael stood carefully. Her knees objected to the added station-weight. Around
 them, the corridor held its new definition with visible effort. Edges were
@@ -433,26 +376,25 @@ outline.
 
 Ilet bowed her head. "Canticle."
 
-No one corrected her. No one needed to.
-
 Tovan rubbed his borrowed palm with his thumb. "Report to the elder?"
 
 "Yes," Sael said.
 
-Her voice sounded calm because the station had taught calm into the walls and she
-had learned from walls as much as from people.
+The floor-line had already begun to cool where she had taken her hands away.
+She could spare a few breaths to go for Veyr. Someone would have to take her
+place.
 
-She looked once more at the door. The repair would fail. Not now, not in the next
-pull, but soon. The Horizon had found the weakness. The threshold could be
-reminded; it could not be made young. Their recitation had not solved decay. It
-had purchased shelter with attention.
+"I'll stay," Ilet said, and put her seal board down.
 
-Outside, the beacon flashed a fourth time.
+Outside, the beacon flashed again.
 
-This time, after the second set of pulses, another light answered it from farther
-out. Brief. Precise. Waiting.
+After the second group of three a single long flash answered from farther out.
+It held just long enough for Sael to see a fine white line run up the west
+wall, turn a corner and go dark.
 
-The Narthex held still around Sael, heavier than it had been that morning.
+Ilet put both hands where Sael's had been. "What runs there?"
+
+"Heat exchange," Tovan said. "The old maintenance seam."
 
 In the ledger cell behind her, a child's name waited in the dark with all the
 other things the station was not supposed to keep. Ahead, beyond the repaired

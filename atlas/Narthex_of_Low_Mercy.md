@@ -10,7 +10,7 @@ tags:
   - station
   - extreme-risk
 summary_50: Obsidian Synod station in the Black Horizon built for erasure rites and near-weightless memory practice.
-summary_200: The Narthex of Low Mercy is an Obsidian Synod station inside the Black Horizon, maintained at deliberately low civic memory density. Its chambers support release rites, erasure ledgers, and controlled exposure to memory bleeding. The station's stability depends on staying light; any preserved witness memory can become structurally dangerous.
+summary_200: The Narthex of Low Mercy is an Obsidian Synod station inside the Black Horizon, maintained at deliberately low civic memory density. Its chambers support release rites, erasure ledgers, and controlled exposure to memory bleeding. A heavy account strains the station. When the acolytes turn from the walls, the nave floor thins. Parts of the station still hold at departure.
 cross_refs:
   characters:
     - char-0011
@@ -45,7 +45,7 @@ coordinates:
 metadata:
   status: speculative
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-06-22T00:00:00.000Z'
+  modified: '2026-12-26T00:00:00.000Z'
 ---
 
 # Narthex of Low Mercy

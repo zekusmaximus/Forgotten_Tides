@@ -4,9 +4,9 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "The Breach Without Trumpets"
 order: 3
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
 location: Narthex of Low Mercy
 tags:
@@ -17,11 +17,11 @@ tags:
   - canticle-fleet
   - breach
   - release-rite
-summary: "During a Synod release service, Ives Mar and a depleted Canticle recovery team breach the Narthex through a maintenance seam, and Sael hides them after Ives recognizes the preserved evacuation memory as evidence from a closed failed-evacuation case."
+summary: "Pell clamps to the west seam. Sael keeps the breach quiet to protect the rite, then stops Tovan from reporting after the first release as promised."
 stakes:
   summary: "If Sael reports the breach during active release, armed panic could damage the rite, the penitents, and the memories in contact."
   risk: "Concealing Canticle intruders protects the rite in the moment but makes Sael responsible for an unreported breach inside Synod walls."
-  cost: "Sael lies by omission during a rite built on clean release, keeping Ives hidden only to prevent violence from entering the chapel."
+  cost: "Once the guns are beyond reach, Sael breaks her word to Tovan to keep open a chance to hear more."
   level: high
   irreversibility: true
 knowledge_delta:
@@ -30,18 +30,18 @@ knowledge_delta:
     note: "Ives Mar enters the Narthex with a small Canticle team that is exhausted, under-anchored, and damaged by Black Horizon travel."
   - entity: narthex_breach
     change: reveal
-    note: "The station's strengthened memory signature and partial threshold repair allow the Canticle team to find and enter through a maintenance seam."
+    note: "Pell's return flash caught the west maintenance seam after the outer threshold repair. The ship clamps its recovery lock to that seam."
   - entity: preserved_evacuation_memory
     change: reinforce
-    note: "Ives recognizes the memory's outer pattern as evidence from a failed evacuation case his ship was ordered to stop investigating."
+    note: "Ives suspects a match to three fragments from a closed search. Sael withholds the name."
   - entity: sael_conceals_ives
     change: reveal
-    note: "Sael hides Ives instead of reporting him immediately, but does so to keep violence out of the active release service."
+    note: "Sael promises a report after the first release, then stops Tovan and extends the delay through all seven."
 events:
   - id: story-0009-scene-003-event-001
     timestamp: T0+2 days
     summary: "Ives Mar and a small Canticle recovery team breach the Narthex through a maintenance seam during a release service."
-    canon_tier: draft
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -52,11 +52,14 @@ events:
       - fact-0005
       - mech-0001
       - mech-0003
+      - char-0047
+      - char-0048
+      - loc-0019
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md
   - id: story-0009-scene-003-event-002
     timestamp: T0+2 days
-    summary: "Ives identifies the preserved evacuation memory as matching evidence from a closed Canticle recovery case."
-    canon_tier: draft
+    summary: "Ives describes a clipped chime, a count and a hand against metal. Sael declines to supply a name."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -67,8 +70,8 @@ events:
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md
   - id: story-0009-scene-003-event-003
     timestamp: T0+2 days
-    summary: "Sael hides Ives and the damaged Canticle survivors rather than report them during the rite."
-    canon_tier: draft
+    summary: "Sael and Tovan keep the disarmed crew in the seal recess. Sael stops Tovan from reporting at the agreed interval."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -76,10 +79,13 @@ events:
       - loc-0012
       - fact-0001
       - fact-0005
+      - char-0045
+      - char-0047
+      - char-0048
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md
 moral_actions:
   - actor: Sael Orro
-    action: "hides a hostile recovery captain during active release to prevent violence inside the rite"
+    action: "extends the concealment past the first release after promising Tovan they would report"
     direction: mixed
     weight: 3
   - actor: Ives Mar
@@ -107,17 +113,16 @@ Sael watched from the ledger stand with the sealed folio beneath her left palm.
 
 It had been two days since she wrote Lio into a line that did not want a name.
 The folio should have slept in the lower cells until Veyr decided whether the
-retention petition had failed or never existed. Instead it lay beside the active
-rite ledger, black clasp closed, witness seal intact. Not in the release ring.
-Not outside the chapel. A held burden, awaiting judgment, allowed near the rite
-because hidden weight distorted rooms more dangerously than visible weight.
+retention petition had failed or never existed. Instead it lay beside the
+active rite ledger, black clasp closed. The sealed black casing stood on the
+far end of the same stand. Sael had put a folded cloth under the book to keep
+it from sliding toward the glass.
 
-That was Veyr's ruling.
+Both would stay outside the ring. Hidden weight distorted rooms more
+dangerously than visible weight, Veyr had ruled.
 
 Sael had written it in the provisional column: presence permitted; release
 withheld.
-
-The words were correct. They did not lighten anything.
 
 Around her, the service gathered itself without hurry. Tovan stood at the left
 aisle, fasting wrap drawn tight across his broad chest. Ilet moved between the
@@ -125,16 +130,18 @@ benches with a cup of plain water, offering it to each penitent before they took
 their places. Some accepted. Some touched the rim and declined. None gave names.
 The rite did not require them.
 
-There were nine penitents today, plus three in outer silence whose water had been
-passed through the cell walls before first dimming. Voluntary burdens, the
-records said. People tired of being made useful by grief. People whose families
-had petitioned, pleaded, argued, or finally gone still. People who had come to
-the Synod because the wider galaxy preserved everything it could and called the
-end of carrying a failure of love.
+Sael counted nine. Two had asked to sit through a service before deciding
+whether to offer anything. They took the end seats, nearest the door.
+
+The three in outer silence had asked for another morning alone. Ilet had taken
+them water before the benches unfolded.
+
+Voluntary burdens, the records said. People tired of being made useful by
+grief. People whose families had petitioned, pleaded, argued, or finally gone
+still. People who had come to the Synod because the wider galaxy preserved
+everything it could and called the end of carrying a failure of love.
 
 Sael believed some of them had chosen freely.
-
-She needed that belief to remain true.
 
 At the front of the chapel, Veyr Anik stood within the chalk release ring. The
 ring held seven small reliquaries today, none heavier than a closed fist. A last
@@ -151,30 +158,11 @@ Veyr lifted both hands from his sleeves.
 
 "What is offered may refuse spectacle," he said.
 
-The chapel took the sentence into its walls. Not strongly. A rite did not ask a
-room to become proud of itself.
-
 The penitents answered, voices low and uneven. "What is carried may be set down."
 
-Sael wrote the response mark in the rite ledger. Her stylus moved cleanly until
-the folio under her other hand shifted by a fraction.
-
-Not moved. Settled.
-
-Lio, ink said beneath leather and seal.
-
-She kept her palm still. Name. Station. Office. Doctrine.
-
-Sael Orro.
-
-Narthex of Low Mercy.
-
-Keeper of release ledgers.
-
-A burden set down is not betrayal.
-
-The fourth anchor answered with its familiar hitch. She did not correct it. A
-false smoothness was still false.
+Sael wrote the response mark in the rite ledger. Beneath her other hand the
+sealed folio settled a fraction lower. She ran her anchors, leaving room this
+time for the hitch in the fourth.
 
 Veyr began the opening inventory. His voice was soft enough that the penitents
 had to lean toward it, and by leaning made themselves part of the rite.
@@ -192,17 +180,14 @@ Tovan touched the second.
 At the third phrase, the repaired outer threshold knocked somewhere below the
 chapel.
 
-No one turned. The Narthex had been making small sounds since the repair. A rail
-remembering its bracket. A door frame trying to keep an edge the Horizon wanted
-to soften. The station had become more itself, and like any fasting body asked
-for strength, it complained in private places.
+No one turned. Since the repair they had grown used to the sound of a rail
+settling into its brackets, a door frame working to keep an edge.
 
 Veyr did not pause.
 
 "Memory of duty after duty has released the living."
 
-Sael marked the line. Her hand remained steady because steadiness was a practice,
-not a feeling.
+Sael marked the line.
 
 Another knock came.
 
@@ -215,16 +200,8 @@ than the width of breath.
 
 Veyr's eyes moved to Sael.
 
-Not alarm. Question.
-
-Sael listened with the part of her training that knew doors by pressure and
-records by weight. The sound was not the outer threshold. Too close. Too narrow.
-It came from the maintenance seam behind the west wall, a service gap kept thin
-enough that most days the station almost forgot it existed. Waste heat, seal
-access, old repair lines. No names. No history. A seam, not a room.
-
-After the threshold repair, the Narthex had been asked to remember its edges.
-Edges had consequences.
+Too close for the outer threshold. Sael felt the knock again through the clasp.
+She knew the turn in that line. The maintenance seam behind the west wall.
 
 Veyr lowered one hand, barely. Continue, the gesture said, unless harm enters.
 
@@ -235,17 +212,14 @@ moved half a pace toward her, but she touched two fingers to the air: hold the
 aisle. He stopped. Acolytes in a rite did not cross each other's work without
 need.
 
-The penitents kept their eyes down. That was kindness, or discipline, or fear
-trained into the shape of kindness. Sael could not tell. She had learned not to
-need the difference during service.
+The penitents kept their eyes down.
 
 She slipped through the narrow side door behind the ledger stand.
 
-The west service passage had been designed to discourage attention. No lamp
-bracket, only a gray wash from the chapel's spill-light. No rail. No carved
-threshold. Its floor met the wall in a shallow curve so dust would not gather
-into a line and teach the eye to follow. The maintenance seam lay five paces in,
-behind a pressure panel marked only by function.
+Five paces into the passage she had almost spent the spill-light from the
+chapel. The floor met the wall in a shallow curve so dust would not gather into
+a line and teach the eye to follow. Low on the pressure panel she could still
+read the mark.
 
 Heat exchange. Seal access. Do not retain.
 
@@ -271,6 +245,10 @@ Another voice answered, nearer to breaking. "Name."
 
 Silence.
 
+Two hard knocks came through the soles of her slippers. Frost closed in a
+square around the panel. Sael had heard a ship take hold of a station once
+before, the first clamp through the feet, the second through the teeth.
+
 The panel bent outward.
 
 Sael had one instant to decide whether to call for Tovan.
@@ -288,35 +266,26 @@ spread against the passage floor. The glove was gray under black dust, its seal
 charms stuttering with low blue ticks. A shoulder followed. Then a helmeted head
 bowed so hard against the floor that Sael heard the visor strike.
 
-Not an invader.
+The first officer pulled the rest of the way through and rolled onto one side.
+Cold had scored their suit. In places the gray cloth thinned until Sael could
+see the pulse in the wrist beneath it. Their breathing came in measured counts
+that failed every fourth number.
 
-A body, barely keeping its own outline.
+A second figure came through feet first. The officer sat up in time to catch
+them under the arms. This one was smaller. They clutched both hands to the
+front of their helmet as if holding in a thought.
 
-The first Canticle officer pulled himself through the seam and rolled onto his
-side. His suit had been scored by cold and attention. Patches of its surface
-looked less damaged than unconvinced, as if the Black Horizon had argued with
-the material about whether armor needed to be continuous. His breathing came in
-measured counts that failed every fourth number.
-
-Behind him, another figure shoved a smaller suited body through the opening. The
-smaller one landed badly, made no sound, and clutched both hands to the front of
-their helmet as if holding in a thought.
-
-The third came last.
-
-He did not come smoothly. He braced one forearm on the torn panel, checked the
-passage before committing his weight, and only then stepped through. That
-discipline, more than the insignia half-burned on his shoulder, told Sael who led
-them.
+The third had to turn sideways to get a flat board in a carrying sling through
+the gap. He braced one forearm on the torn panel, checked the passage before
+committing his weight, and only then stepped through. A worn edge of brass
+showed in the fold of the sling.
 
 Canticle Fleet.
 
 The man stood with the careful stillness of someone who knew his body might
-misreport the floor. He was not large. His suit made him angular rather than
-imposing, all worn seals and field repairs. The face behind the visor was pale
-with corridor sickness. Blood had dried beneath one nostril in a straight dark
-line. His eyes found Sael, then the door behind her, then the ledger stylus at
-her belt, arranging facts before fear could arrange them for him.
+misreport the floor. His suit was all angles, worn seals and field repairs.
+Behind the visor, blood had dried beneath one nostril in a straight dark line.
+His eyes found Sael, then the door behind her, then the stylus at her belt.
 
 He lifted one hand slowly.
 
@@ -329,26 +298,26 @@ offering direction toward the chapel.
 
 Her voice sounded like the walls: quiet, functional, not yet afraid.
 
-The Canticle officer swallowed. The motion shifted the loose collar seal at his
-throat.
+The man with the board swallowed. The motion shifted the loose collar seal at
+his throat.
 
 "Ives Mar," he said. "Canticle recovery. We need the memory."
 
-The first officer on the floor laughed once, a dry sound without amusement. "He
-means hello."
+He knelt beside the first officer and laid the board down between them, still
+in its sling.
 
-Ives did not look at him. "Anchor check."
+"Anchor check."
 
-The first officer pressed two fingers to his own sternum. "Name. Ship. Task.
-Return."
+The officer touched two fingers to their sternum. "Name. Ship. Task. Return."
 
 "Name," Ives said.
 
-The officer closed his eyes. His mouth worked around emptiness.
+The officer closed their eyes. The lips moved once.
 
-Ives's jaw tightened, but his voice stayed level. "Skip. Ship."
+"Give it time," Ives said. "Ship."
 
-"Canticle..." The officer breathed hard. "Canticle vessel. Recovery assignment."
+"Canticle..." The officer breathed hard. "Canticle vessel. Recovery
+assignment."
 
 "Task."
 
@@ -358,41 +327,46 @@ Ives's jaw tightened, but his voice stayed level. "Skip. Ship."
 
 No answer came.
 
-Sael felt the service continuing through the wall. Veyr's voice, low and clear.
-The penitents' response. The chapel had not stopped. Not yet.
+"Two to ask again," Ives said.
 
-The smaller Canticle body pressed both palms harder to the helmet. "There are
-too many edges here."
+Sael knew the patience that took. A name slow to come under pressure could
+still be there when the pressure eased.
 
-"There are exactly as many as necessary," Sael said.
+Sael could still hear Veyr through the wall, the low rise of the penitents'
+response.
 
-Ives looked at her again. His gaze sharpened around the sentence. Exhausted, yes.
-Under-anchored, yes. Not clumsy.
+The smaller survivor pressed both palms harder to the helmet. "There are too
+many edges here."
 
-"Your threshold repair made you visible," he said.
+Ives looked up at Sael. "What did you do to the station yesterday?"
 
-Sael's hand closed around the stylus at her belt before she chose the motion.
-Not a weapon. A habit of record. "You followed the beacon."
+Her hand closed around the stylus at her belt. "We held a door shut."
 
-"We followed what answered it."
+"Just before the beacon came clear?"
+
+"Three. A pause. Three." She kept her voice low. "Then one long light."
+
+"That last one was us. Pell answering the beacon. Our flash caught on something
+here and gave us a line to bring her in."
+
+He tipped his head toward the folded panel.
+
+Sael could have traced the turn in the white line with her finger.
 
 Another knock passed through the station, deeper than the first. The seam behind
 them flexed. Cold pushed around the torn panel and brought a taste of empty metal
 into the passage.
 
-The first officer rolled to one knee and reached for the sidearm clipped beneath
-his chest plate.
+The first officer rolled to one knee and reached for the sidearm clipped
+beneath their chest plate.
 
-Sael stepped between him and the chapel door.
-
-It was not brave. There was nowhere else for her to stand.
+Sael stepped between the officer and the chapel door.
 
 "No weapons in the rite passage," she said.
 
 The officer's hand kept moving.
 
-Ives caught his wrist. Not hard, because hard would have become a struggle. He
-closed his glove around the joint and held until the other man looked at him.
+Ives caught the officer's wrist. He held it still until they looked up at him.
 
 "We did not come here to shoot penitents," Ives said.
 
@@ -402,28 +376,18 @@ closed his glove around the joint and held until the other man looked at him.
 
 "Same thing, if we fail."
 
-Ives did not deny it. That restraint touched Sael more sharply than denial would
-have. A lying man might have offered noble purpose. A frightened competent one
-kept the ugly arithmetic visible.
-
 Through the wall, Veyr said, "What is offered may refuse witness."
 
 The penitents answered, "What is witnessed may refuse use."
 
-Ives went still.
-
-Not because of the doctrine. His head turned toward the chapel with the sudden
-small precision of a person hearing his own name in a crowd.
+Ives turned toward the chapel as sharply as if someone in the ring had called
+him by name.
 
 Sael saw the change and hated it before she understood it.
 
-The sealed folio lay on the ledger stand beyond the side door. The preserved
-evacuation memory rested beside it in its black casing, outside the chalk ring
-but inside the rite's pressure. It had been quiet through the opening inventory.
-Held burdens sometimes quieted in the presence of release, the way a fevered
-body quieted when water entered the room.
-
-Now it answered the breach.
+Beyond the side door the seven offerings had been quiet through the opening
+inventory. The black case on the stand had been pulling at the book since
+the first response. She had felt it through the heel of her hand.
 
 A low thrum crossed the chapel wall.
 
@@ -435,55 +399,48 @@ Ives put one hand to the passage wall.
 
 "No," he said.
 
-The word had no triumph in it. Only recognition, and underneath that a fatigue
-so old it might have been part of his uniform.
-
 Sael said, "You will lower your voice."
 
-He did. That, too, told her something.
-
-"That casing," he said.
+"Where do you keep the heavy one?" he whispered.
 
 "You have no standing here."
 
-"No. I have orders telling me I don't." He drew a breath through his teeth. "Had
-orders. Past tense, if command still knows what tense means."
+"I know. Command closed my assignment."
 
-Sael should have opened the chapel door and called Veyr. She should have let the
-elder's calm enter the passage before these broken people made their fear into
-action. She should have trusted the rite to hold.
+Sael had only to open the chapel door and call Veyr. She leaned closer to hear.
 
-Instead she listened.
+Ives kept his palm to the wall. When the thrum broke off he went on tapping
+against the stone. Two quick taps, a space, one flat blow.
 
-Ives kept his palm to the wall. The reliquary thrum moved through him visibly.
-Not a seizure. A trained body receiving bad evidence.
+"We had three fragments from a failed evacuation," he said. "Warning chime cut
+off before the rise. A count by number. Then somebody putting a hand to
+bulkhead metal close enough to the recorder to hurt your teeth."
 
-"We had three fragments from a failed evacuation," he said. "A clipped warning
-chime. Passenger count by number, not name. A hand striking bulkhead metal near
-the recorder. Then the recovery order closed."
+The blow had come up through her knuckles. She put her hand behind her back.
 
-Sael's mouth dried.
+"Many evacuations carry such things."
 
-The passage seemed to narrow by a fraction, but it was only her attention drawing
-hard lines around the facts.
+"Yes. Did you hear anyone called?"
 
-"Many evacuations carry such things," she said.
+"Who are you looking for?"
 
-"Yes."
+He rubbed the tips of his fingers together. "We ran the last piece until all
+three of us could have sworn we heard a voice. Each of us heard a different
+word."
 
-He did not make the answer easy for either of them.
+Sael waited.
 
-"This one has the same outer pattern," he said. "Same pressure cadence. Same
-fear kept disciplined too long." His eyes flicked to the side door. "And a name
-someone tried not to let become a name."
+"Was there a name?"
 
-Lio moved beneath Sael's knuckles though the folio was no longer under her hand.
+He had given her everything he had. She could have given him three letters.
+
+"Take your hand off the wall, Captain."
 
 The first officer stared at Ives. "You found it?"
 
-"Maybe." Ives took his palm from the wall. His glove left a fogged print that
-began to fade at once. "Maybe we found a thing someone wants released before it
-can answer."
+"Maybe." Ives lowered his hand. His glove left a fogged print that began to
+fade at once. "Maybe we found a thing someone wants released before it can
+answer."
 
 "You accuse us inside a release service," Sael said.
 
@@ -492,12 +449,11 @@ The sentence came out colder than she expected. Good. Cold could be useful.
 Ives looked back at her. "I am asking where you keep evidence from dead people
 who did not get to finish leaving."
 
-"You are asking with a breach behind you and a weapon at your man's chest."
+"You are asking with a breach behind you and a weapon at your officer's chest."
 
-The officer on his knee flinched as if the sidearm had become visible only after
-she named it.
+The officer looked down at the sidearm as if Sael had put it there.
 
-Ives released his wrist slowly. "Unclip it."
+Ives let go of their wrist. "Unclip it."
 
 "Captain."
 
@@ -522,8 +478,6 @@ Ives unfastened his own sidearm without argument. It took him two tries. His
 right hand shook on the second latch, and he stopped, pressed his thumb to the
 base of each finger in sequence, and tried again.
 
-Anchor checks, Sael thought. Not enough of them answering.
-
 The smaller Canticle survivor had no weapon. They had begun whispering a word
 that might have been a name or might have been the memory of one. Sael could not
 tell. She did not ask. A name requested in such a state became a hook.
@@ -532,30 +486,25 @@ When both weapons lay by the seam, Ives said, "Now tell me who presides."
 
 "Elder Veyr Anik."
 
-Recognition did not cross his face. Only calculation. "Will he stop the rite?"
+"Will he stop the rite?"
 
 "If harm enters."
 
 "Has harm not entered?"
 
-Sael looked at the folded panel, the frost, the two weapons, the man on his knee
-who could not complete his own anchor, the smaller survivor holding their helmet
-as if it contained a skull made of water.
+Sael looked at the folded panel, the frost, the two weapons, the officer still
+kneeling through a check that had gone unanswered. The smaller survivor held
+their helmet as if it contained a skull made of water.
 
 Then she looked at Ives.
 
 "Not yet," she said.
-
-It was the most dangerous truth available.
 
 The side door opened behind her.
 
 Sael turned before fear could move her too quickly. Tovan stood in the gap, one
 hand on the frame, the other empty at his side. He saw Sael first. Then Ives.
 Then the collapsed panel. Then the weapons on the floor.
-
-His face did not change. Tovan's mercy had always been practical; his alarm was
-the same.
 
 "Sael," he said.
 
@@ -569,27 +518,20 @@ Tovan's gaze moved to Ives's insignia.
 
 "Canticle breach," he said.
 
-The first officer on the floor reached toward the seam where the weapons lay.
+The first officer shifted toward the weapons.
 
-Ives said, "Leave them."
-
-Tovan heard the command. Sael saw him hear the discipline inside it.
+"Leave them," Ives said.
 
 From the chapel came a shift in the penitents' voices. They had reached the
-release response. In another few breaths, Veyr would open the first reliquary to
-the ring. During that contact, interruption could scar the memory surface. A
-startled penitent could clutch a burden back into themselves. An acolyte crossing
-the chalk carelessly could draw all seven offerings into one another, grief
-braided by panic.
-
-Sael knew this. Tovan knew it. Ives did not, but he understood enough of her face
-to wait.
+release response. In another few breaths Veyr would open the first reliquary to
+the ring. During contact an interruption could scar the memory surface. A
+startled penitent could clutch a burden back into themselves. An acolyte
+crossing the chalk carelessly could draw all seven offerings into one another,
+grief braided by panic.
 
 Tovan said, "We must report."
 
 "Yes," Sael said.
-
-The correct answer. The answer that did not decide when.
 
 He looked at her then, fully. "Now."
 
@@ -602,15 +544,9 @@ Penitents: "Memory may end without betrayal."
 The words passed through the wall and entered the service passage with terrible
 gentleness.
 
-If Tovan called, the rite would break. If Ives resisted, Tovan would stop him
-with his body. If the Canticle officer reached the weapon, Sael would be too far
-from the seam. If Veyr entered, he would bring calm, but calm could not make a
-fired weapon unfire or an interrupted release clean again.
-
-Sael thought of the outer threshold, open and closed. A door was an agreement.
-This side and that side. Admitted and refused. Shelter and exposure.
-
-The passage needed a door.
+Tovan would have to pass the officer to reach Ives. By then one of them could
+have a weapon. Sael looked for a door she could put between the crew and the
+rite.
 
 "After the first release," she said.
 
@@ -618,27 +554,21 @@ Tovan's jaw tightened. "That is concealment."
 
 "It is containment."
 
-"That is a better word for the same weight."
+"Who answers for the interval?"
 
-He was right. The Synod had trained them both too well for Sael to hide inside
-language.
-
-"Then I will carry it," she said.
+"I do."
 
 Tovan looked past her to the Canticle survivors. "Why?"
 
-Not accusation. Worse. He wanted the moral arithmetic.
+The first time she had kept quiet, she had heard only two voices
+through the seam. Now she wanted to know what other words the three of them
+had heard.
 
-Sael could have said because of the child. Because the captain had recognized
-the thrum. Because Lio was no longer only a sound inside a casing but a point
-where two records touched. All of that was true, and none of it was why she made
-the next decision.
+She gave Tovan the first reason.
 
-"Because there are nine penitents in active release," she said. "Because there
-are seven open burdens in the ring. Because if fear enters now, it will not leave
-by the door."
-
-Tovan closed his eyes once.
+"Because there are nine penitents in that room," she said. "Because the first
+of them has both hands on the cloth by now. Because if fear enters now, it will
+not leave by the door."
 
 The rite moved into the release phrase.
 
@@ -653,42 +583,37 @@ Ives said, "We are breathing because she has not shouted."
 
 The officer's mouth shut.
 
-Sael opened the seal recess beside the maintenance seam. It was hardly a room,
-only a kneeling hollow for panel work, deep enough for three bodies if none of
-them objected to pain. The Narthex had kept it blank. No stored tools. No chalk
-marks. No memory except the pressure of occasional hands.
+Beside the seam she opened the seal recess, a kneeling hollow for panel work,
+deep enough for three bodies if none of them objected to pain.
+
+Ives looked down at the nearer sidearm. "Move those first. Please."
+
+The nearer grip lay a finger's length from the officer's open hand.
+
+Sael slid both weapons along the foot of the wall, past the buckled panel to
+the far side of the tear. Tovan put himself between the crew and the guns. From
+the recess she could see the toes of his slippers and both black grips beyond
+them. She could not have reached either one at full stretch.
 
 "In," she said.
 
-The first officer helped the smaller survivor crawl inside. Ives waited until
-they were placed, then collected one weapon between two fingers and passed it to
-Sael grip-first.
+The first officer helped the smaller survivor crawl inside. Ives glanced at the
+board.
 
-She did not take it.
+"That too?"
 
-"On the floor," she said.
+"Leave it with Tovan."
 
-He set it down.
+He pushed the sling across the floor to Tovan. His hand rested a moment on
+the flap.
 
-"You do not trust me," he said.
+"The key stays with the board," he said.
 
-"You entered through a wound."
+"I heard you."
 
-"Your station made one."
-
-"Yes."
-
-The answer seemed to cost him more than an argument would have. He lowered
-himself into the recess last, back against the blank wall, hands open on his
-knees. Up close, without the passage between them, Sael could see how close he
-was to losing coherence. His outline did not blur. Nothing so theatrical. But
-attention slid from him at the edges. The eye wanted to look away and then
-corrected itself, embarrassed.
-
-Under-anchored.
-
-Half-sick from the Horizon and still sorting exits, lines of fire, evidence,
-orders. Competence worn past comfort.
+Ives lowered himself into the recess last, back against the blank wall, hands
+open on his knees. At this distance Sael could see the weave in the cloth over
+his heart. She lost his shoulder twice while she watched him breathe.
 
 "The memory," he said quietly. "Do not release it."
 
@@ -702,15 +627,8 @@ He looked toward the chapel wall again.
 
 "It may not be yours either."
 
-The sentence struck where doctrine had already loosened.
-
-For a moment Sael hated him. Not because he was wrong. Because he had no right
-to arrive broken through a maintenance seam and place his unclean certainty on a
-burden she had been trying to weigh honestly. Because he was Canticle, and the
-Canticle Fleet preserved grief until institutions could build walls with it.
-Because his people had orders too, and orders could close as easily as ledgers.
-
-Because he had heard the same thrum.
+For a moment Sael hated him. He had come through a wall with a gun at his hip.
+He had heard the same thrum.
 
 She shut the recess door.
 
@@ -720,8 +638,6 @@ and gave the Narthex a permitted sentence.
 
 "This recess holds maintenance until service ends."
 
-The door accepted the lie by function. Not by innocence.
-
 Its edge darkened. The hollow behind it grew quiet enough that the chapel would
 not hear breath unless the breath became panic.
 
@@ -729,43 +645,48 @@ Tovan looked at Sael's hands on the panel.
 
 "You should not have said holds," he murmured.
 
-She knew. Holds was a dangerous verb in a station built for release. It gathered
-mass.
+The panel was already pulling at her palms.
 
 Through the wall, the first reliquary opened.
 
-The effect was not light. Light would have been too easy. The chapel exhaled a
-weight it had borrowed. The floor lifted by the smallest possible measure. A
-penitent sobbed once, not in grief alone but in the astonishment of not being
-asked to keep gripping.
+The chapel exhaled a weight it had borrowed. The floor lifted beneath her
+slippers. From the other side of the door came one astonished sob, then the
+long breath of a person who had just discovered they could let go.
 
 For that breath, Sael remembered why she had given her life to this place.
 
-Then Ives Mar coughed behind the recess door, and the sound stopped before it
-became audible, bitten down by discipline or by fear.
+Behind Sael's palms the recess door took the small blow of a cough.
 
-Tovan said, "Veyr will know."
+Tovan lifted a hand to call through the side door. Sael caught his sleeve.
 
-"Yes."
+He stopped. From the chapel came the faint scrape of a basin being set beside
+the second cloth. She knew how much time they had. Ilet would pour water over
+the penitent's fingers and dry each one before Veyr spoke again.
 
-"Soon."
+"Now," Tovan said.
 
-"Yes."
+She could have called the elder herself. The weapons were beyond reach. The
+captain had obeyed her. Even the two people nearest the door had stayed in
+their seats.
 
-"And if the Canticle captain is right?"
+She kept hold of Tovan's sleeve through the sound of the water.
 
-Sael took her hands from the panel. The edges of her palms had gone pale where
-the door borrowed pressure from them. "He has not proven right."
+"How long?" he asked.
 
-"No."
+"Until the last one."
 
-"He has proven connected."
+His eyes went to her hand. She let go.
 
-Tovan glanced toward the chapel. "That may be worse."
+"He asked me if there was a name," she said.
 
-Veyr began the second release. His voice came through the wall unchanged,
-patient, humane, dangerous in the way a clean blade was dangerous because it
-believed in cutting only what had to be cut.
+"Is that why you want him here?"
+
+Sael looked down. There was a pale band across each palm where the door had
+borrowed pressure from her.
+
+Veyr began the second release. His voice came through the wall unchanged.
+
+Tovan bent and picked up the sling with his good hand. "I'll keep the passage."
 
 Sael returned to the ledger stand before anyone in the chapel could mark her
 absence as more than service work.
@@ -777,15 +698,13 @@ the benches, nine penitents leaned toward less.
 
 Veyr did not look at Sael when she resumed her place.
 
-That was his mercy, perhaps. Or his warning.
-
 She set the stylus to the rite ledger and marked the first release complete.
 
 Her hand did not shake.
 
 Behind the west wall, three Canticle survivors breathed inside a recess the
 station had not known how to hide that morning. In the ledger cell of her own
-mind, Lio's name remained four letters and a palm against metal. Before her, the
+mind, Lio's name remained three letters and a palm against metal. Before her, the
 rite continued doing real kindness under a roof that had been breached.
 
 Sael wrote the second release mark.

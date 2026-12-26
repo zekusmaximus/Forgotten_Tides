@@ -13,10 +13,9 @@ status: draft
 
 **Form:** Novella, projected 24,000 to 32,000 words.
 
-**Logline:** An Obsidian Synod acolyte in the Black Horizon discovers that her
-order's mercy rites depend on unwilling memories, and must decide whether to
-release a dead colony into oblivion or preserve its last witness long enough for
-the truth to escape.
+**Logline:** When Sael Orro hears a refusal beneath a ritual offering, she learns
+that her order kept evacuees afraid to hold a path through the Black Horizon.
+Saving the record will put that fear to work again.
 
 **When:** After *The Archivist's Wake* has established corridor costs and before
 the flagship novel's larger political conflict brings the Obsidian Synod forward.
@@ -27,10 +26,9 @@ the Black Horizon (`loc-0007`). The station is built around deliberate lightness
 minimal civic memory, few names, reduced records, and architecture that can
 survive only because the Black Horizon is already forgetting the rules around it.
 
-**Subject:** Faith under physical proof. The protagonist does not learn that
-forgetting is evil; she learns that coerced forgetting is not mercy. The central
-dramatic question is whether an ethic of release can survive when an institution
-uses release as cover for extraction.
+**Subject:** Sael still believes release can be an act of mercy. Can she trust
+the people who taught her that belief to release the only account she has of
+their use of the evacuees?
 
 **Point of View:** Close third on Sael Orro. The prose should let the Synod's
 beliefs feel emotionally coherent before exposing the cost beneath them.
@@ -61,7 +59,7 @@ recording less than she notices. The scene establishes Synod tenderness: they do
 not sneer at grief; they pity its weight.
 
 **Turn:** Sael hears a child's name inside a memory that has been marked
-voluntary.
+voluntary. The retention petition is missing. Sael cannot certify the entry.
 
 **Cost:** To note the discrepancy, Sael must write a name into a ledger designed
 to remove names.
@@ -72,28 +70,31 @@ Black Horizon pressure causes a station threshold to lose function. Sael and two
 other acolytes restore it by reciting what the station is allowed to remember.
 The repair is partial and temporary.
 
-**Turn:** A Canticle beacon flashes outside the station's memory shadow.
+**Turn:** Pell answers the search beacon. Its return flash picks out the west
+maintenance seam.
 
 **Cost:** The station must remember itself more strongly, making it easier to
 find.
 
 ### Scene 3 - The Breach Without Trumpets
 
-Ives Mar and a small Canticle recovery team enter through a maintenance seam
-during a release service. They are not invaders in triumph; they are exhausted,
-under-anchored, and half-sick from the Black Horizon.
+Ives Mar, Aven Tor and Rin enter through the west maintenance seam during a
+release service. Sael moves both sidearms out of reach. Nine penitents are
+seated for seven releases. Three others remain in outer silence.
 
-**Turn:** Ives identifies the preserved memory as evidence from a failed
-evacuation his ship was ordered to stop investigating.
+**Turn:** Ives matches a chime, a count and a hand striking metal to a closed
+search. Sael keeps the name to herself.
 
-**Cost:** Sael hides him instead of reporting him, but only to prevent violence
-inside the rite.
+**Cost:** Sael protects the rite and keeps the captain available to question.
+She promises to report after the first release, then stops Tovan from calling
+Veyr when the time comes.
 
 ### Scene 4 - Veyr Names Mercy
 
-Veyr questions Sael after the breach. He frames the Canticle mission as another
-form of cruelty: forcing the dead to remain useful to institutions. Sael almost
-believes him because she wants to.
+Sael reports after the seventh release. Ilet moves the three penitents upstairs
+before the crew enters the first silence cell. Veyr asks why Sael stopped
+Tovan. He warns her that the Fleet can force the dead to remain useful as
+evidence.
 
 **Turn:** Veyr orders the witness memory moved to the deep chapel.
 
@@ -105,10 +106,10 @@ believes him because she wants to.
 
 On the next dimming, Sael brings the reliquary to a chapel near the station's
 lowest coherence point. The place is not evil-looking; it is clean, quiet, and
-almost kind. The memory surface repeats one detail that should not survive
-clean handling: a child's hand on a bulkhead.
+almost kind. The recorded words fray while the breath beneath ten repeats the one
+beneath nine exactly.
 
-**Turn:** Sael realizes the memory has been edited, not offered.
+**Turn:** Sael detects the splice. The offering remains unverified.
 
 **Cost:** Her faith loses its first load-bearing certainty.
 
@@ -117,7 +118,8 @@ clean handling: a child's hand on a bulkhead.
 After another dimming under hold, Ives explains the failed evacuation without
 exposition sprawl: one station, one late corridor, one missing ship, and a
 recovery order quietly closed. He does not ask Sael to believe Canticle virtue.
-He asks her to audit the memory honestly.
+He admits taking Pell in below reserve after closure. Only Sael can tell him
+about the splice. He asks her to audit her own record.
 
 **Turn:** Sael agrees to perform a forbidden full resonance check.
 
@@ -126,35 +128,34 @@ sequence.
 
 ### Scene 7 - Full Resonance
 
-Sael performs the audit. The witness memory now shows what surface resonance
-could not: not pilgrims entering the Synod willingly, but evacuees taken after a
-corridor collapse. The Synod did not erase them at once. It preserved their fear
-because fear points home.
+Sael hears an unidentified adult refuse release beneath the donor phrase. Lio
+reaches for a cup. The transfer from the tier to the silence cell is missing.
 
-**Turn:** The memory reveals that the Black Horizon route is being stabilized by
-unwilling witness.
+**Turn:** Words heard through the water slot suggest that the Synod held a
+route with fear. Sael needs confirmation.
 
 **Cost:** Sael now carries the child's name inside her own mind.
 
 ### Scene 8 - The Elder's Answer
 
-Veyr catches Sael after the audit. He does not deny the facts. He argues that a
-brief coercion can save generations from the burden of endless remembrance. To
-him, Sael's horror is sentimental attachment to pain.
+Veyr confirms the route use and defends the short duration of the coercion.
+He refuses to say what passed through. Sael corrects her own attribution of the
+adult's refusal to Lio.
 
-**Turn:** Veyr marks Sael for release after the rite.
+**Turn:** Veyr orders the imprint released after the rite. Sael explicitly
+refuses. Her acceptance of an audit cost gave him no such permission.
 
 **Cost:** Sael's place in the Synod is over, even if she survives.
 
 ### Scene 9 - Anchor Weather
 
-After five dimmings under watch, the Canticle team tries to prepare an exit
-corridor, but the Black Horizon bleeds memories through their anchor checks.
+On day nine Sael has spent five dimmings under watch and the crew seven in
+custody. The Black Horizon bleeds memories through their anchor checks.
 Ives loses the name of his first ship. Sael, who was trained to become lighter,
 is briefly the most stable person in the room.
 
-**Turn:** The only viable route out requires using the witness memory without
-burning it clean.
+**Turn:** Pell has one reserve stone. The course breaks when Sael lifts her hand.
+Ives refuses to burn the witness and Sael agrees to hold it through transit.
 
 **Cost:** Sael must preserve what she was raised to release.
 
@@ -162,21 +163,21 @@ burning it clean.
 
 ### Scene 10 - The Rite of Empty Stars
 
-The Synod begins the final rite. The station's acolytes recite absence; Canticle
-survivors hold anchor checks; the witness memory pulls the corridor toward the
-lost evacuation route.
+The acolytes recite absence over the Canticle anchor checks. As they say
+"We hold no route," the board shows the line bending toward Tern Gate.
+Sael hears herself make a false response.
 
 **Turn:** Sael interrupts the rite by speaking the child's name aloud.
 
-**Cost:** Naming gives the memory weight, and the Narthex starts to thin around
-the added burden; Sael sees that preservation still keeps Lio working as route,
-proof, and obligation.
+**Cost:** The acolytes turn to the casing. The floor thins under Ilet. Sael names
+Lio again so Ives can find the turn.
 
 ### Scene 11 - The Costed Corridor
 
-Ives opens a narrow exit corridor. Sael stabilizes it not by zero-anchoring, but
-by choosing to keep the witness memory intact inside herself until the ship
-clears the Horizon. The station forgets rooms behind them as they move.
+On the stair Sael refuses zero-anchoring. She and Tovan hold the stair under Rin
+and let the archive go. Aboard Pell, Rin turns the key on Ives's order. The drive
+burns the reserve stone. Sael calls the turns from the pull of the sealed case.
+Ives holds the beacon against the pull toward Tern Gate.
 
 **Turn:** Veyr chooses to remain with the Narthex rather than be rescued.
 
@@ -188,10 +189,12 @@ The Canticle ship exits the Black Horizon damaged, carrying one witness memory
 and one former Synod acolyte. Sael asks Ives not to turn the memory into a weapon
 before it has been mourned. He cannot promise fully, but he can delay the report.
 
-**Turn:** Sael records the child's name in a new ledger.
+**Turn:** Sael enters Lio's name and her own use of the witness. She strikes
+out the start of her name as custodian and passes the pen to Ives. He signs
+the hold. Aven disables the automatic burst. Rin keeps the page open.
 
-**Cost:** The ending preserves grief rather than resolving it; what Canticle
-will call proof remains a weight that can still be mishandled.
+**Cost:** Command can still overrule Ives. He speaks Lio's name, and the four
+aboard sit listening to the pump.
 
 ## Revision Targets
 

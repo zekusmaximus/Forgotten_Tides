@@ -8,7 +8,7 @@ tags:
   - elder
   - black-horizon
 summary_50: Obsidian Synod elder who teaches that witness can become cruelty when memory refuses release.
-summary_200: Veyr Anik is an elder of the Narthex of Low Mercy and Sael Orro's doctrinal superior. Patient, controlled, and devout, he believes memory preservation often extends suffering and that forced witness may be justified if it accelerates the universe toward peace.
+summary_200: Veyr Anik is an elder of the Narthex of Low Mercy and Sael Orro's doctrinal superior. He admits withholding relief to keep a path open and declines to say what went through. He still defends ending the use and orders release of Sael's imprint over her objection.
 cross_refs:
   characters:
     - char-0011
@@ -38,7 +38,7 @@ references:
 continuity:
   invariants:
     - Must remain a sincere believer in oblivion as mercy.
-    - Does not treat collapse as spectacle; he treats it as completion.
+    - Last seen on the station side of the seam. His fate remains open.
     - Functions as Sael's ethical mirror, not merely as an external villain.
   watchlist:
     - Avoid cartoon cruelty; his danger comes from coherent compassion applied coercively.
@@ -46,7 +46,7 @@ continuity:
 metadata:
   status: speculative
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-06-22T00:00:00.000Z'
+  modified: '2026-12-26T00:00:00.000Z'
 ---
 
 # Veyr Anik

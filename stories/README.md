@@ -48,7 +48,7 @@ explicitly, matching what the index inferred from its path.
 
 | ID | Title | Tier | Status | Manuscript |
 |----|-------|------|--------|------------|
-| `story-0009` | The Doctrine of Empty Stars | draft | draft | [manuscript](./novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md) |
+| `story-0009` | The Doctrine of Empty Stars | primary_canon | canonical | [manuscript](./novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/manuscript.md) |
 | `novella_first_corridor` | First Corridor | draft (inferred) | draft | [manuscript](./novella/NOVELLA_FIRST_CORRIDOR/manuscript.md) |
 
 `NOVELLA_TEST` and `NOVELLA_TEST_NOVELLA` are tooling fixtures. The canon policy

@@ -18,9 +18,17 @@ cross_refs:
     - char-0011
     - char-0012
     - char-0013
+    - char-0045
+    - char-0046
+    - char-0047
+    - char-0048
+    - char-0049
   locations:
     - loc-0007
     - loc-0012
+    - loc-0017
+    - loc-0018
+    - loc-0019
   factions:
     - fact-0001
     - fact-0005
@@ -33,7 +41,7 @@ cross_refs:
 metadata:
   status: speculative
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-06-23T00:00:00.000Z'
+  modified: '2026-12-26T00:00:00.000Z'
 ---
 
 # The Doctrine of Empty Stars - Continuity Brief
@@ -60,13 +68,26 @@ Only read earlier full scenes when a specific continuity question requires it.
 ## One-Line Spine So Far
 
 Sael Orro begins as a sincere keeper of release ledgers, discovers that a
-supposedly voluntary evacuation memory was coerced and edited, becomes a
+donor phrase covers a refusal and fear was kept in use, becomes a
 name-bearing witness to Lio, is marked for release by Veyr, preserves the
 witness memory unburned in Scene 9, interrupts the final rite in Scene 10 by
-speaking Lio's name aloud, carries the sealed witness intact as custody through
-a costed corridor in Scene 11 while the Narthex forgets rooms behind her, and
+speaking Lio's name aloud, uses the sealed witness to guide Pell on its last
+reserve in Scene 11 while the Narthex forgets rooms behind her, and
 in Scene 12 records Lio's name in a new ledger after the damaged Pell clears
 the Black Horizon.
+
+## Station clock
+
+Count local dimmings from the first resonance. A pull counts a drive engagement.
+
+| Day | Scenes | Continuity |
+| --- | --- | --- |
+| 0 | 1 | Lio has three letters. Sael has four trained responses. |
+| 1 | 2 | Sael carries yesterday's folio. Pell answers the beacon. |
+| 2 | 3–4 | The crew enters custody. The cradle spends one night under seal. |
+| 3 | 5 | Sael descends. The surface hold lasts one dimming before the interview. |
+| 4 | 6–8 | Two dimmings in custody. Sael takes the statement and performs the audit. Her watch begins when Veyr withdraws her office. |
+| 9 | 9–12 | Seven dimmings in custody and five under watch. The route check, rite, departure and first record follow in sequence. |
 
 ## Scene Summaries
 
@@ -75,7 +96,8 @@ the Black Horizon.
 - Sael catalogs a heavy evacuation memory before a Synod release rite at the
   Narthex of Low Mercy.
 - The record claims voluntary offering, but a child's name, Lio, surfaces during
-  first resonance.
+  first resonance. The missing retention petition warrants delay. It may have
+  been lost. Neither the broken downstroke nor the name proves coercion.
 - Sael writes Lio into a ledger not designed to retain names, making the page
   physically bow under added memory weight.
 - Veyr remains gentle and precise, teaching that witness can become captivity
@@ -88,24 +110,37 @@ the Black Horizon.
 - Sael, Tovan, and Ilet recite permitted station memory to restore the threshold
   enough to protect the outer silence cells.
 - The repair makes the Narthex more itself, heavier, and easier to locate.
-- A Canticle beacon flashes beyond the station's memory shadow.
+- The three in outer silence still have access to water. Ilet takes Sael's
+  place. Three flashes, a pause and three more come from the search beacon.
+  Pell's single long answer picks out the west maintenance seam.
 
 ### Scene 3 - The Breach Without Trumpets
 
 - Ives Mar and two depleted Canticle survivors breach through a west maintenance
   seam during an active release service.
-- They are exhausted, under-anchored, armed, and not triumphant.
+- Nine sit in the chapel. Two are still deciding. Seven offer burdens. The
+  black case stays outside the ring. Three others remain in outer silence.
+- Ives and his first officer carry sidearms. Rin enters unarmed. At Ives's
+  request Sael moves both guns beyond reach. Tovan guards the seam and takes
+  the sling containing the board and drive key.
 - Ives recognizes the preserved memory as matching fragments from a closed
-  failed-evacuation recovery case.
+  failed-evacuation recovery case. He has a clipped chime, a count and a hand
+  on metal. Sael declines to supply the name his crew could not recover.
 - Sael hides the Canticle team in a seal recess to keep weapons and fear from
-  damaging the active rite.
+  damaging the active rite. She also wants to hear more from Ives. She promises
+  a report after the first release and catches Tovan by the sleeve to stop him
+  when that interval comes.
 
 ### Scene 4 - Veyr Names Mercy
 
+- Sael reports after the seventh release. Ilet takes the three penitents to
+  the upper compartments before she and Tovan escort the crew to the first
+  silence cell. The sidearms go under seal separately from the board.
 - After the rite, Veyr questions Sael about the breach and accepts that her
   containment preserved the rite while also preserving Ives's chance to speak.
 - Veyr frames Canticle recovery as another possible coercion: preserving the
-  dead as evidence for institutional use.
+  dead as evidence for institutional use. He teaches Sael to anticipate the
+  first record, repairs the wrapping on the handle and lets her lift alone.
 - He orders the witness memory moved to the deep chapel under Sael's escort.
 - Sael sees that Veyr's mercy is coherent, sincere, and dangerous rather than
   cartoonishly cruel.
@@ -115,13 +150,12 @@ the Black Horizon.
 - After one dimming under visible seal, Sael carries the reliquary into the
   Narthex's deepest release chamber, a clean and almost kind room near the
   station's lowest coherence point.
-- Acceptance resonance shows impossible smoothness, a repeated child's hand on
-  bulkhead metal, and a beveled absence in the count, proving handled surface
-  rather than the full coercive sequence.
-- Sael marks the memory held under irregularity because its surface has been
-  edited, not cleanly offered.
-- Her first load-bearing certainty fails: a sincere mercy room could complete
-  violence without ever becoming ugly.
+- The donor voice frays on carries. At ten the exact breath and knock under
+  nine recur. Sael knows the join from practice pieces. She has no evidence of
+  what it displaced, who edited the count or how the memory was extracted.
+- Sael holds the casing for an edited surface. Offering remains unverified.
+  She leaves the auditor cost line blank. The chapel could release the burden
+  with perfect care and erase the evidence of handling.
 
 ### Scene 6 - Canticle Arithmetic
 
@@ -129,45 +163,56 @@ the Black Horizon.
   outer silence cells under Synod custody.
 - Ives gives the stripped-down case: Tern Gate Station, one late evacuation
   corridor, the missing auxiliary Vesper, and a recovery order quietly closed.
-- He does not ask Sael to believe Canticle virtue; Canticle command remains
-  compromised by triage and closure.
-- Sael chooses full resonance because her own held-irregularity mark demands
-  honest audit, accepting anchor imprint as cost.
+- The order reached Pell at the near edge. Ives continued below reserve on his
+  own authority. He asks Sael to enter his name beside that decision.
+- The whisper of Vesper stays out of the record. Ives suspects an edit until
+  Sael discloses the join. The gap cannot establish a missing passenger.
+- Sael registers for full resonance without elder authorization. She accepts
+  anchor imprint and the record attributes the unauthorized act to her.
+- Sael sees where she could catch Tovan's sleeve again. She leaves the choice
+  to him. He knows he will have to account for stepping aside.
 
 ### Scene 7 - Full Resonance
 
 - Later the same dimming, Sael performs an unauthorized full resonance audit in
   the deep chapel.
-- The witness memory reveals what the surface could not: evacuees taken after a
-  corridor collapse, not voluntary pilgrims entering Synod care.
-- The Synod retained their fear because fear pointed home and stabilized a Black
-  Horizon route.
-- Sael exits resonance carrying Lio's name inside her own anchor sequence:
-  Sael Orro, with Lio underneath.
+- One unidentified adult remembers Vesper at the tier, the collapse, Synod
+  aid, then a silence cell. No transfer, kinship or eventual fate is supplied.
+- The adult holds the water slot open and hears the operators. Sael suspects
+  route use. She never sees a route board or identifies a speaker.
+- The adult refuses release. A donor phrase covers that answer. Lio reaches
+  for a cup. Sael corrects the subject of her entry and leaves resonance with
+  Lio's name beneath her own.
 
 ### Scene 8 - The Elder's Answer
 
-- Veyr finds Sael after the audit and does not deny the coerced evacuees,
-  retained fear, or unwilling route pressure.
-- He argues that brief coercion may prevent generations from turning one failed
-  corridor into endless inherited remembrance.
-- He marks Sael as a witness, withdraws her office as keeper of release ledgers,
-  and classifies her for release after the rite.
-- Sael remains ethically ruptured but not simply anti-Synod; Veyr remains
-  sincere, merciful, coherent, and dangerous.
+- Veyr accepts the audit and confirms that the Synod withheld relief to keep a
+  path open. He will defend the interval but will not say what went through.
+  Keep any passage and beneficiary unresolved.
+- Sael starts to attribute the refusal to Lio, catches herself and corrects it.
+  Veyr taught her to wait for a second answer. She uses that lesson on him.
+- Veyr withdraws her office and orders the imprint released after the rite.
+  Sael distinguishes acceptance of the audit cost from consent to release.
+  Her last answer to him is a refusal. Alone, she can give the third answer
+  only in the past tense. She remembers how to do the work.
 
 ### Scene 9 - Anchor Weather
 
-- After five dimmings under watch, Ives and the Canticle survivors attempt to
-  prepare an exit corridor in the lower route room.
+- Sael has been under watch for five dimmings. Ives and his crew have spent
+  seven in custody. Pell is still clamped to the west maintenance seam.
+- Veyr permits speech for the check. Tovan returns the sling and helps Sael
+  move the cradle. Aven supplies both answers missing at the breach. Rin cannot
+  give a destination for return. Sael stops Aven from supplying one.
 - Black Horizon memory bleed enters their anchor checks as physical weather:
   rain on sealed glass, kitchen steam, frost-lettering, deck vibration, and
   walls remembering other walls.
 - Ives loses the name of his first ship and refuses a borrowed recovery, naming
   the anchor honestly as lost.
 - Sael, trained to become lighter, is briefly the most stable person in the room.
-- The only viable route requires the witness memory as unburned transit
-  resonance, not burned fuel.
+- The portable board reads one reserve stone aboard Pell. The crew can sustain
+  one pull if they can lay a course. The course breaks when Sael lifts her hand
+  from the cradle. Rin proposes burning the witness at entry to leave the stone
+  for the turn. Ives refuses. Sael agrees to hold contact until clear.
 - Sael creates a new lower-record category: witness preservation, transit
   resonance; burn status: unburned; custodian: Sael Orro.
 
@@ -180,36 +225,29 @@ the Black Horizon.
   Ives's lost first-ship name.
 - The witness memory pulls the active route away from the near-edge beacon and
   toward the lost Tern Gate evacuation route because retained fear still points
-  home.
-- Sael identifies the rite as procedurally false at this point: it is naming
-  absence where coerced relation remains.
-- Sael speaks Lio's name aloud, changing the hidden imprint into an acknowledged
-  relation and adding weight the deliberately light Narthex cannot bear cleanly.
-- The same named weight the Narthex cannot bear is the weight the dying route
-  can follow, and Sael sees that preservation still keeps Lio working as route,
-  proof, and obligation.
-- The Narthex begins thinning around the burden. Veyr redirects the acolytes to
-  hold absence at the walls rather than the casing, and tells Ives the corridor
-  must be costed now.
+  home. The acolytes say "We hold no route" while the board shows the line.
+- Sael challenges the false response and asks where the adult offered it.
+- Sael first names Lio to interrupt the rite. Lio moves beside her name. The
+  acolytes turn from the walls and the floor thins under Ilet. Veyr redirects
+  them. Ilet gets her foot back but leaves a sandal set into the floor.
+- Sael names Lio again to show Ives the turn, knowing the danger to Ilet.
+  The drive is idle. The glass shows a possible course.
 
 ### Scene 11 - The Costed Corridor
 
-- Ives opens only a narrow exit corridor, and it holds because Lio's named
-  weight has made a line through the remembered Tern Gate failure physically
-  legible.
-- The corridor must be walked through station thresholds toward the west
-  maintenance seam; behind the escaping party, the Narthex forgets rooms and
-  functions to pay for the route.
-- Sael refuses zero-anchoring and refuses any burn of the witness memory. She
-  takes the sealed witness inward as intact custody: Lio beside Sael's name,
-  witness status sealed, burn status unburned, term until the ship clears the
-  Black Horizon.
-- The witness memory remains sealed and unburned. It does not speak through
-  Sael, possess her, or fuse with her; it becomes a sealed room inside her anchor
-  sequence.
-- Veyr chooses not to take the last corridor margin. He remains with the Narthex
-  and its remaining acolytes so the station is not reduced only to the evidence
-  Sael carries away.
+- Ives estimates four people and the case. Sael and Tovan carry the cradle up
+  the service stair. Aven carries the board, Ives keeps contact and Rin has
+  the key. Ilet takes the parallel passage with the acolytes. Veyr follows.
+- At the false chapel Sael refuses zero-anchoring. She holds Lio's name beside
+  her own and tells Ives which way the casing pulls. The contents stay sealed.
+- As people turn to the upper doors, unattended rooms lose their functions.
+  Sael and Tovan choose the stair under Rin over the archive.
+- Rin strips Tovan's wax from the panel and opens the hatch. Aven seats the
+  board in the drive socket. The case dents and Rin cuts their
+  right wrist catching the runner. Veyr declines a fifth place beyond the estimate.
+- Aven calls hatch and seal. Ives supplies Pell. After the clamps release,
+  Ives orders a burn of ship's stores alone. Rin turns the key with their left
+  hand. Ives holds the beacon against Tern Gate as Sael calls the turns.
 - Sael boards the Pell with Ives, Aven, Rin, and the casing, while Tovan and
   Ilet remain stationside with Veyr holding threshold function.
 - Sael's irreversible cost is not simple anti-Synod conversion. She cannot
@@ -231,19 +269,22 @@ the Black Horizon.
   unburned recovery custody, no route testing or drive interface before memorial
   audit, and a casualty annex attached before command receives the proof.
 - Sael begins a new ledger aboard the Pell by writing Lio's name, witness
-  status, burn status, mourning before use, and the unresolved stationside
+  status, burn status, use for passage, mourning before further use, and the unresolved stationside
   status of Veyr, Tovan, Ilet, and the remaining acolytes.
-- Ives signs the record and marks his first-ship anchor as lost, preserving that
-  loss rather than repairing it falsely.
-- The ending preserves grief instead of resolving it: what Canticle will call
-  proof arrives as weight that can still be mishandled.
+- Ives reports the loss of his first ship's name before departure. Aven carries
+  it into the Loss Ledger after transit. Ives repeats it by choice beside his
+  signature. He remembers the rail. There is no further loss.
+- Sael begins the S of her own name on the custody line and strikes it out.
+  Ives signs for the flight and the hold. Aven disables the automatic burst.
+  Rin gets the pen back and keeps the book open with it. Ives speaks Lio's
+  name. All four listen to the pump. No entry claims mourning is complete.
 
 ## Current State After Scene 12
 
 - The witness memory remains sealed, unburned, and physically present in its
   casing aboard the Pell.
 - The Pell has cleared the Black Horizon damaged, with immediate Horizon shear
-  reduced but the ship still not safe or fully repaired.
+  reduced, the reserve stone spent and the ship still unsafe.
 - Sael's emergency anchor custody has completed because the ship is clear, but
   this does not erase responsibility. Lio remains known beside Sael's name
   without the sealed witness contents being opened, fused, possessed, or burned.
@@ -255,10 +296,10 @@ the Black Horizon.
   he cannot fully protect the witness from later Canticle command, tribunal,
   intelligence, revenge, or route-use pressure.
 - Ives's first-ship anchor remains lost and is explicitly recorded as lost in
-  his authorization of the first record.
-- The Narthex paid for the route by forgetting rooms and functions behind the
-  escape: release nave, deep chapel access, silence cells, archive access, and
-  service stairs lose meaning as the party passes.
+  his authorization of the first record. He also signs for taking Pell in
+  below reserve after the order to turn back.
+- As attention moves to the living, the nave, service stair, silence cells and
+  archive lose functions. The loss leaves lasting damage behind the crew.
 - Veyr, Tovan, Ilet, and remaining acolytes remain stationside. Their status is
   unresolved; do not mark them cleanly dead, saved, released, or redeemed without
   a later deliberate story choice.
@@ -285,14 +326,14 @@ the Black Horizon.
   release through the Black Horizon and remains responsible for how it is first
   recorded after emergency custody ends.
 - In Scene 10 she makes Lio's name public in the rite. This preserves the
-  witness from false release but forces the Narthex to pay structural coherence.
+  witness from false release and draws attention away from the floor under Ilet.
 - In Scene 10 she also recognizes that her preservation has not removed Lio
   from use; it keeps Lio working as route, proof, and obligation under a
   different custody.
 - Lio now sits beside Sael's name in her anchor sequence rather than only
   beneath it; this should not be treated as possession or fusion.
 - In Scene 11 she refuses zero-anchoring and refuses witness burn, choosing
-  sealed inward custody as the route cost instead.
+  to keep calling the turns from the pull of the sealed case.
 - In Scene 12 her emergency anchor custody completes after the Pell clears the
   Black Horizon, but Lio remains known beside her name without opened witness
   contents, fusion, possession, or burn.
@@ -317,7 +358,7 @@ the Black Horizon.
   unburned.
 - In Scene 11 he opens only a narrow, damaged corridor and keeps the first-ship
   anchor marked as lost; do not restore it.
-- He offers Veyr the last margin without turning it into heroic rescue, then
+- He risks offering Veyr a fifth place without turning it into heroic rescue, then
   accepts Veyr's refusal and keeps the route moving.
 - He knows Canticle command will want the surviving witness as proof and likely
   as leverage; he is not naive about his institution's appetite.
@@ -342,9 +383,8 @@ the Black Horizon.
 - After the Narthex starts thinning, he redirects the acolytes to preserve wall,
   floor, threshold, chapel, and nave rather than continuing to release the
   casing. This makes him responsive to reality, not redeemed or defeated.
-- In Scene 11 he remains with the Narthex rather than take the last corridor
-  margin, partly to hold remaining station functions and partly because leaving
-  would make the Narthex only the crime Sael carries away.
+- In Scene 11 he declines a risky fifth place aboard Pell, partly to hold
+  remaining station functions and partly because leaving would make the Narthex only the crime Sael carries away.
 - His remaining is not absolution. He explicitly still would release the witness
   if Sael failed, which preserves his danger and coherence.
 - After Scene 12, his fate remains unresolved and should not be made cleanly
@@ -356,15 +396,16 @@ the Black Horizon.
   lower-record fact; does not stop her preservation mark.
 - Ilet: quiet care under pressure; offers water without taking ownership of
   another person's anchor check.
-- Aven Tor: Canticle survivor, disciplined but strained; tempted to supply
-  Ives's lost anchor name and restrained by Ives.
-- Rin: Canticle survivor with unstable full name; speaks the practical fear
-  that the casing might need to be burned.
+- Aven Tor (they/them) is the first officer. Name and return go unanswered
+  at the breach. Both come in their own voice in Scene 9. They prompt Ives
+  and wait for him to supply his own name.
+- Rin (they/them) offers only part of a name. Leave the rest open. They
+  propose burning the case to keep the reserve for the turn.
 - In Scene 10, Tovan leads the shifted station-coherence recitation after Veyr
   turns the acolytes away from direct release. Ilet remains in place even as the
   floor thins around her feet. Aven and Rin hold the route board under pressure.
-- In Scene 11, Aven and Rin board the Pell with Ives and keep ship and hatch
-  functions named under corridor pressure.
+- In Scene 11, Aven names hatch and seal, Ives names Pell and Rin operates
+  the key on his order.
 - Tovan and Ilet remain stationside with Veyr, holding threshold and wall
   functions as the Narthex forgets rooms behind the escape.
 - In Scene 12, Aven isolates the recorder and delays automatic transmission
@@ -372,6 +413,24 @@ the Black Horizon.
   the first ledger entry.
 - Tovan and Ilet remain unresolved stationside; do not collapse their fate into
   either heroic rescue or simple death in the current draft.
+
+## Scope of the draft records
+
+The Narthex requires a hold, an elder's authorization and an auditor willing
+to risk imprint in full resonance. The lower slate records Sael's missing
+authorization. She supplies the findings and corrects their attribution.
+The slate cannot adjudicate consent. Contact custody during the watch and
+Sael's emergency undertaking for the crossing are separate. The latter ends
+at clearance. Neither gives her a copy of the account.
+
+Treat these practices, the added transit entry and the captain's hold as local
+decisions. No fleetwide right of veto or new drive mode follows. Keep the
+unnamed adult, other unnamed participants, station rooms, equipment and the
+unnamed first ship local. The identity of the adult is an evidentiary gap.
+Use the parent for the named people, stations and ships. Its three events
+summarize local arcs. The scene events date discoveries from Sael's point of
+view, including the earlier evacuation as heard on day four. None fixes a
+date on the shared timeline.
 
 ## Established Mechanics In This Draft
 
@@ -387,25 +446,23 @@ the Black Horizon.
   first ship because it would not be his anchor.
 - Fear points home by preserving relation under pressure: child to guardian,
   guardian to exit, exit to station, station to home.
-- Burning a memory can thicken a corridor but consumes the witness cleanly.
-- Preserved transit resonance is newly established in Scene 9 as a costed,
-  lower-record exception: using the witness memory as relation-weight without
-  burning it clean.
-- Scene 10 establishes that speaking a retained name aloud inside a release
-  field adds real memory weight. In a station built for deliberate lightness,
-  the added burden forces surrounding structure to thin; the same weight the
-  station cannot bear is what the damaged route can follow.
+- An edit, forced extraction and later coercive use are distinct. A trained
+  listener can hear a Cut Note in a stone taken by force. It does not identify
+  a donor. Silence never establishes consent. Sael makes no extraction finding.
+- A burn consumes a memory. Pell burns one tuned reserve stone in its memory
+  drive. The green bar indicates stock. The white line shows a course.
+- Sael's transit resonance entry is a local custody decision. Her continued
+  attention to the sealed witness makes a course legible. The same fear pulls
+  it toward Tern Gate. Ives must hold the beacon throughout the crossing.
+- The acolytes keep the Narthex coherent by attending to its functions.
+  Unattended places thin. Their loss contributes nothing to the drive.
 - The final rite's absence recitation strips relation from a burden before
   release. It is merciful when applied to a clean offering or proper custody,
   but procedurally false when it names absence over coerced relation.
-- Scene 11 distinguishes zero-anchoring from sealed witness custody: Sael does
-  not burn herself empty, open the casing, or let the memory speak through her.
-  She holds the intact witness as a sealed room inside her anchor sequence.
-- A costed corridor can be paid partly by station coherence. The Narthex forgets
-  rooms and functions behind the escape, converting released architecture into
-  temporary route stability.
-- The corridor remains bound to attention and naming. The Pell, hatch, seal, and
-  ship functions have to be named under pressure for the exit to hold.
+- Sael rejects zero-anchoring. She keeps a name in her anchor sequence.
+  The account stays in the sealed casing.
+- The board projects a course on the stair. The actual corridor opens only
+  after the board is seated aboard Pell and the drive engages.
 - After the Pell clears the Black Horizon, Sael's emergency anchor custody stops
   serving route function, but Lio's name remains known and the sealed witness
   remains physically in the casing.
@@ -421,8 +478,8 @@ the Black Horizon.
   of what he says about witness remains true.
 - Sael's preservation is not simple goodness; by Scene 10 she sees that it has
   made Lio continue to work as proof, route, and obligation.
-- Sael's naming is not simple rescue; it preserves witness by making the station
-  pay structural cost.
+- Sael knows the risk to Ilet when she repeats the name. She knows how to use
+  the fear by the time she calls the turns.
 - Veyr's remaining is not redemption; it is an internally coherent mercy that
   still admits he would release the witness if Sael failed.
 - Sael's sealed custody is time-limited by intention, but the psychological and
@@ -436,7 +493,7 @@ the Black Horizon.
 
 ## Open Promises And Payoffs
 
-- Lio's name has paid off as added weight in the rite, corridor stabilization in
+- Lio's name has paid off as added weight in the rite, a course to follow in
   Scene 11, and the first entry in the new ledger in Scene 12. Future revision
   should preserve that weight rather than soften it into sentiment.
 - Veyr's Scene 11 payoff has occurred: he remains with the Narthex rather than
@@ -450,8 +507,8 @@ the Black Horizon.
 - The witness memory must remain sealed. Sael carried emergency custody through
   the corridor but never opened the witness contents, and after clear she knows
   Lio's name rather than carrying an opened memory.
-- The Narthex has paid in rooms; do not undo or casually repair the forgotten
-  nave, chapel access, silence cells, archive access, or service stair.
+- Preserve the losses of function in the nave, silence cells, archive access
+  and service stair. The door on the second landing was a false chapel.
 - Tovan, Ilet, Veyr, and remaining acolytes are stationside when the Pell leaves.
 - Tovan, Ilet, Veyr, and remaining acolytes remain unresolved after Scene 12;
   do not mark them cleanly dead, saved, released, or redeemed by summary.
@@ -481,17 +538,16 @@ the Black Horizon.
 
 ## Revision Notes For Full-Novella Pass
 
-- Check the handoff from Scene 11 to Scene 12 for physical continuity: casing,
-  route board, Aven, Rin, Ives, and Sael should land in the Pell lock with the
-  same damage and custody constraints.
-- Seed the danger of first records earlier if needed. Scene 12 should feel like
-  the natural arrival of Sael's ledger training and Ives's Canticle compromise,
-  not a new ethical topic introduced only at the end.
-- Preserve the quiet ending. The final image should remain grief held under
-  ordinary weight, not a victory speech, legal triumph, or clean escape.
-- In a full compilation pass, check whether the manuscript assembly process
-  expects a scene list; do not add one to `manuscript.md` unless the relevant
-  schema supports it.
+- Carry the dent and strap damage into the lock. Rin uses the left hand for
+  the key and the pen. The right wrist is injured catching the runner.
+- The recorder is isolated before Ives orders the automatic burst disabled.
+  Keep both actions distinct.
+
+- Follow the first line from Sael's training through Veyr's question about
+  evidence and Ives's warning about command to the order Ives signs.
+- Preserve the shared pause after the order. The pump runs evenly.
+- The manuscript lists all twelve sources in order. Keep the prose in those
+  files and assemble the reading copy from them.
 
 ## Style Anchors
 
@@ -501,9 +557,9 @@ the Black Horizon.
 - Make metaphysics tactile before explanatory: pressure in palms, cold through
   gloves, paper bowing, dust gathering, walls correcting.
 - Characteristic rhythm:
-  - "Truths did not become lighter because they disliked sharing a line."
-  - "Not accusation. Not forgiveness. Weight."
-  - "The distinction was small. The distinction was everything."
+  - "I kept the release ledgers."
+  - "I asked what went through."
+  - "I said a breath."
 
 ## Update Protocol
 

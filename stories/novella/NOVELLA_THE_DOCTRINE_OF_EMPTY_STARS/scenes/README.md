@@ -1,6 +1,5 @@
-# Scene Drafts
+# The Doctrine of Empty Stars
 
-Draft scenes for `The Doctrine of Empty Stars` will live here as individual
-Markdown files with scene-schema frontmatter.
-
-Planned scene count: 12.
+These twelve scenes are the final text of the primary-canon novella
+`story-0009`. The [manuscript](../manuscript.md) defines their reading
+order. The outline and continuity brief remain drafting aids.

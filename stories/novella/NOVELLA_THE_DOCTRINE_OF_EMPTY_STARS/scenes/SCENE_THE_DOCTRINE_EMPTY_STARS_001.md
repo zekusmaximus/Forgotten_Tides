@@ -4,9 +4,9 @@ schema_version: v1.0.0
 work_id: NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS
 title: "The Ledger of Lightness"
 order: 1
-status: draft
-canon_tier: draft
-retrieval_role: active_draft
+status: final
+canon_tier: primary_canon
+retrieval_role: authoritative
 pov: Sael Orro
 location: Narthex of Low Mercy
 tags:
@@ -15,7 +15,7 @@ tags:
   - obsidian-synod
   - black-horizon
   - memory-ledger
-summary: "Sael Orro catalogs a preserved evacuation memory before a Synod release rite and discovers a child's name inside a record marked voluntary."
+summary: "Sael hears a child's name in an evacuation memory marked voluntary. With no petition to account for the name, she delays release and writes Lio in the ledger."
 stakes:
   summary: "If Sael accepts the voluntary mark without audit, coerced witness may pass into release as mercy."
   risk: "The Narthex's doctrine of light records can turn omission into consent."
@@ -31,12 +31,12 @@ knowledge_delta:
     note: "A heavy evacuation memory is held in reliquary casing before a release rite."
   - entity: witness_memory_child_name_lio
     change: reveal
-    note: "Sael hears the child-name Lio inside a memory labeled voluntary."
+    note: "The name Lio survives in the memory. Sael can find no petition authorizing its retention."
 events:
   - id: story-0009-scene-001-event-001
     timestamp: T0
-    summary: "Sael catalogs the preserved evacuation memory and records the child-name Lio despite its voluntary marking."
-    canon_tier: draft
+    summary: "Sael withholds certification for lack of a retention petition and records the name Lio."
+    canon_tier: primary_canon
     involved_entities:
       - story-0009
       - char-0011
@@ -45,6 +45,7 @@ events:
       - loc-0007
       - fact-0005
       - mech-0001
+      - char-0049
     source: stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md
 moral_actions:
   - actor: Sael Orro
@@ -76,26 +77,22 @@ Offering status: voluntary.
 
 Retained burden: high.
 
-The last phrase resisted the stylus. Its nib dragged, then sank a little deeper
-than the paper required. Sael let the pressure travel up her wrist and into her
-forearm. High was not a number. The Narthex did not keep numbers where a human
-being might be tempted to admire precision more than mercy. Still, high had
-weight. It pulled dust across a room. It made the ledger stand creak in the
-quiet.
+The nib dragged on the last word. Sael let the pressure travel up her wrist and
+into her forearm. In the Narthex no clerk would put a figure to a burden. A
+novice would soon learn to admire the precision of the figure. High would do.
+It pulled dust across a room. It made the ledger stand creak in the quiet.
 
 The release chapel remembered only its function.
 
 There were no names carved above the doors, no painted cycles of founders, no
 wall of rescued dead. The floor was a single dull plane, cleaned until no foot
 pattern could settle into it. The benches folded into the wall after each rite.
-Even the light was corrected every third pull so it would not learn to favor one
-corner.
+At each dimming the acolytes corrected the light so it would not learn to favor
+one corner.
 
-That plainness was not neglect. It was devotion shaped into engineering. In the
-Black Horizon, a place that remembered too much became an argument against
-itself. Rooms pulled inward around old griefs. Corridors lingered on thresholds
-they had once loved. The Narthex of Low Mercy survived because it carried almost
-nothing that was not needed.
+In the Black Horizon, rooms pulled inward around old griefs. Corridors lingered
+on thresholds they had once loved. The Narthex of Low Mercy survived because it
+carried almost nothing it could spare.
 
 Sael had always found the restraint beautiful.
 
@@ -114,10 +111,10 @@ Custody: received from outer penitent line.
 
 Donor phrase: "I set down what no longer carries me."
 
-She paused over the quotation marks. The phrase was standard, but the hand that
-had recorded it was not. A formal clerk would have written the line in clean
-Synod script. This one sloped hard to the right. Pressure had broken the ink at
-the downstroke of carries.
+She paused over the quotation marks. She knew the phrase by heart. The hand was
+strange to her. A formal clerk would have written the line in clean Synod
+script. This one sloped hard to the right. Pressure had broken the ink at the
+downstroke of carries.
 
 Fear, then. Or haste.
 
@@ -161,45 +158,35 @@ to have lightened.
 release. Because if we record every tremor as evidence, we make grief stand trial
 before it is allowed to end."
 
-Tovan's cloth paused over the casing. Ilet looked down at her seal board. No one
-smiled. In the Narthex, agreement rarely needed a face.
+Tovan's cloth paused over the casing. Ilet looked down at her seal board.
 
 Veyr came to stand beside Sael. He smelled faintly of boiled water and ash soap.
 "Good."
 
-The word should have warmed her. It did, a little. Praise from Veyr was never
-generous, but it was exact.
+She let herself have the word. As a novice she had sometimes saved a question
+she knew how to answer until the last of the work, so she could take that sound
+to bed with her.
 
 "The galaxy teaches that witness is always holy," he said. "It says remember the
 ship, remember the colony, remember the face. It builds vaults until the dead
 become masonry. And then it calls the weight love."
-
-Sael knew this teaching. She had copied it as a novice until her fingers ached.
-She had believed it before she understood it, and understood it before the Black
-Horizon made it physical.
 
 "We do not sneer at love," Veyr continued. "We only ask what love becomes when it
 refuses to set down the body."
 
 The reliquary throbbed once, soft and deep. The chalk ring held.
 
-Sael looked at the ledger line where voluntary waited beneath her hand. The word
-was a door. A proper door, if the offering behind it was true. Through it, a
-memory could pass from witness into release. Not destruction. Destruction left
-wreckage and wreckage remembered. Release let a burden spend itself toward the
-ordinary entropy of the universe.
-
-Less pain. Less pull. Less debt laid on the living.
-
-This was mercy as Sael had been taught to practice it. Not a blade. Not a theft.
-A loosening.
+Sael looked at the ledger line where voluntary waited beneath her hand. If the
+offering was freely made, the word let her open a way for the memory to spend
+itself. She had seen a woman walk out of this chapel and straighten, an inch at
+a time, all the way to the door.
 
 "Run the first resonance," Veyr said.
 
 Sael inclined her head.
 
-Tovan and Ilet withdrew to the side marks. Veyr remained beside the ledger. His
-presence did not crowd her. That, too, was one of his arts.
+Tovan and Ilet withdrew to the side marks. Veyr stayed beside her, just clear
+of her writing arm.
 
 Sael slid two fingers into the reliquary cradle's contact grooves. The black
 glass was cold through her gloves. She checked her own permitted anchors before
@@ -207,19 +194,13 @@ opening attention to the casing: name, station, office, doctrine. Sael Orro.
 Narthex of Low Mercy. Keeper of release ledgers. A burden set down is not
 betrayal.
 
-The reliquary answered.
-
-Not with vision at first. With pressure.
-
 A corridor wall, or something like one, pressed against her left shoulder. Metal
 that had forgotten warmth. A warning chime clipped short before it could become
 music. Breath gathered too close in too many mouths. Someone's palm slid on a
 bulkhead slick with condensation.
 
-Sael kept the contact shallow. First resonance was not full witness. It was only
-enough to confirm class and burden, enough to make sure the casing contained what
-its label claimed. She did not enter the memory. She let its outer mass touch the
-trained surface of her mind.
+She kept the contact shallow. For first resonance she needed only enough to
+check the label against the weight and shape of what the casing held.
 
 Evacuation, yes.
 
@@ -230,24 +211,22 @@ Orientation: outbound.
 She wrote with her free hand, the stylus moving in the small script used for
 records meant to vanish cleanly after the rite.
 
-Behind the pressure came sound.
+She had braced for screams. She heard boots scuffing along painted lines, a
+voice counting children by number. Someone near the recorder repeated the donor
+phrase under their breath. I set down what no longer carries me. I set down
+what no longer carries me.
 
-Not screams. She had braced for screams. The outer memory carried discipline:
-boots kept inside painted lines, palms against shoulders, a voice counting
-children by number rather than name. Someone near the recorder repeated the donor
-phrase under their breath. I set down what no longer carries me. I set down what
-no longer carries me.
+The voice frayed at carries. Sael heard the last syllable go loose on the
+second repetition, almost a sigh. She could see the broken downstroke without
+opening her eyes.
 
-The words were frayed, but they were there.
-
-Voluntary, Sael thought.
-
-Her fingers eased.
+She wanted very much to put the two together and give the clerk the comfort of
+having copied exactly what was said.
 
 Then a hand struck the bulkhead from inside the memory.
 
-Small. Flat-palmed. Not loud enough to be panic. Loud enough to be recognized by
-the person who loved it.
+A small flat slap. Just loud enough to be recognized by the person who loved
+it.
 
 A voice bent around the sound.
 
@@ -257,9 +236,9 @@ The name entered the chapel with no force at all.
 
 The stylus stopped.
 
-Sael kept her hand in the groove. That was procedure. A broken contact could
-scar the memory surface and make later release uneven. She breathed once through
-her mouth, letting her ribs lift only as far as the fasting wrap allowed.
+Sael kept her hand in the groove. A broken contact could scar the memory
+surface. She breathed once through her mouth, letting her ribs lift only as far
+as the fasting wrap allowed.
 
 The voice came again, lower this time, close to the recorder's body.
 
@@ -267,48 +246,41 @@ The voice came again, lower this time, close to the recorder's body.
 
 The contact groove cooled further beneath her fingertips.
 
-Sael waited for the memory to shed the detail. Voluntary release memories often
-carried loose fragments at the edge: a cup, a door tone, the smell of a sleeve.
-Entropy took what doctrine did not need. Names were different. Names were hooks.
-To leave a name inside an offering was to leave a hand still gripping the rail.
+Sael waited for the detail to pass. A cup, a door tone, the smell of a sleeve
+might loosen at the edge of an offering. A name could stay to the end.
+Sometimes a penitent asked to hear it once more, very late, when everything
+else was gone.
 
 The ledger did not have a column for names.
 
-That was by design. A release ledger protected the penitent from being re-bound
-by the vanity of record. Sael had written thousands of lines without a single
-proper name after the header. Parent, pilot, witness, donor, clerk. Functions
-were sufficient. Functions were kind. Names gathered mass.
+Sael had written thousands of lines without a single proper name after the
+header. Parent, pilot, witness, donor, clerk. A penitent could walk away from
+any of those words.
 
-First lines mattered most. Veyr had taught her that a ledger did not merely
-describe a burden; it taught every later hand what the burden was allowed to
-become. Grief recorded first as fuel leaned toward use. Grief recorded first as
-petition leaned toward argument. Grief recorded first as grief might, for a
-little while, resist both.
+Veyr had taught her to take particular care over the first line. Grief recorded
+first as fuel leaned toward use. Grief recorded first as petition leaned toward
+argument. Grief recorded first as grief might, for a little while, resist both.
 
-Voluntary, the form said.
+A request like that went with the offering on a separate slip. Where a name
+held through first resonance, the supervisor had to account for it before
+the rite. Even a penitent who wanted the name left unspoken was owed that
+care.
 
-Lio, the memory said.
+Sael ran the blunt end of the stylus under the binding. It came out with a
+little thread of paste on it.
 
 Veyr's sleeve shifted beside her. "What is it?"
 
-Sael looked at the page. She had already recorded class, burden, custody, donor
-phrase. The ledger was almost clean enough to do its work. If she wrote residual
-familial artifact, no rule would break. If she wrote name-sound present, the rite
-supervisor would ask whether the donor had requested retention. If no request
-was found, the memory would be delayed.
-
-Delayed meant held.
-
-Held meant weight.
+She had already recorded class, burden, custody, donor phrase. If she wrote
+residual familial artifact, the supervisor could pass the entry on those four
+lines. If she wrote name-sound present, the supervisor would want the slip.
+Until someone found it or ruled on its absence, the casing would have to stay.
 
 Already the dust had climbed the casing in a dark skirt. Already the table
 tilted by a fraction her body could feel before her eyes could prove it. The
-Narthex could carry such a memory for one rite. Perhaps two. Not indefinitely.
-Places had limits. Mercy had load tolerances.
+Narthex could carry such a memory for one rite. Perhaps two.
 
 "A residual tether," Sael said.
-
-The words tasted like good procedure. Too good.
 
 Veyr's gaze stayed on her, not on the reliquary. "Voluntary offerings often ache
 where they were held longest."
@@ -317,8 +289,6 @@ where they were held longest."
 
 "Do you hear refusal?"
 
-The question was soft. Softer than accusation. Softer than comfort.
-
 Sael listened.
 
 The memory gave her the corridor wall again. Breath. Counting. The small palm on
@@ -326,35 +296,20 @@ the bulkhead. She did not hear no. She did not hear yes either. She heard a name
 kept under the tongue of someone who had supposedly chosen to set down what no
 longer carried them.
 
-Maybe that was all grief was at the end: a mouth refusing to empty.
-
-Maybe the mercy was to help it empty.
-
-Her training gave her the next line. She could feel the sentence waiting in the
-muscles of her hand.
+Her training gave her the next line. Even the angle of her wrist was right for
+it.
 
 Residual tether accepted for release.
 
-The rite would proceed. The memory would thin. Lio would become less than sound,
-then less than absence. No one would have to carry the child through the Black
-Horizon. No station wall would bow around a grief that could no longer help the
-living.
+She could have written it without opening her eyes. Veyr's lesson came back to
+her in the painstaking hand of her first year.
 
-Sael had copied Veyr's teaching once in novice ink: Witness can become a second
-captivity.
+Witness can become a second captivity.
 
-She believed that still.
-
-The trouble was the hand.
-
-Not the image of it. First resonance had shown her almost nothing. But the sound
-of that palm on the bulkhead had weight. It had entered through the glove, up the
-finger bones, and settled behind her own knuckles. She flexed them once. The
-motion did not free it.
+She flexed her fingers. The sound of the palm against the bulkhead stayed
+behind her knuckles.
 
 "Sael," Veyr said.
-
-Not stern. Only present.
 
 She removed her fingers from the contact grooves according to procedure: first
 the left, then the right, then both palms flat on the table until her own anchors
@@ -366,12 +321,8 @@ Narthex of Low Mercy.
 
 Keeper of release ledgers.
 
-A burden set down is not betrayal.
-
-The fourth anchor answered, but not as cleanly as before.
-
-She turned the ledger slightly so Veyr could see her hand. Hiding would have
-been heavier. The Synod had taught her that too.
+The last word of the fourth line came a breath late. She turned the ledger
+slightly so Veyr could see her hand.
 
 "I cannot certify it clean," she said.
 
@@ -382,21 +333,22 @@ The shift moved across his face and left no expression behind.
 
 "Because of the tether?"
 
-"Because it is a name."
+"Because I cannot find the petition."
 
 "Many who choose release keep a name until the last threshold."
 
-"Then the name is recorded in the retention petition."
+"Yes. And if they ask us to speak it there, whose duty is it to see we do?"
 
-"If the petition survived."
+His eyes went to the binding. He took the thread of paste off her stylus,
+rolled it between his fingers and laid it on the edge of the stand.
 
-He was right. Records failed. Clerks shook. Stations near the Black Horizon lost
-small facts before anyone noticed the floor had changed pitch. A missing petition
-was not proof of coercion. Sael knew each of these truths as well as she knew the
-ledger's grain beneath her wrist.
+"If the petition survived," he said.
 
-She also knew the ledger did not become honest by choosing the lighter truth
-because it was easier to carry.
+He was right. A clerk's hand could shake. A station could lose a slip before
+anyone noticed the floor had changed pitch.
+
+"Then you will have to rule on a missing petition," she said. "I can only
+certify what came with the case."
 
 "What did you hear?" Veyr asked.
 
@@ -409,7 +361,7 @@ She wrote before she could make herself wise.
 
 Lio.
 
-Four letters. One line not meant to hold them.
+Three letters. One line not meant to hold them.
 
 The page bowed under the ink.
 
@@ -427,19 +379,10 @@ than it had before, as if the name had altered its measure.
 
 "You have made the record heavier," Veyr said.
 
-There was sorrow in it. Not anger. Sorrow was worse.
-
 "Yes," Sael said.
 
 "For an uncertainty."
 
-She looked at the reliquary casing. Beneath the dust, black glass held the
-evacuation memory in its patient pressure. A preserved terror. A chosen burden,
-if the form was true. A stolen one, if it was not.
-
-The name waited on the page. It did not explain itself. It only weighed.
+Sael looked at the little roll of paste beside the book.
 
 "For a child," Sael said.
-
-The Narthex kept its silence around them, disciplined and merciful and no longer
-quite light.
