@@ -6,6 +6,7 @@
  *
  * - The file matches docs/schemas/cartography.schema.json and never repeats
  *   a `memory_density`; densities come from atlas frontmatter only.
+ * - Unplotted stations and ships require express register coverage and canon citations.
  * - Every placement names a real atlas location, once; region placements are
  *   `location_type: region`.
  * - Every primary- or working-canon location is placed (error); an unplaced
@@ -214,13 +215,14 @@ function lintCartography({ root = layout.DEFAULT_ROOT } = {}) {
 
   const regions = cartography.regions;
   const sites = cartography.sites;
+  const unplotted = cartography.unplotted || [];
   const features = cartography.features || [];
   const routes = cartography.routes || [];
   const relations = cartography.relations || [];
 
   // Identity, duplicates, and coverage.
   const placed = new Map();
-  for (const [kind, list] of [['regions', regions], ['sites', sites]]) {
+  for (const [kind, list] of [['regions', regions], ['sites', sites], ['unplotted', unplotted]]) {
     for (const entry of list) {
       const at = `${kind}[${entry.id}]`;
       const entity = atlas.get(entry.id);
@@ -247,6 +249,7 @@ function lintCartography({ root = layout.DEFAULT_ROOT } = {}) {
   const labelled = [
     ...regions.map(e => [`regions[${e.id}]`, e]),
     ...sites.map(e => [`sites[${e.id}]`, e]),
+    ...unplotted.map(e => [`unplotted[${e.id}]`, e]),
     ...features.map(e => [`features[${e.key}]`, e]),
     ...routes.map(e => [`routes[${e.key}]`, e]),
     ...relations.map((e, k) => [`relations[${k}]`, e]),
@@ -271,6 +274,27 @@ function lintCartography({ root = layout.DEFAULT_ROOT } = {}) {
       else tiers.push(resolved.tier);
     }
     sourceTiers.set(entry, tiers);
+  }
+
+  // D10: an unplotted record needs explicit approval for this ID. It cannot
+  // hide a known regional placement or a measured site from the field.
+  for (const entry of unplotted) {
+    const entity = atlas.get(entry.id);
+    if (!entity) continue;
+    const at = `unplotted[${entry.id}]`;
+    if (!['station', 'ship'].includes(entity.location_type) || entity.region || entity.memory_density !== null) {
+      error(at, 'only a station or ship without a fixed region or sounding may be unplotted');
+    }
+    if (register.status.get(entry.claims[0]) !== `Canon (unplotted ${entry.id})`) {
+      error(at, 'requires an explicit unplotted claim for this ID');
+    }
+    for (const source of entry.sources) {
+      const citation = parseSource(source);
+      const resolved = resolveSource(root, source, sourceCache);
+      if (!resolved.error && (!layout.CANON_TIERS.has(resolved.tier) || !(citation.start || citation.anchor))) {
+        error(at, `cite a canon passage by line or event ID: ${source}`);
+      }
+    }
   }
 
   // Tier discipline for features and routes.

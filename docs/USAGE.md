@@ -160,6 +160,10 @@ these:
 
 - An unplaced primary- or working-canon location. An unplaced speculative
   location is a warning. Artifacts, which have no fixed position, are exempt.
+- An `unplotted` record without a matching ID in the claim register and a
+  canon line or event citation. This option is limited to stations and ships
+  without a fixed region or sounding. Search and the list open the record
+  without moving the chart. See D10 in the cartographic brief.
 - A site outside the region or band its atlas `coordinates.region` names.
 - A field that misses a region's locked `memory_density` by more than 0.02.
   Sites pull the field to their own value by design, so a site's placement

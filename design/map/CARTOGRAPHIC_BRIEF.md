@@ -52,7 +52,7 @@ the Phase 4 decisions of 2026-10-30 (section 2, third pass).
 | D7 | **Two builds.** The author build shows every tier, with speculative entities faded. The public build includes only primary and working canon, and excludes draft data at build time. Halix and Skather-Ait received their source-first review in PR #45 and are now primary canon. |
 | D8 | The author build is private, on the VPS behind basic auth. The public build launches with a reader-facing occasion. Public panels carry summaries only. |
 | D9 | Procedural art first; judge a style frame after Phase 2. A commissioned hero map, if wanted, is work made for hire with an assignment backstop. No AI plates. |
-| D10 | A placement is required at promotion (playbook Step 6b), not at drafting. Drafting agents may propose a placement in the PR body but do not edit the placement file. After the Phase 1 backfill, CI errors on an unplaced primary-canon location and warns on a speculative one. A placement change is a Canon Impact line. |
+| D10 | A placement is required at promotion (playbook Step 6b), not at drafting. Drafting agents may propose a placement in the PR body but do not edit the placement file. After the Phase 1 backfill, CI errors on an unplaced primary-canon location and warns on a speculative one. A placement change is a Canon Impact line. The amendment below covers unplotted records. |
 
 **D9 follow-up (2026-10-30).** After reviewing the Phase 2 style frame, the
 author chose style direction A, an Admiralty chart printed on dark paper,
@@ -182,6 +182,14 @@ sleeve, per T18).
 | T41 | The Tessarine Vault's and the Helios Drift's soundings were measured before the breach. No post-breach measurement exists. | `atlas/Tessarine_Vault.md:57-58,125-126`; `atlas/Helios_Drift.md:59-60,83-84` | Canon |
 | T42 | After the breach the outer sleeve's regional coherence is reduced, and the Fourth and Ninth Sleeves are softening. Canon gives no figure for either. | `ss/spend_what_you_can_afford:211`; `atlas/Helios_Drift.md:73-84` | Canon |
 | T43 | After the breach, Elior Ren's cutter took on seven null stones at the Vault's lower dock, bound for the Navigant house at the inner relay, a run stated as two pulls. The run and its cost are not recorded. | `ss/spend_what_you_can_afford:606,843,865,903`; `atlas/Tessarine_Vault.md:122-123`; `data/timeline/events.yaml#event-story-0022-008` | Canon |
+| T44 | The Narthex of Low Mercy is inside the Black Horizon. Its position on the drawing is approximate. The interior remains uncharted. | `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md:93-95`, T22, R1 | Canon (region) |
+| T45 | Tern Gate is the station assigned the second opening in Ives Mar’s evacuation account. Its outer ring belongs to the station. Its position in the galaxy is unknown. | `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md:206-234` | Canon (unplotted loc-0017) |
+| T46 | During the evacuation the adult on the Tern Gate tier sees Vesper beyond the corridor mouth. The sighting establishes neither boarding nor the ship’s fate. | `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md:234-248,318-345` | Canon (unplotted loc-0018) |
+| T47 | Before departure Pell clamps to the west maintenance seam of the Narthex. The ship subsequently clears the Horizon. Neither a berth nor a final destination is fixed by the encounter. | `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md:33`, `stories/novella/NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS/scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md:21-31` | Canon (unplotted loc-0019) |
+
+### D10 amendment · 26 December 2026
+
+A station whose position is unknown or a ship known only through a sighting or journey can have an `unplotted` placement. This still requires one entry in the placement file. The register must explicitly identify the unplotted ID, and the entry must cite the canon passage and describe the context. A known fixed region or sounding requires a geometric placement. An unplotted record appears in search and the location list. It supplies no point for a pin, route, field or distance. Replace it with a sourced site if a fixed position is established.
 
 ## 5. Drawing Rules
 
@@ -226,7 +234,7 @@ The Voids are holes at 0.00. Sites may peak above their surroundings.
 | Lattice Gap, Heliodrome | 0.31 | 0.62–0.93, 0.76 | |
 | Ostra-Vael | none | 0.725 | The 0.30 was removed on 2026-12-25. It came from the retired story's 30% integrity, which is a different quantity. No sounding is drawn. |
 | Remnant Seas | 0.04 | pockets, 0.70–0.95 | |
-| Narthex of Low Mercy | 0.015 | 1.09 | Speculative; held deliberately light, still above the Horizon value |
+| Narthex of Low Mercy | none | 1.09 | The station is kept light. The novella gives no measurement. |
 | Black Horizon | 0.01 | 1.00–1.20 | |
 | Void Regions | 0.00 | holes | Nothing drawn inside |
 

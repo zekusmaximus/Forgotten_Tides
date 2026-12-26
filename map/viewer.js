@@ -312,7 +312,7 @@
     labels.textContent = '';
     state.soundings = [];
     for (const item of state.items) {
-      if (item.kind === 'event') continue;
+      if (item.kind === 'event' || item.kind === 'unplotted') continue;
       const spec = Core.lensTier(item.tier) === 'speculative' ? ' speculative' : '';
       const point = vp(item.xy);
       if (item.kind === 'site' || item.kind === 'feature') {
@@ -704,10 +704,11 @@
         el('span', { class: 'meta', text: [entity.location_type, entity.region].filter(Boolean).join(' · ') })
       ])
     ];
+    if (entity.context) parts.push(el('p', { class: 'note', text: `Unplotted · ${entity.context}` }));
     const density = Core.densityLine(entity, era);
     if (density) parts.push(el('p', { class: 'sounding', text: density }));
     if (entity.summary_200) parts.push(el('p', { text: entity.summary_200 }));
-    if (entity.claims && entity.claims.length) parts.push(el('p', { class: 'note', text: `Placed per ${entity.claims.join(', ')} (design/map/CARTOGRAPHIC_BRIEF.md)` }));
+    if (entity.claims && entity.claims.length) parts.push(el('p', { class: 'note', text: `Atlas claims · ${entity.claims.join(', ')} (design/map/CARTOGRAPHIC_BRIEF.md)` }));
     const inset = (state.data.insets || []).find(entry => entry.site === entity.id);
     if (inset) {
       parts.push(el('h3', { text: 'Inset plate' }), el('p', { text: inset.caption }));
@@ -815,7 +816,7 @@
 
   function legendPanel() {
     const { data } = state;
-    const counts = `${data.regions.length} regions, ${data.sites.length} locations, ${data.features.length} features, ${data.routes.length} routes`;
+    const counts = `${data.regions.length} regions, ${data.sites.length} sites, ${(data.unplotted || []).length} unplotted, ${data.features.length} features, ${data.routes.length} routes`;
     const legendRow = (pinClass, text, label) => el('li', {}, [el('span', { class: `pin ${pinClass}`, text: label || null }), text]);
     return [
       el('h2', { text: 'The Known Galaxy' }),
@@ -852,7 +853,7 @@
     const item = state.selected;
     const parts = state.group ? groupPanel(state.group)
       : !item ? legendPanel()
-      : item.kind === 'site' || item.kind === 'region' ? entityPanel(item.ref)
+      : ['site', 'region', 'unplotted'].includes(item.kind) ? entityPanel(item.ref)
       : item.kind === 'sleeve' ? sleevePanel(item)
       : item.kind === 'event' ? eventPanel(item)
       : featurePanel(item);
@@ -898,7 +899,7 @@
     for (const pin of state.pins) pin.node.classList.toggle('selected', Boolean(state.selected) && pin.item.id === state.selected.id);
     for (const button of document.querySelectorAll('#list button')) button.setAttribute('aria-current', String(Boolean(state.selected) && button.dataset.id === state.selected.id));
     renderPanel();
-    if (state.selected && fly) flyTo(state.selected);
+    if (state.selected && fly && state.selected.kind !== 'unplotted') flyTo(state.selected);
     if (hash) writeHash();
     render();
   }
@@ -981,7 +982,7 @@
   function buildList() {
     const list = $('#list');
     list.textContent = '';
-    const groups = [['Regions', 'region'], ['Locations', 'site'], ['Features', 'feature'], ['Sleeves', 'sleeve'], ['Routes', 'route'], ['Events', 'event']];
+    const groups = [['Regions', 'region'], ['Locations', 'site'], ['Unplotted locations', 'unplotted'], ['Features', 'feature'], ['Sleeves', 'sleeve'], ['Routes', 'route'], ['Events', 'event']];
     for (const [title, kind] of groups) {
       const entries = state.items.filter(item => item.kind === kind && Core.visible(state.lens, item.tier) && Core.eraShows(item.era, state.era));
       if (!entries.length) continue;
