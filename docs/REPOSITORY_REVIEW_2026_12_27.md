@@ -1,6 +1,6 @@
 # Repository Review, 2026-12-27
 
-**Status: working draft. Step 1 of 4 (the fiction) is complete. Sections 2 and 5 to 10 are not yet written, and every rating below was set before the canon records, the reviews, and the recorded scores were opened.**
+**Status: working draft. Steps 1 and 2 of 4 (the fiction; the canon records) are complete. Sections 2 and 5 to 10 are not yet written, and every rating below was set before the canon records, the reviews, and the recorded scores were opened.**
 
 Date is UTC. Scope and method are in section 10 once written.
 
@@ -40,5 +40,15 @@ Ten-point scale: 8 and above is competitive at professional markets as it stands
 - story-0004 and story-0015 end on the same act in nearly the same words. story-0004 and story-0019 give two Drift Clade families the same grievance.
 - "The corridor thickened by one clean degree." appears verbatim in story-0013 and story-0017.
 - The economy does hold: story-0021 makes one story's honest act the bill another story's lead pays.
+
+## Step 2 observations to carry forward
+
+- The canon documents still describe a universe of pilots, corridors, and anchor burn. Three of the eighteen works stage a corridor run. The strongest work is about rooms, records, and counts held by shared attention, and several rules it proves are stated in no mechanics file: reciting a thing under load uses it up (story-0016, story-0020), and records and categories bear weight (story-0010, story-0019, story-0020).
+- Whether a spent anchor's place can be refilled is unsettled across every record read. story-0001 offers to "requisition you a new anchor"; story-0008 says a knot was "made" in training; the bible says anchors cannot be restored and cannot be unlimited.
+- `characters/Rell.md` and `lore/theology/OBLIVION_HERESIES.md` both name "anchor reconstruction therapy", which the bible and the lexicon rule out.
+- No faction or lore file mentions the novella. `factions/Obsidian_Synod.md` still says the Synod's conduct "remained consistent with story-0012".
+- Two files in `lore/theology/` are empty. The terms Pull and Sleeve are still `draft`. "Quietive" appears in the pilot manual and in Rell's profile and has no lexicon entry.
+- The map brief agrees with every placement fact in the reading notes, including the novella's unplotted entries.
+- The bible forbids writing "lightly or comedically". The four highest-rated short stories are dryly funny.
 
 Full notes, with file and line for each fact, are in `out/review_notes.md` (not committed; git ignores `out/`).
