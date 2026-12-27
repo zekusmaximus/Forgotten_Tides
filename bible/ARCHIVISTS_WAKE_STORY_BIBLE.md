@@ -210,7 +210,7 @@ Stories should feel:
 - reverent  
 - precise  
 
-Nothing here may be written lightly or comedically.
+No loss here may be written lightly. Humor is welcome when it belongs to a character or a narrator; no joke may make a cost cheap.
 
 ---
 
