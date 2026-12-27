@@ -1,6 +1,6 @@
 # Repository Review, 2026-12-27
 
-**Status: working draft. Steps 1 and 2 of 4 (the fiction; the canon records) are complete. Sections 2 and 5 to 10 are not yet written, and every rating below was set before the canon records, the reviews, and the recorded scores were opened.**
+**Status: working draft. Steps 1 to 3 of 4 (the fiction; the canon records; the unfinished long works) are complete. Sections 2 and 5 to 10 are not yet written, and every rating below was set before the canon records, the reviews, and the recorded scores were opened.**
 
 Date is UTC. Scope and method are in section 10 once written.
 
@@ -50,5 +50,11 @@ Ten-point scale: 8 and above is competitive at professional markets as it stands
 - Two files in `lore/theology/` are empty. The terms Pull and Sleeve are still `draft`. "Quietive" appears in the pilot manual and in Rell's profile and has no lexicon entry.
 - The map brief agrees with every placement fact in the reading notes, including the novella's unplotted entries.
 - The bible forbids writing "lightly or comedically". The four highest-rated short stories are dryly funny.
+
+## Step 3 observations to carry forward
+
+- *First Corridor* is not a plan or a fragment. Its outline is three empty headings and its two scenes are five and six words of test text ("Revised body with RULE-0103."). It is a tooling fixture that the index files under Active Drafts.
+- *Forgotten Tides* has 956 words of prose, a twenty-chapter outline, and notes. Its central reveal, a weapon made of absence, has since been staged in canon twice (story-0022 and story-0020). Its notes call floaters and a three-galaxy Heavonly "Established Canon"; no canon record defines floaters, and the atlas now leaves other galaxies open.
+- As outlined, the novel's lead makes no choice until chapter 16, and its climax is the ending five short stories already use.
 
 Full notes, with file and line for each fact, are in `out/review_notes.md` (not committed; git ignores `out/`).
