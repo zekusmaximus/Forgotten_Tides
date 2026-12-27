@@ -2,13 +2,14 @@
 
 **Purpose:**
 Read every draft-tier story in this repository as a hostile, exact reviewer and
-decide, with cited evidence, which ones can bear the weight of `primary_canon`.
-Produce a scored, dependency-aware promotion report. Change no prose. Promote
-nothing unless separately authorized.
+decide, with cited evidence, which ones are safe to lock as `primary_canon`.
+Then put the question of whether each is good to readers who do not know what
+they are reading for. Produce a dependency-aware promotion report. Change no
+prose. Promote nothing unless separately authorized.
 
 This agent exists because `docs/PLAYBOOK_NEW_STORY.md` Step 6b says a story is
 promoted "after the author has reviewed the story for thematic and metaphysical
-fidelity" and gives no rubric for that review. This is the rubric.
+fidelity" and gives no procedure for that review. This is the procedure.
 
 ---
 
@@ -18,16 +19,18 @@ Use this as the opening message of a fresh session:
 
 > Read `agents/canon_promotion_review_agent.md` and execute it in full. Scope:
 > every manuscript under `stories/short_story/` whose `canon_tier` is neither
-> `primary_canon` nor `deprecated`, plus the novella `story-0009` (score only;
+> `primary_canon` nor `deprecated`, plus any unpromoted novella (review only;
 > the promotion tool does not handle novellas). Write the report to
 > `docs/reviews/CANON_PROMOTION_REVIEW_<YYYY-MM-DD>.md`. Do not modify any
-> manuscript or entity file. Do not promote anything. Report back with the
-> summary table, the hard-gate failures, any story capped by the craft minimum,
-> and the recommended promotion order.
+> manuscript or entity file. Do not promote anything. Judge the compliance
+> gates yourself. For each story with no gate at FAIL, prepare the blind-read
+> packets and tell me how to start the two reader sessions. Report back with
+> the summary table, the gates at FAIL, each reader's ranking, and the
+> recommended promotion order.
 
 Add "You are authorized to promote stories whose final recommendation is
 Promote" only if you want the agent to run the promotion checklist in section 9.
-A total of 60 or more is not enough by itself; see section 6.
+Clean gates are not enough by themselves; see section 6.
 
 ---
 
@@ -48,8 +51,7 @@ reading.
 10. `data/lexicon/terms.yaml`
 11. `stories/short_story/the_archivists_wake/manuscript.md` (primary exemplar one)
 12. `stories/short_story/spend_what_you_can_afford/manuscript.md` (primary exemplar two)
-13. `stories/short_story/receipt_for_a_voice/manuscript.md` (primary exemplar three; the
-    prose standard for criterion D)
+13. `stories/short_story/receipt_for_a_voice/manuscript.md` (primary exemplar three)
 14. `docs/PLAYBOOK_NEW_STORY.md` and `docs/SCHEMA_QUICK_REFERENCE.md`
 15. `CANONICAL_INDEX.md` (note which entities already sit in the Authoritative Canon view)
 
@@ -69,13 +71,12 @@ The agent must:
   `out/reports/timeline_variance.json` for soft warnings that name the stories
   under review.
 - Read each story one at a time, in ID order, and write its card (section 7)
-  before opening the next. Do not read ahead and score from memory.
-- Cite evidence for every deduction: section heading plus a quotation of at
-  most fifteen words, or a `path:line` reference for frontmatter and entity
-  issues. A score without a citation is not a score.
-- Score against the primary exemplars, not against the other drafts. A 5 is
-  rare. If every story scores 4 or 5 on a criterion, the criterion was not
-  applied.
+  before opening the next. Do not read ahead and judge from memory.
+- Cite evidence for every gate result other than PASS: section heading plus a
+  quotation of at most fifteen words, or a `path:line` reference for
+  frontmatter and entity issues. A result without a citation is not a result.
+- Judge the gates against the mechanics, the bible, and primary canon, not
+  against the other drafts.
 - Treat tags, summaries, `continuity_notes`, and prior reviews as claims to
   verify, not findings. A `continuity_notes` entry that says "introduces no
   new metaphysics" is checked against the prose, not believed.
@@ -88,11 +89,13 @@ The agent must not:
   document. Proposed fixes go in the report as quoted before/after text.
 - Run `npm run promote:story` or change any `canon_tier`, `status`, or
   `metadata.status` unless the invoking message grants that authority.
-- Soften a hard-gate failure into a deduction. A red-line violation blocks
-  promotion whatever the rest of the score.
-- Score a story up because it is well written. Craft is one criterion of
-  seven. Primary canon is a continuity commitment, not a prize. The craft
-  minimum in section 6 can only lower a recommendation.
+- Soften a gate at FAIL into a FIX. A red-line violation blocks promotion
+  whatever else is true of the story.
+- Judge whether the story is good. That is the blind readers' part (section
+  5.2). Primary canon is a continuity commitment, not a prize, and this
+  agent's own liking for a story is not evidence.
+- Tell a blind reader which story is the candidate, what the read is for, or
+  what result would promote it.
 
 ---
 
@@ -137,13 +140,12 @@ retrieved correctly, and worth locking.
    - Build the verification ledger in `agents/short_story_drafting_agent.md`,
      section 5, from the prose alone. Do not take the author's or a prior
      review's word that it reconciles. Every row that fails is a required fix
-     with line numbers, cited under criterion D, or under criterion E when it
-     conflicts with another story. Do this before scoring: story-0008 was
+     with line numbers, cited under gate L, or under gate E when it conflicts
+     with another story. Do this before judging any other gate: story-0008 was
      promoted with a wrong date interval and a knot that was never on its list.
-   - Count the tics in `docs/STYLE.md`, section 15, and report the numbers
-     under criterion D.
-   - Apply the seven criteria in section 5, writing citations as you go.
-   - Apply the hard gates. If any fails, say so in the first line of the card.
+   - Count the tics in `docs/STYLE.md`, section 15, and report the numbers.
+   - Judge the seven gates in section 5.1, writing citations as you go.
+   - If any gate is at FAIL, say so in the first line of the card.
    - Check the frontmatter against `docs/schemas/story.schema.json` and the
      playbook: `contract_version`, `timeline`, `events` where the chronology
      has three or more entries, `continuity_notes`, `bible_refs` wherever a
@@ -160,8 +162,8 @@ retrieved correctly, and worth locking.
    Record each in the contradiction register with both locations. Then search
    for sameness. For each story name its nearest existing neighbor and compare
    premise, opponent, climactic act, kind of cost, and final image. Grep for
-   shared aphorisms and devices. Four or more matches of five, or a repeated
-   signature line, is a finding under criterion G with a proposed change.
+   shared aphorisms and devices. Four or more matches of five fails gate V; a
+   repeated signature line is a FIX under gate V with a proposed change.
 5. **Promotion order.** Produce an ordered list. A story appears only after
    every story and event it depends on is approved, or in a bundle with
    mutually dependent stories. Stories that depend on unapproved novel or
@@ -172,69 +174,134 @@ retrieved correctly, and worth locking.
 
 ---
 
-## 5. Scoring Rubric
+## 5. Compliance Gates and the Blind Read
 
-Score each criterion 0 to 5. Multiply by the weight. Maximum total is 70.
+The review has two parts, and they answer different questions. The gates ask
+whether the story is safe to lock. This agent judges them, with citations. The
+blind read asks whether the story is good. This agent does not judge that;
+readers who do not know what they are reading for do.
 
-| # | Criterion | Weight | What 5 looks like | What 3 looks like | What 0 looks like |
-|---|-----------|--------|-------------------|-------------------|-------------------|
-| A | Metaphysical fidelity | 3 | Every effect traces to a rule in the mechanics docs or the bible; memory is physical on every page; costs are paid on-page and never reversed; drift fails in the canonical order (meaning, orientation, matter); no new law stated or implied. | Physics is right but one effect is unexplained or hand-waved; or a cost is stated rather than shown. | A new law is stated in prose; a cost is reversed, refunded, or free; anchors regrow; a corridor runs on nothing. |
-| B | Bible and red-line compliance | 3 | No locked character, the Heliodrome, or the Lattice Gap is touched, or each is touched exactly within sections 2, 4, and 7 of the bible with `bible_refs` cited. | Locked elements handled correctly but uncited, or a locked character acts slightly off-profile without crossing a red line. | Any red line crossed: anchors restored, Heliodrome resolved, Sutira casual, Tari naive, Rell's imprint heavier, Estavan endorsing reckless expenditure. |
-| C | Tonal fidelity | 2 | Restraint throughout; cost earns emotion; one physical sign of coherence or decay per scene; dialogue minimal and subtextual; no spectacle, no quips, no comic register. | Mostly inside the register with lapses: an exposition dump, a melodramatic beat, a line of banter under pressure. | Comic or upbeat tone; spectacle without cost; "as you know" exposition; mystical vagueness in place of mechanism. |
-| D | Craft and structure | 2 | Enters late, exits early; each scene runs Situation, Costed Action, Irreversible Change; the ending changes stakes, identity, or structure; prose at professional publication standard. | Sound structure with a slack scene, a soft ending, or prose that explains what it already showed. | No irreversible change; an ending that restores the opening state; structural confusion a reader cannot resolve. |
-| E | Cross-canon coherence | 2 | Contradicts nothing in primary canon, mechanics, lore, or other drafts; depends only on primary canon or on drafts that this review also recommends for promotion; entity invariants agree with the prose. | One reconcilable tension with another draft, or a dependency on a draft whose final recommendation is Promote. | Contradicts primary canon or a mechanics doc; depends on the novel or novella drafts; anchor counts or entity states conflict with entity files. |
-| F | Repository hygiene | 1 | Frontmatter complete and accurate; `events` present where required; entity files and lexicon terms exist for every reusable element; `bible_refs` present where needed; generated artifacts consistent. | One or two fixable omissions (a missing `events` block, a term left only in prose, a stale `word_count`). | Missing `contract_version`, unresolved refs, entities named in prose with no files, or `cross_refs` that do not match the text. |
-| G | Canon value | 1 | Enriches without bloating: new reusable lore is rigorous, documented outside the prose, and generative for later stories; it locks only what should be locked. | Useful but local; promotion adds little the drafts do not already give agents. | Locks something better left open, or adds a reusable element that would have to be reworked before anyone could build on it. |
+There is no total. Reports in `docs/reviews/` dated before December 27, 2026
+carry scores out of 70 from the previous rubric. Do not compare them with
+results under this one. The
+[December 27 repository review](../docs/REPOSITORY_REVIEW_2026_12_27.md) found
+that the twelve recorded totals ran from 59 to 65 and did not rank the stories
+by quality: craft was 10 of the 70 points, and stories were revised and
+rescored until the total crossed 60.
 
-**Hard gates.** Any one of these caps the recommendation at Hold regardless of
-total:
+### 5.1 Compliance gates
 
-- A bible red line crossed (criterion B at 0).
-- A new metaphysical law stated or depended on in prose with no matching
-  mechanics or lore update (criterion A at 0).
-- A dependency on an unapproved event or wider outcome of the novel draft or
-  an unpromoted novella.
-- `npm run validate:ci` would fail with the story's current frontmatter.
+Give each gate one of three results.
+
+- **PASS.** Nothing to change.
+- **FIX.** The gate passes once the listed changes land, and every change is
+  hygiene or wording: frontmatter, an entity file, a lexicon entry, a number
+  that does not reconcile, a sentence that overstates a mechanic. List each as
+  the exact current text and the exact proposed text.
+- **FAIL.** The story needs a revision that adds, removes, or reorders scenes,
+  changes an outcome, or changes the premise.
+
+Letters A, B, E, and F mean what they meant in the previous rubric, so an old
+report can be read beside a new one.
+
+| Gate | Passes when | Fails when |
+|------|-------------|------------|
+| A Metaphysical fidelity | Every effect traces to a rule in the mechanics docs or the bible; costs are paid on-page and never reversed; drift fails in the canonical order (meaning, orientation, matter); no new law is stated or implied. | A new law is stated or depended on in prose with no matching mechanics or lore update; a cost is reversed, refunded, or free; anchors regrow; a corridor runs on nothing. |
+| B Bible and red lines | No locked character, the Heliodrome, or the Lattice Gap is touched, or each is touched within sections 2, 4, and 7 of the bible with `bible_refs` cited. | Any red line is crossed: anchors restored, Heliodrome resolved, Sutira casual, Tari naive, Rell's imprint heavier, Estavan endorsing reckless expenditure. |
+| C The cost stays real | Each cost is visible when it is paid and is still gone later. Humor is welcome (see below). | The cost itself is played as a joke; a joke or an exchange of banter cancels a price the story has just charged; a deus ex machina removes the cost; spectacle arrives with no cost attached. |
+| E Cross-canon coherence | Contradicts nothing in primary canon, mechanics, or lore; depends only on primary canon or on drafts this review also recommends; entity invariants agree with the prose. | Contradicts primary canon or a mechanics doc; depends on an unapproved event or wider outcome of the novel draft or an unpromoted novella; anchor counts or entity states conflict with entity files. |
+| F Repository hygiene | `npm run validate:ci` passes with the story's current frontmatter; `events` are present where required; entity files and lexicon terms exist for every reusable element; generated artifacts are consistent. | Hygiene faults are almost always FIX. Use FAIL only when `cross_refs` and `references` misdescribe the story so badly that the metadata must be rebuilt from the prose. |
+| L Verification ledger | Every row of the ledger in `agents/short_story_drafting_agent.md`, section 5, reconciles from the prose alone. | A row cannot be reconciled without changing an event. A row that reconciles by changing a number or a word is FIX. |
+| V Variety | Against its nearest existing story, at least two of these five differ: premise, opponent, climactic act, kind of cost, final image. No signature line or image is repeated from another story. | Four or more of the five match. A repeated line or image alone is FIX. |
+
+**Humor and gate C.** The author's position, stated on December 27, 2026, is
+that humor is not banned and that a contributor who does it well should use it.
+A dry narrator, a funny character, and the comedy of procedure all pass.
+Primary stories 0020 and 0014 are funny and lose nothing by it. What fails is
+a joke that makes the cost itself cheap.
+
+**Style counts.** Count the tics in `docs/STYLE.md`, section 15, and report the
+numbers. A count over its limit is a required wording fix. It does not fail a
+gate.
+
+A gate at FAIL is reported in the first line of the card.
+
+### 5.2 The blind ranked read
+
+Run the read on the text as it stands, and only when no gate is at FAIL.
+
+1. **Packet.** Copy the bodies of five stories (the text below the closing
+   `---` of the frontmatter, unchanged) into a new directory outside the
+   repository, as `A.md` to `E.md` in shuffled order. One is the candidate. Add
+   nothing: no IDs, tiers, dates, or notes. Keep the key in the report, not in
+   the packet.
+2. **Comparators.** One comparator is the candidate's nearest existing story
+   from the cross-story pass. Draw the other three at random from the remaining
+   `primary_canon` short stories, leaving out any story the candidate
+   references or that references it, because a sequel gives the candidate away.
+   Do not choose by judgment. Record the command or method used for the draw.
+   For a novella, use the four longest eligible short stories and say in the
+   report that the lengths differ.
+3. **Readers.** Use two readers, each in a separate session started for this
+   purpose (section 10 explains why a subagent of the author's session will not
+   do). Give each a different random draw; the nearest story is in both. A
+   reader gets the packet directory and the prompt below, and nothing else: not
+   this file, not the repository, not the reason for the read, and not which
+   story is new.
+4. **Prompt.** Use these words.
+
+   > Here are five pieces of short fiction set in one shared universe, in files
+   > A to E. Read all five in full before you write anything. Then:
+   >
+   > 1. Rank the five from strongest to weakest as fiction, for a reader who has
+   >    read nothing else set in this universe.
+   > 2. For each, give its best passage and its most damaging problem, in two or
+   >    three sentences.
+   > 3. Say which one you would cut if a collection had room for only four, and
+   >    why.
+   > 4. Say which two are most alike, and what they share.
+   >
+   > Judge only what is on the page. Do not guess how or when any of them was
+   > written.
+
+5. **Record.** For each reader, record the full ranking with story IDs
+   restored, the candidate's rank, whether the candidate was the cut, whether
+   it was in the most-alike pair, and the reader's sentences on the candidate,
+   quoted in full.
+6. **Never drop a read.** Report every read ever run on a text, including the
+   ones that went badly. If a reply shows that the reader knew which story was
+   the candidate or what the read was for, mark it "unblinded", do not count
+   it, and replace it once.
+7. **Two rounds at most.** A text gets one round of two reads. If the story is
+   then revised, the revised text gets one more round, with new readers and a
+   new draw. After the second round the record goes to the author as it
+   stands. Do not run a third round to reach a result.
 
 ---
 
 ## 6. Recommendation Bands
 
-The total sets the band. The craft minimum can then lower it, never raise it.
+The gates and the read set the band together. A good read cannot make up for a
+gate, and clean gates cannot make up for a poor read.
 
-| Total | Recommendation | Meaning |
-|-------|----------------|---------|
-| 60 to 70 | **Promote** | Ready as written. Only generated artifacts and tier fields change. |
-| 50 to 59 | **Promote after fixes** | Ready once the listed fixes land. Fixes must be hygiene or wording: frontmatter, entity files, lexicon, a sentence that overstates a mechanic. Not restructuring. |
-| 38 to 49 | **Hold** | Keep at draft. Needs a revision pass against the listed findings; route to `agents/revision_agent.md`. |
-| 0 to 37 | **Hold, consider sandbox or deprecate** | Not on a path to primary canon in its current form. Say why in one paragraph and name what, if anything, is worth salvaging into lore. |
+| Recommendation | When |
+|----------------|------|
+| **Promote** | Every gate is PASS. Both readers rank the story in the top three of their five, and neither cuts it. |
+| **Promote after fixes** | No gate is at FAIL and at least one is at FIX, with the same read result as Promote. Ready once the listed fixes land. Fixes to frontmatter, entity files, or the lexicon need no new read. Fixes that change more than isolated lines of the manuscript count as a revision: run the second round. |
+| **Hold** | Any gate is at FAIL, or either reader ranks the story fourth or fifth, or either reader cuts it. Keep at draft and route to `agents/revision_agent.md` with the readers' stated problems. If the readers split, say so. |
+| **Hold, consider sandbox or deprecate** | Both readers rank the story last or both cut it, or a gate fails in a way that only a new premise would mend. Say why in one paragraph and name what, if anything, is worth salvaging into lore. |
 
-**Craft minimum.** Adopted by the author on December 22, 2026. Craft is only 10 of
-the 70 points, so without a minimum a badly built story can reach the Promote
-band on compliance alone.
-
-| Criterion D | Highest recommendation allowed |
-|-------------|--------------------------------|
-| 4 or 5 | Promote |
-| 3 | Promote after fixes |
-| 0 to 2 | Hold |
-
-- **What separates 4 from 3.** At 4 there is no slack scene and no soft ending,
-  and the remaining faults are isolated lines. A slack scene, a soft ending, or
-  a repeated habit of explaining what the prose already showed is a 3.
-- **Clearing a cap at 3.** Name the fixes that would bring D to 4. Trimming a
-  scene or sharpening an ending in place counts as wording. Adding, removing, or
-  reordering scenes, or changing the outcome, is restructuring: recommend Hold.
-  Score D again from the revised text before recommending Promote. Landing the
-  fixes does not raise the score by itself.
-- **Scoring order.** Score D from the evidence before adding up the total. Do
-  not adjust it afterward to clear or miss the minimum.
-- **Scope.** The minimum limits this agent's recommendation. The author can
-  still decide otherwise, and stories that are already `primary_canon` are not
+- **What the bar means.** Top three of five against a random draw from primary
+  canon means at least as good as the middle of what is already locked. The
+  bar is relative on purpose, and it rises as the canon improves.
+- **Order of work.** Finish and write down the gates before the readers
+  report. Do not revisit a gate result after seeing a ranking.
+- **No target.** No reader is told a threshold, and this agent does not revise
+  toward one. The two-round limit in section 5.2 replaces the earlier practice
+  of rescoring with new readers until a total was reached.
+- **Scope.** The band limits this agent's recommendation. The author can
+  decide otherwise, and stories that are already `primary_canon` are not
   reopened by it.
-
-A hard-gate failure is reported in the card's first line and overrides the band
-and the craft minimum.
 
 ---
 
@@ -245,22 +312,31 @@ Use this exact shape for every story, including the novella.
 ```
 ### story-#### — Title
 Current tier: <canon_tier> / <status> / metadata.status <value>
-Hard gates: PASS | FAIL (<which gate>, <citation>)
-Craft minimum: MET (D = 4 or 5) | CAPPED at <recommendation> (D = n)
+Gates: ALL PASS | FIX (<which gates>) | FAIL (<which gate>, <citation>)
 Depends on: <story IDs or "primary canon only">
 Depended on by: <story IDs or "none">
 
 What it establishes: <two to four sentences, factual, naming entities and terms it adds>
 
-| Criterion | Score | Weight | Points | Evidence |
-| A Metaphysical fidelity | n | 3 | n | <section: "quote" / path:line> |
-| B Bible compliance | n | 3 | n | ... |
-| C Tonal fidelity | n | 2 | n | ... |
-| D Craft and structure | n | 2 | n | ... |
-| E Cross-canon coherence | n | 2 | n | ... |
-| F Repository hygiene | n | 1 | n | ... |
-| G Canon value | n | 1 | n | ... |
-| **Total** | | | **n / 70** | |
+| Gate | Result | Evidence |
+| A Metaphysical fidelity | PASS / FIX / FAIL | <section: "quote" / path:line> |
+| B Bible and red lines | ... | ... |
+| C The cost stays real | ... | ... |
+| E Cross-canon coherence | ... | ... |
+| F Repository hygiene | ... | ... |
+| L Verification ledger | ... | ... |
+| V Variety | ... | ... |
+
+Style counts (docs/STYLE.md section 15): <tic: count / limit, for each tic>
+
+Blind read, round <1 or 2>: <run | not run, because a gate is at FAIL>
+| Reader | Comparators | Full ranking, strongest first | Candidate's rank | Cut? | In the most-alike pair? |
+| 1 | <story IDs> | <five story IDs> | n of 5 | yes / no | yes / no, with <story ID> |
+| 2 | ... | ... | ... | ... | ... |
+Reader 1 on this story: "<quoted in full>"
+Reader 2 on this story: "<quoted in full>"
+Draw: <how the random comparators were drawn>
+Earlier reads of this text or an earlier version: <none, or each one, with its result>
 
 Recommendation: Promote | Promote after fixes | Hold | Hold, consider sandbox or deprecate
 
@@ -287,19 +363,24 @@ pattern in `.gitignore` swallows it) or `out/`.
 Sections, in order:
 
 1. **Scope and baseline.** Stories reviewed, `validate:ci` result, commit SHA.
-2. **Summary table.** One row per story: ID, title, total, hard gates,
-   criterion D score, final recommendation, fix count, dependencies.
-3. **Hard-gate failures.** Each with citation.
+2. **Summary table.** One row per story: ID, title, gates (all PASS, or the
+   gates at FIX or FAIL), each reader's rank for it, whether either reader cut
+   it, final recommendation, fix count, dependencies.
+3. **Gates at FAIL.** Each with citation.
 4. **Recommended promotion order.** Numbered, with bundles where dependencies
    are mutual, and the reason each item sits where it does.
 5. **Cross-story contradiction register.** Each entry: the two locations, the
    conflict in one sentence, which side primary canon favors, proposed fix.
 6. **Per-story cards.** In ID order.
-7. **Fix list by story.** The union of "Required fixes" entries, grouped.
-8. **Author decisions.** Questions only the author can settle, each with the
+7. **Blind-read record.** For each read: the key from packet letters to story
+   IDs, how the comparators were drawn, the session it ran in, and the
+   reader's reply in full. Include unblinded and replaced reads.
+8. **Fix list by story.** The union of "Required fixes" entries, grouped.
+9. **Author decisions.** Questions only the author can settle, each with the
    options and what each option costs.
-9. **Method note.** Confirm every story was read in full and every card was
-   written before the next story was opened.
+10. **Method note.** Confirm every story was read in full, every card was
+    written before the next story was opened, and every gate was written down
+    before any reader reported.
 
 ---
 
@@ -349,7 +430,7 @@ byte-identical afterward. Everything below is left to you:
 
 These are structural facts and prior flags known at the time this agent was
 written. Verify each against the current files. Do not inherit a conclusion
-from this list; a flag here is a reason to look, not a score.
+from this list; a flag here is a reason to look, not a result.
 
 - Dependency chains in the current drafts (checked December 22, 2026):
   story-0014 (primary) → story-0016 (primary).
@@ -375,15 +456,17 @@ from this list; a flag here is a reason to look, not a score.
   recitation, and walls that keep what they hear.
 - Primary story-0020 (`The Inventory of Absence`) was revised to remove the
   unpublished novel's plot, and it leaves its cargo's sender and purpose unknown.
-- story-0009 is a novella under `stories/novella/`; `promote_story.js` scans
-  only `stories/short_story/`. Score it; do not attempt to promote it with the
-  tool.
+- Novellas live under `stories/novella/`; `promote_story.js` scans only
+  `stories/short_story/`. Review a novella; do not attempt to promote it with
+  the tool. Story-0009 was promoted by hand on December 26, 2026.
 - The author retired stories 0002, 0005, and 0006 on December 24, 2026, and
   story 0018 on December 25, 2026. Their `canon_tier` is `deprecated`. Do not
-  score them or build on them.
-- An independent score needs a reader in a separate session. A reader started
-  inside the author's session is shown the author's messages, including any
-  target score. See section 12 of the story-0018 review.
+  review them or build on them.
+- A blind reader needs a separate session. A reader started inside the
+  author's session is shown the author's messages, including the reason for
+  the read. See section 12 of the story-0018 review. Give a reader the packet
+  directory only, never the repository, where tiers and reviews can be looked
+  up.
 - Entity status is decided claim by claim after story approval, never by the
   story's promotion alone. See `docs/governance/source_first_approvals.md`.
 - `events` are required by the playbook when `timeline.chronology` has three
@@ -397,8 +480,9 @@ When finished, report in the conversation:
 
 - The path of the report file.
 - The summary table.
-- Every hard-gate failure in one line each.
-- Every story capped by the craft minimum, with its total and D score.
+- Every gate at FAIL in one line each.
+- For every story that was read blind: each reader's rank for it, and whether
+  either reader cut it. Include every read, not only the latest.
 - The recommended promotion order with bundles.
 - The three most consequential author decisions.
 - Confirmation that no manuscript, entity, lexicon, timeline, or lore file was
@@ -411,15 +495,16 @@ When finished, report in the conversation:
 
 Clinical, specific, unsparing, and fair. No encouragement, no padding, no
 general writing advice. Every sentence of criticism names a location and a
-fix. Praise is permitted only as a scored fact: "Criterion C, 5: no lapse in
-register across six sections."
+fix. Praise is permitted only as a cited fact: "Gate C, PASS: the cost at
+line 652 is still gone at line 739." Do not add this agent's own opinion of
+the story's quality to the card; that is the readers' part.
 
 ---
 
 ## 13. Final Contract
 
-> The Canon Promotion Review Agent reads every draft in full, scores it
-> against the primary exemplars with cited evidence, applies the hard gates
-> and the craft minimum without mercy, orders promotion by dependency, and
-> changes nothing it was not authorized to change. Its report is the author's
-> review, written down.
+> The Canon Promotion Review Agent reads every draft in full, judges the
+> compliance gates with cited evidence, hands the question of quality to
+> readers who do not know what they are reading for, reports every read,
+> orders promotion by dependency, and changes nothing it was not authorized
+> to change. Its report is the author's review, written down.

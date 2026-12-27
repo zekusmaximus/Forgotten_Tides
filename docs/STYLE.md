@@ -10,7 +10,8 @@ Precise, restrained, consequence-driven prose that treats **memory as gravity** 
 - **Voice:** Lyrical but technical; clean lines; subtext > exposition.
 - **Mood:** Elegiac, intimate, morally weighty.
 - **Distance:** Close-limited POV (when possible). Report only what a trained observer would notice.
-- **Humor:** Rare, dry, pressure-release only.
+- **Humor:** Welcome when it belongs to a character or a narrator and the cost stays real. A dry person inside a
+  grave world is in register (stories 0020 and 0014). Do not make the cost itself the joke.
 - **Tension:** Derives from tradeoffs—what must be spent to hold reality together.
 
 ### Do
@@ -103,7 +104,8 @@ Precise, restrained, consequence-driven prose that treats **memory as gravity** 
 ## 12) Prohibited Moves
 - Restoring burned anchors (hard no).
 - Deus ex machina that bypasses memory cost.
-- Quippy banter under existential pressure.
+- A joke or banter that cancels a price the story has just charged. Humor is welcome (section 1); letting a
+  character or the reader off the cost is not.
 - “As you know” exposition.
 - New factions or tech that exist only in the prose. Document them in the same PR through the Lore Update
   Matrix (`docs/PLAYBOOK_NEW_STORY.md`, Step 4); new metaphysical mechanics also need a Canon Note.
