@@ -8,7 +8,7 @@ A top-down review of the fiction, the canon records, the unfinished long works, 
 
 **The inventory is correct, with one exception.** `CANONICAL_INDEX.md` lists seventeen short stories (67,407 words below the frontmatter) and one novella (29,346 words in twelve scenes) at `primary_canon`, and four retired stories. *Forgotten Tides* is a plan with 956 words of prose. *First Corridor* is not a plan or a fragment: it is eleven words of test text that the index files under Active Drafts (section 5).
 
-**The universe is in better condition than its documents say.** Six works are at professional standard: *The Lie That Learned the Hallway*, *The Tuner of Last Lights*, *The Public Weight of a Private Lie*, *The Inventory of Absence*, *The Error That Remembered Itself*, and the novella. All six were rebuilt or revised after December 22, under the design gate and the tic limits added that day. They share a plain, dry voice, their leads are wrong on the page, and someone other than the lead pays. *Spend What You Can Afford* belongs with them.
+**The universe is in better condition than its documents say.** Six works are at professional standard: *The Lie That Learned the Hallway*, *The Tuner of Last Lights*, *The Public Weight of a Private Lie*, *The Inventory of Absence*, *The Error That Remembered Itself*, and the novella. All six were rebuilt or revised on or after December 22, under the design gate and the tic limits added that day. They share a plain, dry voice, their leads are wrong on the page, and someone other than the lead pays.
 
 **Most of the rest is a different and weaker book.** *Spend What You Can Afford* is the exception: it dates from October and belongs with the strong work. The other ten stories share some or all of four habits: a lyrical, aphoristic voice; a functionary who is right from the first page; a price taken from a short list of childhood memories; and an ending on a written record. The weakest are *The Archivist's Wake*, which is a treatment at 1,350 words, *The Halix Aftermarket*, which repeats *The Light Inheritance* down to its last image, *The Hospice Knot*, and *The Reliquarist's Doubt*.
 
@@ -24,7 +24,7 @@ A top-down review of the fiction, the canon records, the unfinished long works, 
 2. Stop promoting on the 70-point total. Keep its compliance criteria as pass or fail, and replace the craft score with one blind, ranked read against the existing canon.
 3. Make the small named repairs to the four stories a collection cannot do without: 0022, 0008, 0013, and 0021.
 4. Rebuild 0001 at three to four thousand words, and cut or rebuild 0015. Hold 0007 and 0012 out of a book that contains the novella unless they are revised.
-5. Write down in `mechanics/` the rules the fiction now proves, settle whether a spent anchor's place can be refilled, and then decide the novel: re-plan it from story-0020 or shelve it.
+5. Write down in `mechanics/` the one unrecorded rule that two stories depend on (reciting a thing under load uses it up), settle whether a spent anchor's place can be refilled, and then decide the novel: re-plan it from story-0020 or shelve it.
 
 ## 2. The Universe
 
@@ -263,7 +263,7 @@ What only a novel could hold is in the notes: "The Invisible Working Class" (`no
 
 **Both, and they can be separated by date. Confirmed by the commit log and the counts; the conclusion is judgment.**
 
-The December 22 additions work. The design gate asks for a want that is not "to do the right thing", a named opponent, a climactic act that is not "writing, signing, or filing", and someone else who pays (`agents/short_story_drafting_agent.md`:73-76). Every work last changed after that date was revised under it, and the six I rate highest are among them. The fragment count fell to zero in 0010, 0014, 0016, and 0020, which the December 22 review measured at 5.4, 2.5, 2.8, and 4.2 per thousand words.
+The December 22 additions work. The design gate asks for a want that is not "to do the right thing", a named opponent, a climactic act that is not "writing, signing, or filing", and someone else who pays (`agents/short_story_drafting_agent.md`:73-76). Every work last changed on or after that date was revised under it, and the six I rate highest are among them. The fragment count fell to zero in 0010, 0014, 0016, and 0020, which the December 22 review measured at 5.4, 2.5, 2.8, and 4.2 per thousand words.
 
 The older lines still teach the sameness, and they sit above the new ones:
 
