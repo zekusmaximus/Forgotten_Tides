@@ -10,7 +10,7 @@ A top-down review of the fiction, the canon records, the unfinished long works, 
 
 **The universe is in better condition than its documents say.** Six works are at professional standard: *The Lie That Learned the Hallway*, *The Tuner of Last Lights*, *The Public Weight of a Private Lie*, *The Inventory of Absence*, *The Error That Remembered Itself*, and the novella. All six were rebuilt or revised on or after December 22, under the design gate and the tic limits added that day. They share a plain, dry voice, their leads are wrong on the page, and someone other than the lead pays.
 
-**Most of the rest is a different and weaker book.** *Spend What You Can Afford* is the exception: it dates from October and belongs with the strong work. The other ten stories share some or all of four habits: a lyrical, aphoristic voice; a functionary who is right from the first page; a price taken from a short list of childhood memories; and an ending on a written record. The weakest are *The Archivist's Wake*, which is a treatment at 1,350 words, *The Halix Aftermarket*, which repeats *The Light Inheritance* down to its last image, *The Hospice Knot*, and *The Reliquarist's Doubt*.
+**Most of the rest is a different and weaker book.** *Spend What You Can Afford* is the exception: it dates from October and belongs with the strong work. The other ten stories share some or all of four habits: a lyrical, aphoristic voice; a functionary who is right from the first page; a price taken from a short list of childhood memories; and an ending on a written record. The weakest are *The Archivist's Wake*, which is a treatment at 1,350 words, *The Halix Aftermarket*, which repeats *The Light Inheritance* down to the release of the stone, *The Hospice Knot*, and *The Reliquarist's Doubt*.
 
 **The largest risk to a collection is that split.** An editor reading in ID order meets the older manner in eight of the first eleven stories, and by the fourth has learned that a clerk will find a discrepancy, pay one memory, and write it down. The strong works are spread too thinly to change that impression unless the order and the contents change (section 4).
 
@@ -30,7 +30,7 @@ A top-down review of the fiction, the canon records, the unfinished long works, 
 
 ### What the stories prove, and where the documents differ
 
-The canon documents describe a universe of pilots, corridors, and anchor burn. The fiction has moved on from that. Three of eighteen works stage a corridor run (0001, 0013, and scene 11 of the novella), and an eddy appears once (0001:146-151). The strongest work is about rooms, counts, and records held up by shared attention. **Confirmed** by the citations below.
+The canon documents describe a universe of pilots, corridors, and anchor burn. The fiction has moved on from that. Three of eighteen works put the reader aboard a corridor run (0001, 0013, and scene 11 of the novella), two more show one at a remove (a log replay in 0017:351-385, a counter display in 0021:452-468), and an eddy appears once (0001:146-151). The strongest work is about rooms, counts, and records held up by shared attention. **Confirmed** by the citations below.
 
 Rules proved on the page and stated in a mechanics or lexicon file:
 
@@ -53,11 +53,11 @@ Contradictions between records, all **confirmed**:
 | Matter | Evidence |
 |--------|----------|
 | Rell's anchors | "Sixteen lived." (0001:114) and "My last anchor. My last truth." (0001:167), against "15 remaining anchors (from original 17)" (`bible/ARCHIVISTS_WAKE_STORY_BIBLE.md`:54). `characters/Rell.md`:85 calls the lost knot "identity withheld"; the story and `manuals/PILOT_MANUAL.md`:256 name it. |
-| Anchor classes | Four in `mechanics/ANCHOR_THEORY.md`:47-51 (basic, ritual, emotional, forbidden); a different four in `manuals/PILOT_MANUAL.md`:100-103, where emotional and forbidden are one class and "Ancestral" is added. |
+| Anchor classes | Four in `mechanics/ANCHOR_THEORY.md`:48-52 (basic, ritual, emotional, forbidden); a different four in `manuals/PILOT_MANUAL.md`:100-103, where emotional and forbidden are one class and "Ancestral" is added. |
 | Reconstruction | "anchor reconstruction therapy" (`characters/Rell.md`:123; `lore/theology/OBLIVION_HERESIES.md`:92), against the bible's list of what cannot restore an anchor (lines 132-140). |
 | The motto | `lore/POLITIES_AND_FACTIONS.md`:55 gives "Spend only what you can afford. Preserve what must endure." to the Archivist Orders; story-0007 cuts it into a Remembrancer wall (0007:176). |
 | Faction records | No faction or lore file mentions the novella. `factions/Obsidian_Synod.md`:71 still says the Synod's conduct "remained consistent with story-0012". |
-| Heliodrome Authority | `factions/Heliodrome_Authority.md`:64 says story-0001 shows "the slow response times, the contradictory orders"; the manuscript shows "Dockmaster silent" (0001:159) and nothing more. |
+| Heliodrome Authority | `factions/Heliodrome_Authority.md`:64 says story-0001 shows "the slow response times, the contradictory orders"; the manuscript shows delayed comms and "Dockmaster silent" (0001:157-159), and no orders or officials at all. |
 
 ### Does the cost of memory hold up as an economy?
 
@@ -120,7 +120,7 @@ A freight auditor keeps seventeen containers of declared nothing countable with 
 
 ### story-0009, *The Doctrine of Empty Stars* (novella, 29,346 words): 9
 
-A Synod release clerk hears a refusal under a memory marked voluntary, and saving the evidence means using a child's fear exactly as her order did. Both institutions are indicted with their best cases intact, the mentor's love and his sentence on her are one act, and the lead ends complicit: "Used for passage under seal. I called the turns." (0009 S12:444). Best passage: "I mark you because you succeeded. What do you propose we do with a keeper who carries the names home?" (0009 S8:491-492). Most damaging problem: the anchor check is spoken in full in almost every scene, and by scene 9 it carries news only when a line changes. Repair: keep full runs in scenes 1, 7, 8, 9, and 12 and summarise the rest. Stands alone. **Ready to submit to novella markets.**
+A Synod release clerk hears a refusal under a memory marked voluntary, and saving the evidence means using a child's fear exactly as her order did. Both institutions are indicted with their best cases intact, the mentor's love and his sentence on her are one act, and the lead ends complicit: "Used for passage under seal. I called the turns." (0009 S12:444). Best passage: "I mark you because you succeeded. What do you propose we do with a keeper who carries the names home?" (0009 S8:491-492). Most damaging problem: an anchor or crew check, whole or in part, is run in ten of the twelve scenes (all but 4 and 5) and more than once in scenes 1, 7, 9, and 10, and by scene 9 it carries news only when a line changes. Repair: keep the runs where a line fails or changes (scene 1, scene 7 after contact, scene 8 where the office goes into the past tense, scene 9 for the first ship, scene 12) and summarise the rest. Stands alone. **Ready to submit to novella markets.**
 
 ### story-0010, *The Error That Remembered Itself* (4,684 words): 8.5
 
@@ -156,7 +156,7 @@ It argues the economy outright and lets the opposing officer land the best blow:
 
 ### story-0007, *The Hospice Knot* (2,507 words): 6.5
 
-A consent rite against a hold order. Best passage: "She never knew the second verse." (0007:496). Most damaging problem: the Fleet has no advocate and no facts. The story never says whether anyone in the six pods could be alive, so the dilemma has no weight, and fourteen short fragments begin with "Not". Repair: give the assessor one fact Lira cannot answer, and let her sign anyway. This needs the author to open a watchlist item. Stands alone. **Not competitive as it stands.**
+A consent rite against a hold order. Best passage: "She never knew the second verse." (0007:496). Most damaging problem: the Fleet has no advocate and no facts. The story never says whether anyone in the six pods could be alive, so the dilemma has no weight, and about fifteen short fragments begin with "Not". Repair: give the assessor one fact Lira cannot answer, and let her sign anyway. This needs the author to open a watchlist item. Stands alone. **Not competitive as it stands.**
 
 ### story-0008, *The Reliquarist's Doubt* (2,686 words): 6.5
 
@@ -164,7 +164,7 @@ It finds the best mystery in canon, a memory older than its donor: "Sleeve Four 
 
 ### story-0015, *The Halix Aftermarket* (4,344 words): 6.5
 
-The cleanest demonstration that attention alone has weight: "becoming heavier by being wanted" (0015:492). Most damaging problem: it is story-0004 again, with the same bench, the same Consortium offer of a frame repair, the same refusal, and the same last act (section 4). Two references to Yenu mean nothing to a newcomer (0015:240, 433). Repair: let the courier take the Consortium's retuning against Tess's advice, so the story answers 0004. **Not competitive as a separate submission.**
+The cleanest demonstration that attention alone has weight: "becoming heavier by being wanted" (0015:492). Most damaging problem: it is story-0004 again, with the same bench, the same Consortium offer of a frame repair, the same refusal, and the same release of the stone (section 4). Two references to Yenu mean nothing to a newcomer (0015:240, 433). Repair: let the courier take the Consortium's retuning against Tess's advice, so the story answers 0004. **Not competitive as a separate submission.**
 
 ### story-0001, *The Archivist's Wake* (1,350 words): 6
 
@@ -179,12 +179,12 @@ Structurally the most important short: it turns four other stories into one econ
 
 Counts are over the eighteen primary-canon works and are **confirmed** by the lines cited or by the script described in section 10.
 
-- **The ending on a record.** In eight works the lead's last decisive act is to write, sign, or file: 0007, 0008, 0011, 0012, 0017, 0021, 0022, and the novella. In three more a record system has the last word: 0010, 0019, 0020. That is eleven of eighteen. The December 22 review counted eleven of twenty-one. The rebuilds of 0014 and 0016 removed two; the promotions since added others.
+- **The ending on a record.** In eight works the lead's last decisive act is to write, sign, or file: 0007, 0008, 0011, 0012, 0017, 0021, 0022, and the novella. In story-0013 the lead's last outward act is to dictate a note (0013:636-653) before he audits himself and sleeps. In three more a record system has the last word: 0010, 0019, 0020. That is twelve of eighteen. The December 22 review counted eleven of twenty-one. The rebuilds of 0014 and 0016 removed two; the promotions since added others.
 - **Lighter, and asleep.** "I was lighter than I'd ever been." (0001:210). "*I am lighter than I was last night.*" (0008:334). "Then he slept, lighter by the smallest burn the Fleet knew how to name." (0013:734). Story-0008 also ends "She slept." (0008:342).
-- **The same last image.** "A puff of pod-air sent the stone into the Drift. She watched until she could no longer pick it out." (0004:566). "Tess watched until she could no longer distinguish it from dust." (0015:886).
+- **The same release.** Neither is the story's last scene, but it is each story's last act with the stone. "A puff of pod-air sent the stone into the Drift. She watched until she could no longer pick it out." (0004:566). "Tess watched until she could no longer distinguish it from dust." (0015:886).
 - **The same grievance.** Yenu's grandfather "miniaturized the third-stage flux throttle that the lattice still uses in their inner-ring couriers, although they do not call it by your name" (0004:168). Yaret's family made the throat the Consortium filed as "COMPACT DRIVE STABILITY PACKAGE, INNER-RING COURIER USE." (0019:168). Two clade families, one injury, and near-homophone parts.
 - **The same sentences.** "The corridor thickened by one clean degree." is in both 0013:375 and 0017:383. "Corin did not trust clean things on a records desk." (0017:169) is the frame of "the body distrusted easy things on a corridor deck" (0013:160-161). "The loss ledger did not glow. It did not sing." (0017:740), "It did not shine. It did not sing." (0015:883), and "It did not collapse. It did not shine." (0012:920) are one sentence. "Accuracy is not mourning, but it is the part command permits." (0017:689) returns as "Accuracy was the part the Sect permitted." (0022:1003).
-- **The anchor audit as set piece.** A character names their knots in order in 0001, 0007, 0008, 0013, and in almost every scene of the novella.
+- **The anchor audit as set piece.** A character counts or names their knots in 0001, 0007, 0008, and 0013, and in ten of the novella's twelve scenes.
 - **The price.** A childhood or parental sense-memory, as counted in section 2.
 - **The unnamed official.** The opponent or superior has no name in 0004, 0007, 0011, 0012, 0013, 0015, 0017, and 0019. In the seven works rated 8.5 and above the opponent is a named person who wants something: Nessa Iral, Dorit Calvent, Hedda Brannic, Ansa Ruddock, Veyr Anik, Emmet Garrow, Jory Fenn.
 - **Numbers.** "Nineteen" marks a span or a size in six stories (0003:415, 0004:164, 0010:199, 0014:253, 0016:168, 0020:173). "Eleven" appears in thirteen of the eighteen works. A stone runs forty seconds in 0003:160 and a ring is lifted "at the end of forty seconds" in 0004:376.
@@ -194,7 +194,7 @@ Counts are over the eighteen primary-canon works and are **confirmed** by the li
 
 **Four can. Judgment, supported by counts.** Agda Pike (0016), Toma Vey (0020), Tess Vlin (0015), and Rell (0001) are identifiable from a paragraph.
 
-The rest fall into two narrators. A script count of sentences of eight words or fewer that begin with "Not" gives zero in 0003, 0010, 0014, 0016, 0020, and 0021, one in the whole novella, and 25 in 0012, 14 in 0007, 14 in 0022, and 12 in 0017. The plain group also uses inverted dialogue tags ("said Hedda Brannic") 33 times in 0003, 23 in 0014, and 14 in 0010; the other group, never. Within the plain group, Indre Lowry, Sera Dask, and Mael Ivar are told by one narrator and differ by what happens to them. Within the other, Lira, Inya, Oren, Nara, Elior, Corin, and Yaret are one sensibility in seven jobs.
+The rest fall into two narrators. A script count of sentences of eight words or fewer that begin with "Not" gives zero in 0003, 0010, 0014, 0016, 0020, and 0021, one in the whole novella, and 25 in 0012, 14 in 0007 (an independent recount found 15), 14 in 0022, and 12 in 0017. The plain group also uses inverted dialogue tags ("said Hedda Brannic") 33 times in 0003, 23 in 0014, and 14 in 0010; the other group, never. Within the plain group, Indre Lowry, Sera Dask, and Mael Ivar are told by one narrator and differ by what happens to them. Within the other, Lira, Inya, Oren, Nara, Elior, Corin, and Yaret are one sensibility in seven jobs.
 
 ### Are the leads ever wrong?
 
@@ -244,7 +244,7 @@ It consists of one scene of 956 words dated 2025-12-12, a twenty-chapter outline
 
 **Where the plan contradicts canon. Confirmed.**
 
-- The notes call floaters "Established Canon" (`notes.md`:55). No canon record defines them. A search finds the word only in the novel's own files, the index's titles, one promotion review, and an archived brainstorm.
+- The notes call floaters "Established Canon" (`notes.md`:55). No canon record defines them. A search finds the word only in the novel's own files, the two generated index files, one promotion review, and an archived brainstorm.
 - The notes list "Gateway to three galaxies" as established for Heavonly (`notes.md`:111), and the scene says "the jumping off point for three other galaxies" (scene file, line 54). `atlas/Heavonly.md`:78 now leaves open "Whether Heavonly connects to other galaxies, and to how many", and `mechanics/CORRIDOR_MECHANICS.md`:167-168 says inter-galactic travel is "never attempted lightly".
 - The scene has a passenger ship in a corridor for days with no pilot and no cost in view: "That was days ago." (scene file, line 28). `AGENT.md`:72 forbids casual travel.
 - The scene sends the landcraft to "the front part of the ship" (line 50). The outline sends them to "the front" (`outline.md`:41) and later reveals that "The war is a cover" (`outline.md`:139). No war exists in any canon record.
@@ -253,7 +253,7 @@ It consists of one scene of 956 words dated 2025-12-12, a twenty-chapter outline
 
 The climax is also spent. Gorgi renders his childhood as testimony and ends "lighter now. Hollow in places." (`outline.md`:162), then is recruited because he has little to lose. That is the ending of stories 0001, 0008, 0011, 0013, and 0021 at ninety thousand words. And canon no longer forces it: a memory can be assayed in the living donor without being taken (0021:343-358).
 
-**Does it need a novel's length? Judgment: not as outlined.** Gorgi makes no choice until chapter 16 (`outline.md`:142). Chapters 12, 13, and 15 are explanations delivered to him, and one supporting character's listed function is "exposition through dialogue" (`outline.md`:200). The three engines named at the top, a mystery, a survival story, and a political thriller, are three books.
+**Does it need a novel's length? Judgment: not as outlined.** Gorgi's first decision that costs him anything is named in chapter 16 (`outline.md`:142) and carried out in chapter 18; before that he investigates and is told things. Chapters 12, 13, and 15 are explanations delivered to him, and one supporting character's listed function is "exposition through dialogue" (`outline.md`:200). The three engines named at the top, a mystery, a survival story, and a political thriller, are three books.
 
 What only a novel could hold is in the notes: "The Invisible Working Class" (`notes.md`:167). Canon now has that story's place, cast, and mystery in story-0020: Toma Vey, Ansa Ruddock, Bay Twelve, and a room behind the cold stores on Level Seven where the sealed lot went. A novel that begins there, with a lead who is already a person and a secret the reader shares, has a reason to be long: what a lower deck does over months about a thing it has been told is nothing.
 
@@ -263,12 +263,12 @@ What only a novel could hold is in the notes: "The Invisible Working Class" (`no
 
 **Both, and they can be separated by date. Confirmed by the commit log and the counts; the conclusion is judgment.**
 
-The December 22 additions work. The design gate asks for a want that is not "to do the right thing", a named opponent, a climactic act that is not "writing, signing, or filing", and someone else who pays (`agents/short_story_drafting_agent.md`:73-76). Every work last changed on or after that date was revised under it, and the six I rate highest are among them. The fragment count fell to zero in 0010, 0014, 0016, and 0020, which the December 22 review measured at 5.4, 2.5, 2.8, and 4.2 per thousand words.
+The December 22 additions work. The design gate asks for a want that is not "to do the right thing", a named opponent, a climactic act that is not "writing, signing, or filing", and someone else who pays (`agents/short_story_drafting_agent.md`:73-76). Eight works had their prose revised on or after that date: 0003, 0010, 0011, 0014, 0016, 0019, 0020, and the novella. (Story-0008 received three corrections that day and story-0004 a frontmatter change.) The six I rate highest are all among the eight. The fragment count fell to zero in 0010, 0014, 0016, and 0020, which the December 22 review measured at 5.4, 2.5, 2.8, and 4.2 per thousand words.
 
 The older lines still teach the sameness, and they sit above the new ones:
 
 - `docs/STYLE.md`:10 asks for a voice that is "Lyrical but technical"; line 11 for a mood that is "Elegiac, intimate, morally weighty"; line 51 for dialogue beats built on "anchor recitations, audits, reliquary tuning"; line 58 for scenes that alter "anchor integrity, corridor stability, or relationship gravity". Its model sentence is "The ring cooled against her scalp. She counted the knots. Fifteen answered." (line 132). That is the older kind of story in three sentences.
-- Comedy is forbidden five times: "Nothing here may be written lightly or comedically." (`bible/ARCHIVISTS_WAKE_STORY_BIBLE.md`:213), "No upbeat comic tone" (`AGENT.md`:69), "no quips, no comic register" (`agents/canon_promotion_review_agent.md`:183), and the brainstorm and outline agents. `docs/STORY_OPPORTUNITIES.md`:28 asks for "A funny narrator". Four of the six strongest works are dryly funny.
+- Comedy is warned against five times, once absolutely: "Nothing here may be written lightly or comedically." (`bible/ARCHIVISTS_WAKE_STORY_BIBLE.md`:213), "No upbeat comic tone" (`AGENT.md`:69), "no quips, no comic register" (`agents/canon_promotion_review_agent.md`:183), and the brainstorm and outline agents. `docs/STORY_OPPORTUNITIES.md`:28 asks for "A funny narrator". Four of the six strongest works are dryly funny.
 - The exemplar table names 0021, 0022, 0012, 0013, 0015, and 0001 (`agents/short_story_drafting_agent.md`:19-24). It includes none of the five strongest shorts.
 - The reading order puts three pilot and corridor mechanics files, the bible, and story-0001 before any other fiction (`QUICKSTART_AGENT.md`:13-18).
 - The tic limits are not applied backward. `docs/STYLE.md`:147 allows one negation fragment a scene; story-0012 has 25 in seven scenes.
@@ -324,7 +324,7 @@ A delegated audit ran every npm check and test, read the scripts, and seeded err
 | 1 | The CI link check crashes and reports success. | `.github/workflows/ci.yml`:57 uses `lycheeverse/lychee-action@v1` with no fail input. The job log for commit `977916a` shows `INPUT_FAIL: false`, then a panic on `archive/project-history/full_plan_backup.md`, a UTF-16 file, and the job concludes success. **Confirmed** by me. | No. `CLAUDE.md` says relative links must resolve. | Set `fail: true`, and exclude `archive/` or re-encode the file. |
 | 2 | `main` has no branch protection, and `CODEOWNERS` names owners that do not exist. | The GitHub API returns "Branch not protected" and an empty ruleset list. **Confirmed** by me. | No. The process review says scripts are protected by code owners. | Require the two validation checks on `main`. |
 | 3 | Deleting `canon_tier` from a manuscript silently demotes it to draft. | `docs/schemas/story.schema.json`:7 does not require the field; `scripts/lib/canon_policy.js`:63 then returns `'draft'` for any path under `stories/`. Audit probe: lint and check stayed green and the index listed story-0019 as a draft. | No. | Require the field; fail when tier, status, and retrieval role disagree. |
-| 4 | The dependency gate and the red-line linter see short stories only. The novella is outside both. | `scripts/lint/unresolved_refs.js`:262 and `scripts/lint/redline_citation_linter.js`:158 both select `stories/short_story/`. | Partly (3.16 is about policy, not scope). | Select by `type: story`, not by path. |
+| 4 | The tier-dependency gate and the red-line linter see short stories only. The novella is outside both, though its IDs are still checked for existence. | `scripts/lint/unresolved_refs.js`:262 and `scripts/lint/redline_citation_linter.js`:158 both select `stories/short_story/`. | Partly (3.16 is about policy, not scope). | Select by `type: story`, not by path. |
 | 5 | Any entity file can be set `canonical` with no source, and the index calls it primary canon. | `scripts/lib/canon_policy.js`:59 grants `primary_canon` by directory. The source-first rule is settled; no script enforces it. | The rule, yes. The gap, no. | Fail a canonical entity that no primary manuscript references and no allowlist names. |
 | 6 | The order of events across stories is never checked. | `scripts/checks/timeline_variance.js`:418 builds its lookup from one story's events, and line 427 skips any target it does not find. | Partly (3.7). | Resolve targets against the global list. |
 | 7 | The canon linter is six one-line patterns. | `scripts/checks/canon_linter.js`:8 matches the singular, an anchor that regrew, and not the plural. The continuity check compares only invariants written as `Property: Value` (`scripts/checks/continuity.js`:60), which in practice means species. | `CLAUDE.md` says no script reads for sense. | Accept it, and say plainly in the playbook that the verification ledger is the only prose check. |
@@ -351,7 +351,7 @@ A delegated audit ran every npm check and test, read the scripts, and seeded err
 |---------------------|--------|----------|
 | Three errors in story-0008 | Fixed | 0008:186-188, 266, 300 |
 | A zero for craft could still score 60 | Fixed in letter | The craft minimum is in `agents/canon_promotion_review_agent.md`:212-232. The total still does not rank (section 6). |
-| Eleven of twenty-one stories end on a record | Open | Eleven of eighteen (section 4) |
+| Eleven of twenty-one stories end on a record | Open | Twelve of eighteen (section 4) |
 | Leads are almost never wrong | Partly fixed | Wrong in six of eighteen, all revised since |
 | Opponents are unnamed officials | Partly fixed | Named in seven works; unnamed in eight |
 | Costs are interchangeable | Partly fixed | Structural in 0016 and 0020; a tariff in six others (section 2) |
@@ -364,7 +364,7 @@ A delegated audit ran every npm check and test, read the scripts, and seeded err
 | Story-0022 has eighteen "the way" similes | Open | Still eighteen by the same count |
 | "An unremembered star" in story-0004 | Open | 0004:290 |
 | Story-0013 ends on sleep and lightness, as 0008 does | Open | 0013:734; 0008:342 |
-| Maxims as dialogue in 0012, 0015, 0017 | Open | None of the three has changed |
+| Maxims as dialogue in 0012, 0015, 0017 | Open | None of the three has changed since its promotion |
 | The motto appears in six stories | Improved | Three primary stories now (0007, 0008, 0022) |
 | "That was not metaphor" in four stories | Improved | One: 0012:742 |
 | Ten names in V | Improved | Five non-deprecated profiles |
@@ -404,7 +404,7 @@ Still open from earlier reviews and not reargued here: the length of a cycle, th
 
 **Not opened.** The four retired manuscripts. `atlas/Tessarine_Vault.md` and seven smaller atlas files. The novella's continuity brief. `docs/governance/` except by reference. The map and dashboard source, which the delegated audit read. The profile and term claim reviews beyond their word count.
 
-**Delegated.** One subagent audited the tooling in a separate worktree. I verified its cited lines, the CI log, and the branch settings; its probes I did not rerun. A second, fresh subagent was given the findings and file paths without my reasoning and asked to disprove them; its corrections are applied.
+**Delegated.** One subagent audited the tooling in a separate worktree. I verified its cited lines, the CI log, and the branch settings; its probes I did not rerun. A second, fresh subagent was given 66 numbered factual claims and the file paths, without my reasoning, and asked to disprove them. It confirmed 51 and found 15 wrong in whole or part: a miscounted list of scenes that run the anchor check, two works that show a corridor run at a remove, a record ending I had missed in story-0013, two manuscripts changed on December 22 and 25 that I had called untouched, an overstated claim about story-0001, and several line numbers. Each is corrected above.
 
 **Commands and results.**
 
@@ -416,8 +416,8 @@ Still open from earlier reviews and not reargued here: the length of a cycle, th
 | `npm run validate:ci` | Exit 0 with this report staged. |
 | Fourteen `test:*` suites, by the audit | All exit 0. |
 | `npm audit`, by the audit | Four advisories: three moderate, one critical. |
-| Word counts with `wc -w` below the closing `---` | 67,407 and 29,346. |
+| Word counts with `wc -w` below the closing `---` | 67,407 and 29,346. Counting the ten scene-break rules inside the bodies gives 67,417. |
 | A tally script over the eighteen bodies | The fragment, dialogue-tag, number, and duplicate-sentence counts in section 4. |
-| A citation checker over this report | Every quotation found at its cited line. |
+| A citation checker over this report | 146 quotations and 193 line references checked. Every quotation from the repository was found at its cited line. The four not found are two published titles, one proposed title, and one line of API output. |
 
-**Limits.** The ratings are one reader's first reading, made before any recorded score was seen, and one reader is not a market. The rank correlation in section 6 compares twelve gate scores with twelve of those ratings and should be read as a sign, not a measurement. I read no retired story, so I make no judgment on the retirements. The comparisons in section 2 are limited to works I know well and will have missed others. The date is UTC.
+**Limits.** The clone is shallow, so a manuscript's last-change date before October 27 is the earliest visible, not necessarily the true one. The ratings are one reader's first reading, made before any recorded score was seen, and one reader is not a market. The rank correlation in section 6 compares twelve gate scores with twelve of those ratings and should be read as a sign, not a measurement. I read no retired story, so I make no judgment on the retirements. The comparisons in section 2 are limited to works I know well and will have missed others. The date is UTC.
