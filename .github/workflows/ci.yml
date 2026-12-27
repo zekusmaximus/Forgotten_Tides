@@ -56,6 +56,12 @@ jobs:
       - name: Link check
         uses: lycheeverse/lychee-action@v1
         with:
-          args: --verbose --no-progress --exclude-mail --max-concurrency 8 "**/*.md"
+          # Without fail: true the action reports success even when lychee
+          # exits non-zero, so a broken link (or a crash) never fails the job.
+          fail: true
+          # archive/ holds superseded files that nothing links to as canon. One
+          # of them is UTF-16, which lychee cannot read, and 24 of its relative
+          # links are dead. It is left out of the check.
+          args: --verbose --no-progress --exclude-mail --max-concurrency 8 --exclude-path archive "**/*.md"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
