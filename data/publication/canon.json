@@ -1,0 +1,158 @@
+{
+  "title": "Forgotten Tides Canon Stories",
+  "works": [
+    {
+      "kind": "novella",
+      "work": "NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS",
+      "id": "story-0009",
+      "scenes": [
+        {
+          "id": "scene_the_doctrine_empty_stars_001",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_001.md",
+          "revision": "1c2662e202497e7b5a1e5f8bd2d7bfb0c17a7da3aa47995fd96e5144b12f183a"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_002",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_002.md",
+          "revision": "dda84335f6e7fb11a8a70fdfa68e9c3e6284824790622b0dcaf3a6e718a08be2"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_003",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_003.md",
+          "revision": "0a1913225524851bd041a73174ed094dd1d7197f37b64c7430e11eff3201f943"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_004",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_004.md",
+          "revision": "d9e9fb7e0ec0bf5f82c4dc3e7397ac09bbfa337bf2be688a6e494db45b812f1e"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_005",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_005.md",
+          "revision": "79b177cc293c4d1d4b4688281bd9c5df8c00db152e0a2fabd74e11a61512c6fa"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_006",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_006.md",
+          "revision": "519a02b8f4ce343ec2195686c7afa6805b6d88468de7d5e0f3586255be5afdaa"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_007",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_007.md",
+          "revision": "db0da2a2217340752e270e57a00330730f5918e5af12aebdbf427fdcfcfe5d63"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_008",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_008.md",
+          "revision": "95ae6892b0be978610bafa65c1bfd14d9cdf53fdf19b93d74ad33035537f7734"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_009",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_009.md",
+          "revision": "4205810fc56ce67abd399535c7cf69d9805a3f3b7c14a42f790b5b4afb3c98f4"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_010",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_010.md",
+          "revision": "3a0dea64944faecce73c862bb3883e1dfda11a18fa3321946e7ee26cb11aac4f"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_011",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_011.md",
+          "revision": "0641e018dddead131cbcdb794c300f6baef6e1f1e8836e230043bd6781d73ff5"
+        },
+        {
+          "id": "scene_the_doctrine_empty_stars_012",
+          "file": "scenes/SCENE_THE_DOCTRINE_EMPTY_STARS_012.md",
+          "revision": "15836da012afc4a99efda5036dfa71d5ecd0124e2d1930d56afa5ddd58e53d60"
+        }
+      ]
+    },
+    {
+      "kind": "short_story",
+      "work": "receipt_for_a_voice",
+      "id": "story-0021"
+    },
+    {
+      "kind": "short_story",
+      "work": "spend_what_you_can_afford",
+      "id": "story-0022"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_archivists_wake",
+      "id": "story-0001",
+      "proof": { "sections": 6, "paragraphs": 111 }
+    },
+    {
+      "kind": "short_story",
+      "work": "the_error_that_remembered_itself",
+      "id": "story-0010"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_halix_aftermarket",
+      "id": "story-0015"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_hospice_knot",
+      "id": "story-0007"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_inventory_of_absence",
+      "id": "story-0020"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_lie_that_learned_the_hallway",
+      "id": "story-0016"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_light_inheritance",
+      "id": "story-0004"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_loss_ledger",
+      "id": "story-0017"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_mercy_doctrine",
+      "id": "story-0012"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_miniaturists_name",
+      "id": "story-0019"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_public_weight_of_a_private_lie",
+      "id": "story-0014"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_quiet_census",
+      "id": "story-0011"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_reliquarists_doubt",
+      "id": "story-0008"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_smallest_burn",
+      "id": "story-0013"
+    },
+    {
+      "kind": "short_story",
+      "work": "the_tuner_of_last_lights",
+      "id": "story-0003"
+    }
+  ]
+}

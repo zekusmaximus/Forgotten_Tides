@@ -4,6 +4,8 @@ const path = require('path');
 const { glob } = require('glob');
 const yaml = require('js-yaml');
 const { describePolicy } = require('../lib/canon_policy');
+const { isStoryManuscript, storySceneFiles } = require('../lib/story_scenes');
+const { PROFILE_ROOTS, profileSourceFailures } = require('../lib/profile_sources');
 
 const TYPE_BY_DIR = {
     characters: 'character',
@@ -112,6 +114,8 @@ async function buildLinkMap(options = {}) {
     // A null prototype avoids special keys changing lookup behavior. All IDs are
     // validated before any generated directory or file is written.
     const entities = Object.create(null);
+    const profiles = new Map();
+    const primaryFiles = new Set();
 
     for (const [dir, type] of Object.entries(TYPE_BY_DIR)) {
         const dirPath = path.join(repoRoot, dir);
@@ -132,6 +136,16 @@ async function buildLinkMap(options = {}) {
 
             assertUniqueId(entities, canonicalId, relativePath);
             const policy = describePolicy(data, relativePath, type);
+            if (policy.canon_tier === 'primary_canon') {
+                if (PROFILE_ROOTS.has(dir)) profiles.set(relativePath, canonicalId);
+                if (dir === 'stories' && data.canon_tier === 'primary_canon' && isStoryManuscript(filePath, data)) {
+                    primaryFiles.add(relativePath);
+                    const content = fs.readFileSync(filePath, 'utf8');
+                    for (const scene of storySceneFiles(repoRoot, filePath, data, content)) {
+                        primaryFiles.add(path.relative(repoRoot, scene).split(path.sep).join('/'));
+                    }
+                }
+            }
             entities[canonicalId] = {
                 canonical_id: canonicalId,
                 display_id: data.id || canonicalId,
@@ -233,6 +247,9 @@ async function buildLinkMap(options = {}) {
             };
         }
     }
+
+    const sourceFailures = profileSourceFailures(repoRoot, profiles, primaryFiles);
+    if (sourceFailures.length) throw new Error(sourceFailures.join('\n'));
 
     // Build edges from each entity's reference fields.
     const knownIds = new Set(Object.keys(entities));

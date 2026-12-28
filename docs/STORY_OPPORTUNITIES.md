@@ -18,7 +18,8 @@ twenty-one short stories climax or resolve on someone writing, signing, or filin
   characters so far (Tess, Yaret, Yenu's pod) work at anything but memory records, memory care, or piloting.
 - **Someone who is wrong.** Most protagonists see the ethical answer early and pay for choosing it. Write one whose
   choice is a mistake, and do not rescue them.
-- **An opponent with a name and a want.** Too many stories put a tired, reasonable, unnamed official in this role.
+- **An opponent who can say no.** Give them a reason to withhold something the protagonist needs and the
+  power to make that refusal stick.
 - **Love, money, envy, or pride as the motive.** Duty drives nearly everyone.
 - **A long span.** Almost every story takes one shift or a few days. A marriage, an apprenticeship, or a slow
   erosion over years would show costs that a single night cannot.
@@ -26,6 +27,17 @@ twenty-one short stories climax or resolve on someone writing, signing, or filin
   length inside one.
 - **Two people who want different things and are both right,** neither of them an institution.
 - **A funny narrator.** Not a comic world: a dry person inside a grave one. Tess Vlin shows it can be done.
+
+### One month on the stairs (working premise, outside canon)
+
+A mother earns the family's rent by reciting the common stair each evening so it keeps its shape.
+Her daughter grows up promising to earn enough to let her quit. Twenty years later, the daughter wins
+her mother the right to retire and keep her apartment. The daughter has just opened a little restaurant
+downstairs. She volunteers to cover the stair for **one month** while the tenants find a successor.
+
+Let the mother retire for good. Stay with the daughter for several years. When did the tenants stop
+looking for a replacement? When did the daughter stop asking? One evening her mother brings friends
+to the restaurant and asks why her daughter is never there for dinner.
 
 ---
 

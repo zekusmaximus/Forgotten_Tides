@@ -222,10 +222,10 @@ bible_refs:
   - bible/ARCHIVISTS_WAKE_STORY_BIBLE.md#83-drift-logic-test
 metadata:
   status: canonical
-  word_count: 6450
+  word_count: 6564
   author: AI-assisted draft
   created: '2026-10-20T00:00:00.000Z'
-  modified: '2026-10-20T00:00:00.000Z'
+  modified: '2026-12-28T14:18:29.383Z'
 tags:
   - tessarine-vault
   - obsidian-synod
@@ -517,8 +517,9 @@ had needed only one of them.
 Two acolytes in porter gray were setting lamps against the housings.
 
 They did it without hurry. One lamp stood at the foot of the Second Sleeve housing. One at
-the Fifth. One at the Seventh. One at the Ninth. A fifth had been set, earlier, against
-the Fourth, and Ilka knew it before she looked, because the arc was missing a tooth.
+the Fifth. At the Seventh an acolyte was fitting a third to the curve of the brass. A fourth
+stood at the Ninth. A fifth had been set, earlier, against the Fourth, and Ilka knew it
+before she looked, because the arc was missing a tooth.
 
 The Fourth Sleeve housing stood where it had always stood. It gave back nothing. Its pitch
 was not low or wrong or thin. It was absent, with the shape of a pitch around the absence,
@@ -531,9 +532,9 @@ Then, lower: "The granddaughters."
 
 Ilka had read the pledge slip. She did not ask.
 
-Jory Fenn stood at the Second Sleeve housing with a lamp in both hands, held against the
-brass at the height of the aperture. He looked at Ilka with the courtesy of a porter who
-has been asked a question in a hallway.
+Jory Fenn bent and lifted the lamp at the foot of the Second Sleeve housing. He pressed
+it to the brass at the height of the aperture. He looked at Ilka with the courtesy of a porter
+who has been asked a question in a hallway.
 
 "Navigant," he said.
 
@@ -541,7 +542,7 @@ Behind Ilka the Vault-Master came off the stair with five porters, breathing har
 the arc. He saw the missing tooth. He said nothing, which Ilka would remember in his
 favor.
 
-Hael went for the nearest acolyte.
+The nearer acolyte had a sixth lamp in his hands. Hael went for him.
 
 He did not go for the lamp. He went for the man, shoulder first, with thirty years of a
 broad body behind it, and the acolyte went over sideways, and the lamp struck the deck and
@@ -623,7 +624,8 @@ lamps were off them. The pressure the lamps had made was not. A null did not lea
 when you lifted it any more than a cold left a room when you closed the door. It had
 already been in the walls.
 
-The first trays came up the stair.
+The two juniors came up the stair, a tray apiece. Hael came behind them with one small
+stone pinched in the fold of its pledge slip.
 
 ## IV. Afford
 
@@ -638,12 +640,15 @@ degree Ilka felt in one back tooth, and then slipped again.
 
 "Then thicken it until something can hold."
 
-Inya set the tray down on the deck between them. There were forty stones on it, bedded in
-felt, each with its pledge slip tucked under. The two juniors behind her carried forty
-more each. The ring had held perhaps two hundred.
+Inya set her tray down on the deck between them. Forty stones bedded in felt, each with
+its pledge slip tucked under. The two juniors had forty each.
 
-Four housings. Two hundred small warmths. Ilka did the arithmetic because arithmetic was
-the only honest thing in the room.
+"How many downstairs?" Ilka asked.
+
+"One tray," Hael said. "Thirty-nine." He smoothed the empty slip against his knee.
+
+Four housings. A hundred and sixty small warmths, one already gone. Ilka did the arithmetic
+because arithmetic was the only honest thing in the room.
 
 "Vault-Master. Who lives in the Second Sleeve?"
 
@@ -690,6 +695,16 @@ Two, personal." The silo drank. "Mab Tarrow, Sleeve Five, light-bequest." The si
 Ilka understood that the junior was making a Loss Ledger with her mouth because there was
 no slate in the room with a field for this, and she did not stop her.
 
+"Leda Orr, Sleeve Nine, light-bequest."
+
+Inya turned the slip over. Ilka could read the two lines through the thin paper, backward.
+
+*For my son. His father laughing. The little snort at the end is mine.*
+
+Inya held the stone at the aperture until Ilka nodded.
+
+The silo drank.
+
 The two juniors fed the Fifth and the Seventh. Hael moved between all three housings with
 his palms, reading pitch through the brass the way a tuner reads a plate.
 
@@ -705,7 +720,7 @@ reasons.
 The Vault felt it go.
 
 The door of the silo bank, behind them, forgot which way it opened and stood half in both.
-A seam in the deck under the empty trays blurred into the deck beside it. The Vault sat in
+A seam in the deck under the trays blurred into the deck beside it. The Vault sat in
 the outer sleeve too. It had always held itself by what it held.
 
 The slate on the Vault-Master's belt lit again. Ilka took it.
@@ -722,9 +737,12 @@ depth Ilka would have failed in a review and would now sign for.
 
 The Second did not.
 
-It was the largest silo and the oldest, and it had taken the most lamp. It drank stone
-after stone and thickened and would not bind. Inya reached the bottom of the second tray
-and lifted the next stone and stopped with it in her palm.
+The junior at the Fifth took his empty tray downstairs. He came back with thirty-nine
+stones and set them at Inya's feet.
+
+The Second was the largest silo and the oldest, and it had taken the most lamp. It drank stone
+after stone and thickened and would not bind. Inya came to the last two stones on her
+second tray. She lifted one and stopped with it in her palm.
 
 Ilka saw which one it was before Inya's face told her. A stone the size of a finger joint,
 polished by a thumb on a chain for years. TES-N3-44217. It was the only stone on the tray
@@ -740,10 +758,10 @@ Ilka looked at her. The junior looked back. Neither of them said what the doctri
 
 "Yes, Navigant."
 
-Inya fed the next stone and read its name.
+Inya fed the last stone and read its name.
 
-The third tray emptied into the Second Sleeve. The pitch rose and slipped and rose and
-slipped, and the housing trembled under Hael's palms like a thing deciding.
+The pitch rose and slipped and rose and slipped, and the housing trembled under Hael's
+palms like a thing deciding.
 
 He took his hands off the brass. He looked at the empty trays. He looked at Ilka.
 
@@ -987,7 +1005,7 @@ She wrote.
 Synod make, slotted by the night porter over five months. Cradled, the stones were
 amplified by the booths. Audit hall: four booths lost; hall sealed with the four stones
 inside; pledge audit suspended across the outer sleeve. Middle ring: forty pledged stones
-lost to null pressure; remaining pledged stones, approximately one hundred sixty, spent
+lost to null pressure; approximately one hundred sixty pledged stones spent
 into silo housings on this Navigant's order, without donor consent. Silos: Fourth Sleeve
 lost before defense. Ninth Sleeve released by this Navigant's triage; nine hundred living.
 Fifth and Seventh held at reduced pitch. Second Sleeve held. Second Sleeve bound by

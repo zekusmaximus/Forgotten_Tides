@@ -14,7 +14,7 @@ Any future story referencing these characters, events, or mechanics must comply 
 - A Canticle vessel traverses a Memory Corridor.  
 - Corridor begins “puckering”—indicating thinning + conceptual instability.  
 - A child passenger (Tari) begins fading into semi-impermanence.  
-- Rell stabilizes corridor using illegal zero-anchoring → **burns one anchor**.
+- Rell uses illegal zero-anchoring to save Tari. Sutira’s double-hitch burns. **17 knots → 16.**
 
 ### T1 — Galley Aftermath
 - Tari recovers physically but holds trauma.  
@@ -26,14 +26,14 @@ Any future story referencing these characters, events, or mechanics must comply 
 - Corridor turbulence worse than expected.  
 - Tari offers father’s memory copy as stabilizer.  
 - Rell refuses — selects small personal memory stone (“First Garden: Birch”).  
-- Corridor stabilizes temporarily.  
+- The birch stone steadies the corridor. Rell feels a smaller loss here. His count stays at **16**.
 - An eddy follows corridor residue → establishes new canon: **eddies can track mnemonic wake**.
 
 ### T3 — Heliodrome Approach
 - Heliodrome arrays jitter; station shows **spatial misalignment**.  
 - Local coherence declining toward collapse threshold.  
 - Eddies exert pressure on structure.  
-- Rell burns his **last forbidden emotional anchor** to re-stabilize the station.
+- Rell burns his **last forbidden emotional anchor** to re-stabilize the station. **16 knots → 15.**
 
 ### T4 — Docking + Recovery
 - Crew performs manual latch under conceptual drift.  
@@ -42,7 +42,7 @@ Any future story referencing these characters, events, or mechanics must comply 
 - Sutira confronts Rell; emotional fracture visible.
 
 ### T5 — Departure
-- Rell leaves Canticle ship; declines replacement anchor.  
+- When Sutira offers to requisition an anchor, Rell suspects he has room for one new knot. He cannot be sure. He declines and leaves the Canticle with 15 knots.
 - Sutira and Estavan register grief + fear for his trajectory.  
 - Rell chooses to walk forward into a lighter, terrifying self.
 
@@ -51,7 +51,7 @@ Any future story referencing these characters, events, or mechanics must comply 
 # 2. Canonical Characters
 
 ## 2.1 Rell (Pilot-Technician)
-- 15 remaining anchors (from original 17).  
+- 15 knots still answer. His capacity is two below its pre-run limit. Rell suspects his limit was 18 and is now 16. Both limits remain unconfirmed.
 - One forbidden emotional anchor permanently burned.  
 - Demonstrates high corridor-attention sensitivity.  
 - Exhibits exceptional stabilization talent.  
@@ -221,7 +221,7 @@ These constraints are binding.
 ## 7.1 Anchor Rules
 - Anchors cannot be restored.  
 - Anchor burn must be permanent.  
-- Characters cannot have unlimited anchors.
+- **Canon Note.** Every burn permanently lowers the number of knots a person can hold by one. A new knot can draw only on capacity the person already had in reserve. An audit counts the knots that answer today.
 
 ## 7.2 Corridor Rules
 - Corridors cannot function without memory input.  

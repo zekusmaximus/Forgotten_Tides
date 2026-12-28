@@ -3,12 +3,13 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const matter = require('gray-matter');
+const { requiresResolvedEvents, missingEventList, EVENT_LIST_MESSAGE } = require('./lib/timeline_policy');
 const { WORK_KINDS, resolveWithin } = require('./lib/path_safety');
-const { normalizeSceneReference } = require('./lib/scene_indexer');
+const { INCLUDE_PATTERN, sceneReference, declaredScenes, allSceneReferences } = require('./lib/story_scenes');
 
-const INCLUDE_PATTERN = /<!--\s*(?:include|scene):\s*([^>]+?)\s*-->/gi;
+const { readCanon, checkSceneList, checkScene } = require('./lib/scene_safety');
+
 const NON_PUBLISHABLE_WORK = /(^|[_-])(test|sample|sandbox)([_-]|$)/i;
-const BACKUP_SCENE = /(^|[._-])(backup|bak)([._-]|$)/i;
 
 function readMarkdown(filePath, root) {
   const relative = path.relative(root, filePath).split(path.sep).join('/');
@@ -45,69 +46,74 @@ function discoverManuscripts(root) {
   return manuscripts;
 }
 
-function sceneReference(entry, manuscriptPath) {
-  const reference = normalizeSceneReference(entry);
-  const fileName = reference && path.posix.basename(reference);
-  if (!reference || fileName.toLowerCase() === 'readme.md' || BACKUP_SCENE.test(fileName)) {
-    throw new Error(`Invalid scene reference in ${manuscriptPath}: ${JSON.stringify(entry)}`);
-  }
-  return reference;
+// Keep Wake's cited source lines stable while formatting its one-paragraph-per-line prose.
+function formatWake(content) {
+  return content.trim().split(/\r?\n/).filter(line => line.trim()).map((line, index) => {
+    if (index === 0) return '# ' + line.replace(/^# +/, '');
+    return /^[IVX]+\. /.test(line) ? '## ' + line : line;
+  }).join('\n\n');
 }
 
-function declaredScenes(root, manuscript, data, manuscriptPath) {
-  const declaration = data.scenes === undefined ? data.include : data.scenes;
-  if (declaration === undefined) return [];
-  const entries = Array.isArray(declaration) ? declaration : [declaration];
-  return entries.flatMap(entry => typeof entry === 'string' && entry.trim().toLowerCase() === 'scenes'
-    ? allSceneReferences(root, manuscript.kind, manuscript.work)
-    : [sceneReference(entry, manuscriptPath)]);
-}
-
-function allSceneReferences(root, kind, work) {
-  const sceneDir = resolveWithin(root, 'stories', kind, work, 'scenes');
-  if (!fs.existsSync(sceneDir)) return [];
-  if (!fs.statSync(sceneDir).isDirectory()) throw new Error(`Not a scene directory: ${sceneDir}`);
-  return fs.readdirSync(sceneDir, { withFileTypes: true })
-    .filter(entry => entry.isFile() && entry.name.toLowerCase().endsWith('.md') &&
-      entry.name.toLowerCase() !== 'readme.md' && !BACKUP_SCENE.test(entry.name))
-    .map(entry => `scenes/${entry.name}`)
-    .sort();
-}
-
-function renderManuscript(root, manuscript) {
+function renderManuscript(root, manuscript, approvals) {
   const relativeManuscript = path.relative(root, manuscript.path).split(path.sep).join('/');
   const parsed = readMarkdown(manuscript.path, root);
-  const declared = declaredScenes(root, manuscript, parsed.data || {}, relativeManuscript);
+  if (requiresResolvedEvents(parsed.data) && missingEventList(parsed.data)) {
+    throw new Error(relativeManuscript + ': ' + EVENT_LIST_MESSAGE);
+  }
+  const workDir = path.dirname(manuscript.path);
+  const declared = declaredScenes(workDir, parsed.data || {}, relativeManuscript);
+  const approval = approvals.get(`${manuscript.kind}/${manuscript.work}`);
+  if (approval) {
+    checkSceneList(manuscript, parsed.data, approval, allSceneReferences(workDir));
+  } else if (parsed.data.canon_tier === 'primary_canon') {
+    throw new Error(`Missing approved contents for ${relativeManuscript}`);
+  }
   const included = new Set();
 
   function renderScene(reference) {
     const key = reference.toLowerCase();
-    if (included.has(key)) return '';
+    if (included.has(key)) throw new Error(`Duplicate scene in ${relativeManuscript}: ${reference}`);
     const scenePath = resolveWithin(root, 'stories', manuscript.kind, manuscript.work, ...reference.split('/'));
     if (!fs.existsSync(scenePath) || !fs.lstatSync(scenePath).isFile()) {
       throw new Error(`Scene referenced by ${relativeManuscript} does not exist: ${reference}`);
     }
+    const position = included.size;
+    if (approval && approval.scenes?.[position]?.file !== reference) {
+      throw new Error(`Unexpected scene at position ${position + 1} in ${relativeManuscript}: ${reference}`);
+    }
     included.add(key);
     const relativeScene = path.relative(root, scenePath).split(path.sep).join('/');
-    const scene = readMarkdown(scenePath, root);
-    return `<!-- Source: ${relativeScene} -->\n\n${scene.content.trim()}`;
+    const source = fs.readFileSync(scenePath, 'utf8');
+    const scene = matter(source);
+    if (approval) checkScene(manuscript.work, approval.scenes[position], position, scene, source);
+    const separator = position ? '* * *\n\n' : '';
+    return `${separator}<!-- Source: ${relativeScene} -->\n\n${scene.content.trim()}`;
   }
 
-  let body = parsed.content.replace(INCLUDE_PATTERN, (_match, value) => {
+  const content = parsed.data.id === 'story-0001' ? formatWake(parsed.content) : parsed.content;
+  let body = content.replace(INCLUDE_PATTERN, (_match, value) => {
     const references = value.trim().toLowerCase() === 'scenes'
-      ? (declared.length ? declared : allSceneReferences(root, manuscript.kind, manuscript.work))
+      ? (declared.length ? declared : allSceneReferences(workDir))
       : [sceneReference(value.trim(), relativeManuscript)];
     return references.map(renderScene).filter(Boolean).join('\n\n');
   }).trim();
 
-  const remaining = declared.map(renderScene).filter(Boolean);
+  if (new Set(declared.map(file => file.toLowerCase())).size !== declared.length) {
+    throw new Error(`Duplicate scene declaration in ${relativeManuscript}`);
+  }
+  const remaining = declared.filter(file => !included.has(file.toLowerCase())).map(renderScene);
   if (remaining.length) body = [body, ...remaining].filter(Boolean).join('\n\n');
   if (!body) body = `# ${parsed.data.title || manuscript.work}`;
   return `<!-- Source: ${relativeManuscript} -->\n\n${body}`;
 }
 
-function renderCompilation(root, manuscripts) {
-  return `${manuscripts.map(manuscript => renderManuscript(root, manuscript)).join('\n\n---\n\n')}\n`;
+function renderCompilation(root, manuscripts, approvals) {
+  if (!approvals) {
+    const file = resolveWithin(root, 'data', 'publication', 'canon.json');
+    // A standalone draft project can have an issue plan before its first canon approval.
+    approvals = fs.existsSync(file) ? readCanon(root) : new Map();
+  }
+  return `${manuscripts.map(manuscript => renderManuscript(root, manuscript, approvals)).join('\n\n---\n\n')}\n`;
 }
 
 function buildCompilation(repoRoot) {
@@ -115,7 +121,15 @@ function buildCompilation(repoRoot) {
   const canonical = discoverManuscripts(root).filter(manuscript =>
     readMarkdown(manuscript.path, root).data.canon_tier === 'primary_canon');
   if (canonical.length === 0) throw new Error('No primary-canon manuscripts found under stories/.');
-  return renderCompilation(root, canonical);
+  const approvals = readCanon(root);
+  const byKey = new Map(canonical.map(m => [`${m.kind}/${m.work}`, m]));
+  for (const key of approvals.keys()) {
+    if (!byKey.has(key)) throw new Error(`Missing approved manuscript or wrong tier: ${key}`);
+  }
+  for (const key of byKey.keys()) {
+    if (!approvals.has(key)) throw new Error(`Missing approved contents for ${key}`);
+  }
+  return renderCompilation(root, Array.from(approvals.keys(), key => byKey.get(key)), approvals);
 }
 
 if (require.main === module) {

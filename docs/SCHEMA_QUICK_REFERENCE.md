@@ -14,7 +14,7 @@ Last updated: 2026-06-15. Source of truth: `docs/schemas/*.schema.json`. (Added 
 | `story_type` | `short-story`, `novel`, `novella`, `scene`, `fragment` |
 | `status` | `canonical`, `speculative`, `deprecated`, `draft` |
 | `canon_tier` | `primary_canon`, `working_canon`, `draft`, `speculative`, `sandbox`, `test`, `deprecated` |
-| `retrieval_role` | Free-form string (e.g. `authoritative`, `working_reference`, `active_draft`, `exploratory`, `test_fixture`). Mirrors `canon_tier` for LLM prompts. |
+| `retrieval_role` | Required for manuscripts. See the tier table below. |
 | `contract_version` | Version string matching `^v?\d+\.\d+\.\d+$` (e.g. `v1.0.0`). Required for short-story manuscripts. Records the AGENT.md / PLAYBOOK / drafting agent contract version the story was authored against (distinct from `schema_version`). |
 | `themes[]` | `memory-as-cost`, `identity-erosion`, `sacrifice`, `conceptual-fragility`, `quiet-heroism`, `memory-preservation`, `institutional-burden`, `ethical-forgetting`, `inheritance`, `duty-vs-faith` |
 
@@ -30,6 +30,21 @@ Both objects accept the same keys. ID pattern constraints:
 | `mechanics[]` | `mech-####` |
 | `stories[]` | `story-####` |
 | `events[]` | Existing shared timeline ID, e.g. `event-0001` or `event-story-0008-004` |
+
+
+### Manuscript canon fields
+
+Every `manuscript.md` requires these fields, including drafts and fixtures. Choose the top-level `canon_tier` and use the matching values from `scripts/lib/canon_policy.js`. Both status fields must agree.
+
+| `canon_tier` | `status` and `metadata.status` | `retrieval_role` |
+|---|---|---|
+| `primary_canon` | `canonical` | `authoritative` |
+| `working_canon` | `canonical` | `working_reference` |
+| `draft` | `draft` | `active_draft` |
+| `speculative` | `speculative` | `exploratory` |
+| `sandbox` | `draft` | `sandbox` |
+| `test` | `draft` | `test_fixture` |
+| `deprecated` | `deprecated` | `deprecated` |
 
 ---
 

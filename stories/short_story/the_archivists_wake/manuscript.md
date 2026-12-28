@@ -193,12 +193,16 @@ Sutira confronted me on the catwalk. “You spent too much.”
 “Not anymore,” she said quietly—and regretted it instantly.
 VI. Departure
 Three days passed—repairs, briefings, sleep thick as dust.
-On departure morning, the Canticle waited. Sutira found me with my rig folded neatly on a crate.
+On departure morning, the *Canticle* waited. Sutira found me with my rig folded neatly on a crate.
 “That for us?” she asked.
 I set the gear down. “Keep it warm.”
-She studied me. “We can requisition you a new anchor. Clean. Blessed. You don’t have to fly empty.”
-I shook my head. “Borrowed weight breaks corridors.”
-Estavan joined her. He looked at the rig, then at me. “Where do you go without an anchor?”
+She studied me. “We can requisition you a new anchor. Clean. Blessed.”
+I ran the knots against my fingers. “Fifteen still answer.”
+“Room for one more?”
+I’d flown on seventeen. I’d always figured I could carry eighteen.
+If I’d figured right, I still had room for one.
+“Borrowed weight breaks corridors,” I said.
+Estavan joined her. He looked at the rig, then at me. “Where to, then?”
 “Forward,” I said.
 I looked at Tari waiting by the hatch. He held his father’s box with both hands, grounded. He had something to lose again.
 Sutira extended her hand. I shook it.

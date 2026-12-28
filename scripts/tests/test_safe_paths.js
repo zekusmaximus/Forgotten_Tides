@@ -163,6 +163,18 @@ test('authoring write intents reject traversal and symlinked work paths', () => 
   assert.deepEqual(fs.readdirSync(path.join(work, 'scenes')), []);
 }));
 
+test('start_draft writes a valid draft manuscript in both modes', () => fixture(({ root }) => {
+  for (const mode of ['fast', 'strict']) {
+    const id = 'DRAFT_' + mode;
+    const result = run(root, 'prompt/start_draft.js', ['--work', id, '--mode', mode]);
+    assert.equal(result.status, 0, result.stderr);
+    const manuscript = path.join(root, 'stories', 'novella', id, 'manuscript.md');
+    const checked = validateFile(manuscript);
+    assert.equal(checked.valid, true, checked.errors?.join('; '));
+    assert.match(fs.readFileSync(manuscript, 'utf8'), /^canon_tier: draft$/m);
+  }
+}));
+
 test('start_draft rejects traversal and symlinked work paths', () => fixture(({ root, outside }) => {
   fs.symlinkSync(outside, path.join(root, 'stories', 'novella', 'LINKED'), 'junction');
   for (const workId of ['../outside', '..\\outside', 'LINKED']) {

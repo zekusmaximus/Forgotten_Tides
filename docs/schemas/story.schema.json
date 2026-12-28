@@ -4,7 +4,7 @@
   "title": "Story Schema",
   "description": "Schema for stories in The Forgotten Tides universe",
   "type": "object",
-  "required": ["id", "type", "summary_50", "summary_200", "cross_refs", "references"],
+  "required": ["id", "type", "canon_tier", "status", "retrieval_role", "metadata", "summary_50", "summary_200", "cross_refs", "references"],
   "properties": {
     "id": {
       "type": "string",
@@ -47,7 +47,7 @@
     },
     "retrieval_role": {
       "type": "string",
-      "description": "Optional human-readable retrieval role such as authoritative, working_reference, active_draft, or test_fixture"
+      "description": "Retrieval role derived from canon_tier by scripts/lib/canon_policy.js"
     },
     "tags": {
       "type": "array",
@@ -262,6 +262,7 @@
     },
     "metadata": {
       "type": "object",
+      "required": ["status"],
       "properties": {
         "created": {
           "type": "string",

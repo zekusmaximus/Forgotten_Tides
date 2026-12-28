@@ -159,6 +159,48 @@ test('the originating story is exempt', () => {
   });
 });
 
+test('one manuscript citation covers declared and inline scenes with exact source locations', () => {
+  withFixture(manuscript({ tier: 'draft', bibleRefs: true }), root => {
+    const work = 'stories/novella/SERIAL/';
+    const header = '---\nid: story-9922\ntype: story\ncanon_tier: primary_canon\n' +
+      'scenes:\n  - file: scenes/Opening.md\n  - Second\n';
+    const body = '---\n<!-- include: scenes -->\n<!-- scene: Third -->\n';
+    write(root, work + 'manuscript.md', header + body);
+    write(root, work + 'scenes/Opening.md', '---\ncanon_tier: draft\n---\n\nThe Lattice Gap.\n'.replace(/\n/g, '\r\n'));
+    write(root, work + 'scenes/Second.md', '---\nsummary: char-0001\nreferences:\n  characters:\n    - char-0001\n---\nBody\n');
+    write(root, work + 'scenes/Third.md', 'A quiet line.\nThe Lattice Gap.\n');
+    write(root, work + 'scenes/Unused.md', 'The Lattice Gap.\n');
+    const report = linter.lintRoot(root);
+    assert.strictEqual(report.checked, 2, 'the short story and the three-scene work count once each');
+    assert.deepStrictEqual(report.findings.map(f => [f.file, f.line, f.level]), [
+      [work + 'scenes/Opening.md', 5, 'error'],
+      [work + 'scenes/Second.md', 5, 'error'],
+      [work + 'scenes/Third.md', 2, 'error']
+    ]);
+    assert(report.findings.every(f => f.id === 'story-9922' && f.manuscript === work + 'manuscript.md'));
+    write(root, work + 'manuscript.md', header + 'bible_refs: [bible/ARCHIVISTS_WAKE_STORY_BIBLE.md]\n' + body);
+    assert.deepStrictEqual(linter.lintRoot(root).findings, []);
+  });
+});
+
+test('a novel inherits draft severity, rejects missing scenes and excludes non-story works', () => {
+  withFixture(manuscript({ tier: 'draft', bibleRefs: true }), root => {
+    const work = 'stories/novel/SERIAL/';
+    const header = '---\ntype: story\nid: story-9923\ncanon_tier: draft\ninclude: [Solo]\n---\n';
+    write(root, work + 'manuscript.md', header);
+    write(root, 'stories/screenplay/SCRIPT/manuscript.md', '---\ntype: screenplay\n---\nThe Lattice Gap.\n');
+    assert.strictEqual(runLinter(root).status, 1);
+    write(root, work + 'scenes/Solo.md', 'The Lattice Gap.\n');
+    const result = runLinter(root);
+    assert.strictEqual(result.status, 0);
+    assert.strictEqual(result.findings.length, 1);
+    assert.strictEqual(result.findings[0].level, 'warn');
+    assert.strictEqual(result.findings[0].line, 1);
+    write(root, work + 'manuscript.md', header.replace('[Solo]', '[../Other]'));
+    assert.strictEqual(runLinter(root).status, 1);
+  });
+});
+
 if (process.exitCode) {
   console.error('\nRed-line linter tests: FAILED');
 } else {

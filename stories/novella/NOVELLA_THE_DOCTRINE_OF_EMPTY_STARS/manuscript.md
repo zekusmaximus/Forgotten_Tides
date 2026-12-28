@@ -175,8 +175,8 @@ scenes:
 metadata:
   status: canonical
   created: '2026-06-22T00:00:00.000Z'
-  modified: '2026-12-26T00:00:00.000Z'
-  word_count: 29346
+  modified: '2026-12-28T14:27:02.945Z'
+  word_count: 29376
 ---
 
 # The Doctrine of Empty Stars

@@ -158,7 +158,7 @@ function makeFixtureRoot() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'promote-story-test-'));
   write(root, MANUSCRIPT_REL, MANUSCRIPT);
   write(root, 'stories/short_story/other/manuscript.md',
-    '---\nid: story-9902\ntype: story\ncanon_tier: primary_canon\n---\n');
+    '---\nid: story-9902\ntype: story\ncanon_tier: primary_canon\ncross_refs:\n  locations: [loc-9901]\n---\n');
   write(root, 'data/timeline/events.yaml', TIMELINE);
   write(root, 'data/lexicon/terms.yaml', LEXICON);
   write(root, 'characters/Fixture_Character.md', CHARACTER);
@@ -246,6 +246,60 @@ test('promotion rejects symlinked manuscript and timeline inputs without reading
     } finally {
       fs.rmSync(outside, { recursive: true, force: true });
     }
+  });
+});
+
+test('unresolved links warn in drafts and stop both promotion modes before writes', () => {
+  withFixture(root => {
+    const data = structuredClone(matter(MANUSCRIPT).data);
+    data.events[1].relationships = [{ type: 'after', target: 'event-unwritten' }];
+    const source = matter.stringify('Fixture body', data);
+    write(root, MANUSCRIPT_REL, source);
+    const options = { root, id: STORY_ID, skipBuild: true, now: FIXED_NOW };
+    const draft = promote.promoteStory({ ...options, tier: 'draft', dryRun: true });
+    assert.match(draft.timelineWarnings.join('\n'), /missing event event-unwritten/);
+    for (const tier of ['primary_canon', 'working_canon']) {
+      for (const dryRun of [true, false]) {
+        assert.throws(() => promote.promoteStory({ ...options, tier, dryRun }), /missing event event-unwritten/);
+        assert.strictEqual(read(root, MANUSCRIPT_REL), source);
+        assert.strictEqual(read(root, 'data/timeline/events.yaml'), TIMELINE);
+      }
+    }
+    write(root, 'stories/short_story/other/manuscript.md',
+      '---\ncanon_tier: draft\nevents: [{id: event-unwritten}]\n---\n');
+    assert.deepStrictEqual(promote.promoteStory(options).timelineWarnings, []);
+  });
+});
+
+test('a chronology of three entries needs a local event list even if the timeline has a copy', () => {
+  withFixture(root => {
+    const data = structuredClone(matter(MANUSCRIPT).data);
+    delete data.events;
+    data.timeline = { chronology: ['one', 'two', 'three'] };
+    write(root, MANUSCRIPT_REL, matter.stringify('Fixture body', data));
+    const options = { root, id: STORY_ID, skipBuild: true, dryRun: true };
+    assert.match(promote.promoteStory({ ...options, tier: 'draft' }).timelineWarnings.join('\n'), /events list/);
+    assert.throws(() => promote.promoteStory(options), /events list/);
+    data.timeline.chronology.pop();
+    write(root, MANUSCRIPT_REL, matter.stringify('Fixture body', data));
+    assert.deepStrictEqual(promote.promoteStory(options).timelineWarnings, []);
+  });
+});
+
+test('a cycle through a shared event stops a draft even with the build disabled', () => {
+  withFixture(root => {
+    const data = structuredClone(matter(MANUSCRIPT).data);
+    const timeline = yaml.load(TIMELINE);
+    data.events[1].relationships = [{ type: 'after', target: 'event-legacy-0042' }];
+    timeline.events[2].relationships = [{ type: 'after', target: data.events[1].id }];
+    const source = matter.stringify('Fixture body', data);
+    const shared = yaml.dump(timeline);
+    write(root, MANUSCRIPT_REL, source);
+    write(root, 'data/timeline/events.yaml', shared);
+    assert.throws(() => promote.promoteStory({ root, id: STORY_ID, tier: 'draft', skipBuild: true }),
+      /Timeline cycle: .*event-legacy-0042/);
+    assert.strictEqual(read(root, MANUSCRIPT_REL), source);
+    assert.strictEqual(read(root, 'data/timeline/events.yaml'), shared);
   });
 });
 
@@ -455,14 +509,39 @@ test('a second run is a no-op', () => {
   });
 });
 
-test('promoting to working_canon sets canonical status but leaves retrieval_role alone', () => {
+test('all tier changes replace stale roles and synchronize status and event tiers', () => {
+  const { manuscriptErrors } = require('../lib/canon_policy');
+  const cases = [
+    ['primary_canon', 'canonical', 'authoritative'],
+    ['deprecated', 'deprecated', 'deprecated'],
+    ['working_canon', 'canonical', 'working_reference'],
+    ['speculative', 'speculative', 'exploratory'],
+    ['sandbox', 'draft', 'sandbox'],
+    ['test', 'draft', 'test_fixture'],
+    ['draft', 'draft', 'active_draft']
+  ];
+  const data = structuredClone(matter(MANUSCRIPT).data);
+  data.metadata.canon_tier = 'draft';
+  data.metadata.retrieval_role = 'active_draft';
+  for (const [tier, status, role] of cases) {
+    promote.applyManuscriptChanges(data, tier, { now: FIXED_NOW });
+    assert.strictEqual(data.canon_tier, tier);
+    assert.strictEqual(data.status, status);
+    assert.strictEqual(data.metadata.status, status);
+    assert.strictEqual(data.retrieval_role, role);
+    assert.deepStrictEqual(manuscriptErrors(data), []);
+    assert.deepStrictEqual(promote.applyManuscriptChanges(data, tier), []);
+  }
+});
+
+test('working canon sets the working reference role and canonical status', () => {
   withFixture(root => {
     const result = promote.promoteStory({ root, id: STORY_ID, tier: 'working_canon', skipBuild: true, now: FIXED_NOW });
     const data = matter(read(root, MANUSCRIPT_REL)).data;
     assert.strictEqual(data.canon_tier, 'working_canon');
     assert.strictEqual(data.status, 'canonical');
     assert.strictEqual(data.metadata.status, 'canonical');
-    assert.strictEqual(data.retrieval_role, 'active_draft', 'no retrieval_role mapping for working_canon');
+    assert.strictEqual(data.retrieval_role, 'working_reference');
     assert.deepStrictEqual(data.events.map(e => e.canon_tier), ['working_canon', 'working_canon']);
     assert.deepStrictEqual(result.checklist, { entities: [], terms: [], draftMentions: [], timelineGaps: [`event-${STORY_ID}-002`] }, 'entity checklist only applies to primary_canon; timeline gaps are reported for every tier');
   });

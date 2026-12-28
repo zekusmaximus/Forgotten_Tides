@@ -16,6 +16,8 @@ Read the exemplars for what each does well, not for its sentences. Do not imitat
 
 | Story | Learn from it | Do not copy |
 |-------|---------------|-------------|
+| `story-0016` *The Lie That Learned the Hallway* | Direct address: listen for what the visitor needs the person at the table to do | The knock or the withheld answer |
+| `story-0003` *The Tuner of Last Lights* | Dramatic irony: the family knows how the memory ends, and the tuner has stopped listening | The stone's diagnostic sound |
 | `story-0021` *Receipt for a Voice* | Plain, full sentences; a cost chosen with open eyes; family dialogue where people hold back; an ending on ordinary life | Its errand; the pod's repair arc is complete |
 | `story-0022` *Spend What You Can Afford* | A physical crisis with a plan, named triage, and losses that stay lost; paying off earlier stories | “the way a…” similes |
 | `story-0012` *The Mercy Doctrine* | Giving the opposing doctrine its best argument | Negation fragments; the slate that hears consent |
@@ -71,8 +73,10 @@ The agent must not:
 Write one line for each before outlining. If a line is weak, change the premise, not the wording.
 
 1. **Want.** What the protagonist wants that is not “to do the right thing” or “to record it accurately.”
-2. **Opponent.** Who wants something incompatible, by name, and why they could be right.
-3. **Climactic act.** What the protagonist physically does. If it is writing, signing, or filing, find another.
+2. **Opposition.** Who wants something incompatible? Identify them by role or name. What can they withhold?
+   Why might they be right? Could someone the protagonist loves take their side?
+3. **Climactic act.** What does the protagonist do, and whose options change? If they write, sign, or file,
+   what can someone else no longer do once the ink dries? Show the consequence in action.
 4. **Price.** Who pays besides the protagonist.
 5. **Difference.** Three ways this story departs from the last five (`docs/STYLE.md`, section 16).
 6. **Turn.** What the reader believes at the midpoint that the ending proves wrong or incomplete.
@@ -92,7 +96,7 @@ Every story must pass these internal checks before validation:
 - Locked characters and mechanics comply with `bible/ARCHIVISTS_WAKE_STORY_BIBLE.md`.
 - The ending changes identity, stakes, relationship gravity, or structural coherence.
 - No device proves consent, sincerity, or truth without a mechanics source.
-- Tone remains precise, restrained, and cost-driven.
+- The narrator's work, temperament, and audience shape the voice. The cost stays visible.
 
 If a check fails, revise before running validation.
 
@@ -110,8 +114,9 @@ ledger from the prose, not from memory of what you meant, and fix every row that
 - **Anchors.** Starting number, each burn by name, ending number. Every knot mentioned later must be on the
   starting list. A memory that is not a knot is not called one.
 - **Places.** Where each character stands at the start and end of each scene, and what they can touch there.
-- **Clues.** For each discovery: what the character sees, what they already knew, and why it is surprising only
-  now. A clue with an ordinary explanation is not a clue.
+- **Clues.** For each discovery, separate what the witness observes from what they infer. What did they
+  already know? Why notice it now? What evidence would disprove their reading? If an ordinary explanation
+  still fits, let the character investigate or stay uncertain. Check that the prose earns any certainty.
 - **Costs.** For each cost: when it is paid, who notices, and one later moment that shows it is still gone.
 - **Borrowed facts.** For every fact taken from another story, its tier and `path:line`.
 - **Names.** Each new name searched across `characters/`, `atlas/`, and `stories/`.
@@ -127,9 +132,12 @@ Read the draft once for each question. Rewrite; do not annotate.
 
 1. Count the tics in `docs/STYLE.md`, section 15, and bring each under its limit.
 2. Read the last paragraph of every scene. Cut any that restates what the scene showed.
-3. Cover the dialogue tags. If two speakers sound alike, change what one of them is trying to get.
+3. Cover the dialogue tags. If two speakers sound alike, ask what each wants from the listener and what
+   their work has taught them to notice. Read a second time with routine checks shortened. What did you lose?
 4. Find the paragraph where the theme is stated outright. Delete it and see whether anything is missing.
-5. Search the other manuscripts for the two images you are proudest of. If one is already there, replace yours.
+5. Look for your two strongest images in the other manuscripts. If one recurs, who gets to use it this time?
+   What has changed in its meaning or its effect on a choice? Keep an echo that earns its return. Revise one
+   that gives a different narrator the same line for the same reason.
 6. Check length against event. A story over 4,000 words needs more than one reversal.
 
 ---

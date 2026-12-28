@@ -193,8 +193,12 @@ async function main() {
     };
     const manuscript = path.join(root, 'stories', 'short_story', 'FIXTURE', 'manuscript.md');
     fs.mkdirSync(path.dirname(manuscript), { recursive: true });
-    fs.writeFileSync(manuscript,
-      '---\ncanon_tier: primary_canon\n---\n\n# Fixture\n\nCanonical fixture text.\n');
+    const approvals = path.join(root, 'data', 'publication', 'canon.json');
+    fs.mkdirSync(path.dirname(approvals), { recursive: true });
+    fs.writeFileSync(approvals, JSON.stringify({ works: [{ kind: 'short_story', work: 'FIXTURE', id: 'fixture' }] }));
+    const header = '---\nid: fixture\ncanon_tier: primary_canon\nstatus: canonical\n' +
+      'retrieval_role: authoritative\nmetadata:\n  status: canonical\n---\n\n# Fixture\n\n';
+    fs.writeFileSync(manuscript, header + 'Canonical fixture text.\n');
     const result = await orchestrate('compile all artifacts', {
       root, services: { runNode, runLints: goodChecks }
     });
@@ -207,7 +211,7 @@ async function main() {
     }), /compiles story Markdown only/);
 
     fs.writeFileSync(manuscript,
-      '---\ncanon_tier: primary_canon\n---\n\n# Fixture\n\n<!-- include: scenes/MISSING.md -->\n');
+      header + '<!-- include: scenes/MISSING.md -->\n');
     const prior = fs.readFileSync(output, 'utf8');
     await assert.rejects(orchestrate('compile all artifacts', {
       root, services: { runNode, runLints: goodChecks }

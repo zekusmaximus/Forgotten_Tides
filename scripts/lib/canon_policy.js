@@ -10,6 +10,16 @@ const CANON_TIERS = [
   'deprecated'
 ];
 
+const STATUS_FOR_TIER = {
+  primary_canon: 'canonical',
+  working_canon: 'canonical',
+  speculative: 'speculative',
+  deprecated: 'deprecated',
+  draft: 'draft',
+  sandbox: 'draft',
+  test: 'draft'
+};
+
 const TIER_WEIGHTS = {
   primary_canon: 100,
   working_canon: 85,
@@ -87,6 +97,43 @@ function retrievalRole(canonTier) {
   return RETRIEVAL_ROLES[canonTier] || 'working_reference';
 }
 
+function manuscriptFields(tier) {
+  if (!CANON_TIERS.includes(tier)) {
+    throw new Error(`Unknown canon tier "${tier}". Allowed: ${CANON_TIERS.join(', ')}`);
+  }
+  const status = STATUS_FOR_TIER[tier];
+  return { canon_tier: tier, status, retrieval_role: retrievalRole(tier), metadata: { status } };
+}
+
+function manuscriptErrors(data) {
+  const tier = data?.canon_tier;
+  if (!CANON_TIERS.includes(tier)) {
+    return [`Expected an explicit top-level canon_tier from: ${CANON_TIERS.join(', ')}`];
+  }
+
+  const expected = manuscriptFields(tier);
+  const errors = [];
+  function check(field, actual, value) {
+    if (actual !== value) {
+      const found = actual === undefined ? 'missing' : JSON.stringify(actual);
+      errors.push(`${field} must be ${value} for canon_tier ${tier} (found ${found})`);
+    }
+  }
+  check('status', data.status, expected.status);
+  check('metadata.status', data.metadata?.status, expected.status);
+  check('retrieval_role', data.retrieval_role, expected.retrieval_role);
+  if (data.metadata?.canon_tier !== undefined) check('metadata.canon_tier', data.metadata.canon_tier, tier);
+  if (data.metadata?.retrieval_role !== undefined) {
+    check('metadata.retrieval_role', data.metadata.retrieval_role, expected.retrieval_role);
+  }
+  if (Array.isArray(data.events)) {
+    data.events.forEach((event, index) => {
+      if (event?.canon_tier !== undefined) check(`events[${index}].canon_tier`, event.canon_tier, tier);
+    });
+  }
+  return errors;
+}
+
 function describePolicy(meta = {}, filePath = '', entityType = '') {
   const canon_tier = inferCanonTier(meta, filePath);
   const source_weight = sourceWeight(meta, filePath, entityType);
@@ -116,6 +163,10 @@ function provenanceNote(policy = {}) {
 
 module.exports = {
   CANON_TIERS,
+  STATUS_FOR_TIER,
+  RETRIEVAL_ROLES,
+  manuscriptFields,
+  manuscriptErrors,
   inferCanonTier,
   sourceWeight,
   retrievalRole,

@@ -176,7 +176,7 @@ features:
     within: loc-0008/inner sleeve
     claims: [T9, T10]
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:903
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:921
     note: A corridor and courier node; hosts the Navigant house.
 
   - key: outer-sleeve-sleeves
@@ -195,7 +195,7 @@ features:
         stations: 11
         city_ships: 1
         post_breach: { silo: held, sleeve: coherent, note: Bound by Brother Hael's complete anchor sequence. }
-        source: stories/short_story/spend_what_you_can_afford/manuscript.md:650-651
+        source: stories/short_story/spend_what_you_can_afford/manuscript.md:655-656
       - { number: 3 }
       - number: 4
         post_breach: { silo: lost, sleeve: softening }
@@ -203,19 +203,19 @@ features:
       - number: 5
         population: 80000
         post_breach: { silo: reduced-pitch, sleeve: coherent }
-        source: stories/short_story/spend_what_you_can_afford/manuscript.md:653-655
+        source: stories/short_story/spend_what_you_can_afford/manuscript.md:658-660
       - { number: 6 }
       - number: 7
         population: 40000
         approximate: true
         post_breach: { silo: reduced-pitch, sleeve: coherent }
-        source: stories/short_story/spend_what_you_can_afford/manuscript.md:657-659
+        source: stories/short_story/spend_what_you_can_afford/manuscript.md:662-664
       - { number: 8 }
       - number: 9
         population: 900
         stations: 4
         post_breach: { silo: lost, sleeve: softening }
-        source: stories/short_story/spend_what_you_can_afford/manuscript.md:661-665
+        source: stories/short_story/spend_what_you_can_afford/manuscript.md:666-670
 
   - key: gap-colony-moon
     label: Scoured fishing-colony moon
@@ -321,8 +321,8 @@ routes:
     claims: [T10, T43]
     rules: [R4, R16]
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:903
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:865
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:921
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:883
     note: Seven null stones, attended in transit. The run and its cost are not recorded.
 
   - key: skather-ait-tether
@@ -485,7 +485,7 @@ insets:
         tier: canon
         claims: [T30]
         sources:
-          - stories/short_story/spend_what_you_can_afford/manuscript.md:707
+          - stories/short_story/spend_what_you_can_afford/manuscript.md:722
       - key: last-flight
         kind: stair
         x: 474
@@ -601,7 +601,7 @@ insets:
         tier: canon
         claims: [T34]
         sources:
-          - stories/short_story/spend_what_you_can_afford/manuscript.md:921
+          - stories/short_story/spend_what_you_can_afford/manuscript.md:939
       - key: storeroom-door
         kind: door
         a: [678, 680]
@@ -609,7 +609,7 @@ insets:
         tier: canon
         claims: [T34]
         sources:
-          - stories/short_story/spend_what_you_can_afford/manuscript.md:921
+          - stories/short_story/spend_what_you_can_afford/manuscript.md:939
       - key: ring-stair-note
         kind: note
         at: [62, 838]
@@ -663,7 +663,7 @@ insets:
         tier: canon
         claims: [T31]
         sources:
-          - stories/short_story/spend_what_you_can_afford/manuscript.md:914
+          - stories/short_story/spend_what_you_can_afford/manuscript.md:932
       - key: lintel
         kind: lintel
         at: [500, 1016]
@@ -686,7 +686,7 @@ insets:
         tier: canon
         claims: [T31]
         sources:
-          - stories/short_story/spend_what_you_can_afford/manuscript.md:979-980
+          - stories/short_story/spend_what_you_can_afford/manuscript.md:997-998
       - key: hall-stair
         kind: stair
         x: 624
@@ -899,37 +899,37 @@ event_pins:
     inset: tessarine-vault
     anchor: silo-bank
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:519-526
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:519-527
   - event: event-story-0022-003
     inset: tessarine-vault
     anchor: silo-bank
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:547-561
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:548-562
   - event: event-story-0022-004
     inset: tessarine-vault
     anchor: silo-bank
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:667-678
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:672-683
   - event: event-story-0022-005
     inset: tessarine-vault
     anchor: silo-bank
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:686-693
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:691-706
   - event: event-story-0022-006
     inset: tessarine-vault
     anchor: silo-bank
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:696-704
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:711-719
   - event: event-story-0022-007
     inset: tessarine-vault
     anchor: silo-bank
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:748-809
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:766-827
   - event: event-story-0022-008
     inset: tessarine-vault
     anchor: lower-dock
     sources:
-      - stories/short_story/spend_what_you_can_afford/manuscript.md:853-875
+      - stories/short_story/spend_what_you_can_afford/manuscript.md:871-893
 
 # The Z0 universe scaffold (decision Q34; rules R8, R18): unlabeled
 # dark-matter filaments around the home galaxy, the only luminous body,

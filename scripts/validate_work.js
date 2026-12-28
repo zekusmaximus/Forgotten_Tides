@@ -2,7 +2,8 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { resolveExistingWork } = require('./lib/path_safety');
+const { resolveExistingWork, resolveWithin } = require('./lib/path_safety');
+const { validateFile } = require('./lint/schema_validate');
 
 const ROOT = path.join(__dirname, '..');
 const CHECKS = [
@@ -37,7 +38,12 @@ function findWork(root, work) {
 }
 
 function validateWork({ root = ROOT, work, execute = execFileSync } = {}) {
-  findWork(root, work);
+  const workDir = findWork(root, work);
+  const manuscript = resolveWithin(workDir, 'manuscript.md');
+  if (fs.existsSync(manuscript)) {
+    const result = validateFile(manuscript);
+    if (!result.valid) throw new Error(`${manuscript}: ${result.errors.join('; ')}`);
+  }
   for (const check of CHECKS) {
     const script = path.join(root, 'scripts', 'checks', check);
     const args = [script, '--work', work, '--json'];

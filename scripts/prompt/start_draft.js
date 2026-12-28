@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 const fs = require('fs');
 const yaml = require('js-yaml');
+const { manuscriptFields } = require('../lib/canon_policy');
 const { getMode } = require('../lib/mode');
 const { resolveWithin, validatePathSegment } = require('../lib/path_safety');
 
@@ -40,6 +41,7 @@ function main() {
   const metaPath = resolveWithin(root, 'stories', 'novella', args.work, 'meta.yaml');
   const manuscriptPath = resolveWithin(root, 'stories', 'novella', args.work, 'manuscript.md');
   const status = mode === 'fast' ? 'draft_unstable' : 'draft';
+  const header = yaml.dump(manuscriptFields('draft'));
   const metaContent = yaml.dump({
     id: args.work,
     title: args.work.replace(/_/g, ' '),
@@ -58,7 +60,7 @@ function main() {
     }
     fs.mkdirSync(scenesDir, { recursive: true });
     if (writeIfMissing(metaPath, metaContent)) createdFiles.push(metaPath);
-    if (writeIfMissing(manuscriptPath, `# ${args.work}\n\n<!-- include: scenes -->\n`)) createdFiles.push(manuscriptPath);
+    if (writeIfMissing(manuscriptPath, `---\n${header}---\n\n# ${args.work}\n\n<!-- include: scenes -->\n`)) createdFiles.push(manuscriptPath);
   } catch (error) {
     for (const filePath of createdFiles.reverse()) fs.unlinkSync(filePath);
     if (createdWork) {

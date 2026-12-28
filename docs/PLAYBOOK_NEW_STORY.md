@@ -40,7 +40,8 @@ type: story
 title: "Your Story Title"
 story_type: short-story   # see allowed values below
 status: draft             # see allowed values below
-canon_tier: draft         # see allowed values below
+canon_tier: draft         # choose the tier first
+retrieval_role: active_draft
 summary_50: "≤220 char summary"
 summary_200: "≤1200 char summary"
 cross_refs:
@@ -57,10 +58,13 @@ references:
   stories: []
 themes: []                # see allowed values below
 metadata:
+  status: draft
   created: "2026-05-23T00:00:00.000Z"
   modified: "2026-05-23T00:00:00.000Z"
 ---
 ```
+
+Every `manuscript.md` needs an explicit top-level `canon_tier` from the first draft. Set `status`, `metadata.status` and `retrieval_role` from the [tier table](SCHEMA_QUICK_REFERENCE.md#manuscript-canon-fields). Run `npm run lint:schema` to check them. The promotion command derives all three fields when the tier changes.
 
 ### Allowed Enum Values
 
@@ -282,7 +286,11 @@ Common lint failures for new contributors:
 
 ## Step 6b: Promote a Story to Primary Canon (Optional but Recommended)
 
-After `npm run validate:ci` passes and the author has reviewed the story for thematic and metaphysical fidelity, promote it from `draft` / `working_canon` to `primary_canon`. For a scored review, including the minimum craft score, use [`agents/canon_promotion_review_agent.md`](../agents/canon_promotion_review_agent.md). Preview first, then apply:
+Use the [promotion guide](../agents/canon_promotion_review_agent.md) for compliance checks and two
+independent reader verdicts. Send split verdicts straight to the author with the disputed passage and
+both readings. The author must resolve a split and explicitly authorize that story before promotion.
+Keep collection cuts separate. Once `npm run validate:ci` passes, the author has approved the story and
+the prerequisites are clear, preview the change to `primary_canon` before applying it:
 
 ```bash
 node scripts/promote_story.js --id story-#### --dry-run   # e.g. story-0007; prints the plan, writes nothing
@@ -290,6 +298,8 @@ node scripts/promote_story.js --id story-####             # applies it and rebui
 # or via npm:
 npm run promote:story -- --id story-0007 --dry-run
 ```
+
+Both commands check the proposed timeline before writing. Run `npm run check:timeline` while drafting. Resolve every missing `before` or `after` target before promotion. A manuscript with three or more chronology entries also needs its own `events` list. A cycle fails even in a draft. Follow the event IDs in the error to find the link that reverses the intended order.
 
 The tool changes, in one pass:
 - Manuscript frontmatter: `canon_tier` → `primary_canon`, `status` → `canonical`, `metadata.status` → `canonical`, `retrieval_role` → `authoritative`, every `events[].canon_tier` → `primary_canon`, and `metadata.modified` (only if that field already exists)

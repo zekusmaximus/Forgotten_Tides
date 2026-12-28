@@ -10,9 +10,13 @@ const path = require('path');
 const crypto = require('crypto');
 const { makeSceneId, makeWorkId, slugify } = require('../lib/idgen');
 const { normalizeWorkKind, resolveExistingWork, resolveWithin, validatePathSegment } = require('../lib/path_safety');
+const { manuscriptFields } = require('../lib/canon_policy');
 const { nextId } = require('../ids_next');
 const yaml = require('js-yaml');
 const { ensureMeta, touchModified } = require('./work_meta');
+
+const { revision, isApproved, readCanon } = require('../lib/scene_safety');
+const matter = require('gray-matter');
 
 const REPO_ROOT = process.cwd();
 
@@ -175,6 +179,7 @@ async function startWork() {
 
     // Create manuscript.md with schema-compliant frontmatter
     const now = new Date().toISOString();
+    const policy = manuscriptFields('draft');
     const manuscriptContent = generateFrontmatter({
       id: storyId,
       schema_version: 'v1.0.0',
@@ -182,9 +187,7 @@ async function startWork() {
       type: 'story',
       title: flags.title,
       story_type: workKind === 'short_story' ? 'short-story' : workKind,
-      status: 'draft',
-      canon_tier: 'draft',
-      retrieval_role: 'active_draft',
+      ...policy,
       tags: [],
       summary_50: '',
       summary_200: '',
@@ -192,6 +195,7 @@ async function startWork() {
       references: { characters: [], locations: [], factions: [], mechanics: [], stories: [] },
       themes: [],
       metadata: {
+        ...policy.metadata,
         created: now,
         modified: now
       }
@@ -239,6 +243,12 @@ async function startWork() {
   }
 }
 
+function listedWork(workPath) {
+  const file = resolveWithin(REPO_ROOT, 'data', 'publication', 'canon.json');
+  const key = path.relative(REPO_ROOT, workPath).split(path.sep).slice(1).join('/');
+  return fs.existsSync(file) && readCanon(REPO_ROOT).has(key);
+}
+
 // Save scene operation
 async function saveScene() {
   if (!flags.work || !flags.scene || !flags.order) {
@@ -262,6 +272,7 @@ async function saveScene() {
   if (!frontmatter || typeof frontmatter !== 'object' || Array.isArray(frontmatter)) {
     throw new Error('Invalid manuscript frontmatter');
   }
+  if (listedWork(workPath) || isApproved(frontmatter)) throw new Error('Cannot append a draft scene to an approved manuscript');
   if (frontmatter.scenes != null && !Array.isArray(frontmatter.scenes)) {
     throw new Error('Invalid manuscript scenes list');
   }
@@ -326,75 +337,85 @@ async function saveScene() {
 }
 
 // Replace scene operation
-async function replaceScene() {
-  if (!flags.work || !flags.scene) {
-    throw new Error('Missing required arguments for replace_scene: --work, --scene');
-  }
-
+function inspectScene() {
+  if (!flags.work || !flags.scene) throw new Error('Scene selection requires --work and --scene');
   const { path: workPath } = existingWork();
   const scenesPath = resolveWithin(workPath, 'scenes');
-  preflightMetadata(workPath);
-  const bodyContent = await getBodyContent();
-
-  // Find existing scene file
-  const sceneFiles = fs.readdirSync(scenesPath).filter(file => file.endsWith('.md') && !/_backup_/i.test(file));
-  const sceneFile = sceneFiles.find(file => {
-    const content = fs.readFileSync(resolveWithin(scenesPath, file), 'utf8');
-    const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---\n/);
-    if (frontmatterMatch) {
-      const frontmatter = yaml.load(frontmatterMatch[1]);
-      const wanted = flags.scene.trim().toLowerCase();
-      return [frontmatter?.title, frontmatter?.id, path.basename(file, '.md')]
-        .some(value => typeof value === 'string' && value.toLowerCase() === wanted);
+  const wanted = flags.scene.trim().toLowerCase();
+  if (!wanted) throw new Error('Missing scene selector');
+  const matches = [];
+  for (const file of fs.readdirSync(scenesPath)) {
+    if (!/\.md$/i.test(file) || /_backup_|^readme\.md$/i.test(file)) continue;
+    const scenePath = resolveWithin(scenesPath, file);
+    const source = fs.readFileSync(scenePath, 'utf8');
+    const data = matter(source).data;
+    if ([data.title, data.id, path.basename(file, '.md')].some(value =>
+      typeof value === 'string' && value.toLowerCase() === wanted)) {
+      matches.push({ scenePath, source, data });
     }
-    return false;
-  });
-
-  if (!sceneFile) {
-    throw new Error(`Scene "${flags.scene}" not found in work "${flags.work}"`);
   }
-
-  const scenePath = resolveWithin(scenesPath, sceneFile);
-
-  // Read existing frontmatter
-  const existingContent = fs.readFileSync(scenePath, 'utf8');
-  const frontmatterMatch = existingContent.match(/^---\n([\s\S]*?)\n---\n/);
-  if (!frontmatterMatch) {
-    throw new Error('Invalid scene format: missing frontmatter');
+  if (!matches.length) throw new Error(`Scene "${flags.scene}" not found in ${flags.work}`);
+  if (matches.length > 1) throw new Error('Ambiguous scene. Specify a unique scene ID.');
+  const { scenePath, source, data } = matches[0];
+  if (!source.replace(/\r\n/g, '\n').startsWith('---\n') || !data.id) {
+    throw new Error('Scene requires frontmatter with an ID');
   }
+  const manuscript = matter.read(resolveWithin(workPath, 'manuscript.md')).data;
+  const metaPath = resolveWithin(workPath, 'meta.yaml');
+  const meta = fs.existsSync(metaPath) ? yaml.load(fs.readFileSync(metaPath, 'utf8')) : {};
+  const approved = listedWork(workPath) || [data, manuscript, meta || {}].some(isApproved);
+  const info = { scene_id: data.id, scene_file: relativePath(scenePath), approved, revision: revision(source) };
+  return { workPath, scenePath, source, data, info };
+}
 
-  const frontmatter = yaml.load(frontmatterMatch[1]);
-  if (!frontmatter || typeof frontmatter !== 'object' || Array.isArray(frontmatter)) {
-    throw new Error('Invalid scene frontmatter');
+async function replaceScene() {
+  const { workPath, scenePath, source, data, info } = inspectScene();
+  const expected = getFlag('--expected-revision');
+  if (info.approved && (flags.scene !== info.scene_id || !args.includes('--unlock-primary') || !expected)) {
+    throw new Error('Approved scene requires exact --scene ID, --expected-revision and --unlock-primary. Use --intent inspect_scene first.');
   }
-
-  // Keep backups out of the live scenes directory used by indexers.
-  const backupDir = resolveWithin(workPath, '.backups', 'scenes');
-  const backupPath = resolveWithin(workPath, '.backups', 'scenes', `${path.basename(sceneFile, '.md')}_backup_${crypto.randomUUID()}.md`);
-  fs.mkdirSync(backupDir, { recursive: true });
-  fs.writeFileSync(backupPath, existingContent, { flag: 'wx' });
-
-  // Update word count
-  const wordCount = bodyContent.trim() ? bodyContent.trim().split(/\s+/).length : 0;
-  frontmatter.word_count = wordCount;
-  frontmatter.updated = new Date().toISOString();
-
-  // Write new content with preserved frontmatter
-  const newContent = generateFrontmatter(frontmatter) + bodyContent;
-  replaceFileAtomic(scenePath, newContent);
-
-  // Update modified timestamp in meta.yaml
-  touchModified(workPath);
-
-  return {
-    operation: 'replace_scene',
-    work_id: flags.work,
-    scene_id: frontmatter.id,
-    scene_title: flags.scene,
-    backup_file: relativePath(backupPath),
-    updated_file: relativePath(scenePath),
-    word_count: wordCount
-  };
+  if (expected !== null && expected !== info.revision) throw new Error('Stale scene revision. Inspect again.');
+  preflightMetadata(workPath);
+  const body = await getBodyContent();
+  if (!body.trim()) throw new Error('Refusing to replace a scene with empty text');
+  const lock = resolveWithin(workPath, '.replace-scene.lock');
+  fs.writeFileSync(lock, String(process.pid), { flag: 'wx' });
+  try {
+    const current = inspectScene();
+    if (current.scenePath !== scenePath || current.source !== source || current.info.approved !== info.approved) {
+      throw new Error('Scene or approval changed during replacement. Inspect again.');
+    }
+    // Approved copies are visible to Git and outside the story indexers.
+    const dir = info.approved ? resolveWithin(REPO_ROOT, 'scene-history', flags.work)
+      : resolveWithin(workPath, '.backups', 'scenes');
+    fs.mkdirSync(dir, { recursive: true });
+    const base = path.basename(scenePath, '.md');
+    const name = info.approved ? `${base}.${info.revision}.txt` : `${base}_backup_${crypto.randomUUID()}.md`;
+    const backup = resolveWithin(dir, name);
+    if (fs.existsSync(backup)) {
+      if (revision(fs.readFileSync(backup, 'utf8')) !== info.revision) throw new Error('Backup revision mismatch');
+    } else {
+      fs.writeFileSync(backup, source, { flag: 'wx' });
+    }
+    const wordCount = body.trim().split(/\s+/).length;
+    const metadata = { ...data, word_count: wordCount, updated: new Date().toISOString() };
+    const replacement = generateFrontmatter(metadata) + body;
+    if (fs.readFileSync(scenePath, 'utf8') !== source) throw new Error('Scene changed before write');
+    replaceFileAtomic(scenePath, replacement);
+    try {
+      touchModified(workPath);
+    } catch (error) {
+      if (fs.readFileSync(scenePath, 'utf8') === replacement) replaceFileAtomic(scenePath, source);
+      throw error;
+    }
+    return {
+      operation: 'replace_scene', work_id: flags.work, scene_id: data.id, scene_title: data.title || flags.scene,
+      backup_file: relativePath(backup), updated_file: info.scene_file, word_count: wordCount,
+      revision: revision(replacement)
+    };
+  } finally {
+    fs.unlinkSync(lock);
+  }
 }
 
 // Save notes operation
@@ -505,6 +526,9 @@ async function main() {
         break;
       case 'save_scene':
         result = await saveScene();
+        break;
+      case 'inspect_scene':
+        result = inspectScene().info;
         break;
       case 'replace_scene':
         result = await replaceScene();
