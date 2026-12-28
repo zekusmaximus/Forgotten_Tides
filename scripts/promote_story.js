@@ -13,7 +13,7 @@
  *
  * What it changes:
  *   - Manuscript frontmatter: canon_tier, status, metadata.status,
- *     retrieval_role (when the tier has a known role), every
+ *     retrieval_role, every
  *     events[].canon_tier, and metadata.modified when that field exists
  *   - data/timeline/events.yaml: canon_tier on every event that belongs to
  *     the story (id prefixed `event-<story-id>-`, or source pointing at the
@@ -41,29 +41,15 @@ const crypto = require('crypto');
 const matter = require('gray-matter');
 const yaml = require('js-yaml');
 const { execFileSync } = require('child_process');
+const { preflightTimeline } = require('./checks/timeline_variance');
 
 const DEFAULT_ROOT = path.join(__dirname, '..');
-const CANON_TIERS = ['primary_canon', 'working_canon', 'draft', 'speculative', 'sandbox', 'test', 'deprecated'];
+const { CANON_TIERS, STATUS_FOR_TIER, RETRIEVAL_ROLES: RETRIEVAL_ROLE_FOR_TIER, manuscriptFields } = require('./lib/canon_policy');
 const ENTITY_DIRS = ['characters', 'atlas', 'factions'];
 const DRAFT_MENTION_DIRS = ['characters', 'atlas', 'factions', 'lore', 'docs'];
 // Generated artifacts and review output legitimately pair story ids with "draft".
 const DRAFT_MENTION_EXCLUDE = [/^docs\/link_map\//, /^docs\/reviews\//, /^docs\/reports\//, /^docs\/session\//];
 const DRAFT_MENTION_LIMIT = 25;
-
-const STATUS_FOR_TIER = {
-  primary_canon: 'canonical',
-  working_canon: 'canonical',
-  speculative: 'speculative',
-  deprecated: 'deprecated',
-  draft: 'draft',
-  sandbox: 'draft',
-  test: 'draft'
-};
-
-const RETRIEVAL_ROLE_FOR_TIER = {
-  primary_canon: 'authoritative',
-  draft: 'active_draft'
-};
 
 function toPosix(filePath) {
   return filePath.split(path.sep).join('/');
@@ -170,9 +156,7 @@ function findManuscriptById(root, id) {
  * the target tier. Returns the list of changes made.
  */
 function applyManuscriptChanges(data, tier, options = {}) {
-  if (!CANON_TIERS.includes(tier)) {
-    throw new Error(`Unknown canon tier "${tier}". Allowed: ${CANON_TIERS.join(', ')}`);
-  }
+  const { status, retrieval_role: role } = manuscriptFields(tier);
   const changes = [];
   const set = (field, current, assign, value) => {
     if (current === value) return;
@@ -182,18 +166,17 @@ function applyManuscriptChanges(data, tier, options = {}) {
 
   set('canon_tier', data.canon_tier, v => { data.canon_tier = v; }, tier);
 
-  const status = STATUS_FOR_TIER[tier];
-  if (status) {
-    set('status', data.status, v => { data.status = v; }, status);
-    if (!data.metadata || typeof data.metadata !== 'object' || Array.isArray(data.metadata)) {
-      data.metadata = {};
-    }
-    set('metadata.status', data.metadata.status, v => { data.metadata.status = v; }, status);
+  set('status', data.status, v => { data.status = v; }, status);
+  if (!data.metadata || typeof data.metadata !== 'object' || Array.isArray(data.metadata)) {
+    data.metadata = {};
   }
-
-  const role = RETRIEVAL_ROLE_FOR_TIER[tier];
-  if (role) {
-    set('retrieval_role', data.retrieval_role, v => { data.retrieval_role = v; }, role);
+  set('metadata.status', data.metadata.status, v => { data.metadata.status = v; }, status);
+  set('retrieval_role', data.retrieval_role, v => { data.retrieval_role = v; }, role);
+  if (data.metadata.canon_tier !== undefined) {
+    set('metadata.canon_tier', data.metadata.canon_tier, v => { data.metadata.canon_tier = v; }, tier);
+  }
+  if (data.metadata.retrieval_role !== undefined) {
+    set('metadata.retrieval_role', data.metadata.retrieval_role, v => { data.metadata.retrieval_role = v; }, role);
   }
 
   if (Array.isArray(data.events)) {
@@ -568,6 +551,7 @@ function promoteStory(options = {}) {
   const timelinePlan = prepareTimelineEvents(root, id, manuscriptRelPath, tier);
   const { data, changes: manuscriptChanges } = manuscriptPlan;
   const timeline = { path: timelinePlan.path, changes: timelinePlan.changes };
+  const timelineWarnings = preflightTimeline(root, manuscriptPlan, timelinePlan);
   const checklist = collectManualChecklist(root, data, manuscriptRelPath, tier);
 
   if (!skipBuild) preflightLinkMap(root);
@@ -588,6 +572,7 @@ function promoteStory(options = {}) {
     manuscriptChanges,
     timeline,
     checklist,
+    timelineWarnings,
     linkMapPreflight: !skipBuild,
     built
   };
@@ -617,6 +602,7 @@ function printResult(result) {
     }
   }
 
+  for (const warning of result.timelineWarnings) console.warn('Timeline warning: ' + warning);
   if (result.linkMapPreflight) console.log('Link-map input preflight passed.');
 
   const { entities, terms, draftMentions, timelineGaps } = result.checklist;

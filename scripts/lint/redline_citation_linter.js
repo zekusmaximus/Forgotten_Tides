@@ -13,7 +13,7 @@
  *
  * A locked reference is detected two ways:
  *   1. cross_refs/references in the frontmatter carry a locked ID, or
- *   2. the manuscript body names a locked element in prose
+ *   2. the manuscript or a declared scene names a locked element in prose
  *      (LOCKED_PROSE_PATTERNS: Lattice Gap, Heliodrome, zero-anchoring, and the
  *      four crew names as whole words).
  *
@@ -39,6 +39,9 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
+const yaml = require('js-yaml');
+const { resolveWithin } = require('../lib/path_safety');
+const { isStoryManuscript, storySceneFiles } = require('../lib/story_scenes');
 const { glob } = require('glob');
 
 const DEFAULT_ROOT = path.join(__dirname, '..', '..');
@@ -85,19 +88,43 @@ function parseArgs(argv) {
   return out;
 }
 
+function lockedLists(data) {
+  const fields = ['characters', 'locations', 'factions', 'mechanics', 'stories'];
+  return [data.cross_refs, data.references].flatMap(refs =>
+    fields.map(field => refs?.[field]).filter(Array.isArray));
+}
+
+function isLockedId(value) {
+  return LOCKED_IDS_SET.has(String(value).toLowerCase());
+}
+
 function hasLockedReference(data) {
-  const refs = [];
-  if (data.cross_refs) {
-    ['characters', 'locations', 'factions', 'mechanics', 'stories'].forEach(k => {
-      if (Array.isArray(data.cross_refs[k])) refs.push(...data.cross_refs[k]);
+  return lockedLists(data).some(list => list.some(isLockedId));
+}
+
+// Match YAML list items to their source lines, even if the summary repeats the ID.
+// gray-matter preserves the leading newline after the opening delimiter in .matter.
+function lockedIdLines(frontmatter) {
+  const nodes = [];
+  const lines = new Map();
+  const data = yaml.load(frontmatter, {
+    listener(event, state) {
+      if (event === 'open') {
+        nodes.push([]);
+        return;
+      }
+      const children = nodes.pop();
+      if (state.kind === 'sequence') lines.set(state.result, children);
+      if (nodes.length) nodes.at(-1).push(state.line + 1);
+    }
+  });
+  const hits = [];
+  for (const list of lockedLists(data)) {
+    list.forEach((id, index) => {
+      if (isLockedId(id)) hits.push(lines.get(list)?.[index]);
     });
   }
-  if (data.references) {
-    ['characters', 'locations', 'factions', 'mechanics', 'stories'].forEach(k => {
-      if (Array.isArray(data.references[k])) refs.push(...data.references[k]);
-    });
-  }
-  return refs.some(r => LOCKED_IDS_SET.has(String(r).toLowerCase()));
+  return hits.filter(Number.isInteger);
 }
 
 /**
@@ -150,52 +177,61 @@ function citesBible(data) {
   return false;
 }
 
-/**
- * Lint every short-story manuscript under root. Returns findings; prints
- * nothing. `checked` counts manuscripts that reference locked elements.
- */
+function readSource(root, filePath) {
+  const file = path.relative(root, filePath).split(path.sep).join('/');
+  const raw = fs.readFileSync(resolveWithin(root, ...file.split('/')), 'utf8');
+  const parsed = matter(raw);
+  return { file, raw, parsed };
+}
+
+// Count a work once. Its manuscript supplies the tier and one citation for all its scenes.
 function lintRoot(root) {
-  const shortStoryManuscripts = glob.sync('stories/short_story/**/manuscript.md', { cwd: root, absolute: true });
+  const manuscripts = glob.sync('stories/**/manuscript.md', { cwd: root, absolute: true, nodir: true });
   const findings = [];
   let checked = 0;
 
-  for (const filePath of shortStoryManuscripts) {
-    const rel = path.relative(root, filePath).split(path.sep).join('/');
+  for (const filePath of manuscripts) {
+    let current = filePath;
     try {
-      const raw = fs.readFileSync(filePath, 'utf8');
-      const fm = matter(raw);
-      const data = fm.data || {};
+      const manuscript = readSource(root, filePath);
+      const { data, content } = manuscript.parsed;
+      if (!isStoryManuscript(filePath, data) || data.id === ORIGINATING_STORY_ID) continue;
       const id = data.id || path.basename(path.dirname(filePath));
+      const tier = data.canon_tier || '(none)';
+      const scenes = storySceneFiles(root, filePath, data, content);
+      const cited = citesBible(data);
+      let touched = false;
+      for (current of [filePath, ...scenes]) {
+        const source = current === filePath ? manuscript : readSource(root, current);
+        const idHit = hasLockedReference(source.parsed.data);
+        const proseHits = findLockedProse(source.raw, source.parsed.content);
+        if (!idHit && !proseHits.length) continue;
+        touched = true;
+        if (cited) continue;
 
-      if (id === ORIGINATING_STORY_ID) {
-        continue; // source of the bible itself
+        const lines = idHit ? lockedIdLines(source.parsed.matter) : [];
+        const via = [];
+        if (idHit) via.push('frontmatter ids');
+        if (proseHits.length) via.push(`prose: ${proseHits.map(h => `${h.pattern} at line ${h.line}`).join(', ')}`);
+        const line = Math.min(...lines, ...proseHits.map(hit => hit.line));
+        const location = Number.isFinite(line) ? `${source.file}:${line}` : source.file;
+        findings.push({
+          level: idHit || ERROR_TIERS.has(tier) ? 'error' : 'warn',
+          file: source.file,
+          line: Number.isFinite(line) ? line : undefined,
+          manuscript: manuscript.file,
+          id,
+          canon_tier: tier,
+          matched: via.join('; '),
+          message: `${location} references locked canon. Add a citation to ${BIBLE_PATH} in continuity_notes or bible_refs in ${manuscript.file}`
+        });
       }
-
-      const idHit = hasLockedReference(data);
-      const proseHits = findLockedProse(raw, fm.content || '');
-      if (!idHit && proseHits.length === 0) continue;
-
-      checked++;
-      if (citesBible(data)) continue;
-
-      const tier = typeof data.canon_tier === 'string' ? data.canon_tier : '(none)';
-      const level = (idHit || ERROR_TIERS.has(tier)) ? 'error' : 'warn';
-      const via = [];
-      if (idHit) via.push('frontmatter ids');
-      if (proseHits.length) via.push(`prose: ${proseHits.map(h => `${h.pattern} at line ${h.line}`).join(', ')}`);
+      if (touched) checked++;
+    } catch (error) {
       findings.push({
-        level,
-        file: rel,
-        id,
-        canon_tier: tier,
-        matched: via.join('; '),
-        message: `References locked bible elements (Rell/Sutira/Estavan/Tari/Heliodrome/Lattice Gap/zero-anchoring) but has no explicit bible/red-line citation in continuity_notes or bible_refs (${BIBLE_PATH})`
-      });
-    } catch (e) {
-      findings.push({
-        level: 'warn',
-        file: rel,
-        message: `Could not parse: ${e.message}`
+        level: 'error',
+        file: path.relative(root, current).split(path.sep).join('/'),
+        message: `Could not check story: ${error.message}`
       });
     }
   }
@@ -227,7 +263,7 @@ function main() {
     process.exit(1);
   }
   if (warnings > 0) {
-    console.log(`\n⚠️  Red-line citation linter found ${warnings} warning(s) on draft manuscripts (not blocking). Add bible_refs before promotion.`);
+    console.log(`\n⚠️  Red-line citation linter found ${warnings} warning(s) on non-canon works (not blocking). Add bible_refs before promotion.`);
   } else if (checked > 0) {
     console.log(`✅ All ${checked} stories referencing locked bible elements have explicit citations.`);
   } else {

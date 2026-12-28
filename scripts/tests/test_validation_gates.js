@@ -45,6 +45,36 @@ withFixture(root => {
 });
 
 withFixture(root => {
+  const { manuscriptFields } = require('../lib/canon_policy');
+  const yaml = require('js-yaml');
+  const draft = manuscriptFields('draft');
+  function validate(data, kind = 'novella') {
+    const file = write(root, `stories/${kind}/fixture/manuscript.md`, '---\n' + yaml.dump(data) + '---\nText.\n');
+    return validateFile(file, null, { required: kind === 'short_story' });
+  }
+  function reject(data, field, kind) {
+    const result = validate(data, kind);
+    assert.equal(result.valid, false);
+    assert.ok(result.errors.some(error => error.includes(field)), result.errors.join('; '));
+  }
+  assert.equal(validate(draft).valid, true);
+  const bare = write(root, 'stories/novel/untitled/manuscript.md', '# Untitled\n');
+  assert.equal(validateFile(bare).valid, false);
+  for (const kind of ['short_story', 'novel', 'novella', 'screenplay']) {
+    reject({ ...draft, canon_tier: undefined, metadata: { ...draft.metadata, canon_tier: 'draft' } }, 'canon_tier', kind);
+  }
+  reject({ ...draft, canon_tier: 'unknown' }, 'canon_tier');
+  reject({ ...draft, status: 'canonical' }, 'status');
+  reject({ ...draft, metadata: { status: 'canonical' } }, 'metadata.status');
+  reject({ ...draft, retrieval_role: 'authoritative' }, 'retrieval_role');
+  reject({ ...draft, retrieval_role: undefined }, 'retrieval_role');
+  reject({ ...draft, events: [{ canon_tier: 'primary_canon' }] }, 'events[0].canon_tier');
+  const work = manuscriptFields('working_canon');
+  assert.equal(validate(work).valid, true);
+  reject({ ...work, retrieval_role: draft.retrieval_role }, 'retrieval_role');
+});
+
+withFixture(root => {
   const malformed = write(root, 'optional.md', '---\ntitle: Optional\nreferences: [unterminated\n---\n');
   const parsed = validateFile(malformed, null, { required: false });
   assert.strictEqual(parsed.valid, false, 'malformed optional YAML must fail');

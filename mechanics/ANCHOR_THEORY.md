@@ -39,7 +39,7 @@ tests:
 metadata:
   status: canonical
   created: '2025-12-11T00:55:01.579Z'
-  modified: '2025-12-11T00:55:01.579Z'
+  modified: '2026-12-28T14:05:48.871Z'
 ---
 
 ```yaml
@@ -74,6 +74,21 @@ Corridor traversal erodes identity:
 - orientation warps  
 
 Anchors are mental knots tying the self to memory.
+
+---
+
+## 1.1 Anchor Count and Capacity
+
+**Count** is how many knots answer today. **Capacity** is the most knots a
+person can hold at once. Training can establish new knots up to that limit.
+
+Each burn takes one answering knot and permanently lowers capacity by one.
+A pilot who burns a classroom smell and a pilot who burns a core relationship
+each lose one place. They may come out of the corridor in very different states.
+
+People can still learn, love and form new memories. A new memory can become
+a knot if the person had capacity to spare before the burn. Neither training
+nor borrowed memory can raise the limit or restore the burned experience.
 
 ---
 
@@ -131,7 +146,9 @@ Pilots continuously test themselves:
 - note distortions  
 - report decay to chief archivists  
 
-This is required before and after each run.
+This is required before and after each run. An audit alone cannot reveal how
+much unused capacity a pilot has. Keep a record of each burn even when the
+pilot renumbers the surviving knots.
 
 ---
 

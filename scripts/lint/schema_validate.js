@@ -4,6 +4,8 @@ const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
 const Ajv = require('ajv');
+const { manuscriptErrors } = require('../lib/canon_policy');
+const { requiresResolvedEvents, missingEventList, EVENT_LIST_MESSAGE } = require('../lib/timeline_policy');
 const addFormats = require('ajv-formats');
 const ajv = new Ajv({ allErrors: true, strict: false });
 addFormats(ajv);
@@ -104,6 +106,7 @@ function selectSchema(filePath, schemaName, data) {
 
 // Function to validate YAML frontmatter against schema
 function validateFile(filePath, schemaName, options = {}) {
+  const manuscript = path.basename(filePath).toLowerCase() === 'manuscript.md';
   const required = Boolean(options.required);
 
   try {
@@ -118,7 +121,7 @@ function validateFile(filePath, schemaName, options = {}) {
         data = yaml.load(content) || {};
       } else {
         const message = 'Missing YAML frontmatter';
-        if (required) {
+        if (manuscript || required) {
           return { valid: false, errors: [message] };
         }
         return { valid: true, skipped: true, warnings: [`Skipped: ${message}`] };
@@ -128,9 +131,16 @@ function validateFile(filePath, schemaName, options = {}) {
       data = yaml.load(yamlContent) || {};
     }
 
+    // Legacy long works and samples may have no type-specific schema.
+    // Apply the manuscript gate before any optional schema skip.
+    if (manuscript) {
+      const errors = manuscriptErrors(data);
+      if (errors.length) return { valid: false, errors };
+    }
     const schemaToUse = selectSchema(filePath, schemaName, data);
 
     if (!schemaToUse) {
+      if (manuscript && !required) return { valid: true, warnings: ['Checked manuscript canon fields only'] };
       const message = `No schema found for type: ${data.type || schemaName || 'unknown'}`;
       if (required) {
         return { valid: false, errors: [message] };
@@ -163,6 +173,10 @@ function validateFile(filePath, schemaName, options = {}) {
         } else {
           requiredFieldErrors.push('Missing required field: tags');
         }
+      }
+      if (isStrictStory && missingEventList(data)) {
+        const findings = requiresResolvedEvents(data) ? requiredFieldErrors : warnings;
+        findings.push(EVENT_LIST_MESSAGE);
       }
       if (isStrictStory && !data.contract_version) {
         requiredFieldErrors.push('Missing required field: contract_version');

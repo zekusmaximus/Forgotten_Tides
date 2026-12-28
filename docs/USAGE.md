@@ -242,9 +242,14 @@ Without tiles the viewer still draws its overlays on a plain background. See
 
 Compile primary-canon story manuscripts into a single Markdown source and an ePub. The
 selection follows each manuscript's `canon_tier: primary_canon` frontmatter.
-Manuscript
-scene references are expanded once, in place; scene files that are not referenced
-are omitted. Outlines, notes, backups, and work directories marked `TEST`,
+The ordered works in
+`data/publication/canon.json` must match the primary-canon inventory. For
+scene-based works the approval record pins scene IDs, filenames, order and
+revisions. Check both the manuscript list and the files when approving a cut
+or addition. Unlisted scene files, duplicate references, missing files, mixed
+approval states and unreviewed revisions stop assembly. Draft publications
+can still select drafts explicitly. Submit new canon entries with promotions.
+Outlines, notes, backups, and work directories marked `TEST`,
 `SAMPLE`, or `SANDBOX` are excluded. Requires Node.js,
 installed npm dependencies, and Pandoc.
 
@@ -255,6 +260,13 @@ scripts/compile_stories.sh
 **Output:**
 - `out/compiled/forgotten_tides_stories.md`
 - `out/compiled/forgotten_tides_stories.epub`
+
+Run `npm run publication:check` to validate the entire canon, including direct
+edits to scene files. Run `npm run publication:proof` with Pandoc to check
+rendered titles, scene breaks and the section and paragraph counts for
+*The Archivist's Wake*. Review intentional changes to these counts in the
+rendered work before updating its `proof` entry. The compiler formats Wake's
+original lines as paragraphs and headings, preserving source line references.
 
 ## Publication Compilation
 
@@ -282,7 +294,8 @@ assembling:
 ```bash
 npm run publication:plan -- --manifest data/publication/issue_01.json
 mkdir -p out/compiled
-npm run publication:assemble -- --manifest data/publication/issue_01.json > out/compiled/issue_01.md
+npm run publication:proof -- --manifest data/publication/issue_01.json
+npm run --silent publication:assemble -- --manifest data/publication/issue_01.json > out/compiled/issue_01.md
 ```
 
 The second command writes the selected manuscripts and referenced scenes as
@@ -411,6 +424,13 @@ npm run lint:refs
 - Canonical dependencies
 - Memory corridor connections
 
+### Story dependencies and bible citations
+
+Both checks follow each `type: story` manuscript and the scenes it declares through `scenes`, `include` or inline scene directives. A missing or unsafe scene path fails validation.
+
+- `npm run lint:refs` checks `references.stories` and `references.events` in primary-canon works. A declared scene inherits the manuscript's tier. A story prerequisite must be primary canon. An event prerequisite must be primary canon and trace back to a primary manuscript or the approved story bible. A mention in `cross_refs` still needs a valid ID.
+- `npm run lint:redline` checks locked IDs in frontmatter and names and phrases in the prose. Cite the bible once in `bible_refs` or `continuity_notes` in the manuscript. Each finding gives the source file, first matching line and owning manuscript. An uncited locked ID always fails. Prose alone fails in primary and working canon and warns elsewhere. The originating work is exempt.
+
 ## Validation Coverage
 
 The short-story PR gate is `npm run validate:ci`. It rebuilds generated canon artifacts, checks the tracked outputs for drift, runs lint and continuity checks, and executes the same smoke/policy tests used by CI.
@@ -418,6 +438,10 @@ The short-story PR gate is `npm run validate:ci`. It rebuilds generated canon ar
 `npm run lint:schema` is strict for short-story manuscripts and canonical entity roots. It reports skips and warnings for out-of-scope development material such as novel, novella, screenplay, notes, and unschematized YAML, but those optional skips do not satisfy or weaken the short-story gate.
 
 Continuity and timeline checks recursively scan story markdown and write reports to `out/reports/continuity.json` and `out/reports/timeline_variance.json`.
+
+Run `npm run check:timeline` to check `before` and `after` links across manuscripts, the shared timeline and the story bible. A draft gets a warning for a missing target or a missing manuscript `events` list when `timeline.chronology` has three or more entries. Resolve these warnings before promotion to `working_canon` or `primary_canon`. Both dry runs and actual promotions check the proposed files before writing. Cycles fail at every tier, even for undated events. The report prints the IDs in order.
+
+A manuscript can define an event locally. Add it to `data/timeline/events.yaml` when it becomes shared canon. The promotion checklist lists local IDs for that editorial decision.
 
 ```bash
 npm run validate:ci
@@ -646,17 +670,34 @@ Use a real scene ID from `npm run scenes:list -- --work "First Corridor"` in pla
 of `SCENE_ABC123`.
 
 ### `replace_scene`
-Replaces existing scene content while maintaining structure.
 
-**Example:**
-```bash
-node scripts/prompt/orchestrate.js 'replace the scene "Existing Scene" in "First Corridor"' < revision.md
+For drafts, use a unique title or ID. Draft backups live in the work's
+`.backups/scenes/` directory. If a title matches multiple scenes, use the ID.
+
+Approved scenes require an explicit revision check. Inspect the scene and
+review the file at the returned path before preparing a replacement. In
+PowerShell, use the work directory name and exact scene ID.
+
+```powershell
+$work = "NOVELLA_THE_DOCTRINE_OF_EMPTY_STARS"
+$scene = "scene_the_doctrine_empty_stars_001"
+node scripts/prompt/authoring.js --intent inspect_scene --work $work --scene $scene
 ```
 
-**Output:**
-- Updates existing scene file
-- Preserves scene frontmatter and writes a backup under the work's `.backups/scenes/` directory
-- Preserves manuscript include order
+After reviewing the current text, supply the returned revision and a file
+containing only the new scene body. The following command writes the change.
+
+```powershell
+node scripts/prompt/authoring.js --intent replace_scene --work $work --scene $scene --expected-revision REVIEWED_HASH --unlock-primary --body_file revision.md
+```
+
+A stale revision stops the write. The result gives the new revision and the
+path to the prior Markdown in `scene-history/<work>/`. Keep that copy in Git.
+To undo the edit, copy its contents back to the reported scene path. For a
+deliberate revision, review the full diff and update only that scene's
+`revision` in `data/publication/canon.json` after approval. Use `inspect_scene`
+to obtain the revision after a direct edit. Revisions cover the full file
+with CRLF normalized to LF. Run `npm run publication:check` again.
 
 ### `save_notes`
 Saves general notes and ideas for future reference.
@@ -696,7 +737,7 @@ scenes:
     file: scenes/SCENE_EXAMPLE.md
 ```
 
-Older manuscripts can contain string scene entries or `<!-- include: scenes/SCENE_EXAMPLE.md -->` comments. The scene indexer and compiler read these forms. New authoring writes scene objects and preserves the manuscript body when it updates the list. Replaced scenes are backed up under the work's `.backups/scenes/` directory, outside the live scene list.
+Older manuscripts can contain string scene entries or `<!-- include: scenes/SCENE_EXAMPLE.md -->` comments. The scene indexer and compiler read these forms. New authoring writes scene objects and preserves the manuscript body when it updates the list. Draft replacements use `.backups/scenes/` and approved replacements use `scene-history/`.
 
 ## Context builder
 

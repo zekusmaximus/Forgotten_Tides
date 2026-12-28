@@ -23,7 +23,7 @@ terms:
 
   - id: term-0002
     term: Anchor Burn
-    definition: Permanent loss of an anchor due to memory-drive operation.
+    definition: Permanent loss of an anchor and the experience it held. Each burn also permanently lowers the maximum number of knots the person can hold by one.
     category: Memory Physics
     related_terms:
       - term-0001  # Anchor
@@ -241,7 +241,7 @@ terms:
 
   - id: term-0021
     term: Light-Bequest
-    definition: A memory stone set aside as an inheritance for a later family hearer. The category includes ordinary personal-memory pledges held for licensed draw. During the Tessarine breach, one pledged light-bequest was spent into a civic silo. In story-0004, Yenu's particular missed-generation stone holds her grandmother's memory and a hearer-shaped second register. Yenu reports her grandfather's warning that it would be unstable in a drive and dangerous to burn. Her intended hearing closes that carrier; the same behavior is not established as a general rule for other stones.
+    definition: A memory stone set aside as an inheritance for a later family hearer. The category includes ordinary personal-memory pledges held for licensed draw. During the Tessarine breach, two pledged light-bequests were spent into the Second Sleeve silo. In story-0004, Yenu's particular missed-generation stone holds her grandmother's memory and a hearer-shaped second register. Yenu reports her grandfather's warning that it would be unstable in a drive and dangerous to burn. Her intended hearing closes that carrier; the same behavior is not established as a general rule for other stones.
     category: Memory Types
     related_terms:
       - term-0014  # Memory Stone
@@ -250,7 +250,7 @@ terms:
     first_appearance: The Reliquarist's Doubt
     # Broad category and licensed draw: story-0008, manuscript.md:146-148.
     # Local stone and warning: stories/short_story/the_light_inheritance/manuscript.md:338,366-374,520,564.
-    # Civic expenditure: stories/short_story/spend_what_you_can_afford/manuscript.md:680-689.
+    # Civic expenditure: stories/short_story/spend_what_you_can_afford/manuscript.md:685-706.
     # Approval scope: docs/reviews/STORY_0004_REVIEW_2026_10_28.md (October 29 linked-entry review).
     canonical_source: stories/short_story/the_reliquarists_doubt/manuscript.md
     status: canonical

@@ -12,7 +12,7 @@ function write(root, relativePath, content) {
 }
 
 function entity(id) {
-  return `---\nid: ${id}\ntype: character\nname: Fixture\n---\n\n# Fixture\n`;
+  return `---\nid: ${id}\ntype: character\nmetadata: {status: speculative}\nname: Fixture\n---\n\n# Fixture\n`;
 }
 
 async function withFixture(test) {
@@ -36,6 +36,19 @@ function assertNoArtifacts(root) {
 }
 
 async function main() {
+  await withFixture(async root => {
+    write(root, 'factions/Uncited.md',
+      '---\nid: fact-9921\ntype: faction\nmetadata: {status: canonical}\n---\n');
+    for (const dryRun of [true, false]) {
+      await assert.rejects(buildLinkMap({ repoRoot: root, dryRun }), /primary profile fact-9921/);
+      assertNoArtifacts(root);
+    }
+    write(root, 'stories/short_story/Source/manuscript.md',
+      '---\nid: story-9921\ntype: story\ncanon_tier: primary_canon\nreferences:\n  factions: [fact-9921]\n---\n');
+    const result = await buildLinkMap({ repoRoot: root, dryRun: true });
+    assert.strictEqual(result.entityCount, 2);
+    assertNoArtifacts(root);
+  });
   await withFixture(async root => {
     write(root, 'characters/One.md', entity('char-0001'));
     write(root, 'characters/Two.md', entity('char-0001'));

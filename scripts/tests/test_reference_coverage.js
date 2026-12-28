@@ -26,8 +26,8 @@ function run(root, args = []) {
 function fixture(check) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'ft-reference-coverage-'));
   try {
-    write(root, 'characters/Existing.md', '---\nid: char-0001\n---\n');
-    write(root, 'atlas/Existing.md', '---\nid: loc-0001\n---\n');
+    write(root, 'characters/Existing.md', '---\nid: char-0001\nmetadata: {status: speculative}\n---\n');
+    write(root, 'atlas/Existing.md', '---\nid: loc-0001\nmetadata: {status: speculative}\n---\n');
     write(root, 'stories/novel/NOVEL/scenes/Scene.md',
       '---\nid: scene_novel\nreferences:\n  characters: [char-9999]\n---\n');
     write(root, 'stories/screenplay/SCREENPLAY/scenes/Scene.md',
@@ -57,8 +57,8 @@ fixture(root => {
 });
 
 fixture(root => {
-  write(root, 'characters/Other.md', '---\nid: char-9999\n---\n');
-  write(root, 'atlas/Other.md', '---\nid: loc-9999\n---\n');
+  write(root, 'characters/Other.md', '---\nid: char-9999\nmetadata: {status: speculative}\n---\n');
+  write(root, 'atlas/Other.md', '---\nid: loc-9999\nmetadata: {status: speculative}\n---\n');
   write(root, 'data/lexicon/terms.yaml',
     'terms:\n  - id: term-0001\n    related_terms: [term-9999]\n  - id: term-9999\n    related_terms: [term-0001]\n');
   const report = analyzeReferences(root);
@@ -166,5 +166,77 @@ fixture(root => {
     fs.rmSync(root, { recursive: true, force: true });
   }
 }
+
+fixture(root => {
+  const owner = 'stories/novella/WORK/';
+  const header = '---\nid: story-0006\ntype: story\ncanon_tier: primary_canon\n' +
+    'scenes: [{ file: scenes/First.md }]\n';
+  const refs = 'references:\n  stories: [story-0002]\n  events: [event-0001, event-0002]\n';
+  write(root, 'stories/novel/OTHER/manuscript.md', '---\nid: story-0002\ntype: story\ncanon_tier: draft\n---\n');
+  write(root, 'data/timeline/events.yaml',
+    'events:\n  - id: event-0001\n    canon_tier: draft\n' +
+    '  - id: event-0002\n    canon_tier: primary_canon\n    source: stories/novel/OTHER/manuscript.md\n');
+  write(root, owner + 'manuscript.md', header + refs + '---\n<!-- scene: Second -->\n');
+  const scene = '---\ntype: scene\ncanon_tier: draft\n' + refs + '---\n';
+  for (const name of ['First', 'Second', 'Unused']) write(root, owner + 'scenes/' + name + '.md', scene);
+  const dependencies = () => analyzeReferences(root).failures.filter(f => f.includes('depends on'));
+  const failures = dependencies();
+  assert.equal(failures.length, 9);
+  for (const file of ['manuscript.md', 'scenes/First.md', 'scenes/Second.md']) {
+    const hits = failures.filter(f => f.startsWith(owner + file + ':'));
+    assert(hits.some(f => f.includes('non-primary story story-0002')));
+    assert(hits.some(f => f.includes('non-primary event event-0001')));
+    assert(hits.some(f => f.includes('source story story-0002 is draft')));
+  }
+  write(root, owner + 'manuscript.md', header.replace('primary_canon', 'draft') + refs + '---\n');
+  assert.deepEqual(dependencies(), []);
+  write(root, owner + 'manuscript.md', header + 'cross_refs:\n  stories: [story-0002]\n---\n');
+  write(root, owner + 'scenes/First.md', '---\ncross_refs:\n  stories: [story-0002]\n---\n');
+  assert.deepEqual(dependencies(), [], 'a mention alone is allowed');
+  write(root, owner + 'manuscript.md', header.replace('First.md', 'Missing.md') + '---\n');
+  assert.throws(() => analyzeReferences(root), /Missing.md/);
+});
+
+fixture(root => {
+  const file = 'characters/New.md';
+  const profile = '---\nid: char-0042\ntype: character\nmetadata:\n  status: canonical\n---\nSupported detail.\n';
+  const work = 'stories/novella/CITED/';
+  const source = '---\nid: story-0012\ntype: story\ncanon_tier: primary_canon\n';
+  const failed = () => analyzeReferences(root).failures.filter(message => message.startsWith(file));
+  write(root, file, profile);
+  assert.match(failed()[0], /char-0042.*no reference/);
+  write(root, work + 'manuscript.md', source.replace('primary_canon', 'draft') +
+    'cross_refs:\n  characters: [char-0042]\n---\n');
+  write(root, work + 'scenes/Unused.md', '---\ncanon_tier: primary_canon\nreferences:\n  characters: [char-0042]\n---\n');
+  assert.equal(failed().length, 1, 'a draft and an orphan scene cannot establish provenance');
+  write(root, work + 'manuscript.md', source + 'scenes: [Unused]\n---\n');
+  assert.deepEqual(failed(), []);
+  write(root, work + 'manuscript.md', source + 'cross_refs:\n  characters: [CHAR-0042]\n---\n');
+  assert.deepEqual(failed(), []);
+  write(root, work + 'manuscript.md', source + '---\n');
+  write(root, file, profile.replace('canonical', 'speculative'));
+  assert.deepEqual(failed(), []);
+  write(root, file, profile.replace('canonical', 'speculative').replace('type: character', 'type: character\ncanon_tier: primary_canon'));
+  assert.equal(failed().length, 1, 'an explicit tier cannot bypass the source gate');
+
+  const { revision } = require('../lib/scene_safety');
+  const sourceFile = 'mechanics/Fixture.md';
+  write(root, sourceFile, '# Rules\n## First rule\nApproved passage.\n');
+  const record = [
+    '- id: char-0042', '  profile: ' + file, '  source: ' + sourceFile, "  heading: '## First rule'",
+    '  scope: Navigation only', '  revision: ' + revision(profile)
+  ].join('\n');
+  const register = 'data/governance/profile_sources.yaml';
+  write(root, file, profile.replace(/\n/g, '\r\n'));
+  write(root, register, record);
+  assert.deepEqual(failed(), [], 'the exact approved revision also passes on Windows');
+  write(root, file, profile + 'Another claim.\n');
+  assert.match(failed()[0], /changed since/);
+  write(root, register, record.replace('Navigation only', "''"));
+  assert.throws(() => analyzeReferences(root), /invalid or duplicate/);
+  write(root, register, record);
+  write(root, sourceFile, '# Source removed\n');
+  assert.throws(() => analyzeReferences(root), /missing source or heading/);
+});
 
 console.log('Reference coverage includes novel, screenplay, and lexicon terms.');

@@ -7,17 +7,20 @@ Precise, restrained, consequence-driven prose that treats **memory as gravity** 
 ---
 
 ## 1) Narrative Voice & Tone (Fiction)
-- **Voice:** Lyrical but technical; clean lines; subtext > exposition.
-- **Mood:** Elegiac, intimate, morally weighty.
-- **Distance:** Close-limited POV (when possible). Report only what a trained observer would notice.
+- **Voice:** What would this narrator notice first on a bad day at work? Who are they telling, and what
+  would embarrass them to say out loud? Let their trade, temperament, and listener set the rhythm.
+- **Mood:** A precise account can be funny, tender, angry, or elegiac. Let the cost survive the telling.
+- **Distance:** Choose how close the reader is to the speaker. A speaker can miss what the reader sees.
+  Keep track of what each can know.
 - **Humor:** Welcome when it belongs to a character or a narrator and the cost stays real. A dry person inside a
   grave world is in register (stories 0020 and 0014). Do not make the cost itself the joke.
 - **Tension:** Derives from tradeoffs—what must be spent to hold reality together.
 
 ### Do
-- “He checked the knot. It did not answer.” One short pair, at the moment the loss lands.
-- “She could still list what her grandfather had said about the spine. She could not hear him say it.” A full
-  sentence carrying a cost in plain words. Most of a page should read like this one.
+- Read a paragraph aloud in another character's voice. Where would they interrupt, get more exact, or
+  leave something out? Give the narrator that much latitude.
+- Try a clipped line, a long sentence, or plain speech where each suits the speaker. The examples in
+  section 14 are options.
 
 ### Don’t
 - “The corridor was crazy and everyone panicked!!!”
@@ -26,7 +29,7 @@ Precise, restrained, consequence-driven prose that treats **memory as gravity** 
 
 ## 2) Diction & Syntax
 - Nouns > adjectives. Verbs that imply physics (“bind,” “shear,” “ravel,” “thicken,” “drift”).
-- Short declarative cores; periodic sentences sparingly for emphasis.
+- Let sentence length follow the speaker's attention. A careful excuse can take a whole breath.
 - Fragments are emphasis, not a default rhythm. Section 15 sets the limits.
 - Metaphors: physical and mechanical; avoid mystical vagueness.
 
@@ -41,15 +44,17 @@ Precise, restrained, consequence-driven prose that treats **memory as gravity** 
 
 ## 4) Exposition & World Info
 - Show procedures and effects; avoid infodumps.
-- One concrete, sensory sign of metaphysics per scene (e.g., hand slipping from solidity).
+- When the physics matters, show what changes under a hand, a foot, or a familiar tool.
 - If a reader needs a rule, give **one** clean sentence and move on.
 
 ---
 
 ## 5) Dialogue
-- Tight, purposeful. Subtext carries emotion.
+- What does each speaker need from the other? A long answer can be a way of keeping someone at the door.
 - Technical talk should be specific and understated (no techno-babble).
-- Use beats that reflect **coherence checks** (anchor recitations, audits, reliquary tuning).
+- Give a pause or gesture a job. Who has to wait for an answer? What do they do if it never comes?
+- Anchor recitations, audits, and tuning are optional. Once we know a check, let routine answers go by
+  quickly. Give space to the hesitation, skipped prompt, or refusal of help that changes the scene.
 
 ---
 
@@ -119,19 +124,26 @@ Precise, restrained, consequence-driven prose that treats **memory as gravity** 
 
 ## 13) Quick Tone Checklist (before PR)
 - [ ] Cost is visible on-page.
-- [ ] One physicalized sign of coherence/decay.
+- [ ] Where coherence changes, the reader can feel the physical consequence.
 - [ ] No new metaphysics introduced.
-- [ ] Dialogue minimal, purposeful, subtextual.
+- [ ] The voice belongs to the speaker. A repeated check changes what someone knows or does.
 - [ ] Ending changes state (stakes, identity, or structure).
 - [ ] Pattern limits in section 15 checked by counting, not by feel.
-- [ ] Protagonist, climax, and final image differ from the last few stories (section 16).
+- [ ] Compared the story with recent work (section 16). Each returning image earns its place.
 
 ---
 
 ## 14) Micro Examples
 
-**Good:**  
+These are illustrations. Use the point of view to decide whether the reader needs a count at all.
+
+**A pilot doing the arithmetic**
 > The ring cooled against her scalp. She counted the knots. Fifteen answered.
+
+**A listener who knows the routine**
+> He got as far as the name of his ship. His daughter put her coat back on.
+
+What does the daughter expect to do now? If the scene has already answered that, the coat can carry the pause.
 
 **Bad:**  
 > The device activated and a lot of crazy stuff happened that can’t be explained here.
@@ -172,8 +184,12 @@ an accurate entry; they pay with one memory or their standing; the last image is
 - Do not use that shape again unless the story breaks it on purpose and you can say how.
 - Vary at least three of these against the five most recent stories: occupation, age or body, what is wanted, who
   opposes it, the act at the climax, the kind of cost, the final image.
-- A named antagonist who wants something concrete is stronger than a reasonable voice on a comm line.
-- Climaxes other than writing or signing: a refusal in person, a theft, a birth, a rescue that half works, a
-  betrayal, a journey finished by the wrong person.
+- Let the reader see what the opposition controls. A neighbor with the only spare key can turn the story
+  by keeping it in her pocket. What does she stand to lose if she hands it over?
+- **Signing or filing.** What can someone else no longer do once the ink dries? In *The Doctrine of Empty
+  Stars*, the captain signs across the ends of the lines. Command has no room to add another order.
+  If the document only explains a decision, look for the moment someone acts on it.
+- **Returning images.** Compare the two uses. Who handles the object, what does it mean to them, and what
+  can they do with it now? A change of hands can turn a familiar image into a new choice.
 - Before naming a character or place, search `characters/`, `atlas/`, and the manuscripts. Avoid new surnames in
   V, new names one letter from an existing name, and any name already used for something else.

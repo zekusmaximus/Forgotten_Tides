@@ -65,6 +65,14 @@ test('passes shell metacharacters literally when they are part of an existing wo
   assert.strictEqual(fs.existsSync(path.join(root, 'SHOULD_NOT_EXIST')), false);
 }));
 
+test('checks the manuscript tier before running scene checks when a manuscript exists', () => fixture(root => {
+  const file = path.join(root, 'stories', 'screenplay', 'SAFE_WORK', 'manuscript.md');
+  fs.writeFileSync(file, '---\nstatus: draft\n---\nText.\n');
+  let ran = false;
+  assert.throws(() => validateWork({ root, work: 'SAFE_WORK', execute: () => { ran = true; } }), /canon_tier/);
+  assert.strictEqual(ran, false);
+}));
+
 test('rejects traversal and missing work before running checks', () => fixture(root => {
   const marker = path.join(root, 'SHOULD_NOT_EXIST');
   let ran = false;

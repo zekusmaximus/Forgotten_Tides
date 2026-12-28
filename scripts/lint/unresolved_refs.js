@@ -3,6 +3,9 @@
 const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
+const { inferCanonTier } = require('../lib/canon_policy');
+const { PROFILE_ROOTS, profileSourceFailures } = require('../lib/profile_sources');
+const { isStoryManuscript, storySceneFiles } = require('../lib/story_scenes');
 
 const ROOT_DIR = path.join(__dirname, '../..');
 const SOURCE_ROOTS = [
@@ -10,10 +13,7 @@ const SOURCE_ROOTS = [
   'factions',
   'atlas',
   'mechanics',
-  'stories/short_story',
-  'stories/novella',
-  'stories/novel',
-  'stories/screenplay',
+  'stories',
   'lore'
 ];
 
@@ -78,9 +78,7 @@ function walkFiles(dir, out = []) {
   return out;
 }
 
-function parseStructuredFile(filePath) {
-  const content = fs.readFileSync(filePath, 'utf8');
-
+function parseStructuredFile(filePath, content = fs.readFileSync(filePath, 'utf8')) {
   if (filePath.endsWith('.yaml') || filePath.endsWith('.yml')) {
     return yaml.load(content) || {};
   }
@@ -188,21 +186,34 @@ function buildIdIndex(rootDir = ROOT_DIR) {
   const index = emptyIndex();
   const storyTiers = new Map();
   const storiesByPath = new Map();
+  const primaryFiles = new Set();
+  const profiles = new Map();
 
   for (const root of SOURCE_ROOTS) {
     const files = walkFiles(path.join(rootDir, root));
     for (const filePath of files) {
       try {
-        const data = parseStructuredFile(filePath);
+        const content = fs.readFileSync(filePath, 'utf8');
+        const data = parseStructuredFile(filePath, content);
         if (data && data.id) addId(index, data.id);
-        if (data && bucketForId(data.id) === 'stories' && data.type === 'story' &&
-            path.basename(filePath).toLowerCase() === 'manuscript.md') {
+        const sourcePath = relativePath(filePath, rootDir);
+        if (PROFILE_ROOTS.has(root) && data?.id && inferCanonTier(data, sourcePath) === 'primary_canon') {
+          profiles.set(sourcePath, data.id.trim().toLowerCase());
+        }
+        if (root !== 'stories' || !isStoryManuscript(filePath, data)) continue;
+
+        const tier = data.canon_tier || 'draft';
+        if (bucketForId(data.id) === 'stories') {
           const id = data.id.trim().toLowerCase();
-          const tier = data.canon_tier || 'draft';
-          const sourcePath = relativePath(filePath, rootDir);
           if (storyTiers.has(id)) throw new Error(`duplicate story ID: ${id}`);
           storyTiers.set(id, tier);
           storiesByPath.set(sourcePath, { id, tier });
+        }
+        // A scene inherits its owner's dependency rules, even if it claims to be a draft.
+        const scenes = storySceneFiles(rootDir, filePath, data, content);
+        if (tier === 'primary_canon') {
+          primaryFiles.add(sourcePath);
+          for (const scene of scenes) primaryFiles.add(relativePath(scene, rootDir));
         }
       } catch (error) {
         throw new Error(`${relativePath(filePath, rootDir)}: ${error.message}`);
@@ -212,7 +223,7 @@ function buildIdIndex(rootDir = ROOT_DIR) {
 
   const terms = indexLexiconTerms(index, rootDir);
   const events = indexTimelineEvents(index, rootDir);
-  return { index, terms, events, storyTiers, storiesByPath };
+  return { index, terms, events, storyTiers, storiesByPath, primaryFiles, profiles };
 }
 
 function approvedEventSource(source, storiesByPath, rootDir) {
@@ -259,9 +270,8 @@ function checkReferencesInFile(filePath, index, rootDir = ROOT_DIR, context = {}
   }
 
   const sourcePath = relativePath(filePath, rootDir);
-  if (sourcePath.startsWith('stories/short_story/') &&
-      path.posix.basename(sourcePath).toLowerCase() === 'manuscript.md' &&
-      data.canon_tier === 'primary_canon') {
+  if (context.primaryFiles?.has(sourcePath) ||
+      (isStoryManuscript(filePath, data) && data.canon_tier === 'primary_canon')) {
     const { storyTiers = new Map(), storiesByPath = new Map(), events = new Map() } = context;
     const storyRefs = Array.isArray(data.references?.stories) ? data.references.stories : [];
     const eventRefs = Array.isArray(data.references?.events) ? data.references.events : [];
@@ -292,16 +302,16 @@ function checkReferencesInFile(filePath, index, rootDir = ROOT_DIR, context = {}
 }
 
 function analyzeReferences(rootDir = ROOT_DIR) {
-  const { index, terms, events, storyTiers, storiesByPath } = buildIdIndex(rootDir);
-  const failures = [];
+  const context = buildIdIndex(rootDir);
+  const { index, terms, profiles, primaryFiles } = context;
+  const failures = profileSourceFailures(rootDir, profiles, primaryFiles);
   let filesChecked = 0;
 
   for (const root of SOURCE_ROOTS) {
     const files = walkFiles(path.join(rootDir, root));
     for (const filePath of files) {
       try {
-        const fileFailures = checkReferencesInFile(filePath, index, rootDir,
-          { events, storyTiers, storiesByPath });
+        const fileFailures = checkReferencesInFile(filePath, index, rootDir, context);
         filesChecked += 1;
         failures.push(...fileFailures);
       } catch (error) {

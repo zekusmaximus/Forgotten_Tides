@@ -84,3 +84,50 @@ console.log('Before relationships use local offsets and emit one finding per def
   assert.equal(localOnly.summary.timeline_span, null, 'local T0 values do not establish a global calendar span');
 }
 console.log('Absolute span checks do not multiply warnings or assign a cross-story T0 anchor.');
+
+{
+  const result = report();
+  const first = event('one', null, [{ type: 'after', target: 'two' }], 'one.md');
+  const second = event('two', null, [{ type: 'before', target: 'three' }], 'two.md');
+  const third = event('three', null, [{ type: 'before', target: 'two' }], 'data/timeline/events.yaml');
+  const manuscripts = [{ file: 'one.md', events: [first] }, { file: 'two.md', events: [second] }];
+  checkTimelineConsistency([third, first], manuscripts, result);
+  assert.deepEqual(result.issues.hard.map(item => item.cycle), [['two', 'three', 'two']]);
+  third.relationships = [{ type: 'before', target: 'one' }];
+  const converging = report();
+  checkTimelineConsistency([third], manuscripts, converging);
+  assert.deepEqual(converging.issues, { hard: [], soft: [] });
+
+  const loop = report();
+  checkTimelineConsistency([event('self', null, [{ type: 'after', target: 'self' }])], [], loop);
+  assert.deepEqual(loop.issues.hard[0].cycle, ['self', 'self']);
+}
+console.log('Undated draft cycles fail across sources, including self-references.');
+
+{
+  const first = event('left', 'T0+2h', [{ type: 'before', target: 'right' }], 'left.md');
+  const second = event('right', 'T0+1h', [], 'right.md');
+  const local = report();
+  checkTimelineConsistency([], [{ file: 'left.md', events: [first] }, { file: 'right.md', events: [second] }], local);
+  assert.deepEqual(local.issues, { hard: [], soft: [] });
+  const absolute = report();
+  const later = event('left', '2450-01-02', first.relationships, 'left.md');
+  const earlier = event('right', '2450-01-01', [], 'right.md');
+  checkTimelineConsistency([later, earlier], [], absolute);
+  assert.equal(absolute.issues.hard.length, 1);
+  assert.match(absolute.issues.hard[0].issue, /before right/);
+}
+console.log('Different stories share calendar dates and keep separate local clocks.');
+
+{
+  const unresolved = event('here', null, [{ type: 'after', target: 'there' }], 'work.md');
+  const story = { file: 'work.md', events: [unresolved] };
+  for (const tier of ['draft', 'working_canon', 'primary_canon']) {
+    const result = report();
+    checkTimelineConsistency([unresolved], [{ ...story, canon_tier: tier }], result);
+    assert.equal(result.issues.soft.length, tier === 'draft' ? 1 : 0);
+    assert.equal(result.issues.hard.length, tier === 'draft' ? 0 : 1);
+    assert.match([...result.issues.hard, ...result.issues.soft][0].issue, /here.*missing event there/);
+  }
+}
+console.log('Missing event targets are reported once at the owning manuscript tier.');

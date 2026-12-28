@@ -25,12 +25,14 @@ Use this as the opening message of a fresh session:
 > manuscript or entity file. Do not promote anything. Judge the compliance
 > gates yourself. For each story with no gate at FAIL, prepare the blind-read
 > packets and tell me how to start the two reader sessions. Report back with
-> the summary table, the gates at FAIL, each reader's ranking, and the
-> recommended promotion order.
+> any split verdicts first, with the disputed passage, both readings and the
+> question you need me to decide. Include the summary table, the gates at FAIL,
+> the rankings, separate collection choices and the recommended promotion order.
 
-Add "You are authorized to promote stories whose final recommendation is
-Promote" only if you want the agent to run the promotion checklist in section 9.
-Clean gates are not enough by themselves; see section 6.
+For an authorized review, replace "Do not promote anything" with "You may
+promote short stories whose final recommendation is Promote, except stories
+that split in either round." A split requires my decision on that version
+and my express authorization for that story (sections 6 and 9).
 
 ---
 
@@ -80,8 +82,8 @@ The agent must:
 - Treat tags, summaries, `continuity_notes`, and prior reviews as claims to
   verify, not findings. A `continuity_notes` entry that says "introduces no
   new metaphysics" is checked against the prose, not believed.
-- Write the report to `docs/reviews/`, which is tracked. `docs/reports/` and
-  `out/` are gitignored and anything written there is lost.
+- Write the report to `docs/reviews/`, which is tracked. Keep review evidence
+  with the decision. Generated reports under `out/` are ignored.
 
 The agent must not:
 
@@ -91,9 +93,9 @@ The agent must not:
   `metadata.status` unless the invoking message grants that authority.
 - Soften a gate at FAIL into a FIX. A red-line violation blocks promotion
   whatever else is true of the story.
-- Judge whether the story is good. That is the blind readers' part (section
-  5.2). Primary canon is a continuity commitment, not a prize, and this
-  agent's own liking for a story is not evidence.
+- Cast a deciding vote. Readers judge the fiction independently. The reviewer
+  locates the disputed passage and presents both readings to the author
+  (section 6).
 - Tell a blind reader which story is the candidate, what the read is for, or
   what result would promote it.
 
@@ -111,8 +113,8 @@ each consequence:
   every later story. Whatever it locks stays locked. `AGENT.md` section 6 asks
   whether a story "could coexist with The Archivist's Wake"; promotion asks
   whether every future story can coexist with this one.
-- Its entities should rise with it. A primary-canon story whose protagonist is
-  `speculative` leaves the Authoritative Canon view incoherent.
+- Approve each linked entity on its own evidence. A story can establish an
+  appearance without supporting every claim in the profile.
 - Anything it depends on must be at least as trustworthy. A story cannot be
   primary canon while a story or shared event it `references` for its premise
   remains a draft that might be revised away. An event-level reference locks
@@ -144,8 +146,8 @@ retrieved correctly, and worth locking.
      with another story. Do this before judging any other gate: story-0008 was
      promoted with a wrong date interval and a knot that was never on its list.
    - Count the tics in `docs/STYLE.md`, section 15, and report the numbers.
-   - Judge the seven gates in section 5.1, writing citations as you go.
-   - If any gate is at FAIL, say so in the first line of the card.
+   - Record tentative gate results as you go. Finalize all seven after the cross-story pass.
+   - Lead a failed card with the blocking gate and citation.
    - Check the frontmatter against `docs/schemas/story.schema.json` and the
      playbook: `contract_version`, `timeline`, `events` where the chronology
      has three or more entries, `continuity_notes`, `bible_refs` wherever a
@@ -160,26 +162,28 @@ retrieved correctly, and worth locking.
    between stories: the same entity described incompatibly, anchor counts that
    do not reconcile, timeline order that cannot hold, a mechanic used two ways.
    Record each in the contradiction register with both locations. Then search
-   for sameness. For each story name its nearest existing neighbor and compare
-   premise, opponent, climactic act, kind of cost, and final image. Grep for
-   shared aphorisms and devices. Four or more matches of five fails gate V; a
-   repeated signature line is a FIX under gate V with a proposed change.
-5. **Promotion order.** Produce an ordered list. A story appears only after
-   every story and event it depends on is approved, or in a bundle with
-   mutually dependent stories. Stories that depend on unapproved novel or
-   novella events cannot be promoted until that dependency is severed or the
-   event is independently approved; say which.
-6. **Report.** Write the report (section 8). Re-read it once for every claim
-   that lacks a citation and fix those before finishing.
+   for the existing story closest in its central choice and consequences.
+   Cite both decisions and who bears each cost. Check returning lines and
+   images in context (gate V). Use the same comparison to select the shared
+   comparator in section 5.2.
+5. **Dependencies.** Record the order of prerequisites. You can recommend
+   related drafts in the same review. Before executing a promotion, verify that
+   every required story and event is approved in the final tree. List blocked
+   items and the missing approval. For mutual dependencies, return the bundle
+   to the author for a joint decision before any write.
+6. **Blind reads.** Record the gates and manuscript version before dispatch.
+   Get two independent reads (section 5.2). On a split, send the section 6
+   question directly to the author as soon as both replies are in. Continue
+   other reviews while the decision is pending.
+7. **Report.** Complete the cards and report (section 8). Check each citation.
 
 ---
 
 ## 5. Compliance Gates and the Blind Read
 
-The review has two parts, and they answer different questions. The gates ask
-whether the story is safe to lock. This agent judges them, with citations. The
-blind read asks whether the story is good. This agent does not judge that;
-readers who do not know what they are reading for do.
+The reviewer checks whether future work can rely on the story. Each reader
+judges whether the story works on its own, then chooses what to include in
+this particular collection. Keep those answers separate.
 
 There is no total. Reports in `docs/reviews/` dated before December 27, 2026
 carry scores out of 70 from the previous rubric. Do not compare them with
@@ -212,7 +216,7 @@ report can be read beside a new one.
 | E Cross-canon coherence | Contradicts nothing in primary canon, mechanics, or lore; depends only on primary canon or on drafts this review also recommends; entity invariants agree with the prose. | Contradicts primary canon or a mechanics doc; depends on an unapproved event or wider outcome of the novel draft or an unpromoted novella; anchor counts or entity states conflict with entity files. |
 | F Repository hygiene | `npm run validate:ci` passes with the story's current frontmatter; `events` are present where required; entity files and lexicon terms exist for every reusable element; generated artifacts are consistent. | Hygiene faults are almost always FIX. Use FAIL only when `cross_refs` and `references` misdescribe the story so badly that the metadata must be rebuilt from the prose. |
 | L Verification ledger | Every row of the ledger in `agents/short_story_drafting_agent.md`, section 5, reconciles from the prose alone. | A row cannot be reconciled without changing an event. A row that reconciles by changing a number or a word is FIX. |
-| V Variety | Against its nearest existing story, at least two of these five differ: premise, opponent, climactic act, kind of cost, final image. No signature line or image is repeated from another story. | Four or more of the five match. A repeated line or image alone is FIX. |
+| V Variety | Compare the nearest story's decision and its consequence. Cite both passages. Show what differs in the available choice, who bears the cost or what becomes possible. A returning image can change hands or meaning. | The same choice produces the same result for the same reason and only a new premise would change that. An echo doing the same work that an isolated line edit can repair is FIX. |
 
 **Humor and gate C.** The author's position, stated on December 27, 2026, is
 that humor is not banned and that a contributor who does it well should use it.
@@ -221,12 +225,12 @@ Primary stories 0020 and 0014 are funny and lose nothing by it. What fails is
 a joke that makes the cost itself cheap.
 
 **Style counts.** Count the tics in `docs/STYLE.md`, section 15, and report the
-numbers. A count over its limit is a required wording fix. It does not fail a
-gate.
+numbers. Record an overage as a wording FIX under gate F. Check each fix on
+the final version before clearing it.
 
-A gate at FAIL is reported in the first line of the card.
+Give the blocking citation on the first line of a failed card.
 
-### 5.2 The blind ranked read
+### 5.2 Independent blind reads
 
 Run the read on the text as it stands, and only when no gate is at FAIL.
 
@@ -235,82 +239,131 @@ Run the read on the text as it stands, and only when no gate is at FAIL.
    repository, as `A.md` to `E.md` in shuffled order. One is the candidate. Add
    nothing: no IDs, tiers, dates, or notes. Keep the key in the report, not in
    the packet.
-2. **Comparators.** One comparator is the candidate's nearest existing story
-   from the cross-story pass. Draw the other three at random from the remaining
-   `primary_canon` short stories, leaving out any story the candidate
-   references or that references it, because a sequel gives the candidate away.
-   Do not choose by judgment. Record the command or method used for the draw.
-   For a novella, use the four longest eligible short stories and say in the
-   report that the lengths differ.
-3. **Readers.** Use two readers, each in a separate session started for this
-   purpose (section 10 explains why a subagent of the author's session will not
-   do). Give each a different random draw; the nearest story is in both. A
-   reader gets the packet directory and the prompt below, and nothing else: not
-   this file, not the repository, not the reason for the read, and not which
-   story is new.
-4. **Prompt.** Use these words.
+2. **Comparators.** Before dispatch, record the nearest story from section 4
+   and the eligible primary-canon shorts. Exclude a comparator that reveals the
+   candidate through a dependency, naming the passage and the reason. If that
+   excludes the nearest, record it and use the nearest eligible story for both
+   packets. Draw the other three at random per reader. Save the pool, exclusions,
+   seed or recorded draw, order and packet keys before either read. No rerolls.
+3. **Readers.** Start two independent sessions (section 10). Give each reader
+   only their packet and the prompt. Include the candidate and nearest eligible
+   comparison in both packets, with different draws for the three other slots.
+   If the pool is too small, report the shortage before dispatch.
 
-   > Here are five pieces of short fiction set in one shared universe, in files
-   > A to E. Read all five in full before you write anything. Then:
-   >
-   > 1. Rank the five from strongest to weakest as fiction, for a reader who has
-   >    read nothing else set in this universe.
-   > 2. For each, give its best passage and its most damaging problem, in two or
-   >    three sentences.
-   > 3. Say which one you would cut if a collection had room for only four, and
-   >    why.
-   > 4. Say which two are most alike, and what they share.
-   >
-   > Judge only what is on the page. Do not guess how or when any of them was
-   > written.
+   **Novellas.** Replace the five-story packet with the complete anonymous
+   novella in scene order for each of the two independent sessions. Use
+   questions 1 and 2 in the singular and point to the scene and paragraph.
+   Record the lack of an internal peer. Omit rankings and cuts for this form.
+4. **Prompt.** Give both readers the same instructions.
 
-5. **Record.** For each reader, record the full ranking with story IDs
-   restored, the candidate's rank, whether the candidate was the cut, whether
-   it was in the most-alike pair, and the reader's sentences on the candidate,
-   quoted in full.
+   > Read every file in full. Use its letter to identify it.
+   >
+   > 1. For each work, would you publish it on its own as it stands? Say
+   >    **Ready** or **Revise**. Cite the strongest passage. Which choice
+   >    carried the most weight, who paid, and did the ending earn that cost?
+   > 2. Give a scene heading or paragraph opening and quote up to fifteen
+   >    words for each verdict. For **Ready**, show where a difficult choice
+   >    convinced you. For **Revise**, show the first place you lost faith in
+   >    the story. What did you expect, and what changed your mind? For an
+   >    omission, quote the moment you needed the missing detail.
+   > 3. Rank the five as fiction for someone new to this universe.
+   > 4. A collection has room for four. Which one would you leave out and why?
+   >    Identify the two most alike, what they share and whether it affected your cut.
+   >    You can leave out a story you judged Ready.
+   >
+   > Judge only what is on the page. Do not guess how or when it was written.
+
+5. **Record.** Save each reply once in the blind-read record. Restore IDs after
+   both replies arrive. Never infer a verdict from a rank or cut. Ask the same
+   reader for any missing evidence across all affected files without naming
+   the candidate. Save the clarification. A clear split goes to the author
+   immediately, even if a citation is missing. Flag the gap. Locate a likely
+   passage yourself, label it as the reviewer's inference, and send the
+   reader's clarification when it arrives.
 6. **Never drop a read.** Report every read ever run on a text, including the
    ones that went badly. If a reply shows that the reader knew which story was
    the candidate or what the read was for, mark it "unblinded", do not count
    it, and replace it once.
-7. **Two rounds at most.** A text gets one round of two reads. If the story is
-   then revised, the revised text gets one more round, with new readers and a
-   new draw. After the second round the record goes to the author as it
-   stands. Do not run a third round to reach a result.
+7. **Two rounds at most.** Use two independent reads in round one. A revised
+   body may receive one further round with fresh readers under the same rules.
+   Send a split to the author in either round. Never seek a deciding vote.
 
 ---
 
 ## 6. Recommendation Bands
 
-The gates and the read set the band together. A good read cannot make up for a
-gate, and clean gates cannot make up for a poor read.
+Apply the first matching row. Use only independent Ready or Revise answers on
+the same version. Rank describes one packet. It cannot establish a story's
+percentile across the canon.
 
-| Recommendation | When |
-|----------------|------|
-| **Promote** | Every gate is PASS. Both readers rank the story in the top three of their five, and neither cuts it. |
-| **Promote after fixes** | No gate is at FAIL and at least one is at FIX, with the same read result as Promote. Ready once the listed fixes land. Fixes to frontmatter, entity files, or the lexicon need no new read. Fixes that change more than isolated lines of the manuscript count as a revision: run the second round. |
-| **Hold** | Any gate is at FAIL, or either reader ranks the story fourth or fifth, or either reader cuts it. Keep at draft and route to `agents/revision_agent.md` with the readers' stated problems. If the readers split, say so. |
-| **Hold, consider sandbox or deprecate** | Both readers rank the story last or both cut it, or a gate fails in a way that only a new premise would mend. Say why in one paragraph and name what, if anything, is worth salvaging into lore. |
+| Evidence | Recommendation |
+|----------|----------------|
+| Any gate at FAIL | **Hold**. Cite the blocking gate. Skip the blind read. If only a new premise could repair the breach, explain whether to consider sandbox or deprecation. |
+| Fewer than two valid verdicts and no FAIL | **Pending reads**. Identify the missing evidence. Apply the replacement and round limits in section 5.2. |
+| One Ready and one Revise, including cases with a FIX | **Split — author decision**. Send both readings and the disputed passage immediately. Await the author's decision. |
+| Both Revise | **Hold**. Cite each reader's specific problem. Recommend revision. If both say the premise itself fails, give their reasons for considering sandbox or deprecation. |
+| Both Ready and at least one FIX, no FAIL | **Promote after fixes**. Verify every fix against the final files. |
+| Both Ready and every gate PASS | **Promote**, subject to approved prerequisites and explicit authorization (section 9). |
 
-- **What the bar means.** Top three of five against a random draw from primary
-  canon means at least as good as the middle of what is already locked. The
-  bar is relative on purpose, and it rises as the canon improves.
-- **Order of work.** Finish and write down the gates before the readers
-  report. Do not revisit a gate result after seeing a ranking.
-- **No target.** No reader is told a threshold, and this agent does not revise
-  toward one. The two-round limit in section 5.2 replaces the earlier practice
-  of rescoring with new readers until a total was reached.
-- **Scope.** The band limits this agent's recommendation. The author can
-  decide otherwise, and stories that are already `primary_canon` are not
-  reopened by it.
+### 6.1 Send a split directly to the author
+
+Lead with the story ID, title and reviewed version. Deliver the following in
+the conversation immediately. Include the same details on the card. Do not
+wait for the batch report, send the story to revision, break the tie, or
+promote it under a general authorization.
+
+1. **Where the story breaks for the reader.** Open the reviewed manuscript.
+   Give the story-relative file, scene or heading, line range, and a verbatim
+   quote of at most fifteen words. Verify it against that version. For a missing
+   setup, point to the moment the reader needed it. Map packet lines back to
+   the source, including frontmatter. A score or "the ending felt rushed"
+   alone gives the author nothing to inspect.
+2. **Both readings.** Say what the dissenting reader expected and what they
+   could no longer believe at that point. Give the other reader's strongest
+   reason for accepting the choice, with its own citation. If the other
+   reader never addressed that passage, say so. Distinguish what the text
+   establishes from what each reader inferred. Preserve both replies.
+3. **One question.** Ask the author to accept the passage as written, request
+   a specific revision, or defer. State what each choice would cost the story.
+   List any outstanding gate fixes or dependencies separately.
+
+Record the author's words, date and version. Until the author answers, keep
+the tier unchanged and leave the story and its dependents out of the executable
+promotion order. Silence leaves the decision pending. Acceptance resolves this
+version's reader disagreement. Apply the same PASS, FIX and dependency checks
+as for two Ready verdicts. The decision never authorizes a write on its own.
+If the author requests revision, preserve the split and record the requested
+change. A revised body can have a second round only if one remains. When the
+author defers, carry the open question forward.
+
+### 6.2 Collection choices and revisions
+
+- Record each collection cut and its reason, including overlap, pacing or length.
+  A reader can love a story and still cut it. A difference in rank or selection
+  alone goes in the collection notes. Even two cuts have no veto over canon.
+  For example, two Ready votes with ranks two and four and a single cut for
+  overlap still support Promote when the gates pass. A Ready and a Revise
+  ranked first and second still go to the author.
+- Do not convert an editorial preference into a new compliance fault. If a
+  reader uncovers a possible red-line violation, cite it separately and pause
+  execution for verification. A confirmed violation blocks promotion.
+- Before acting, recheck the final files and record who verified each fix
+  and where. Metadata-only fixes need no fresh read. Changes beyond isolated
+  lines of prose use the remaining round with new readers. After two rounds
+  return the record to the author. Never seek an extra vote to settle a split.
+- Already locked stories stay locked. Review novellas only. The author owns
+  every canon decision.
 
 ---
 
 ## 7. Per-Story Card Template
 
-Use this exact shape for every story, including the novella.
+Use this card for each story. Mark ranks, cuts and comparators N/A for
+novellas. Cite the gate for any skipped read. Preserve each original split
+referral and append the author's response and the resulting recommendation.
 
 ```
-### story-#### — Title
+### story-#### — Title <lead with any FAIL and citation>
 Current tier: <canon_tier> / <status> / metadata.status <value>
 Gates: ALL PASS | FIX (<which gates>) | FAIL (<which gate>, <citation>)
 Depends on: <story IDs or "primary canon only">
@@ -329,23 +382,31 @@ What it establishes: <two to four sentences, factual, naming entities and terms 
 
 Style counts (docs/STYLE.md section 15): <tic: count / limit, for each tic>
 
-Blind read, round <1 or 2>: <run | not run, because a gate is at FAIL>
-| Reader | Comparators | Full ranking, strongest first | Candidate's rank | Cut? | In the most-alike pair? |
-| 1 | <story IDs> | <five story IDs> | n of 5 | yes / no | yes / no, with <story ID> |
-| 2 | ... | ... | ... | ... | ... |
-Reader 1 on this story: "<quoted in full>"
-Reader 2 on this story: "<quoted in full>"
-Draw: <how the random comparators were drawn>
-Earlier reads of this text or an earlier version: <none, or each one, with its result>
+Reviewed version: <commit plus body revision or immutable snapshot, include scene order and revisions>
+Blind read, round <1 or 2>: <complete / pending / skipped for FAIL>
 
-Recommendation: Promote | Promote after fixes | Hold | Hold, consider sandbox or deprecate
+| Reader | Packet key | Ready or Revise | Full ranking | Collection cut and reason | Closest pair |
+|--------|------------|-----------------|--------------|---------------------------|--------------|
+| 1 | <record ID> | <verdict and reason> | <IDs in order> | <ID and why> | <IDs and why> |
+| 2 | ... | ... | ... | ... | ... |
+Earlier reads: <record IDs and outcomes, including replaced reads>
+Collection fit: <where the readers agree or differ about inclusion>
+Recommendation: <section 6 band>
+Fix verification: <pending or verifier, final version, date and location of each fix>
+
+For a split (send immediately and retain here):
+Passage: <story file:lines, heading or paragraph, verified quote up to fifteen words>
+Revise reader: <reader ID, expectation, what broke in the cited passage and what it cost>
+Ready reader: <reader ID, reason, file:lines and quote, note if they didn't address this point>
+Question for the author: <accept, specific revision, or defer, with tradeoffs>
+Author decision: <pending, or decision in author's words, date, version, conditions>
 
 Required fixes before promotion (if any):
 - <file, exact current text, exact proposed text>
 
 Ledger rows that fail: <none, or each row with line numbers>
 
-Nearest existing story: <story-####, and which of premise / opponent / climactic act / cost / final image match>
+Nearest existing story: <ID and both citations, choice and consequence in each, changed use of any echo>
 
 Contradictions found: <none, or entries mirrored in the register>
 
@@ -357,34 +418,39 @@ Author decisions needed: <none, or the specific question>
 ## 8. Report Structure and Location
 
 Path: `docs/reviews/CANON_PROMOTION_REVIEW_<YYYY-MM-DD>.md`. Create the
-directory if it does not exist. Do not use `docs/reports/` (the `reports/`
-pattern in `.gitignore` swallows it) or `out/`.
+directory if needed. Keep generated output in `out/`.
 
 Sections, in order:
 
 1. **Scope and baseline.** Stories reviewed, `validate:ci` result, commit SHA.
-2. **Summary table.** One row per story: ID, title, gates (all PASS, or the
-   gates at FIX or FAIL), each reader's rank for it, whether either reader cut
-   it, final recommendation, fix count, dependencies.
+2. **Summary table.** List pending splits first and link to the evidence in
+   each card. For every story give ID, title, gates, both verdicts and ranks,
+   collection cuts separately, recommendation, open fix count and dependencies.
 3. **Gates at FAIL.** Each with citation.
-4. **Recommended promotion order.** Numbered, with bundles where dependencies
-   are mutual, and the reason each item sits where it does.
+4. **Recommended promotion order.** Number the eligible stories by dependency.
+   List pending author calls and everything they block separately.
 5. **Cross-story contradiction register.** Each entry: the two locations, the
    conflict in one sentence, which side primary canon favors, proposed fix.
 6. **Per-story cards.** In ID order.
-7. **Blind-read record.** For each read: the key from packet letters to story
-   IDs, how the comparators were drawn, the session it ran in, and the
-   reader's reply in full. Include unblinded and replaced reads.
+7. **Blind-read record.** For each round, record the exact manuscript version,
+   packet keys and comparator draw, independent sessions, and each raw reply
+   once in full. Link the cards to these records. Include clarifications,
+   unblinded reads and replacements.
 8. **Fix list by story.** The union of "Required fixes" entries, grouped.
-9. **Author decisions.** Questions only the author can settle, each with the
-   options and what each option costs.
-10. **Method note.** Confirm every story was read in full, every card was
-    written before the next story was opened, and every gate was written down
-    before any reader reported.
+9. **Author decisions.** Link every split to the disputed passage on its card.
+   Log the author's decision or mark it pending. Include other open questions
+   and the cost of each option.
+10. **Method note.** Give the review order, when gates were frozen, and
+    whether every version was read in full before the independent reads.
 
 ---
 
 ## 9. Promotion Checklist (only when authorized)
+
+Confirm the version, prerequisites and explicit permission to promote this
+short story. If any round split, verify the author's recorded resolution for
+that text and the specific authorization for this story. A pending decision
+blocks execution for the story and its dependents. Continue unrelated reviews.
 
 `npm run promote:story -- --id story-#### --dry-run` prints the plan; without
 the flag it applies it. The tool aligns the manuscript's `canon_tier`,
@@ -414,8 +480,10 @@ byte-identical afterward. Everything below is left to you:
 5. Every "Draft Continuity" or "(draft)" label the story's own PR added to
    atlas, faction, lore, docs, and character files. Grep for `draft` next to
    the story ID and read each hit.
-6. Confirm the body is unchanged: diff the text after the closing `---` of the
-   frontmatter against the committed version.
+6. Compare the body with the reviewed version, including any ordered scenes.
+   Confirm the approved entry in `data/publication/canon.json` for a new
+   primary work. Verify scene revisions against the approved text and run
+   `npm run publication:check`.
 7. `npm run linkmap:build`, then `npm run lint`, `npm run check`, and each
    `npm run test:*` script. Commit. Only then run `npm run validate:ci`,
    because it diffs the regenerated artifacts against the last commit and
@@ -469,8 +537,11 @@ from this list; a flag here is a reason to look, not a result.
   up.
 - Entity status is decided claim by claim after story approval, never by the
   story's promotion alone. See `docs/governance/source_first_approvals.md`.
-- `events` are required by the playbook when `timeline.chronology` has three
-  or more entries, and nothing in the lint suite enforces it. Check manually.
+- Run `npm run check:timeline` and review the story's warnings. A draft can
+  refer to an unwritten event. Both canon tiers require every `before` and
+  `after` target to resolve and a local `events` list for three or more
+  `timeline.chronology` entries. Cycles fail at every tier. Check that the
+  listed events cover the beats that matter in the prose.
 
 ---
 
@@ -478,13 +549,15 @@ from this list; a flag here is a reason to look, not a result.
 
 When finished, report in the conversation:
 
-- The path of the report file.
-- The summary table.
+- **All split verdicts first**, even if there are more than three. Show
+  file, scene, lines, short quote, both readings and the specific decision
+  needed or already made. Give the author the passage in the message.
+- The path of the report file and the summary table.
 - Every gate at FAIL in one line each.
-- For every story that was read blind: each reader's rank for it, and whether
-  either reader cut it. Include every read, not only the latest.
-- The recommended promotion order with bundles.
-- The three most consequential author decisions.
+- Each blind reader's standalone verdict and rank. Give collection choices
+  separately. Include every round.
+- The eligible promotion order and the items still waiting on a decision.
+- Up to three other consequential author decisions.
 - Confirmation that no manuscript, entity, lexicon, timeline, or lore file was
   modified (or, if promotion was authorized, the exact list of files changed
   and the `validate:ci` result).
@@ -493,11 +566,9 @@ When finished, report in the conversation:
 
 ## 12. Tone
 
-Clinical, specific, unsparing, and fair. No encouragement, no padding, no
-general writing advice. Every sentence of criticism names a location and a
-fix. Praise is permitted only as a cited fact: "Gate C, PASS: the cost at
-line 652 is still gone at line 739." Do not add this agent's own opinion of
-the story's quality to the card; that is the readers' part.
+Clinical, specific, unsparing, and fair. Cite the text and attribute each
+interpretation. Give exact repairs for compliance findings. On a split, show
+the passage and the competing readings. Leave the decision to the author.
 
 ---
 
@@ -505,6 +576,7 @@ the story's quality to the card; that is the readers' part.
 
 > The Canon Promotion Review Agent reads every draft in full, judges the
 > compliance gates with cited evidence, hands the question of quality to
-> readers who do not know what they are reading for, reports every read,
+> independent blind readers, reports every read, sends splits with the
+> disputed passage directly to the author, separates collection cuts from canon,
 > orders promotion by dependency, and changes nothing it was not authorized
 > to change. Its report is the author's review, written down.

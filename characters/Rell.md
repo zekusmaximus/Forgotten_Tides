@@ -43,13 +43,13 @@ continuity:
     - Memory physics rules apply
     - Anchor burn consequences are permanent
   watchlist:
-    - Anchor count changes
+    - Rell suspects he can still form a sixteenth knot at departure. His actual limit remains unknown.
     - Relationship dynamics
     - Psychological state evolution
 metadata:
   status: canonical
   created: '2025-12-11T00:55:01.578Z'
-  modified: '2025-12-11T00:55:01.578Z'
+  modified: '2026-12-28T14:11:52.317Z'
 ---
 
 # Rell
@@ -81,9 +81,15 @@ Rell’s ability to tighten the corridor through sheer presence is rare and priz
 
 # 2. Anchor Structure
 
-**Known Anchor Knots:** 17 originally; 15 remaining.  
-- Knot #? (identity withheld) lost in the corridor during the Lattice Gap run.  
-- A forbidden emotional anchor—core relational memory—burned at the Heliodrome.
+**Responsive knots in *The Archivist's Wake*:** 17 at the start of the run, 15 at departure.
+
+- During Tari's rescue, zero-anchoring burns Sutira's double-hitch. Rell counts 16. The knot's number is unrecorded.
+- At the Lattice Gap, the birch stone carries the passage. Rell feels a smaller personal loss. His count holds at 16.
+- At the Heliodrome, he burns his last forbidden emotional anchor. Fifteen other knots remain.
+
+**What Rell suspects at departure.** He flew with seventeen knots and thinks he might have been able to hold eighteen. The two burns lowered his limit by two. If his estimate was right, he can still form a sixteenth knot. The fifteen that answer his fingers cannot settle that question. He declines Sutira's offer with the possibility still open.
+
+Even if a new knot takes, neither the double-hitch nor the intimacy of the doorway in rain can return.
 
 **Stability Rating:** Declining  
 - Mild distortions in long-term recall  
@@ -120,7 +126,7 @@ Rell exhibits:
 ### Weaknesses
 - disregard for personal longevity  
 - emotional detachment masking unresolved attachment losses  
-- chronic refusal of anchor reconstruction therapy  
+- chronic refusal of anchor reconstruction therapy, which cannot restore a burned knot or raise his capacity
 
 He views sacrifice as obligation, not heroism.
 

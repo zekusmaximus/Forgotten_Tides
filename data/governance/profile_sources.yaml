@@ -1,0 +1,9 @@
+- id: loc-0006
+  profile: atlas/Void_Regions.md
+  revision: 73d8f9e533cf275c5e1e874a080e02a859bdbd3e6fb53529d6684d9a9a1687e5
+  source: lore/COSMIC_REGIONS.md
+  scope: >-
+    Existing atlas entry only. Section 5 records the navigation hazards. Map placement follows
+    approved claim T21 in design/map/CARTOGRAPHIC_BRIEF.md. Changes require a new source
+    check.
+  heading: '# 5. The Void Regions'

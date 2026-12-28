@@ -19,6 +19,33 @@ function write(root, relativePath, content) {
   fs.writeFileSync(target, content);
 }
 
+// Supply independent approval records for the miniature canon in these fixtures.
+function approve(root, keys) {
+  const matter = require('gray-matter');
+  const { revision } = require('../lib/scene_safety');
+  const works = keys.map(key => {
+    const [kind, work] = key.split('/');
+    const relative = 'stories/' + key + '/manuscript.md';
+    const parsed = matter.read(path.join(root, relative));
+    const id = parsed.data.id || work;
+    const data = { ...parsed.data, id, status: 'canonical', metadata: { status: 'canonical' },
+      retrieval_role: 'authoritative' };
+    const scenes = (data.scenes || []).map((file, index) => {
+      const sceneFile = 'stories/' + key + '/' + file;
+      const scene = matter.read(path.join(root, sceneFile));
+      const entry = { id: scene.data.id, file, order: index + 1 };
+      const source = matter.stringify(scene.content, { ...scene.data, work_id: work, order: entry.order,
+        status: 'final', canon_tier: 'primary_canon', retrieval_role: 'authoritative' });
+      write(root, sceneFile, source);
+      return { ...entry, revision: revision(source) };
+    });
+    data.scenes = scenes.map(({ id, file, order }) => ({ id, file, order }));
+    write(root, relative, matter.stringify(parsed.content, data));
+    return { kind, work, id, scenes };
+  });
+  write(root, 'data/publication/canon.json', JSON.stringify({ title: 'Test canon', works }));
+}
+
 function count(haystack, needle) {
   return haystack.split(needle).length - 1;
 }
@@ -34,11 +61,19 @@ function test(name, run) {
   }
 }
 
+test('a missing event list blocks approved compilation for a three-entry chronology', () => fixture(root => {
+  const source = 'stories/short_story/work/manuscript.md';
+  const body = '---\ncanon_tier: primary_canon\ntimeline:\n  chronology: [one, two, three]\n---\nStory text\n';
+  write(root, source, body);
+  approve(root, ['short_story/work']);
+  assert.throws(() => buildCompilation(root), /events list/);
+}));
+
 test('compiles primary canon only and expands each declared or inline scene once in stable order', () => fixture(root => {
   write(root, 'stories/screenplay/Z_WORK/manuscript.md',
     '---\ncanon_tier: primary_canon\n---\n\n# Screenplay work\n\nScreenplay publishable text.\n');
   write(root, 'stories/short_story/A_WORK/manuscript.md',
-    '---\ntitle: First work\ncanon_tier: primary_canon\nscenes:\n  - file: scenes\\B.md\n  - scenes/A.md\n  - scenes\\B.md\n---\n\n# First work\n\nOpening.\n\n<!-- include: scenes/B.md -->\n\nMiddle.\n\n<!-- Scene: A -->\n\n<!-- include: scenes/B.md -->\n\nEnding.\n');
+    '---\ntitle: First work\ncanon_tier: primary_canon\nscenes:\n  - scenes/B.md\n  - scenes/A.md\n---\n\n# First work\n\nOpening.\n\n<!-- include: scenes/B.md -->\n\nMiddle.\n\n<!-- Scene: A -->\n\nEnding.\n');
   write(root, 'stories/short_story/A_WORK/scenes/A.md', '---\nid: a\n---\n\nScene A publishable.\n');
   write(root, 'stories/short_story/A_WORK/scenes/B.md', '---\nid: b\n---\n\nScene B publishable.\n');
   write(root, 'stories/short_story/A_WORK/scenes/B_backup_old.md', 'Backup text must stay out.\n');
@@ -52,6 +87,7 @@ test('compiles primary canon only and expands each declared or inline scene once
     '---\ncanon_tier: draft\n---\n\n# Draft work\n\n<!-- include: scenes/MISSING.md -->\n');
   write(root, 'stories/short_story/C_UNCLASSIFIED/manuscript.md', '# Unclassified work\n');
 
+  approve(root, ['screenplay/Z_WORK', 'short_story/A_WORK']);
   const output = buildCompilation(root);
   assert(output.indexOf('Screenplay work') < output.indexOf('First work'));
   assert(output.indexOf('Scene B publishable.') < output.indexOf('Scene A publishable.'));
@@ -71,16 +107,19 @@ test('compiles primary canon only and expands each declared or inline scene once
 
 test('includes declared scenes that have no inline directive, and expands an all-scenes directive', () => fixture(root => {
   write(root, 'stories/novella/DECLARED/manuscript.md',
-    '---\ntitle: Declared\ncanon_tier: primary_canon\ninclude:\n  - scenes/C.md\n  - scenes/A.md\n---\n\n# Declared\n');
+    '---\ntitle: Declared\ncanon_tier: draft\ninclude:\n  - scenes/C.md\n  - scenes/A.md\n---\n\n# Declared\n');
   write(root, 'stories/novella/DECLARED/scenes/A.md', 'Scene A text.\n');
   write(root, 'stories/novella/DECLARED/scenes/C.md', 'Scene C text.\n');
   write(root, 'stories/novel/ALL/manuscript.md',
-    '---\ncanon_tier: primary_canon\n---\n\n# All\n\n<!-- include: scenes -->\n');
+    '---\ncanon_tier: draft\n---\n\n# All\n\n<!-- include: scenes -->\n');
   write(root, 'stories/novel/ALL/scenes/B.md', 'Scene B text.\n');
   write(root, 'stories/novel/ALL/scenes/A.md', 'Scene A all text.\n');
   write(root, 'stories/novel/ALL/scenes/A_backup_old.md', 'Old draft text.\n');
 
-  const output = buildCompilation(root);
+  write(root, 'issue.json', JSON.stringify({ title: 'Drafts', works: [
+    {kind: 'novel', work: 'ALL'}, {kind: 'novella', work: 'DECLARED'}
+  ] }));
+  const output = buildPublication(root, 'issue.json');
   assert(output.indexOf('Scene A all text.') < output.indexOf('Scene B text.'));
   assert(output.indexOf('Scene C text.') < output.indexOf('Scene A text.'));
   assert.equal(count(output, 'Scene C text.'), 1);
@@ -90,12 +129,15 @@ test('includes declared scenes that have no inline directive, and expands an all
 test('fails on missing, unsafe, and backup scene references', () => fixture(root => {
   const manuscript = 'stories/short_story/WORK/manuscript.md';
   write(root, manuscript, '---\ncanon_tier: primary_canon\n---\n\n# Work\n\n<!-- include: scenes/MISSING.md -->\n');
+  approve(root, ['short_story/WORK']);
   assert.throws(() => buildCompilation(root), /does not exist: scenes\/MISSING.md/);
 
   write(root, manuscript, '---\ncanon_tier: primary_canon\n---\n\n# Work\n\n<!-- include: ..\\secret.md -->\n');
+  approve(root, ['short_story/WORK']);
   assert.throws(() => buildCompilation(root), /Invalid scene reference/);
 
   write(root, manuscript, '---\ncanon_tier: primary_canon\n---\n\n# Work\n\n<!-- include: scenes/A_backup_old.md -->\n');
+  approve(root, ['short_story/WORK']);
   write(root, 'stories/short_story/WORK/scenes/A_backup_old.md', 'Old text.\n');
   assert.throws(() => buildCompilation(root), /Invalid scene reference/);
 }));
@@ -123,6 +165,7 @@ test('publication manifest selects works in editorial order, including deliberat
       { kind: 'short_story', work: 'CANON' }
     ]
   }));
+  approve(root, ['short_story/CANON']);
   const plan = loadPublicationPlan(root, 'data/publication/issue.json');
   assert.deepEqual(plan.works.map(work => work.id), ['story-2', 'story-1']);
   assert.match(publicationPlanText(plan), /1\. Draft \(story-2; draft; draft\)/);

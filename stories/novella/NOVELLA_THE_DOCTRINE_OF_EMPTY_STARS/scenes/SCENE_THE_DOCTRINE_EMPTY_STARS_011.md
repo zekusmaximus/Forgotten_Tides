@@ -109,6 +109,8 @@ moral_actions:
 pov_pressure:
   decisions: 4
   consequence_density: 5
+word_count: 3234
+updated: "2026-12-28T14:26:23.914Z"
 ---
 
 The turn fitted under Ives Mar's fingernail.
@@ -529,6 +531,19 @@ hand.
 
 "If you go with the witness unburned, you take it out of my reach. If you fail,
 Sael, I will still release it."
+
+"At Tern Gate," Veyr said, "we held the turn until they got the inner door shut
+on Six."
+
+Sael saw the crewman's hand going back and forth between the two levers.
+
+"Was there anyone behind it?"
+
+"At the change of watch we could still hear them calling the boarding count."
+
+"What number did they get to?"
+
+"Twenty."
 
 Sael gripped the strap. "Come anyway."
 

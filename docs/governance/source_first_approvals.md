@@ -42,3 +42,25 @@ governed by the story promotion process.
 See [provisional profiles](provisional_profiles.md) and
 [working-lore approval decisions](working_lore_approvals.md) for current
 applications of this policy.
+
+## Profile source check
+
+`npm run lint:refs` and `npm run linkmap:build` check primary-canon profiles in
+`characters/`, `atlas/` and `factions/` before the index can publish them. A primary
+manuscript or one of its declared scenes must name the ID in `cross_refs` or
+`references`. An ID mentioned only by a draft, retired work, unrelated file or
+the profile itself cannot qualify. A story reference establishes a link to the
+work. Each profile claim still needs the editorial review above.
+
+Record independently approved exceptions in
+[the source register](../../data/governance/profile_sources.yaml). Give the ID,
+profile path, source path, exact heading, scope and SHA-256 of the reviewed
+profile with LF line endings. Use `revision` in `scripts/lib/scene_safety.js` to
+compute the digest. An edit to an excepted profile requires a fresh source
+check before renewing the entry.
+
+The existing exception covers the recorded revision of
+[Void Regions](../../atlas/Void_Regions.md). [Cosmic Regions](../../lore/COSMIC_REGIONS.md)
+section 5 describes its navigation hazards. The [cartographic brief](../../design/map/CARTOGRAPHIC_BRIEF.md)
+records the approved placement in T21. The retired story that names this ID
+cannot supply a primary reference.

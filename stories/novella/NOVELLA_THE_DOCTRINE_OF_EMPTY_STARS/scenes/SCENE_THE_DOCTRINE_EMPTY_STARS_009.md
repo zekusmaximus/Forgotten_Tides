@@ -104,6 +104,8 @@ moral_actions:
 pov_pressure:
   decisions: 3
   consequence_density: 5
+word_count: 2719
+updated: "2026-12-28T14:26:23.610Z"
 ---
 
 Anchor weather arrived before the route did.
@@ -191,27 +193,17 @@ Sael had not been given the name before. It arrived thin, not offered to her,
 offered to the board. She let it pass without making a record. Names spoken
 under anchor audit belonged first to survival.
 
-"Ship," Ives said.
+Aven gave ship and task together. "Canticle recovery auxiliary Pell. Prepare
+exit corridor. Preserve crew. Return claim if survivable."
 
-"Canticle recovery auxiliary Pell."
-
-The board accepted the line with a faint pressure tick.
-
-"Task."
-
-"Prepare exit corridor. Preserve crew. Return claim if survivable."
-
-The last word drew a slight glance from Ives. He did not correct it.
+Ives glanced at them on the last word.
 
 "Return."
 
 Aven Tor swallowed. "Near-edge beacon. Then fleet jurisdiction."
 
-The board held.
-
-Two to ask again, the captain had said on the passage floor. Sael could still
-see the effort it had cost the officer then to move their lips. Both answers
-had come in their own voice.
+The board held. On the passage floor the officer had been unable to give name
+or return. Sael had heard both now in their own voice.
 
 At the right plate the smaller survivor placed both hands flat. On the first
 night of Sael's watch, Ilet had told her that the one on the cot had offered

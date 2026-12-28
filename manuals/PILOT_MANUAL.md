@@ -14,7 +14,7 @@ cross_refs:
 metadata:
   status: canonical
   created: '2025-12-11T00:55:01.582Z'
-  modified: '2025-12-11T00:55:01.582Z'
+  modified: '2026-12-28T14:04:57.275Z'
 ---
 
 # Canticle Fleet Pilot Manual
@@ -121,7 +121,10 @@ Performed silently, mentally, during corridor turbulence:
 - Full recitation  
 - Archivist verification  
 - Cognitive drift assessment  
-- Memory imprint scan  
+- Memory imprint scan
+- Record each burn even if the pilot renumbers the remaining knots. A pilot who
+  trains back to the pre-run count had capacity in reserve before the burn.
+  Each burn permanently lowers the pilot's maximum by one.
 
 ---
 
@@ -251,7 +254,7 @@ Classified as a sacrificial emergency technique.
 - increased susceptibility to drift phenomena  
 
 ## 7.3 Canonical Example
-Rell’s zero-anchor in the Lattice Gap run resulted in:
+Rell’s zero-anchor during Tari’s rescue, before the Lattice Gap passage, resulted in:
 
 - loss of Sutira’s double-hitch anchor-knot  
 - reduced identity stability  

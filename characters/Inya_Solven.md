@@ -47,6 +47,7 @@ continuity:
     - Anchor burn consequences are permanent
     - Ordained junior of the Reliquarist sect, Archivist Orders
     - Started story-0008 with four anchor knots; finished with three
+    - The junior seal in story-0008 permanently reduced her capacity from six to five. She did not know she was giving up her sixth knot.
     - Begins and ends story-0022 with three anchor knots; burns none
     - In story-0022 withholds pledged stone TES-N3-44217 from expenditure; it held its pitch under null pressure and its Navigant review is deferred
   watchlist:
@@ -59,7 +60,7 @@ continuity:
 metadata:
   status: canonical
   created: '2026-05-27T00:00:00.000Z'
-  modified: '2026-10-20T00:00:00.000Z'
+  modified: '2026-12-28T14:05:19.176Z'
 ---
 
 # Inya Solven
@@ -84,7 +85,9 @@ Inya Solven is twenty-three years old and eleven months into her vows as a junio
 ## Anchor Structure
 Four knots at the opening of story-0008. Three at its close. The burned knot was *"the cold harbor where my mother worked"* — her earliest training knot, made before she had learned to set them properly, and the one she judged most expensive to keep and least expensive to spend.
 
-Junior seal allotment under doctrine: three per year, each carrying its own anchor cost. One used in story-0008.
+**Author continuity.** Before the seal, Inya could have held six knots. That night she knows she has spent the harbor and counts three survivors. She does not know her limit has fallen to five. She can still train a fourth and a fifth knot. Brother Hael told her to wait for her sixth before attempting the deeper read. She can never reach it.
+
+Junior seal allotment under doctrine: three per year, each carrying its own anchor cost. One used in story-0008. The allotment renews each year. Her capacity never does.
 
 ## Background
 Born to a working family in a coastal-adjacent sector of the Helios Drift mid-sleeve. Ordained junior at the Tessarine Vault. Trained under Brother Hael, whose principal teaching she carries forward is that *the cradle does not tell you what a memory is — only whether the memory believes itself.* This becomes the operative line of her audit work and of her conscience.

@@ -3,6 +3,8 @@
 const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
+const { resolveWithin } = require('../lib/path_safety');
+const { requiresResolvedEvents, missingEventList, EVENT_LIST_MESSAGE } = require('../lib/timeline_policy');
 const { discoverMarkdownFiles, toPosixPath } = require('../lib/content_discovery');
 
 /**
@@ -10,38 +12,43 @@ const { discoverMarkdownFiles, toPosixPath } = require('../lib/content_discovery
  * Parses timeline events and story dates to detect inconsistencies
  */
 
+const defaultRoot = path.resolve(__dirname, '../..');
 const outputDir = path.join(__dirname, '../../out/reports');
 
-const timelineReport = {
-    timestamp: new Date().toISOString(),
-    events: [],
-    stories: [],
-    issues: {
-        hard: [],
-        soft: []
-    },
-    summary: {
-        total_events: 0,
-        total_stories: 0,
-        lore_files_seen: 0,
-        lore_files_scanned: 0,
-        story_files_seen: 0,
-        story_files_scanned: 0,
-        skipped_files: 0,
-        canonical_event_count: 0,
-        draft_event_count: 0,
-        frontmatter_event_count: 0,
-        duplicate_event_count: 0,
-        event_conflicts: 0,
-        hard_failures: 0,
-        soft_warnings: 0,
-        timeline_span: null
-    },
-    coverage: {
-        lore: {},
-        stories: {}
-    }
-};
+const timelineReport = createTimelineReport();
+
+function createTimelineReport() {
+    return {
+        timestamp: new Date().toISOString(),
+        events: [],
+        stories: [],
+        issues: {
+            hard: [],
+            soft: []
+        },
+        summary: {
+            total_events: 0,
+            total_stories: 0,
+            lore_files_seen: 0,
+            lore_files_scanned: 0,
+            story_files_seen: 0,
+            story_files_scanned: 0,
+            skipped_files: 0,
+            canonical_event_count: 0,
+            draft_event_count: 0,
+            frontmatter_event_count: 0,
+            duplicate_event_count: 0,
+            event_conflicts: 0,
+            hard_failures: 0,
+            soft_warnings: 0,
+            timeline_span: null
+        },
+        coverage: {
+            lore: {},
+            stories: {}
+        }
+    };
+}
 
 /**
  * Parse timeline events from lore files
@@ -231,19 +238,20 @@ function parseEvent(dateStr, description, source) {
 /**
  * Parse story dates and timelines
  */
-function parseStoryTimelines() {
-    const storiesDir = path.join(__dirname, '../../stories');
+function parseStoryTimelines(root = defaultRoot, report = timelineReport, plan = {}) {
+    const storiesDir = resolveWithin(root, 'stories');
+    const plannedPath = plan.filePath && path.resolve(plan.filePath);
     const { files: storyFiles, coverage } = discoverMarkdownFiles(storiesDir);
-    timelineReport.coverage.stories = coverage;
-    timelineReport.summary.story_files_seen = coverage.files_seen;
-    timelineReport.summary.story_files_scanned = coverage.files_scanned;
-    timelineReport.summary.skipped_files += coverage.skipped_files;
+    report.coverage.stories = coverage;
+    report.summary.story_files_seen = coverage.files_seen;
+    report.summary.story_files_scanned = coverage.files_scanned;
+    report.summary.skipped_files += coverage.skipped_files;
 
     const stories = [];
 
     for (const filePath of storyFiles) {
-        const content = fs.readFileSync(filePath, 'utf8');
-        const relativePath = toPosixPath(path.relative(path.join(__dirname, '../..'), filePath));
+        const content = filePath === plannedPath ? plan.updated : fs.readFileSync(filePath, 'utf8');
+        const relativePath = toPosixPath(path.relative(root, filePath));
         const storyName = relativePath.replace(/\.md$/i, '');
 
         // Extract YAML frontmatter
@@ -258,20 +266,23 @@ function parseStoryTimelines() {
 
         if (match) {
             try {
-                const frontmatter = yaml.load(match[1]);
+                const frontmatter = yaml.load(match[1]) || {};
+                storyData.canon_tier = frontmatter.canon_tier || frontmatter.metadata?.canon_tier;
+                storyData.status = frontmatter.status;
+                storyData.metadata = { status: frontmatter.metadata?.status };
                 storyData.timeline = frontmatter.timeline;
                 storyData.date = frontmatter.date;
 
                 // Extract any events mentioned in the story
-                if (frontmatter.events) {
+                if (Array.isArray(frontmatter.events)) {
                     storyData.events = frontmatter.events
                         .map(event => normalizeStructuredEvent(event, relativePath, storyName))
                         .filter(Boolean);
-                    timelineReport.summary.frontmatter_event_count += storyData.events.length;
-                    timelineReport.events.push(...storyData.events);
+                    report.summary.frontmatter_event_count += storyData.events.length;
+                    report.events.push(...storyData.events);
                 }
             } catch (error) {
-                console.error(`Error parsing story metadata in ${relativePath}:`, error.message);
+                report.issues.hard.push({ type: 'hard', location: relativePath, issue: error.message });
             }
         }
 
@@ -298,9 +309,8 @@ function parseStoryTimelines() {
         stories.push(storyData);
     }
 
-    timelineReport.stories = stories;
-    timelineReport.summary.total_stories = stories.length;
-    recomputeEventSummary();
+    report.stories = stories;
+    report.summary.total_stories = stories.length;
 
     return stories;
 }
@@ -391,7 +401,127 @@ function compareEventDates(a, b) {
     return Number.isFinite(left) && Number.isFinite(right) ? Math.sign(left - right) : null;
 }
 
-/** Check absolute timeline bounds and relationships within each story. */
+// Each edge points from the earlier event to the later one, even for "after".
+function checkCycles(edges, report) {
+    const visited = new Set();
+    const active = [];
+    function visit(id) {
+        if (visited.has(id)) return;
+        visited.add(id);
+        active.push(id);
+        for (const next of edges.get(id)) {
+            const start = active.indexOf(next);
+            if (start === -1) {
+                visit(next);
+            } else {
+                const cycle = [...active.slice(start), next];
+                report.issues.hard.push({
+                    type: 'hard', cycle,
+                    issue: `Timeline cycle: ${cycle.join(' -> ')}`
+                });
+            }
+        }
+        active.pop();
+    }
+    for (const id of edges.keys()) visit(id);
+}
+
+function checkEventOrder(timelineEvents, stories, report) {
+    const events = [...stories.flatMap(story => story.events || []), ...timelineEvents];
+    const byId = new Map();
+    const required = new Set();
+    const edges = new Map();
+    const approvedFiles = new Set();
+    for (const story of stories.filter(requiresResolvedEvents)) {
+        if (story.file) approvedFiles.add(story.file);
+        for (const event of story.events || []) required.add(event.id);
+    }
+    for (const event of events) {
+        if (!event.id) continue;
+        // Prefer manuscript timestamps when the shared file repeats a local beat.
+        if (!byId.has(event.id)) {
+            byId.set(event.id, event);
+            edges.set(event.id, new Set());
+        }
+        if (requiresResolvedEvents(event) || approvedFiles.has(event.declared_source)) {
+            required.add(event.id);
+        }
+    }
+
+    const missing = new Set();
+    for (const event of events) {
+        if (!event.id) continue;
+        for (const rel of event.relationships || []) {
+            if (!['before', 'after'].includes(rel?.type)) continue;
+            const target = byId.get(rel.target);
+            const location = event.story || event.declared_source || event.source;
+            if (!target) {
+                const key = JSON.stringify([event.id, rel.type, rel.target]);
+                if (missing.has(key)) continue;
+                missing.add(key);
+                const type = required.has(event.id) ? 'hard' : 'soft';
+                report.issues[type].push({
+                    type, story: location, event1: event.id, event2: rel.target,
+                    issue: `Event ${event.id} references missing event ${rel.target || '(no target)'} (${rel.type})`
+                });
+                continue;
+            }
+
+            const local = byId.get(event.id);
+            const [first, last] = rel.type === 'before' ? [local, target] : [target, local];
+            const successors = edges.get(first.id);
+            if (successors.has(last.id)) continue;
+            successors.add(last.id);
+
+            // Different manuscripts have independent T0 clocks. Their edges still count in cycles.
+            if (first === last) continue;
+            if ((first.is_relative || last.is_relative) &&
+                (first.declared_source || first.source) !== (last.declared_source || last.source)) continue;
+            const comparison = compareEventDates(first, last);
+            if (comparison !== null && comparison >= 0) {
+                report.issues.hard.push({
+                    type: 'hard', story: location,
+                    issue: `Event ${event.id} is supposed to be ${rel.type} ${rel.target} but dates show otherwise`,
+                    event1: event.id, event2: rel.target,
+                    date1: local.original_date, date2: target.original_date
+                });
+            }
+        }
+    }
+    checkCycles(edges, report);
+}
+
+function checkEventRequirements(timelineEvents, stories, report) {
+    for (const story of stories) {
+        if (!missingEventList(story)) continue;
+        const type = requiresResolvedEvents(story) ? 'hard' : 'soft';
+        report.issues[type].push({ type, story: story.file, issue: EVENT_LIST_MESSAGE });
+    }
+    checkEventOrder(timelineEvents, stories, report);
+}
+
+function describeFinding(finding) {
+    const location = finding.story || finding.location;
+    return location ? `${location}: ${finding.issue}` : finding.issue;
+}
+
+function preflightTimeline(root, manuscriptPlan, timelinePlan) {
+    const report = createTimelineReport();
+    const stories = parseStoryTimelines(root, report, manuscriptPlan);
+    const candidate = toPosixPath(path.relative(root, manuscriptPlan.filePath));
+    if (!stories.some(story => story.file === candidate && story.canon_tier === manuscriptPlan.data.canon_tier)) {
+        throw new Error('Timeline preflight could not read planned manuscript: ' + candidate);
+    }
+    const shared = parseTimelineDataEvents(root, report, timelinePlan);
+    const bible = parseBibleTimeline(root, report);
+    checkEventRequirements([...shared, ...bible], stories, report);
+    if (report.issues.hard.length) {
+        throw new Error('Timeline preflight failed before writing files:\n' + report.issues.hard.map(describeFinding).join('\n'));
+    }
+    return report.issues.soft.map(describeFinding);
+}
+
+/** Check absolute timeline bounds and relationships across all manuscripts. */
 function checkTimelineConsistency(timelineEvents, stories, report = timelineReport) {
     const span = report.summary.timeline_span;
     for (const story of stories) {
@@ -414,31 +544,8 @@ function checkTimelineConsistency(timelineEvents, stories, report = timelineRepo
                 }
             }
         }
-
-        const byId = new Map(story.events.map(event => [event.id, event]));
-        const seen = new Set();
-        for (const event of story.events) {
-            for (const rel of event.relationships || []) {
-                if (!rel || !['before', 'after'].includes(rel.type) || !rel.target) continue;
-                const key = `${event.id}\0${rel.type}\0${rel.target}`;
-                if (seen.has(key)) continue;
-                seen.add(key);
-                const target = byId.get(rel.target);
-                if (!target) continue;
-                const comparison = compareEventDates(event, target);
-                const invalid = comparison !== null &&
-                    (rel.type === 'before' ? comparison >= 0 : comparison <= 0);
-                if (invalid) {
-                    report.issues.hard.push({
-                        type: 'hard', story: story.name,
-                        issue: `Event ${event.id} is supposed to be ${rel.type} ${rel.target} but dates show otherwise`,
-                        event1: event.id, event2: rel.target,
-                        date1: event.original_date, date2: target.original_date
-                    });
-                }
-            }
-        }
     }
+    checkEventRequirements(timelineEvents, stories, report);
 }
 
 /**
@@ -460,6 +567,10 @@ function writeReport() {
     if (timelineReport.summary.timeline_span) {
         console.log(`Timeline span: ${timelineReport.summary.timeline_span.start} to ${timelineReport.summary.timeline_span.end}`);
         console.log(`Duration: ${timelineReport.summary.timeline_span.duration_days} days`);
+    }
+
+    for (const [type, findings] of Object.entries(timelineReport.issues)) {
+        for (const finding of findings) console.warn(`[${type}] ${describeFinding(finding)}`);
     }
 
     // Exit with appropriate code
@@ -550,17 +661,17 @@ try {
 
 if (require.main === module) main();
 
-function parseTimelineDataEvents() {
-    const timelinePath = path.join(__dirname, '../../data/timeline/events.yaml');
+function parseTimelineDataEvents(root = defaultRoot, report = timelineReport, plan = {}) {
+    const timelinePath = resolveWithin(root, 'data', 'timeline', 'events.yaml');
     if (!fs.existsSync(timelinePath)) return [];
 
     try {
-        const data = yaml.load(fs.readFileSync(timelinePath, 'utf8')) || {};
+        const data = yaml.load(plan.updated ?? fs.readFileSync(timelinePath, 'utf8')) || {};
         return (data.events || [])
             .map(event => normalizeStructuredEvent(event, 'data/timeline/events.yaml'))
             .filter(Boolean);
     } catch (error) {
-        timelineReport.issues.hard.push({
+        report.issues.hard.push({
             type: 'hard',
             issue: `Could not parse data/timeline/events.yaml: ${error.message}`,
             location: 'data/timeline/events.yaml'
@@ -586,8 +697,8 @@ function parseOriginStoryEvents() {
     }
 }
 
-function parseBibleTimeline() {
-    const biblePath = path.join(__dirname, '../../bible/ARCHIVISTS_WAKE_STORY_BIBLE.md');
+function parseBibleTimeline(root = defaultRoot, report = timelineReport) {
+    const biblePath = resolveWithin(root, 'bible', 'ARCHIVISTS_WAKE_STORY_BIBLE.md');
     if (!fs.existsSync(biblePath)) return [];
     try {
         const content = fs.readFileSync(biblePath, 'utf8');
@@ -615,7 +726,7 @@ function parseBibleTimeline() {
         }
         return events;
     } catch (error) {
-        timelineReport.issues.hard.push({ type: 'hard', issue: `Could not parse bible timeline: ${error.message}`, location: 'bible/ARCHIVISTS_WAKE_STORY_BIBLE.md' });
+        report.issues.hard.push({ type: 'hard', issue: `Could not parse bible timeline: ${error.message}`, location: 'bible/ARCHIVISTS_WAKE_STORY_BIBLE.md' });
         return [];
     }
 }
@@ -651,6 +762,7 @@ function recomputeEventSummary() {
 }
 
 module.exports = {
+    preflightTimeline,
     parseEvent,
     normalizeStructuredEvent,
     deduplicateEvents,

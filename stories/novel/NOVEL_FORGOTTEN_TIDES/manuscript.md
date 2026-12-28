@@ -3,6 +3,10 @@ id: novel_forgotten_tides_manuscript
 title: Forgotten Tides
 work_id: NOVEL_FORGOTTEN_TIDES
 status: draft
+canon_tier: draft
+retrieval_role: active_draft
+metadata:
+  status: draft
 word_count_target: 80000-100000
 created: '2025-12-12'
 modified: '2025-12-12'
